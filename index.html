@@ -53,7 +53,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   #_nf_ren_hu>div{max-width:88vw !important;font-size:10px !important;right:10px !important;bottom:12px !important;}
 
   /* Modals (sources, lead groups) — full width, scrollable */
-  #_nf_src_mbg>div,#_nf_lg_modal>div{width:96vw !important;max-width:96vw !important;max-height:88vh !important;}
+  #_nf_src_mbg>div,#_nf_lg_modal>div{width:100% !important;max-width:100% !important;box-sizing:border-box !important;max-height:88vh !important;}
   #_nf_src_mbg,#_nf_lg_modal{padding:16px 8px !important;align-items:flex-start !important;}
 
   /* Profile modal sections — comfortable padding */
@@ -4223,7 +4223,7 @@ CÓMO RESPONDER (PRIORITARIO)
       histHtml+
     '</div>'+
     '<div id="_nfcall_modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;align-items:flex-start;justify-content:center;padding:80px 16px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)">'+
-      '<div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;max-width:420px;width:96vw;box-shadow:0 16px 50px rgba(0,0,0,.6);overflow:hidden">'+
+      '<div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;max-width:420px;width:100%;box-sizing:border-box;box-shadow:0 16px 50px rgba(0,0,0,.6);overflow:hidden">'+
         '<div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px"><span style="font-size:17px">📞</span><span style="font-size:14px;font-weight:800;color:var(--text)">Nueva llamada</span></div>'+
         '<div style="padding:18px 20px">'+
           '<label style="display:block;font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:7px">Selecciona un lead o escribe uno nuevo</label>'+
@@ -4789,7 +4789,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var bg=document.getElementById('_nf_ovgoal_bg');if(bg)bg.remove();
     bg=document.createElement('div');bg.id='_nf_ovgoal_bg';
     bg.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:10000;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:16px';
-    bg.innerHTML='<div style="background:var(--bg2);border-radius:16px;border:1px solid var(--border);padding:22px 24px;max-width:420px;width:96vw;box-shadow:0 16px 50px rgba(0,0,0,.6)">'+
+    bg.innerHTML='<div style="background:var(--bg2);border-radius:16px;border:1px solid var(--border);padding:22px 24px;max-width:420px;width:100%;box-sizing:border-box;box-shadow:0 16px 50px rgba(0,0,0,.6)">'+
       '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px"><span style="font-size:16px;font-weight:800;color:var(--text)">🎯 Editar objetivos</span><button id="_nf_ovgoal_x" style="background:none;border:none;color:var(--muted);cursor:pointer;font-size:22px;line-height:1">×</button></div>'+
       '<label style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:6px">Objetivo de clientes activos</label>'+
       '<input id="_nf_ovgoal_c" type="number" min="1" value="'+gc+'" style="width:100%;box-sizing:border-box;background:var(--bg3);border:1px solid var(--bg4);border-radius:9px;padding:10px 12px;color:var(--text);font-size:15px;margin-bottom:16px;outline:none">'+
@@ -4939,7 +4939,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var srcOpts=sources().map(function(s){return "<option value=\""+esc(s)+"\">"+esc(s)+"</option>";}).join("");
     bg=document.createElement("div"); bg.id="_nf_pack_bg";
     bg.style.cssText="position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.6);display:flex;align-items:flex-start;justify-content:center;padding:56px 16px;overflow:auto";
-    bg.innerHTML="<div style=\"background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:450px;width:96vw;box-shadow:0 16px 50px rgba(0,0,0,.6)\">"+
+    bg.innerHTML="<div style=\"background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:450px;width:100%;box-sizing:border-box;box-shadow:0 16px 50px rgba(0,0,0,.6)\">"+
       "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:6px\"><span style=\"font-size:16px;font-weight:800;color:var(--text)\">👥 Pack de 2 personas</span><button id=\"_nf_pack_x\" style=\"background:none;border:none;color:var(--muted);font-size:22px;cursor:pointer;line-height:1\">&times;</button></div>"+
       "<div style=\"font-size:12px;color:var(--muted);margin-bottom:16px;line-height:1.5\">Se crean <b style=\"color:var(--text)\">2 clientes</b> que pagan juntos. El precio total se reparte entre los dos.</div>"+
       "<input id=\"_nf_pack_n1\" placeholder=\"Nombre persona 1\" autocomplete=\"off\" style=\"width:100%;box-sizing:border-box;background:var(--bg3);border:1px solid var(--bg4);border-radius:9px;padding:10px 12px;color:var(--text);font-size:14px;outline:none;margin-bottom:8px\">"+
@@ -5233,7 +5233,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var opts=[["monthly","Mensual"],["quarterly","Trimestral"],["semiannual","Semestral"],["annual","Anual"],["onetime","Pago único"]].map(function(o){return "<option value=\""+o[0]+"\""+((ed&&ed.billing===o[0])||(!ed&&o[0]==="monthly")?" selected":"")+">"+o[1]+"</option>";}).join("");
     bg=document.createElement("div"); bg.id="_nf_gasto_bg";
     bg.style.cssText="position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.6);display:flex;align-items:flex-start;justify-content:center;padding:64px 16px;overflow:auto";
-    bg.innerHTML="<div style=\"background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:430px;width:96vw;box-shadow:0 16px 50px rgba(0,0,0,.6)\">"+
+    bg.innerHTML="<div style=\"background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:430px;width:100%;box-sizing:border-box;box-shadow:0 16px 50px rgba(0,0,0,.6)\">"+
       "<div style=\"display:flex;justify-content:space-between;align-items:center;margin-bottom:14px\"><span style=\"font-size:16px;font-weight:800;color:var(--text)\">"+(ed?"Editar gasto":"Nuevo gasto")+"</span><button id=\"_nf_gasto_x\" style=\"background:none;border:none;color:var(--muted);font-size:22px;cursor:pointer;line-height:1\">&times;</button></div>"+
       "<input id=\"_nf_gasto_n\" placeholder=\"Nombre (ej. Notion, Canva, Ads, gestor…)\" autocomplete=\"off\" value=\""+(ed?esc(ed.name):"")+"\" style=\"width:100%;box-sizing:border-box;background:var(--bg3);border:1px solid var(--bg4);border-radius:9px;padding:11px 13px;color:var(--text);font-size:14px;outline:none;margin-bottom:10px\">"+
       "<div style=\"display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap\">"+
@@ -5338,16 +5338,20 @@ CÓMO RESPONDER (PRIORITARIO)
 
       if(!document.getElementById('_nf_rn_css')){var st=document.createElement('style');st.id='_nf_rn_css';st.textContent='._nf_lbl{font-size:9.5px;color:var(--muted);text-transform:uppercase;font-weight:700;letter-spacing:.05em;margin-bottom:4px}._nf_inp{width:100%;box-sizing:border-box;background:var(--bg3);border:1px solid var(--bg4);border-radius:9px;padding:10px 11px;color:var(--text);font-size:14px;outline:none}._nf_seg{flex:1;background:var(--bg3);border:1px solid var(--bg4);color:var(--text2);border-radius:9px;padding:9px;font-size:12px;font-weight:700;cursor:pointer}._nf_seg_on{background:rgba(29,158,117,0.15);border-color:rgba(29,158,117,0.5);color:#6ee7b7}._nf_stp{width:34px;height:34px;border-radius:9px;background:var(--bg3);border:1px solid var(--bg4);color:var(--text);font-size:18px;font-weight:800;cursor:pointer;line-height:1}';document.head.appendChild(st);}
 
+      /*nf-rn-method*/var _cm0='';try{_cm0=(window._nf_cmethod&&window._nf_cmethod[client.id])||'';}catch(e){}
+      var MT={stripe:1,bizum:1,cash:1,transfer:1,card:1}[_cm0]?_cm0:'';
+      var _mtHtml=[['stripe','Stripe'],['bizum','Bizum'],['cash','Efectivo'],['transfer','Transferencia'],['card','Tarjeta'],['other','Otros']].map(function(m){return '<button type="button" data-mt="'+m[0]+'" class="_nf_seg'+(m[0]===MT?' _nf_seg_on':'')+'">'+m[1]+'</button>';}).join('');
+      function _fee(a){a=parseFloat(a)||0;return (MT==='stripe'&&a>0)?Math.round((a*0.015+0.25)*100)/100:0;}
       var bg=document.createElement('div');bg.id='_nf_renova_bg';
       bg.style.cssText='position:fixed;inset:0;z-index:10050;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px);overflow:auto';
-      bg.innerHTML='<div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:430px;width:96vw;box-shadow:0 16px 50px rgba(0,0,0,.6);margin:auto">'+
+      bg.innerHTML='<div style="background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:22px 24px;max-width:430px;width:100%;box-sizing:border-box;box-shadow:0 16px 50px rgba(0,0,0,.6);margin:auto">'+
         '<div style="font-size:16px;font-weight:800;color:var(--text);margin-bottom:3px">Renovar a '+esc(nm)+'</div>'+
         '<div style="font-size:12px;color:var(--muted);margin-bottom:16px;line-height:1.5">Dime el <b style="color:var(--text)">total que te ha pagado</b>, el plan y cuando. Si lo fracciono, yo reparto el total entre los meses.</div>'+
         '<div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">'+
           '<div style="flex:1.3;min-width:150px"><div class="_nf_lbl">Total que te ha pagado (€)</div><input id="_nf_rn_total" type="number" step="0.01" inputmode="decimal" value="'+esc(defTotal)+'" class="_nf_inp" style="font-weight:700"></div>'+
           '<div style="flex:1;min-width:120px"><div class="_nf_lbl">Plan</div><select id="_nf_rn_bill" class="_nf_inp">'+opts+'</select></div>'+
         '</div>'+
-        '<div style="margin-bottom:12px"><div class="_nf_lbl">¿Cuando pago?</div><input id="_nf_rn_paid" type="date" value="'+today()+'" class="_nf_inp"></div>'+
+        '<div style="margin-bottom:12px"><div class="_nf_lbl">¿Cuando pago?</div><input id="_nf_rn_paid" type="date" value="'+today()+'" class="_nf_inp"></div>'+'<div class="_nf_lbl">¿Cómo te ha pagado?</div><div id="_nf_rn_mts" style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px;border-radius:10px">'+_mtHtml+'</div>'+
         '<div class="_nf_lbl">¿Como lo cobro?</div>'+
         '<div style="display:flex;gap:8px;margin-bottom:10px">'+
           '<button id="_nf_rn_mfull" type="button" class="_nf_seg _nf_seg_on">De una vez</button>'+
@@ -5376,10 +5380,11 @@ CÓMO RESPONDER (PRIORITARIO)
       function renderPreview(){var box=P('_nf_rn_preview');var cs=cuotas();box.innerHTML=cs.map(function(c,i){return '<div>Cuota '+(i+1)+': <b style="color:var(--text)">'+eur(c.amount)+'</b> · '+fmtD(c.date)+'</div>';}).join('');}
       function upd(){var t=total(),h=P('_nf_rn_hint'),pd=P('_nf_rn_paid').value||today();
         if(mode==='split'){P('_nf_rn_ncuotas').textContent=N;renderPreview();h.innerHTML='Reparto <b style="color:var(--text)">'+eur(t)+'</b> en '+N+' cuotas (una al mes). Cada una cuenta en su mes.';}
-        else{h.innerHTML='Se registra <b style="color:var(--text)">'+eur(t)+'</b> cobrado en el mes del '+fmtD(pd)+'.';}/*nf-rn-hint*/try{var _b=P('_nf_rn_bill').value,_m=bm(_b);if(_b!=='onetime'&&_m>0&&t>0){var _pm=t/_m,_old=parseFloat(client&&client.price)||0;h.innerHTML+='<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--bg4,#2a2d35)">Plan <b style="color:var(--text)">'+bl(_b)+'</b>: '+eur(t)+' = <b style="color:var(--text)">'+eur(_pm)+'/mes</b> · renueva el <b style="color:var(--text)">'+fmtD(addMonthsStr(pd,_m))+'</b></div>'+((_old>0&&Math.abs(_pm-_old)/_old>0.25)?'<div style="margin-top:6px;color:#fbbf24;font-weight:600">⚠️ Antes pagaba '+eur(_old)+'/mes y así saldría a '+eur(_pm)+'/mes. Si ha cambiado de plan, elígelo arriba en «Plan».</div>':'');}}catch(_){}
+        else{h.innerHTML='Se registra <b style="color:var(--text)">'+eur(t)+'</b> cobrado en el mes del '+fmtD(pd)+'.';}/*nf-rn-hint*/try{var _b=P('_nf_rn_bill').value,_m=bm(_b);if(_b!=='onetime'&&_m>0&&t>0){var _pm=t/_m,_old=parseFloat(client&&client.price)||0;h.innerHTML+='<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--bg4,#2a2d35)">Plan <b style="color:var(--text)">'+bl(_b)+'</b>: '+eur(t)+' = <b style="color:var(--text)">'+eur(_pm)+'/mes</b> · renueva el <b style="color:var(--text)">'+fmtD(addMonthsStr(pd,_m))+'</b></div>'+((_old>0&&Math.abs(_pm-_old)/_old>0.25)?'<div style="margin-top:6px;color:#fbbf24;font-weight:600">⚠️ Antes pagaba '+eur(_old)+'/mes y así saldría a '+eur(_pm)+'/mes. Si ha cambiado de plan, elígelo arriba en «Plan».</div>':'');}}catch(_){}try{var _am=(mode==='split')?cuotas().map(function(c){return parseFloat(c.amount)||0;}):[t];var _fs=0;_am.forEach(function(a){_fs+=_fee(a);});_fs=Math.round(_fs*100)/100;h.innerHTML+=!MT?'<div style="margin-top:6px;color:#fbbf24;font-weight:600">Elige arriba cómo te ha pagado (para descontar la comisión si la hay).</div>':(_fs>0?'<div style="margin-top:6px">Comisión Stripe: <b style="color:#f87171">−'+eur(_fs)+'</b>'+(_am.length>1?' ('+_am.length+' cobros)':'')+' · te llega <b style="color:#6ee7b7">'+eur(t-_fs)+'</b></div>':'<div style="margin-top:6px">Sin comisión · te llega <b style="color:#6ee7b7">'+eur(t)+'</b></div>');}catch(_){}
       }
       function setMode(m){mode=m;P('_nf_rn_mfull').className='_nf_seg'+(m==='full'?' _nf_seg_on':'');P('_nf_rn_msplit').className='_nf_seg'+(m==='split'?' _nf_seg_on':'');P('_nf_rn_splitbox').style.display=(m==='split')?'block':'none';upd();}
 
+      [].forEach.call(document.querySelectorAll('#_nf_rn_mts [data-mt]'),function(b){b.onclick=function(){MT=b.getAttribute('data-mt');[].forEach.call(document.querySelectorAll('#_nf_rn_mts [data-mt]'),function(x){x.className='_nf_seg'+(x.getAttribute('data-mt')===MT?' _nf_seg_on':'');});var bx=P('_nf_rn_mts');if(bx)bx.style.outline='';upd();};});
       P('_nf_rn_total').oninput=upd;P('_nf_rn_bill').onchange=upd;P('_nf_rn_paid').onchange=upd;
       P('_nf_rn_mfull').onclick=function(){setMode('full');};P('_nf_rn_msplit').onclick=function(){setMode('split');};
       P('_nf_rn_minus').onclick=function(){if(N>2){N--;upd();}};P('_nf_rn_plus').onclick=function(){if(N<12){N++;upd();}};
@@ -5388,6 +5393,7 @@ CÓMO RESPONDER (PRIORITARIO)
       P('_nf_rn_cancel').onclick=cls;bg.onclick=function(e){if(e.target===bg)cls();};
 
       P('_nf_rn_ok').onclick=function(){
+        if(!MT){var bx=P('_nf_rn_mts');if(bx){bx.style.outline='2px solid #f87171';bx.scrollIntoView({block:'center'});}upd();return;}
         var newB=P('_nf_rn_bill').value,payDate=P('_nf_rn_paid').value||today(),t=total();
         var months=bm(newB),price=months>0?+(t/months).toFixed(2):t;
         var list=(mode==='split')?cuotas():[{amount:t,date:payDate}];
@@ -5401,7 +5407,7 @@ CÓMO RESPONDER (PRIORITARIO)
             cl=cl.map(function(c){if(!c||c.id!==client.id)return c;return Object.assign({},c,{price:price,billing:newB,startDate:baseDate,renewalDate:ren,paidDate:baseDate,active:true});});
             localStorage.setItem('nf_'+em+'_clients',JSON.stringify(cl));
             try{var pm=JSON.parse(localStorage.getItem('nf_'+em+'_paiddates')||'{}');pm[client.id]=baseDate;localStorage.setItem('nf_'+em+'_paiddates',JSON.stringify(pm));if(window._nf_paidMap)window._nf_paidMap[client.id]=baseDate;}catch(e){}
-            var cmeth='cash';try{if(window._nf_cmethod&&window._nf_cmethod[client.id])cmeth=window._nf_cmethod[client.id];}catch(e){}
+            var cmeth=MT||'cash';try{if(window._nf_setCMethod)window._nf_setCMethod(client.id,MT==='other'?'otro':MT);}catch(e){}
             var pays=JSON.parse(localStorage.getItem('nf_'+em+'_payments')||'[]');
             var note=(list.length>1)?'Renovacion (fraccionado)':'Renovacion';
             list.forEach(function(c){pays.push({id:genId(),clientId:client.id,cycleStart:baseDate,amount:+(parseFloat(c.amount)||0),date:c.date,notes:note,method:cmeth,reminderDate:''});});
@@ -5531,15 +5537,31 @@ CÓMO RESPONDER (PRIORITARIO)
     upd(el);
   }
   function totalOf(root){var i=fieldBy(root,'precio','input');return i?num(i.value):0;}
+  // método elegido arriba en el formulario + comisión (solo Stripe: 1,5 % + 0,25 € por cobro, igual que la facturación)
+  function methodOf(root){var ms=fieldBy(root,'método de pago','select')||fieldBy(root,'metodo de pago','select');return (ms&&ms.value)||'otro';}
+  function feeOf(mv,a){a=parseFloat(a)||0;return (mv==='stripe'&&a>0)?Math.round((a*0.015+0.25)*100)/100:0;}
+  var WARN_MT='<span style="color:#fbbf24;font-weight:600">⚠️ Elige arriba el «Método de pago» (Stripe, Bizum, Efectivo…) para descontar la comisión si la hay.</span>';
   function upd(el){
-    if(!el||el.dataset.mode!=='split')return;
+    if(!el)return;
+    var mv=methodOf(el._root);
+    if(el.dataset.mode!=='split'){
+      var tf=totalOf(el._root),fn=el._q('fullnote'),html;
+      if(mv==='otro')html=WARN_MT;
+      else if(mv==='stripe'&&tf>0)html='Ha pagado el precio completo por <b>Stripe</b>: comisión −'+eur(feeOf(mv,tf))+' · te llegan <b style="color:#a3e635">'+eur(tf-feeOf(mv,tf))+'</b>. Así se cuenta en la facturación.';
+      else html='Ha pagado el precio completo'+(tf>0?' ('+eur(tf)+')':'')+'. Sin comisión: se cuenta entero en la facturación.';
+      if(fn.innerHTML!==html)fn.innerHTML=html;
+      return;
+    }
     var q=el._q,t=totalOf(el._root),p=num(q('paid').value),r=Math.max(0,t-p),pct=t>0?Math.min(100,p/t*100):0;
     q('total').textContent=t>0?eur(t):'— pon el precio arriba';
     q('bar').style.width=pct+'%';
     q('paidtxt').textContent=eur(p);
     q('remtxt').textContent=eur(r);q('remtxt').style.color=r>0.01?'#fbbf24':'#a3e635';
     var rd=q('rdate').value;
-    q('sum').innerHTML=(t>0&&p>0&&r>0.01)?('🔔 El '+fmtD(rd||'')+' te saldrá un aviso para cobrar los <b>'+eur(r)+'</b> que faltan.'):(t>0&&p>=t-0.01&&p>0?'<span style="color:#a3e635">Ya lo ha pagado todo: se guardará como "Pagado todo".</span>':'');
+    var fl=feeOf(mv,p);
+    var mline=mv==='otro'?'<div style="margin-top:6px">'+WARN_MT+'</div>':(p>0?'<div style="margin-top:6px;color:var(--text2,#cbd5e1)">'+(fl>0?'Comisión Stripe de este pago: <b style="color:#f87171">−'+eur(fl)+'</b> · te llegan <b style="color:#a3e635">'+eur(p-fl)+'</b>':'Sin comisión · te llegan <b style="color:#a3e635">'+eur(p)+'</b>')+'</div>':'');
+    var shtml=((t>0&&p>0&&r>0.01)?('🔔 El '+fmtD(rd||'')+' te saldrá un aviso para cobrar los <b>'+eur(r)+'</b> que faltan.'):(t>0&&p>=t-0.01&&p>0?'<span style="color:#a3e635">Ya lo ha pagado todo: se guardará como "Pagado todo".</span>':''))+mline;
+    if(q('sum').innerHTML!==shtml)q('sum').innerHTML=shtml;
     var bad=dateProblem(el);
     if(bad){q('err').textContent=bad;q('err').style.display='block';}
     else if(p>0)q('err').style.display='none';
