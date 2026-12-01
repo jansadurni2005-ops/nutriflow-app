@@ -172,6 +172,107 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 @media (min-width:2300px){html{zoom:1.3}}
 @media (min-width:2900px){html{zoom:1.6}}
 @media (min-width:3600px){html{zoom:2}}
+
+/* ═════════ Estilo «cristal»: paneles translúcidos sobre brillos de color ═════════ */
+:root{--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.075);--gline:rgba(255,255,255,.10);--card:rgba(255,255,255,.05);--card2:rgba(255,255,255,.07);--stroke:rgba(255,255,255,.09);--bg:#070707}
+body{background:#070707}
+body:before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
+  background:radial-gradient(38% 42% at 12% 18%,rgba(255,64,64,.30),transparent 70%),
+  radial-gradient(34% 40% at 42% 8%,rgba(255,120,40,.20),transparent 70%),
+  radial-gradient(36% 46% at 92% 30%,rgba(60,200,120,.22),transparent 70%),
+  radial-gradient(40% 40% at 70% 100%,rgba(255,101,0,.13),transparent 70%),
+  radial-gradient(30% 30% at 0% 95%,rgba(190,60,255,.10),transparent 70%);filter:saturate(1.1)}
+.card,.tile,.blk,.need,.tli.cur,.dstat,.pill,.nowcard,.mini button,.toast{-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.03));border:1px solid var(--gline);border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 20px 50px rgba(0,0,0,.35)}
+.tile{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.06)}
+.blk{background:rgba(255,255,255,.05);border-color:var(--gline)}
+.btn{background:linear-gradient(180deg,#FF8A3D,#FF6500);box-shadow:0 8px 24px rgba(255,101,0,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn2{background:rgba(255,255,255,.06);border-color:var(--gline)}
+.chip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08)}
+.chip.ok{border-color:rgba(53,208,127,.25)}.chip.warn{border-color:rgba(255,176,32,.25)}.chip.acc{border-color:rgba(255,101,0,.3)}
+.tabs{background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5)}
+.sheet{background:rgba(18,18,18,.82);-webkit-backdrop-filter:blur(30px) saturate(1.4);backdrop-filter:blur(30px) saturate(1.4)}
+.modal{background:rgba(0,0,0,.45)}
+input,select{background:rgba(255,255,255,.06);border-color:var(--gline)}
+.h1{font-family:var(--body);font-weight:600;letter-spacing:-.025em}
+.weekstrip button{background:rgba(255,255,255,.05)}
+.mini button{background:rgba(25,25,25,.7)}
+.toast{background:rgba(30,30,30,.8)}
+/* Dashboard de HOME */
+.dash{display:flex;flex-direction:column;gap:16px}
+.dh{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:4px}
+.dh-brand{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14px;color:var(--fg2)}
+.dh-brand i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFB37A,#FF6500 55%,#9a3300);box-shadow:0 0 18px rgba(255,101,0,.6);display:block}
+.dh-title{font-weight:600;font-size:30px;letter-spacing:-.03em;margin:8px 0 0;line-height:1.1}
+.pills{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid var(--gline);font-size:12.5px;font-weight:500;color:var(--fg);white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.pill .dim{color:var(--fg2)}
+.pill.acc{background:linear-gradient(180deg,#FF8A3D,#FF6500);color:#1a0a00;font-weight:700;border-color:transparent;box-shadow:0 6px 20px rgba(255,101,0,.35)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--fg3);display:inline-block;flex:none}
+.dot.ok{background:var(--ok);box-shadow:0 0 10px var(--ok)}.dot.warn{background:var(--warn);box-shadow:0 0 10px var(--warn)}.dot.acc{background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.badge{min-width:20px;height:20px;padding:0 6px;border-radius:7px;background:var(--accent);color:#1a0a00;font-size:11px;font-weight:800;display:inline-grid;place-items:center}
+.dgrid{display:grid;grid-template-columns:1fr;gap:16px}
+.dgrid>.need-p{order:-1}
+.panel{display:flex;flex-direction:column;gap:12px;padding:18px;min-width:0}
+.panel.warm{background:linear-gradient(160deg,rgba(255,80,60,.13),rgba(255,255,255,.03) 55%)}
+.panel.cool{background:linear-gradient(200deg,rgba(60,200,120,.13),rgba(255,255,255,.03) 55%)}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ph .tt{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.pic{width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.08);border:1px solid var(--gline);display:grid;place-items:center;font-size:15px;flex:none}
+.sum{font-size:14px;line-height:1.5;color:rgba(255,255,255,.88);margin:0}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--accent);vertical-align:-2px;margin-left:3px;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.drow{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);min-width:0}
+.ck{width:26px;height:26px;border-radius:50%;background:rgba(53,208,127,.18);border:1px solid rgba(53,208,127,.5);color:var(--ok);display:grid;place-items:center;font-size:13px;font-weight:800;flex:none}
+.drow .tx{flex:1;min-width:0}.drow .tx b{display:block;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.drow .tx span{display:block;font-size:11.5px;color:var(--fg2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drow .tm{font-size:11.5px;color:var(--fg2);font-variant-numeric:tabular-nums;flex:none}
+.sq{width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid var(--gline);display:grid;place-items:center;font-size:13px;flex:none}
+.need{display:flex;align-items:center;gap:11px;padding:12px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07)}
+.need.hl{background:linear-gradient(160deg,rgba(255,101,0,.28),rgba(255,101,0,.08));border-color:rgba(255,101,0,.55);box-shadow:0 10px 30px rgba(255,101,0,.18)}
+.need .tx{flex:1;min-width:0}.need .tx b{display:block;font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.need .tx>span{display:block;font-size:11.5px;color:var(--fg2);margin-top:4px;line-height:1.5}.need .tx .chip{font-style:normal;padding:1px 7px;font-size:10px;margin-right:4px}
+.need.hl .tx b{font-size:16px}
+.need .nt{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:600;min-width:0}
+.need .nt span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.need .nb{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:var(--fg2)}
+.need .acts{display:flex;gap:6px;align-items:center;flex:none}
+.go{width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid var(--gline);display:grid;place-items:center;font-size:13px;flex:none}
+.go.acc{background:var(--accent);color:#1a0a00;border-color:transparent}
+.tlv{position:relative;display:flex;flex-direction:column;gap:6px;padding-left:26px}
+.tlv:before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;border-radius:2px;background:linear-gradient(180deg,rgba(53,208,127,.9),rgba(255,255,255,.25) 50%,rgba(255,101,0,.9))}
+.tli{position:relative;display:block;width:100%;text-align:left;padding:7px 10px;border-radius:14px}
+.tli:before{content:"";position:absolute;left:-22px;top:13px;width:10px;height:10px;border-radius:50%;background:#0b0b0b;border:2px solid rgba(255,255,255,.45)}
+.tli.done:before{background:var(--ok);border-color:var(--ok);box-shadow:0 0 10px rgba(53,208,127,.7)}
+.tli.cur:before{left:-25px;top:18px;width:16px;height:16px;background:var(--accent);border-color:#FFB37A;box-shadow:0 0 14px var(--accent)}
+.tli.missed{opacity:.5}
+.tli .t1{font-size:11px;color:var(--fg2);font-variant-numeric:tabular-nums;display:flex;gap:8px;align-items:center}
+.tli .t2{font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tli .t3{font-size:11.5px;color:var(--fg3)}
+.tli.cur{background:linear-gradient(160deg,rgba(255,101,0,.22),rgba(255,255,255,.04));border:1px solid rgba(255,101,0,.5);padding:12px 14px}
+.tli.cur .t2{font-size:19px}
+.tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:7px;background:var(--accent);color:#1a0a00}
+.dstats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dstat{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03));border:1px solid var(--gline);min-width:0}
+.dstat.big{grid-column:1 / -1}
+.dstat .l{font-size:11.5px;color:var(--fg2);display:flex;align-items:center;gap:8px}
+.dstat .v{font-family:var(--body);font-weight:600;font-size:26px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dstat .s{font-size:11px;color:var(--fg3)}
+.spark{width:100%;height:42px;display:block}
+.dmore{display:flex;flex-direction:column;gap:14px}
+@media (min-width:900px){
+  .app[data-tab=home]>.stack{display:flex!important;column-count:auto!important}
+  .app[data-tab=home]>.stack>*{margin-bottom:0!important}
+  .dh-title{font-size:clamp(32px,2.6vw,46px)}
+  .dgrid{grid-template-columns:1.05fr 1fr 1fr;align-items:stretch}
+  .dgrid>.need-p{order:0}
+  .dstats{grid-template-columns:1.4fr repeat(4,1fr)}
+  .dstat.big{grid-column:auto}
+  .dmore{display:block;column-count:2;column-gap:20px}
+  .dmore>*{break-inside:avoid;margin-bottom:18px;width:100%}
+  .tabs{background:rgba(10,10,10,.4)}
+  .tab.on{background:rgba(255,255,255,.07)}
+}
+@media (min-width:1600px){.dmore{column-count:3}}
+@media (min-width:1200px){.dh-brand{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -411,30 +512,83 @@ function installCard(){
   const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
   return `<div class="card stack" style="border-color:rgba(255,101,0,.35)"><span class="over acc">Instálala en tu iPhone</span><p class="muted">${ios?'Pulsa <b>Compartir</b> (el cuadrado con la flecha) en Safari y elige <b>Añadir a pantalla de inicio</b>. Se abrirá a pantalla completa, como una app.':'En Safari para iPhone: Compartir › Añadir a pantalla de inicio. En Chrome/Android: menú › Instalar aplicación.'}</p></div>`;
 }
+function sparkline(vals){
+  const pts=vals.map((v,i)=>[i/(Math.max(1,vals.length-1))*100,v]).filter(p=>p[1]!=null);
+  if(pts.length<2)return '<svg class="spark" viewBox="0 0 100 32" preserveAspectRatio="none"><line x1="0" y1="26" x2="100" y2="26" stroke="rgba(255,255,255,.15)" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/></svg>';
+  const xy=pts.map(([x,v])=>[x,28-v*24]),d=xy.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+  return `<svg class="spark" viewBox="0 0 100 32" preserveAspectRatio="none"><defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF6500" stop-opacity=".35"/><stop offset="1" stop-color="#FF6500" stop-opacity="0"/></linearGradient></defs><path d="${d} L${xy[xy.length-1][0]} 32 L${xy[0][0]} 32 Z" fill="url(#sg)"/><path d="${d}" fill="none" stroke="#FF8A3D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>`;
+}
+const KIC={deep:'◎',work:'▤',meeting:'☎',rest:'☕'};
 function home(){
-  const k=dayKey(Date.now()),day=ensureDay(k),r=score(k),n=Date.now(),h=new Date().getHours();
-  const cur=day.blocks.find(b=>b.start<=n&&n<b.end&&b.status!=='completed');
-  const up=day.blocks.filter(b=>b.start>n).slice(0,4);
-  let current='';
-  if(sess())current=sessionCard();
-  else if(cur){const late=(n-cur.start)/1e3;current=`<div class="card stack" style="border-color:#${cur.color}77"><div class="between"><span class="over" style="color:#${cur.color}">AHORA · ${KINDS[cur.kind].toUpperCase()}</span><span class="num" style="color:var(--fg2)">${hhmm(cur.start)}–${hhmm(cur.end)}</span></div><div style="font-weight:700;font-size:21px">${esc(cur.title)}</div>${cur.obj?`<p class="muted">◎ ${esc(cur.obj)}</p>`:''}${cur.kind==='rest'?`<p class="muted">Descanso programado: no penaliza. Vuelves a las ${hhmm(cur.end)}.</p>`:`${late>60&&!cur.actualStart?`<div style="color:var(--warn);font-size:13px;font-weight:600">Llevas ${dur(late)} de retraso. Se está registrando.</div>`:''}<button class="btn" data-start="${cur.id}">▶ ${cur.actualStart?'Reanudar':'Empezar'} bloque</button><div class="grid2"><button class="btn2" data-act="switch">⇄ Prefiero hacer otro</button><button class="btn2" data-act="bdone" data-id="${cur.id}">✓ Ya está hecho</button></div>`}</div>`}
-  else if(!day.blocks.length)current=`<div class="card stack" style="text-align:center;align-items:center"><div class="round" style="background:var(--accent-soft);color:var(--accent);width:60px;height:60px">＋</div><b style="font-size:17px">Tu día está en blanco</b><p class="muted">Crea bloques en Schedule o carga tu rutina para empezar a medir tu efectividad.</p><button class="btn" data-tab="schedule">Planificar hoy</button></div>`;
-  else{const next=day.blocks.find(b=>b.start>n&&b.kind!=='rest');current=next?`<div class="card stack"><span class="over">Sin bloque en curso</span><b style="font-size:19px">Siguiente: ${esc(next.title)}</b><p class="muted">Empieza a las ${hhmm(next.start)} · ${KINDS[next.kind]}</p><button class="btn2" data-start="${next.id}">⏩ Adelantar y empezar ahora</button></div>`:`<div class="card stack"><span class="over">Jornada planificada completada</span><div class="grid2"><button class="btn2" data-act="review">Revisión diaria</button><button class="btn2 acc" data-tab="focus">Sesión libre</button></div></div>`}
-  const tl=day.blocks.length?(()=>{const f=day.blocks[0].start,t=Math.max(...day.blocks.map(b=>b.end))-f;return day.blocks.map(b=>`<i style="position:absolute;left:${(b.start-f)/t*100}%;width:calc(${(b.end-b.start)/t*100}% - 2px);height:6px;border-radius:3px;background:#${b.color};opacity:${b.status==='completed'?1:b.status==='missed'?.2:.45}"></i>`).join('')})():'';
-  return `<div class="head"><div><div class="over acc">${new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'short'})}</div><div class="h1">${h<13?'Buenos días':h<20?'Buenas tardes':'Buenas noches'}</div></div><div class="row" style="gap:8px"><button class="round" data-act="inbox" aria-label="Bandeja de entrada" style="background:var(--card);position:relative;font-size:17px">📥${S.inbox.length?`<span style="position:absolute;top:-4px;right:-4px;background:var(--accent);color:#000;border-radius:99px;font-size:10px;font-weight:800;min-width:17px;height:17px;display:grid;place-items:center">${S.inbox.length}</span>`:''}</button><button class="round acc" data-act="new" aria-label="Nuevo bloque">+</button></div></div>
+  const k=dayKey(Date.now()),day=ensureDay(k),r=score(k),n=Date.now(),h=new Date().getHours(),s=sess();
+  const tasks=dayTasks(k),work=day.blocks.filter(b=>b.kind!=='rest');
+  const cur=day.blocks.find(b=>b.start<=n&&n<b.end&&b.status!=='completed'&&b.kind!=='rest');
+  const nextB=pendingBlocks(k).filter(b=>b.end>n).sort((a,b)=>a.start-b.start)[0];
+  // ── Hecho hoy
+  const done=[...work.filter(b=>b.status==='completed').map(b=>({t:b.actualEnd||b.end,ic:'✓',title:b.title,sub:`${KINDS[b.kind]}${b.worked?' · '+dur(b.worked)+' efectivos':''}`,go:`data-edit="${b.id}"`,sq:KIC[b.kind]||'▤'})),
+    ...tasks.filter(t=>t.done).map(t=>({t:t.doneAt||0,title:t.title,sub:t.top?'Prioridad del día':t.tplId?'Tarea diaria':'Tarea',go:`data-tedit="${t.id}" data-tk="${k}"`,sq:'☑'})),
+    ...(day.sessions||[]).map(x=>({t:x.end,title:x.title,sub:'Sesión libre · '+dur(x.focused),go:'data-tab="analytics"',sq:'◎'}))].sort((a,b)=>(a.t||9e15)-(b.t||9e15));
+  const first=work.length?Math.min(...work.map(b=>b.start)):null;
+  // ── Te necesita
+  const needs=[];
+  if(cur&&!(s&&s.blockId===cur.id))needs.push({hl:1,ic:KIC[cur.kind],title:cur.title,sub:cur.actualStart?`En pausa · hasta las ${hhmm(cur.end)}`:`Toca ahora · hasta las ${hhmm(cur.end)}`,chip:'Ahora',acts:`<button class="go" data-act="bdone" data-id="${cur.id}" aria-label="Ya está hecho">✓</button><button class="go acc" data-start="${cur.id}" aria-label="Empezar">▶</button>`});
+  if(!(S.plans[k]||{}).planned&&h<14)needs.push({ic:'☀️',title:'Elige tus 3 prioridades',sub:'Plan del día · 2 minutos',chip:'Hoy',acts:`<button class="go" data-act="morning" aria-label="Abrir plan del día">→</button>`});
+  for(const b of pendingBlocks(k).filter(b=>b.end<=n).sort((a,b)=>a.start-b.start))needs.push({ic:KIC[b.kind],title:b.title,sub:`Pendiente · era a las ${hhmm(b.start)} · ${dur((b.end-b.start)/1e3)}`,chip:'Pendiente',warn:1,acts:`<button class="go" data-act="bdone" data-id="${b.id}" aria-label="Ya está hecho">✓</button><button class="go acc" data-start="${b.id}" aria-label="Empezar ahora">▶</button>`});
+  for(const t of tasks.filter(t=>!t.done&&!t.postponedTo&&t.time&&n>=atMin(k,t2m(t.time))))needs.push({ic:'☐',title:t.title,sub:`Tarea vencida · antes de las ${t.time}`,chip:'Vencida',warn:1,acts:`<button class="go" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar">↪</button><button class="go acc" data-tcheck="${t.id}" data-tk="${k}" aria-label="Completar">✓</button>`});
+  const lo=leftovers().length+pastBlocks().length;
+  if(lo)needs.push({ic:'↩',title:`${lo} cosa${lo>1?'s':''} de días anteriores`,sub:'Aplázalas, márcalas o descártalas',chip:'Revisar',acts:`<button class="go" data-act="morning" aria-label="Revisar">→</button>`});
+  const topT=tasks.filter(t=>!t.done&&!t.postponedTo&&t.top);
+  for(const t of topT)needs.push({ic:'★',title:t.title,sub:'Prioridad de hoy',chip:'Hoy',acts:`<button class="go acc" data-tcheck="${t.id}" data-tk="${k}" aria-label="Completar">✓</button>`});
+  if(S.inbox.length)needs.push({ic:'📥',title:`${S.inbox.length} idea${S.inbox.length>1?'s':''} en la bandeja`,sub:'Asígnalas a un día o a un bloque',chip:'Bandeja',acts:`<button class="go" data-act="inbox" aria-label="Abrir bandeja">→</button>`});
+  if(h>=20&&!(S.plans[k]||{}).closed&&(work.length||tasks.length))needs.push({ic:'🌙',title:'Cierra el día',sub:'Revisión de la noche · 1 minuto',chip:'Esta noche',acts:`<button class="go" data-act="review" aria-label="Revisar el día">→</button>`});
+  if(!needs.some(x=>x.hl)&&needs.length)needs[0].hl=1;
+  // ── Resumen en una frase
+  const doneB=work.filter(b=>b.status==='completed').length,doneT=tasks.filter(t=>t.done).length,leftT=tasks.filter(t=>!t.done&&!t.postponedTo).length,leftB=pendingBlocks(k).length;
+  const focusOn=s?s.title:cur?cur.title:nextB?nextB.title:(topT[0]||tasks.find(t=>!t.done&&!t.postponedTo)||{}).title;
+  const sum=(doneB||doneT?`Llevas ${doneB?`${doneB} bloque${doneB>1?'s':''}`:''}${doneB&&doneT?' y ':''}${doneT?`${doneT} tarea${doneT>1?'s':''}`:''} hecho${doneB+doneT>1?'s':''}${r.eff>=60?` · ${dur(r.eff)} de foco`:''}. `:h<13?'Día nuevo, pizarra limpia. ':'Aún no has cerrado nada hoy. ')
+    +(leftB+leftT?`Te quedan ${leftB?`${leftB} bloque${leftB>1?'s':''}`:''}${leftB&&leftT?' y ':''}${leftT?`${leftT} tarea${leftT>1?'s':''}`:''}`+(focusOn?`; lo único importante ahora es «${esc(focusOn)}».`:'.'):work.length||tasks.length?'Lo tienes todo hecho. Eres libre. 🔥':'Planifica tu día para empezar a medir.');
+  // ── Pills
+  const syncPill=!sbUser?`<button class="pill" data-act="cl-open"><i class="dot"></i>Solo este dispositivo <span class="dim">· entrar</span></button>`
+    :`<button class="pill" data-act="cl-sync"><i class="dot ${cloud.status==='error'?'warn':'ok'}"></i>${cloud.status==='error'?'Sin sincronizar':cloud.status==='sync'?'Sincronizando…':'Sincronizado'} <span class="dim">· ${cloud.last?(n-cloud.last<60e3?'ahora mismo':'hace '+Math.round((n-cloud.last)/60e3)+' min'):'nube'}</span></button>`;
+  const dateTxt=new Date().toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});
+  // ── Hoy (línea de tiempo)
+  const curId=(s&&s.blockId)||(cur&&cur.id)||(nextB&&nextB.id);
+  const tlItems=day.blocks.map(b=>{const isCur=b.id===curId,st=b.status==='completed'||(b.kind==='rest'&&b.end<=n)?'done':(b.status==='missed'||(b.end<=n&&b.status==='pending'))?'missed':'';
+    const tagTxt=s&&s.blockId===b.id?'En curso':b.start<=n&&n<b.end?'Ahora':'Siguiente';
+    return `<button class="tli ${st} ${isCur?'cur':''}" data-edit="${b.id}"><div class="t1">${hhmm(b.start)} · ${KINDS[b.kind]}${isCur?` <span class="tag">${tagTxt}</span>`:''}</div><div class="t2">${esc(b.title)}</div>${isCur||st?`<div class="t3" style="${st==='done'?'color:var(--ok)':isCur?'color:var(--fg2)':''}">${st==='done'?'Hecho ✓':st==='missed'?'Sin hacer':isCur?(b.obj?esc(b.obj):`Hasta las ${hhmm(b.end)}`):''}</div>`:''}</button>`}).join('');
+  // ── Estadísticas
+  const hist=history(7).map(([,x])=>x.sc),st=streaks();
+  const stats=`<div class="dstats">
+    <button class="dstat big" data-act="breakdown" style="text-align:left"><span class="l">Efectividad hoy <span class="chip" style="padding:2px 8px;font-size:10px">${r.conf}</span></span><div class="between" style="align-items:flex-end;gap:14px"><span class="v" style="font-size:32px;color:${scoreColor(r.sc)}">${r.sc==null?'—':Math.round(r.sc*100)+'%'}</span><span style="flex:1;max-width:220px">${sparkline(hist)}</span></div><span class="s">últimos 7 días</span></button>
+    <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">⚡</span>Tiempo de foco</span><span class="v">${dur(r.eff)}</span><span class="s">de ${dur(r.planned)} planificado</span></div>
+    <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">▤</span>Bloques</span><span class="v">${r.done}/${r.total}</span><span class="s">${r.deepDone}/${S.goals.deepBlocks} de trabajo profundo</span></div>
+    <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">☑</span>Tareas</span><span class="v">${r.tasksDone}/${r.tasksTotal}</span><span class="s">${r.tasksTotal?Math.round(r.tasksDone/r.tasksTotal*100)+'% completadas':'sin tareas hoy'}</span></div>
+    <button class="dstat" data-tab="analytics" style="text-align:left"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">🔥</span>Racha</span><span class="v">${st.cur} día${st.cur===1?'':'s'}</span><span class="s">mejor: ${st.best} · objetivo ${S.goals.target}%</span></button></div>`;
+  return `<div class="dash">
+  <header class="dh"><div><div class="dh-brand"><i></i>FOCUS OS</div><h1 class="dh-title">${h<6?'Buenas noches':h<13?'Buenos días':h<20?'Buenas tardes':'Buenas noches'}</h1></div>
+   <div class="pills">${syncPill}<span class="pill">🕒 <b data-live="now">${hhmm(n)}</b> <span class="dim">${dateTxt}</span></span><button class="pill" data-act="inbox" aria-label="Bandeja">📥${S.inbox.length?` <span class="badge">${S.inbox.length}</span>`:''}</button><button class="pill acc" data-act="new">＋ Bloque</button></div></header>
   ${installCard()}
-  ${!S.cloudOn?`<button class="card between" data-act="cl-open" style="text-align:left"><span><span class="over acc">☁️ Tu cuenta</span><div style="font-weight:700;font-size:15.5px;margin-top:4px">Inicia sesión para ver lo mismo en el móvil y en el ordenador</div><div class="muted" style="font-size:12.5px">Tus datos se guardan y sincronizan solos</div></span><span style="font-size:20px;color:var(--accent)">›</span></button>`:''}
-  ${leftoversCard()}
-  ${weekFocusLine()}
-  ${!(S.plans[k]||{}).planned?`<button class="card between" data-act="morning" style="border-color:rgba(255,101,0,.4);text-align:left"><span><span class="over acc">☀️ Plan del día</span><div style="font-weight:700;font-size:16px;margin-top:4px">Elige tus 3 prioridades</div><div class="muted" style="font-size:12.5px">2 minutos · revisa lo pendiente de ayer</div></span><span style="font-size:20px;color:var(--accent)">›</span></button>`:''}
-  <div class="card stack"><div class="between"><span class="over">Efectividad</span><span class="chip ${r.conf==='Datos completos'?'ok':r.sc==null?'':'warn'}">${r.conf}</span></div>
-  <button data-act="breakdown" aria-label="Ver cómo se calcula">${ring(r.sc,210,9,scoreColor(r.sc),r.conf==='Estimada',`<div class="num" style="font-size:66px;font-weight:800;line-height:.9">${r.sc==null?'—':Math.round(r.sc*100)}</div><div class="over" style="color:var(--fg3);margin-top:4px">${r.sc==null?'sin datos':'% · ver detalle'}</div>`)}</button>
-  <div class="grid2"><div class="tile"><span class="over" style="color:var(--accent)">⚡ Efectivo</span><div class="v">${dur(r.eff)}</div></div><div class="tile"><span class="over" style="color:var(--info)">Planificado</span><div class="v">${dur(r.planned)}</div></div><div class="tile"><span class="over" style="color:var(--bad)">Distracciones</span><div class="v">${dur(r.dis)}</div><div class="f">registro manual</div></div><div class="tile"><span class="over" style="color:var(--warn)">Restante</span><div class="v">${dur(r.remaining)}</div><div class="f">hasta fin de jornada</div></div></div>
-  <div class="between muted"><span>✓ ${r.done}/${r.total} bloques completados</span><span style="font-size:12px;color:var(--fg3)">${r.deepDone}/${S.goals.deepBlocks} profundo</span></div></div>
-  ${current}
-  ${tasksCard(homeTaskDay&&homeTaskDay!==k?homeTaskDay:k,true)}
-  ${day.blocks.length?`<div class="card stack"><div class="between"><span class="over">Estado del día</span><span class="num" style="font-size:19px">${pct(r.prog)}</span></div><div class="bar" style="height:10px"><b style="width:${r.prog*100}%"></b></div><div style="position:relative;height:6px">${tl}</div><div class="between" style="font-size:11px;color:var(--fg3)"><span>${hhmm(day.blocks[0].start)}</span><span>${hhmm(Math.max(...day.blocks.map(b=>b.end)))}</span></div></div>`:''}
-  ${todoCard(k)}`;
+  ${s?sessionCard():''}
+  <div class="dgrid">
+   <section class="card panel warm"><div class="ph"><span class="tt"><span class="pic">✓</span>Hecho hoy</span>${first?`<span class="chip">Desde las ${hhmm(first)}</span>`:''}</div>
+    <p class="sum">${sum}<span class="caret"></span></p>
+    <div class="stack" style="gap:8px">${done.length?done.slice(-8).map(x=>`<button class="drow" ${x.go} style="text-align:left"><span class="ck">✓</span><span class="tx"><b>${esc(x.title)}</b><span>${esc(x.sub)}</span></span><span class="tm">${x.t?hhmm(x.t):''}</span><span class="sq">${x.sq}</span></button>`).join('')+(done.length>8?`<p class="muted" style="font-size:12px">+${done.length-8} más</p>`:'')
+      :'<div class="drow" style="justify-content:center;color:var(--fg2);font-size:13px;padding:16px">Lo que completes aparecerá aquí ✓</div>'}</div></section>
+   <section class="card panel need-p"><div class="ph"><span class="tt"><span class="pic">!</span>Te necesita</span>${needs.length?`<span class="badge" style="width:26px;height:26px;font-size:13px;border-radius:9px">${needs.length}</span>`:''}</div>
+    ${needs.length?needs.slice(0,6).map(x=>`<div class="need ${x.hl?'hl':''}"><span class="sq">${x.ic}</span><span class="tx"><b>${esc(x.title)}</b><span><i class="chip ${x.warn?'warn':x.hl?'acc':''}">${x.chip}</i> ${esc(x.sub)}</span></span><span class="acts">${x.acts}</span></div>`).join('')+(needs.length>6?`<p class="muted" style="font-size:12px">+${needs.length-6} más</p>`:'')
+      :'<div class="need" style="flex-direction:column;text-align:center;color:var(--fg2)"><span style="font-size:22px">✨</span>Nada urgente. Sigue con tu plan.</div>'}</section>
+   <section class="card panel cool"><div class="ph"><span class="tt"><span class="pic">▦</span>Hoy</span><button class="chip" data-tab="schedule">${new Date().toLocaleDateString('es-ES',{weekday:'long'})} ›</button></div>
+    ${day.blocks.length?`<div class="tlv">${tlItems}</div>`:`<div class="need" style="flex-direction:column;text-align:center"><b>Tu día está en blanco</b><span class="muted" style="font-size:12.5px">Crea bloques o carga tu rutina para medir tu efectividad.</span><button class="btn" data-tab="schedule">Planificar hoy</button></div>`}</section>
+  </div>
+  ${stats}
+  <div class="dmore">
+   ${leftoversCard()}
+   ${weekFocusLine()?`<div class="card">${weekFocusLine()}</div>`:''}
+   ${tasksCard(homeTaskDay&&homeTaskDay!==k?homeTaskDay:k,true)}
+   <div class="card stack"><div class="between"><span class="over">Efectividad</span><span class="chip ${r.conf==='Datos completos'?'ok':r.sc==null?'':'warn'}">${r.conf}</span></div>
+   <button data-act="breakdown" aria-label="Ver cómo se calcula">${ring(r.sc,200,9,scoreColor(r.sc),r.conf==='Estimada',`<div style="font-size:58px;font-weight:600;letter-spacing:-.04em;line-height:.9">${r.sc==null?'—':Math.round(r.sc*100)}</div><div class="over" style="color:var(--fg3);margin-top:6px">${r.sc==null?'sin datos':'% · ver detalle'}</div>`)}</button>
+   <div class="grid2"><div class="tile"><span class="over" style="color:var(--bad)">Distracciones</span><div class="v">${dur(r.dis)}</div><div class="f">registro manual</div></div><div class="tile"><span class="over" style="color:var(--warn)">Restante</span><div class="v">${dur(r.remaining)}</div><div class="f">hasta fin de jornada</div></div></div></div>
+  </div></div>`;
 }
 function dayLabel(k){const t=dayKey(Date.now());if(k===t)return 'hoy';if(k===addDays(t,1))return 'mañana';if(k===addDays(t,-1))return 'ayer';return keyToDate(k).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'short'})}
 function taskItem(t,k){
