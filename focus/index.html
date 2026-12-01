@@ -536,7 +536,7 @@ function home(){
   for(const b of pendingBlocks(k).filter(b=>b.end<=n).sort((a,b)=>a.start-b.start))needs.push({ic:KIC[b.kind],title:b.title,sub:`Pendiente · era a las ${hhmm(b.start)} · ${dur((b.end-b.start)/1e3)}`,chip:'Pendiente',warn:1,acts:`<button class="go" data-act="bdone" data-id="${b.id}" aria-label="Ya está hecho">✓</button><button class="go acc" data-start="${b.id}" aria-label="Empezar ahora">▶</button>`});
   for(const t of tasks.filter(t=>!t.done&&!t.postponedTo&&t.time&&n>=atMin(k,t2m(t.time))))needs.push({ic:'☐',title:t.title,sub:`Tarea vencida · antes de las ${t.time}`,chip:'Vencida',warn:1,acts:`<button class="go" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar">↪</button><button class="go acc" data-tcheck="${t.id}" data-tk="${k}" aria-label="Completar">✓</button>`});
   const lo=leftovers().length+pastBlocks().length;
-  if(lo)needs.push({ic:'↩',title:`${lo} cosa${lo>1?'s':''} de días anteriores`,sub:'Aplázalas, márcalas o descártalas',chip:'Revisar',acts:`<button class="go" data-act="morning" aria-label="Revisar">→</button>`});
+  if(lo)needs.push({ic:'↩',title:`${lo} cosa${lo>1?'s':''} pendiente${lo>1?'s':''} de ayer`,sub:'Decide hoy: si no, se archivan solas',chip:'Revisar',acts:`<button class="go" data-act="morning" aria-label="Revisar">→</button>`});
   const topT=tasks.filter(t=>!t.done&&!t.postponedTo&&t.top);
   for(const t of topT)needs.push({ic:'★',title:t.title,sub:'Prioridad de hoy',chip:'Hoy',acts:`<button class="go acc" data-tcheck="${t.id}" data-tk="${k}" aria-label="Completar">✓</button>`});
   if(S.inbox.length)needs.push({ic:'📥',title:`${S.inbox.length} idea${S.inbox.length>1?'s':''} en la bandeja`,sub:'Asígnalas a un día o a un bloque',chip:'Bandeja',acts:`<button class="go" data-act="inbox" aria-label="Abrir bandeja">→</button>`});
@@ -624,7 +624,7 @@ function postponeSheet(id,k){
 /* Bloques de días anteriores que no hiciste. */
 function pastBlocks(){
   const today=dayKey(Date.now()),out=[];
-  for(let i=1;i<=7;i++){const k=addDays(today,-i);for(const b of (S.days[k]||{blocks:[]}).blocks)if(b.kind!=='rest'&&(b.status==='missed'||b.status==='pending')&&!b.handled)out.push([k,b])}
+  for(let i=1;i<=LO_DAYS;i++){const k=addDays(today,-i);for(const b of (S.days[k]||{blocks:[]}).blocks)if(b.kind!=='rest'&&(b.status==='missed'||b.status==='pending')&&!b.handled)out.push([k,b])}
   return out;
 }
 function moveBlockTo(id,k,target){
@@ -642,8 +642,8 @@ function leftoversCard(){
     <div class="row" style="gap:6px;flex-wrap:wrap"><button class="chip acc" data-act="pp-to" data-id="${t.id}" data-k="${k}" data-t="${today}">Hoy</button><button class="chip" data-act="pp-to" data-id="${t.id}" data-k="${k}" data-t="${tom}">Mañana</button><button class="chip" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Otro día">📅</button><button class="chip ok" data-act="lo-done" data-id="${t.id}" data-k="${k}" aria-label="Ya la hice">✓</button><button class="chip" data-act="lo-drop" data-id="${t.id}" data-k="${k}" aria-label="Descartar">✕</button></div></div>`;
   const rowB=([k,b])=>`<div class="stack" style="gap:6px;font-size:14px;padding:6px 0;border-bottom:1px solid var(--stroke)"><span class="row" style="gap:8px;min-width:0"><span style="width:4px;height:30px;border-radius:2px;background:#${b.color};flex:none"></span><span style="min-width:0"><div style="font-weight:600">${esc(b.title)}</div><div style="font-size:11.5px;color:var(--warn)">bloque de ${dayLabel(k)} · ${hhmm(b.start)}</div></span></span>
     <div class="row" style="gap:6px;flex-wrap:wrap"><button class="chip acc" data-act="pb-to" data-id="${b.id}" data-k="${k}" data-t="${today}">Hoy</button><button class="chip" data-act="pb-to" data-id="${b.id}" data-k="${k}" data-t="${tom}">Mañana</button><button class="chip" data-act="pb-drop" data-id="${b.id}" data-k="${k}" aria-label="Descartar">✕</button></div></div>`;
-  return `<div class="card stack" style="gap:6px;border-color:rgba(255,176,32,.35)"><div class="between"><span class="over" style="color:var(--warn)">Pendiente de días anteriores</span><span class="num" style="font-size:18px">${lt.length+lb.length}</span></div>
-   <p class="muted" style="font-size:12.5px">Lo que no hiciste. Aplázalo a hoy, a mañana o a otro día, márcalo como hecho o descártalo.</p>
+  return `<div class="card stack" style="gap:6px;border-color:rgba(255,176,32,.35)"><div class="between"><span class="over" style="color:var(--warn)">Pendiente de ayer</span><span class="num" style="font-size:18px">${lt.length+lb.length}</span></div>
+   <p class="muted" style="font-size:12.5px">Lo que ayer no hiciste. Pásalo a hoy, aplázalo, márcalo como hecho o descártalo. <b>Si no decides nada, mañana se archiva solo como «no hecho»</b>, así no se te acumula.</p>
    ${lt.map(rowT).join('')}${lb.map(rowB).join('')}
    ${lt.length+lb.length>1?`<button style="color:var(--accent);font-size:13px;font-weight:600;text-align:left" data-act="lo-all-today">Pasar todo a hoy</button>`:''}</div>`;
 }
@@ -1555,9 +1555,13 @@ function normalizeState(x){
 
 /* ═════════════════════ 4  RITUALES: PLAN DE LA MAÑANA Y CIERRE DE LA NOCHE ═════════════════════ */
 const plan=k=>(S.plans[k]=S.plans[k]||{});
-function leftovers(){ // tareas de un día sin hacer de los últimos 7 días
+/* Lo que no hiciste se queda pendiente SOLO durante el día siguiente. Si ese día no lo pasas a hoy,
+   lo aplazas o lo marcas, se archiva solo como «no hecho» (queda en tu historial y estadísticas,
+   pero no se acumula). Así nunca tienes 50 tareas viejas arrastrándose. */
+const LO_DAYS=1;
+function leftovers(){
   const today=dayKey(Date.now()),out=[];
-  for(let i=1;i<=7;i++){const k=addDays(today,-i);for(const t of dayTasks(k))if(!t.done&&!t.tplId&&!t.handled)out.push([k,t])}
+  for(let i=1;i<=LO_DAYS;i++){const k=addDays(today,-i);for(const t of dayTasks(k))if(!t.done&&!t.tplId&&!t.handled)out.push([k,t])}
   return out;
 }
 function morningSheet(){
@@ -1566,7 +1570,7 @@ function morningSheet(){
   const work=day.blocks.filter(b=>b.kind!=='rest'),hrsP=work.reduce((a,b)=>a+(b.end-b.start)/1e3,0);
   return `<span class="over acc">☀️ Plan del día · 2 minutos</span><b style="font-size:21px">${new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}</b>
   ${weekFocusLine()}
-  <div class="stack" style="gap:8px"><span class="over">1 · Pendiente de días anteriores</span>
+  <div class="stack" style="gap:8px"><span class="over">1 · Pendiente de ayer <span style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--fg3)">(mañana se archiva solo)</span></span>
    ${lo.length?lo.map(([dk,t])=>`<div class="row" style="gap:8px;font-size:14px"><span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(t.title)} <span style="color:var(--fg3);font-size:11.5px">· ${dayLabel(dk)}</span></span><button class="chip acc" data-act="lo-today" data-id="${t.id}" data-k="${dk}">Hoy</button><button class="chip" data-act="lo-inbox" data-id="${t.id}" data-k="${dk}" aria-label="A la bandeja">📥</button><button class="chip" data-act="lo-drop" data-id="${t.id}" data-k="${dk}" aria-label="Descartar">✕</button></div>`).join('')+`<button style="color:var(--accent);font-size:13px;font-weight:600;text-align:left" data-act="lo-all">Pasar todo a hoy</button>`:'<p class="muted">Nada pendiente. Empiezas limpio. ✅</p>'}</div>
   <div class="stack" style="gap:8px"><span class="over">2 · Tus 3 prioridades de hoy</span>
    ${[0,1,2].map(i=>`<input id="mp-${i}" placeholder="Prioridad ${i+1}" value="${esc(tops[i]?.title||'')}" aria-label="Prioridad ${i+1}">`).join('')}
