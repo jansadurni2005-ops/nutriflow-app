@@ -350,7 +350,7 @@ const DEFAULT_TEMPLATE=[
 
 let S=null;
 try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
-if(!S||!S.days)S={template:null,days:{},session:null,weights:{c:40,a:25,t:25,p:10},goals:{weekHours:35,target:90,deepBlocks:4,maxDistraction:30},onboarded:false};
+if(!S||!S.days)S={template:null,days:{},session:null,weights:{c:20,a:25,t:45,p:10},goals:{weekHours:35,target:90,deepBlocks:4,maxDistraction:30},onboarded:false};
 S=normalizeState(S);
 const save=(touch=true)=>{if(touch)S.updatedAt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('No se pudo guardar en este dispositivo.')}if(touch)scheduleCloud()};
 const t2m=t=>{const [h,m]=t.split(':').map(Number);return h*60+m};
@@ -462,14 +462,16 @@ function score(k,n=Date.now()){
     if(b.actualStart&&!b.flex){const d=(b.actualStart-b.start)/1e3;if(d<=120)ontime++;punct.push(d<=120?1:d>=1800?0:1-(d-120)/1680)}
   }
   // Tareas del día: cuentan al marcarlas o cuando vence su hora (o al terminar el día si no tienen hora).
-  let tDue=0,tDone=0;const dayEnd=keyToDate(k).getTime()+86400e3;
-  for(const t of day.tasks||[]){const dueAt=t.time?atMin(k,t2m(t.time)):dayEnd;if(t.done||n>=dueAt){due++;tDue++;if(t.done){done++;tDone++}}}
+  // Tareas del día: TODAS cuentan desde el principio (las pendientes, como «aún no hechas»). Así la
+  // efectividad de hoy solo llega al 100% cuando de verdad has hecho todo lo que te propusiste.
+  // Las que aplazas a otro día no cuentan aquí: cuentan en el día al que las mueves.
+  const tl=(day.tasks||[]).filter(t=>!t.postponedTo),tDue=tl.length,tDone=tl.filter(t=>t.done).length;
   const free=[...day.sessions];if(s&&!s.blockId&&s.day===k)free.push({focused:sFocused(s,n),distraction:s.distraction,paused:sPaused(s,n),kind:s.kind});
   for(const x of free){eff+=x.focused;cf+=x.focused;cd+=x.distraction;cp+=x.paused;if(x.kind==='deep')deepSec+=x.focused}
   const comps=[
     {k:'Concentración',w:w.c,v:cf+cd+cp>=300?cf/(cf+cd+cp):null,d:cf+cd+cp>=300?`${dur(cf)} concentrado · ${dur(cd)} distracciones · ${dur(cp)} pausas`:'Sin sesiones registradas'},
-    {k:'Cumplimiento del horario',w:w.a,v:pe>=300?Math.min(1,adh/pe):null,d:pe>=300?`${dur(adh)} de ${dur(pe)} planificado hasta ahora`:'Aún no ha pasado tiempo planificado'},
-    {k:'Tareas completadas',w:w.t,v:due?done/due:null,d:due?`${done} de ${due} completados (bloques vencidos y tareas del día${tDue?`: ${tDone}/${tDue} tareas`:''})`:'Ningún bloque ni tarea ha vencido todavía'},
+    {k:'Bloques del horario',w:w.a,v:pe>=300?Math.min(1,adh/pe):null,d:pe>=300?`${dur(adh)} de ${dur(pe)} planificado hasta ahora`:'Aún no ha pasado tiempo planificado'},
+    {k:'Tareas del día',w:w.t,v:tDue?tDone/tDue:null,d:tDue?`${tDone} de ${tDue} tareas hechas${tDue-tDone?` · te faltan ${tDue-tDone}`:' · ¡todas!'}`:'No tienes tareas este día'},
     {k:'Puntualidad',w:w.p,v:punct.length?punct.reduce((a,b)=>a+b,0)/punct.length:null,d:punct.length?`${punct.length} bloques iniciados`:'Ningún bloque iniciado'}];
   const av=comps.filter(c=>c.v!=null&&c.w>0);const ws=av.reduce((a,c)=>a+c.w,0);
   const sc=ws?av.reduce((a,c)=>a+c.v*c.w,0)/ws:null;
@@ -606,7 +608,7 @@ function home(){
   // ── Estadísticas
   const hist=history(7).map(([,x])=>x.sc),st=streaks();
   const stats=`<div class="dstats">
-    <button class="dstat big" data-act="breakdown" style="text-align:left"><span class="l">Efectividad hoy <span class="chip" style="padding:2px 8px;font-size:10px">${r.conf}</span></span><div class="between" style="align-items:flex-end;gap:14px"><span class="v" style="font-size:32px;color:${scoreColor(r.sc)}">${r.sc==null?'—':Math.round(r.sc*100)+'%'}</span><span style="flex:1;max-width:220px">${sparkline(hist)}</span></div><span class="s">últimos 7 días</span></button>
+    <button class="dstat big" data-act="breakdown" style="text-align:left"><span class="l">Efectividad hoy <span class="chip" style="padding:2px 8px;font-size:10px">${r.conf}</span></span><div class="between" style="align-items:flex-end;gap:14px"><span class="v" style="font-size:32px;color:${scoreColor(r.sc)}">${r.sc==null?'—':Math.round(r.sc*100)+'%'}</span><span style="flex:1;max-width:220px">${sparkline(hist)}</span></div><span class="s">${r.tasksTotal&&r.tasksTotal>r.tasksDone?`te faltan ${r.tasksTotal-r.tasksDone} tarea${r.tasksTotal-r.tasksDone>1?'s':''} para el 100%`:'últimos 7 días'}</span></button>
     <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">⚡</span>Tiempo de foco</span><span class="v">${dur(r.eff)}</span><span class="s">de ${dur(r.planned)} planificado</span></div>
     <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">▤</span>Bloques</span><span class="v">${r.done}/${r.total}</span><span class="s">${r.deepDone}/${S.goals.deepBlocks} de trabajo profundo</span></div>
     <div class="dstat"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">☑</span>Tareas</span><span class="v">${r.tasksDone}/${r.tasksTotal}</span><span class="s">${r.tasksTotal?Math.round(r.tasksDone/r.tasksTotal*100)+'% completadas':'sin tareas hoy'}</span></div>
@@ -744,6 +746,52 @@ function habitStats(n){
     m.due++;if(t.done)m.done++}}
   return Object.values(map).sort((a,b)=>(b.repeat-a.repeat)||(b.done/b.due-a.done/a.due));
 }
+/* Análisis: qué tareas sigues bien y cuáles no (últimos 30 días, solo tareas ya vencidas o hechas). */
+function taskInsights(){
+  const today=dayKey(Date.now()),N=30,groups={},wd=Array.from({length:7},()=>({due:0,done:0}));
+  let timed={due:0,done:0},free={due:0,done:0},top={due:0,done:0},late=0,lateOf=0;
+  const norm=x=>x.trim().toLowerCase().replace(/\s+/g,' ');
+  for(let i=0;i<N;i++){const k=addDays(today,-i),dow=(keyToDate(k).getDay()+6)%7;
+    for(const t of dayTasks(k)){
+      const key=t.tplId?'r'+t.tplId:'o'+norm(t.title);
+      const tpl=t.tplId&&(S.taskTpl||[]).find(x=>x.id===t.tplId);
+      const g=groups[key]=groups[key]||{title:tpl?.title||t.title,repeat:!!t.tplId,due:0,done:0,post:0,wd:Array.from({length:7},()=>({due:0,done:0})),last:null};
+      if(t.postponedTo){g.post++;continue}
+      if(!taskDue(t,k))continue;
+      g.due++;g.wd[dow].due++;wd[dow].due++;(t.time?timed:free).due++;if(t.top)top.due++;
+      if(t.done){g.done++;g.wd[dow].done++;wd[dow].done++;(t.time?timed:free).done++;if(t.top)top.done++;if(!g.last||k>g.last)g.last=k;
+        if(t.time&&t.doneAt){lateOf++;if(t.doneAt>atMin(k,t2m(t.time)))late++}}
+    }}
+  const list=Object.values(groups).filter(g=>g.due>=2||g.post>=2);
+  return {list,wd,timed,free,top,late,lateOf,total:list.reduce((a,g)=>a+g.due,0)};
+}
+function taskInsightsCard(){
+  const I=taskInsights(),today=dayKey(Date.now());if(!I.list.length)return `<div class="card stack"><span class="over">Análisis de tus tareas</span><p class="muted">Cuando lleves unos días marcando tareas, aquí verás cuáles cumples bien y cuáles se te resisten, qué días fallas más y por qué.</p></div>`;
+  const rate=g=>g.due?g.done/g.due:0,P=v=>v==null?'—':Math.round(v*100)+'%';
+  const good=I.list.filter(g=>g.due>=2&&rate(g)>=.8).sort((a,b)=>rate(b)-rate(a)||b.due-a.due);
+  const bad=I.list.filter(g=>(g.due>=2&&rate(g)<.6)||g.post>=2).sort((a,b)=>(rate(a)-rate(b))||(b.post-a.post));
+  const mid=I.list.filter(g=>!good.includes(g)&&!bad.includes(g));
+  const dn=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
+  const why=g=>{const out=[];if(g.post>=2)out.push(`la has aplazado ${g.post} veces`);
+    const w=g.wd.map((x,i)=>[i,x]).filter(([,x])=>x.due>=2).sort((a,b)=>a[1].done/a[1].due-b[1].done/b[1].due)[0];
+    if(w&&w[1].done/w[1].due<.5)out.push(`fallas sobre todo los ${dn[w[0]]}`);
+    if(g.last){const d=Math.round((keyToDate(today)-keyToDate(g.last))/864e5);if(d>=4)out.push(`no la haces desde hace ${d} días`)}
+    else if(g.due)out.push('no la has hecho ninguna vez');
+    return out.join(' · ')};
+  const row=(g,c)=>`<div class="stack" style="gap:5px"><div class="between" style="gap:8px"><span style="font-size:14px;font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${g.repeat?'↻ ':''}${esc(g.title)}</span><span class="num" style="font-size:15px;color:${c}">${g.due?`${g.done}/${g.due} · ${P(rate(g))}`:`aplazada ${g.post}×`}</span></div><div class="bar" style="height:5px"><b style="width:${rate(g)*100}%;background:${c}"></b></div>${c!=='var(--ok)'&&why(g)?`<span style="font-size:11.5px;color:var(--fg2)">${why(g)}</span>`:''}</div>`;
+  const wds=I.wd.map((x,i)=>[i,x]).filter(([,x])=>x.due>=2),best=wds.slice().sort((a,b)=>b[1].done/b[1].due-a[1].done/a[1].due)[0],worst=wds.slice().sort((a,b)=>a[1].done/a[1].due-b[1].done/b[1].due)[0];
+  const facts=[];
+  if(best&&worst&&best[0]!==worst[0])facts.push(`Tu mejor día es el <b>${dn[best[0]]}</b> (${P(best[1].done/best[1].due)}) y el peor el <b>${dn[worst[0]]}</b> (${P(worst[1].done/worst[1].due)}).`);
+  if(I.timed.due>=3&&I.free.due>=3){const a=I.timed.done/I.timed.due,b=I.free.done/I.free.due;facts.push(Math.abs(a-b)>=.1?`Cumples ${a>b?'más':'menos'} las tareas <b>con hora</b> (${P(a)}) que las que no tienen hora (${P(b)}).${a>b?' Ponle hora a lo importante.':''}`:`Cumples parecido las tareas con hora (${P(a)}) y sin hora (${P(b)}).`)}
+  if(I.top.due>=3)facts.push(`Tus prioridades ★ las cumples un <b>${P(I.top.done/I.top.due)}</b>.`);
+  if(I.lateOf>=3)facts.push(`De las tareas con hora, <b>${P(I.late/I.lateOf)}</b> las acabas después de su hora.`);
+  return `<div class="card stack"><div class="between"><span class="over">Análisis de tus tareas</span><span class="chip">últimos 30 días</span></div>
+   ${facts.length?`<div class="stack" style="gap:6px">${facts.map(f=>`<p class="muted" style="font-size:13.5px">• ${f}</p>`).join('')}</div>`:''}
+   <div class="stack" style="gap:8px"><span style="font-size:12px;color:var(--fg2);font-weight:600">Por día de la semana</span><div class="bars" style="height:96px">${I.wd.map((x,i)=>{const v=x.due?x.done/x.due:null;return `<div class="col"><span style="font-size:10px;color:var(--fg2)">${v==null?'':P(v)}</span><div class="pair"><i style="width:60%;height:${v==null?2:Math.max(4,v*100)}%;background:${v==null?'rgba(255,255,255,.1)':pctColor(v)}"></i></div><span style="font-size:11px;color:var(--fg3)">${'LMXJVSD'[i]}</span></div>`}).join('')}</div></div>
+   ${bad.length?`<div class="stack" style="gap:10px;border-top:1px solid var(--stroke);padding-top:12px"><span style="font-weight:600;color:var(--bad)">✕ Las que no sigues bien</span>${bad.slice(0,6).map(g=>row(g,rate(g)<.4?'var(--bad)':'var(--warn)')).join('')}<p class="muted" style="font-size:12px">Consejo: si una tarea falla siempre, hazla más pequeña, ponle hora o márcala como ★ prioridad.</p></div>`:''}
+   ${good.length?`<div class="stack" style="gap:10px;border-top:1px solid var(--stroke);padding-top:12px"><span style="font-weight:600;color:var(--ok)">✓ Las que sigues bien</span>${good.slice(0,6).map(g=>row(g,'var(--ok)')).join('')}</div>`:''}
+   ${mid.length?`<div class="stack" style="gap:10px;border-top:1px solid var(--stroke);padding-top:12px"><span style="font-weight:600;color:var(--accent)">~ A medias</span>${mid.slice(0,5).map(g=>row(g,'var(--accent)')).join('')}</div>`:''}</div>`;
+}
 const pctColor=v=>v==null?'var(--fg3)':v>=.9?'var(--ok)':v>=.6?'var(--accent)':v>=.4?'var(--warn)':'var(--bad)';
 function tasksAnalytics(){
   const today=dayKey(Date.now()),stk=taskStreak();let main='';
@@ -872,6 +920,7 @@ function analytics(){
   return `<div class="head"><div><div class="over acc">Rendimiento</div><div class="h1">Analytics</div></div><button class="chip acc" data-act="weekly">📊 Revisión semanal</button></div>
   <div class="seg">${['day','week','month'].map(p=>`<button class="${period===p?'on':''}" data-period="${p}">${{day:'Día',week:'Semana',month:'Mes'}[p]}</button>`).join('')}</div>
   ${content}
+  ${taskInsightsCard()}
   ${tasksAnalytics()}
   <div class="card stack"><span class="over">Progreso</span><div class="grid2"><div class="tile"><span class="over">Racha actual</span><div class="v">${st.cur} días</div></div><div class="tile"><span class="over">Mejor racha</span><div class="v">${st.best} días</div></div></div><p class="muted" style="font-size:12px">Un día suma a la racha si alcanzas ${S.goals.target}% de efectividad. Los días sin nada planificado no la rompen.</p>${ach.map(a=>`<div class="ach ${a[2]>=1?'on':''}"><span class="ic">${a[0]}</span><div style="flex:1;min-width:0"><div class="between" style="font-size:13.5px;font-weight:600"><span>${a[1]}</span><span style="font-size:11px;color:var(--fg3);flex:none">${a[3]}</span></div><div class="bar" style="height:4px;margin-top:6px"><b style="width:${a[2]*100}%"></b></div></div></div>`).join('')}</div>`;
 }
@@ -887,7 +936,7 @@ function settings(){
   <p class="muted" style="font-size:12px">La rutina genera los bloques de cada día automáticamente. Los días ya creados no se modifican.</p></div>
   <div class="card stack"><span class="over">Bloques sin cronómetro</span><button class="between" data-act="autodone-toggle" style="font-size:14px;text-align:left"><span>Si pasa la hora de un bloque y no lo has iniciado, contarlo como hecho</span><span class="chip ${S.autoDone!==false?'acc':''}">${S.autoDone!==false?'Sí':'No'}</span></button><p class="muted" style="font-size:12px">Para los días en que trabajas sin pulsar ▶. Suma a tu cumplimiento, pero no a la concentración (eso solo se mide con el cronómetro). Si un bloque no lo hiciste, ábrelo y pulsa «No lo hice».</p></div>
   <div class="card stack"><span class="over">Objetivos</span>${goal('weekHours','Horas efectivas / semana',5,80,1,' h')}${goal('target','Efectividad objetivo',50,100,5,'%')}${goal('deepBlocks','Bloques profundos / día',0,10,1,'')}</div>
-  <div class="card stack"><span class="over">Pesos de la puntuación</span>${sl('c','Concentración')}${sl('a','Cumplimiento de bloques')}${sl('t','Tareas completadas')}${sl('p','Puntualidad')}<button class="btn2" data-act="resetw">Restablecer 40 / 25 / 25 / 10</button></div>
+  <div class="card stack"><span class="over">Pesos de la puntuación</span>${sl('c','Concentración')}${sl('a','Cumplimiento de bloques')}${sl('t','Tareas del día')}${sl('p','Puntualidad')}<button class="btn2" data-act="resetw">Restablecer 20 / 25 / 45 / 10</button></div>
   <div class="card stack"><span class="over">Alarmas sonoras</span>
    ${[['enabled','Sonido de alarmas activado'],['onEnd','Alarma al terminar el tiempo de la tarea'],['onStart','Sonido al empezar cada bloque']].map(([k,l])=>`<button class="between" data-act="alarm-toggle" data-key="${k}" style="font-size:14px;text-align:left"><span>${l}</span><span class="chip ${S.alarm[k]?'acc':''}">${S.alarm[k]?'Sí':'No'}</span></button>`).join('')}
    <label class="f" for="al-s">Sonido<select id="al-s">${Object.entries(SOUNDS).map(([k,l])=>`<option value="${k}" ${S.alarm.sound===k?'selected':''}>${l}</option>`).join('')}</select></label>
@@ -1188,7 +1237,7 @@ document.addEventListener('click',e=>{
     case 'deltpl':S.template=S.template.filter(x=>x.id!==overlay.id);save();overlay=null;toast('Eliminado de la rutina');break;
     case 'close':if(e.target.closest('[data-sheet]')&&el.tagName!=='BUTTON')return;if(overlay?.type==='alarm')stopAlarm();overlay=null;break;
     case 'fixov':{const m=fixOverlaps(schedDay);toast(m?`${m} bloques movidos para que no se solapen`:'Los bloques ya empezados no se mueven');break}
-    case 'resetw':S.weights={c:40,a:25,t:25,p:10};save();break;
+    case 'resetw':S.weights={c:20,a:25,t:45,p:10};save();break;
     case 'notif':Notification.requestPermission().then(()=>render());return;
     case 'csv':exportCSV();return;
     case 'postpone':overlay={type:'postpone',id:d.id,k:d.k};break;
@@ -1582,7 +1631,8 @@ async function readBackup(file){
   }catch(e){toast(e.message||'No se pudo leer el archivo.')}
 }
 function normalizeState(x){
-  x=x||{};x.days=x.days||{};x.weights=x.weights||{c:40,a:25,t:25,p:10};
+  x=x||{};x.days=x.days||{};x.weights=x.weights||{c:20,a:25,t:45,p:10};
+  if(!x.weightsV2){if(x.weights.c===40&&x.weights.a===25&&x.weights.t===25&&x.weights.p===10)x.weights={c:20,a:25,t:45,p:10};x.weightsV2=true}
   x.goals=Object.assign({weekHours:35,target:90,deepBlocks:4,maxDistraction:30},x.goals||{});
   x.alarm=Object.assign({enabled:true,onEnd:true,onStart:true,sound:'pulse',volume:90},x.alarm||{});
   x.inbox=x.inbox||[];x.plans=x.plans||{};x.weekly=x.weekly||{};x.taskTpl=x.taskTpl||[];
