@@ -315,12 +315,20 @@ input,select{background:rgba(255,255,255,.06);border-color:var(--gline)}
 #tasks>.tgroup+.tgroup,#tasks .tgroup{margin-top:2px}
 .tl-tasks{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:4px;font-size:11.5px;color:var(--fg2)}
 .tl-tasks .d{color:var(--ok)}
+
+.aifab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:6;width:52px;height:52px;border-radius:50%;font-size:22px;background:linear-gradient(160deg,#FF8A3D,#FF6500 60%,#c84500);box-shadow:0 10px 30px rgba(255,101,0,.45),inset 0 1px 0 rgba(255,255,255,.4);display:grid;place-items:center}
+body:has(.mini button) .aifab{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+.ai-log{display:flex;flex-direction:column;gap:10px;max-height:46vh;overflow:auto;padding:2px}
+.ai-m{align-self:flex-start;max-width:88%;padding:11px 14px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.07);border:1px solid var(--gline);font-size:14px;line-height:1.5}
+.ai-m.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:linear-gradient(160deg,rgba(255,101,0,.35),rgba(255,101,0,.18));border-color:rgba(255,101,0,.45)}
+@media (min-width:900px){.aifab{right:32px;bottom:32px}body:has(.mini button) .aifab{bottom:110px}.ai-log{max-height:52vh}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="app" id="app"></div>
 <div id="mini"></div>
+<button id="aifab" class="aifab" data-act="ai-open" aria-label="Abrir el asistente">✨</button>
 <nav class="tabs" aria-label="Secciones"><div class="in" id="tabs"></div></nav>
 <div id="overlay"></div>
 <div id="toast"></div>
@@ -617,7 +625,7 @@ function home(){
     <button class="dstat" data-tab="analytics" style="text-align:left"><span class="l"><span class="sq" style="width:24px;height:24px;font-size:11px">🔥</span>Racha</span><span class="v">${st.cur} día${st.cur===1?'':'s'}</span><span class="s">mejor: ${st.best} · objetivo ${S.goals.target}%</span></button></div>`;
   return `<div class="dash">
   <header class="dh"><div><div class="dh-brand"><i></i>FOCUS OS</div><h1 class="dh-title">${h<6?'Buenas noches':h<13?'Buenos días':h<20?'Buenas tardes':'Buenas noches'}</h1></div>
-   <div class="pills">${syncPill}<span class="pill">🕒 <b data-live="now">${hhmm(n)}</b> <span class="dim">${dateTxt}</span></span><button class="pill" data-act="inbox" aria-label="Bandeja">📥${S.inbox.length?` <span class="badge">${S.inbox.length}</span>`:''}</button><button class="pill acc" data-act="new">＋ Bloque</button></div></header>
+   <div class="pills">${syncPill}<span class="pill">🕒 <b data-live="now">${hhmm(n)}</b> <span class="dim">${dateTxt}</span></span><button class="pill" data-act="inbox" aria-label="Bandeja">📥${S.inbox.length?` <span class="badge">${S.inbox.length}</span>`:''}</button><button class="pill" data-act="ai-open">✨ Asistente</button><button class="pill acc" data-act="new">＋ Bloque</button></div></header>
   ${installCard()}
   ${s?sessionCard():''}
   <div class="dgrid">
@@ -995,6 +1003,7 @@ function editorSheet(isTpl,obj,isNew){
 function overlayView(){
   if(!overlay)return '';
   let body='';const o=overlay;
+  if(o.type==='ai')body=aiSheet();
   if(o.type==='distract')body=`<span class="over" style="color:var(--bad)">Marcar distracción</span><b style="font-size:19px">¿Cuánto tiempo te has desviado?</b><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${[1,3,5,10,15,30].map(m=>`<button class="btn2" data-dis="${m}"><b class="num" style="font-size:18px">${m} min</b></button>`).join('')}</div><p class="muted">Se descuenta del tiempo concentrado y reduce tu efectividad. Registrarlo con honestidad es lo que hace que la puntuación sea real.</p>`;
   if(o.type==='breakdown'){const r=score(dayKey(Date.now()));body=`<div class="between"><span class="num" style="font-size:52px;color:${scoreColor(r.sc)}">${pct(r.sc)}</span><span class="chip ${r.conf==='Datos completos'?'ok':'warn'}">${r.conf}</span></div>${r.comps.map(c=>`<div class="card stack" style="padding:14px;gap:8px"><div class="between"><b style="font-size:15px">${c.k}</b><span style="font-size:12px;color:var(--fg3)">peso ${Math.round(c.w/(S.weights.c+S.weights.a+S.weights.t+S.weights.p||1)*100)}% · <b class="num" style="font-size:17px;color:var(--fg)">${pct(c.v)}</b></span></div><div class="bar"><b style="width:${(c.v||0)*100}%"></b></div><span class="muted" style="font-size:12px">${c.d}</span></div>`).join('')}<p class="muted" style="font-size:12px">Descansos programados, «Necesito descansar» y reuniones/llamadas no penalizan. Si un componente no tiene datos se excluye y la puntuación aparece como «Estimada».</p>`}
   if(o.type==='switch'){const k=dayKey(Date.now()),list=pendingBlocks(k).sort((a,b)=>a.start-b.start);body=`<span class="over acc">¿Qué bloque haces ahora?</span><p class="muted" style="font-size:12.5px">Elige según tu energía. El que dejes queda en «Falta por hacer» para más tarde.</p>${list.map(b=>`<div class="row">${blockRow(b)}<button class="round acc" data-start="${b.id}" style="width:44px;height:44px;font-size:15px;flex:none" aria-label="Empezar ${esc(b.title)}">▶</button></div>`).join('')||'<p class="muted">No quedan bloques pendientes hoy.</p>'}`}
@@ -1206,6 +1215,7 @@ function render(){
   const s=sess();
   $('#mini').innerHTML=s&&!deep&&tab!=='home'&&tab!=='focus'?`<div class="mini"><button data-act="deep"><i style="width:8px;height:8px;border-radius:50%;background:${s.pauseAt?'var(--warn)':'var(--accent)'};display:block;flex:none"></i><span style="flex:1;min-width:0;overflow:hidden"><b style="font-size:14px">${esc(s.title)}</b><br><span style="font-size:12px;color:var(--fg2)">${KINDS[s.kind]}</span></span><span class="num" data-live="rem" style="font-size:21px">${clock(Math.max(0,(s.plannedEnd-Date.now())/1e3))}</span></button></div>`:'';
   $('#overlay').innerHTML=(deep?deepView():'')+overlayView();
+  {const f=$('#aifab');if(f)f.hidden=!!overlay||deep}
   if(overlay&&(overlay.type==='edit'||overlay.type==='tpl')){const cur=$('#e-c button[style*="2.5px"]');if(cur)cur.dataset.sel='1'}
 }
 document.addEventListener('click',e=>{
@@ -1230,6 +1240,16 @@ document.addEventListener('click',e=>{
   else if(d.tcheck){toggleTask(d.tcheck,d.tk)}
   else if(d.tedit){overlay={type:'task',id:d.tedit,k:d.tk}}
   else if(d.tmove){moveTaskTomorrow(d.tmove)}
+  else if(d.act&&d.act.startsWith('ai-')){
+    if(d.act==='ai-send'){const i=$('#ai-in');aiSend(i.value);return}
+    if(d.act==='ai-ex'){aiSend(d.v);return}
+    if(d.act==='ai-mic'){aiMic(el);return}
+    if(d.act==='ai-open'){overlay={type:'ai'};render();setTimeout(()=>{const l=$('#ai-log');if(l)l.scrollTop=l.scrollHeight;if(window.innerWidth>=900)$('#ai-in')?.focus()},30);return}
+    if(d.act==='ai-undo'){const i=+d.v;if(aiUndo[i]){aiRestore(i);aiMsgs.push({me:false,html:'↩ Deshecho.',acts:[]})}else aiMsgs.push({me:false,html:'Eso ya no se puede deshacer.',acts:[]});render();return}
+    if(d.act==='ai-see'){overlay=null;tab='schedule';schedDay=d.v;render();return}
+    if(d.act==='ai-astask'){const u=aiSnap(),k=dayKey(Date.now()),dd=ensureDay(k);dd.tasks=dd.tasks||[];const t=d.v.charAt(0).toUpperCase()+d.v.slice(1);dd.tasks.push({id:uid(),tplId:null,title:t,time:'',done:false,doneAt:null,blockId:matchBlock(k,t)});sortTasks(dd);save();aiMsgs.push({me:false,html:`☑ Añadida «${esc(t)}» a hoy.`,acts:[['Deshacer','ai-undo',u]]});render();return}
+    if(d.act==='ai-btasks'){const [id,k]=d.v.split('|');for(const t of blockTasks(k,id))if(!t.done){t.done=true;t.doneAt=Date.now()}save();aiMsgs.push({me:false,html:'✓ Tareas del bloque tachadas.',acts:[]});render();return}
+    return}
   else switch(d.act){
     case 'pause':pause();return; case 'rest':rest();return;
     case 'finish':overlay={type:'finish'};break; case 'finish-yes':overlay=null;finish('completed');return;
@@ -1346,7 +1366,7 @@ document.addEventListener('input',e=>{
   const t=e.target;
   if(t.dataset.w||t.dataset.g){if(t.dataset.w)S.weights[t.dataset.w]=+t.value;else S.goals[t.dataset.g]=+t.value;save();const y=window.scrollY,id=t.id;render();window.scrollTo(0,y);document.getElementById(id)?.focus()}
 });
-document.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='t-new'){e.preventDefault();$('[data-act=tadd]').click()}if(e.target.id==='ib-new'){e.preventDefault();$('[data-act=ib-add]').click()}if(e.target.id==='cl-p'){e.preventDefault();$('[data-act=cl-in]').click()}if(e.target.id==='cl-pin'||e.target.id==='cl-pin2'){e.preventDefault();($('[data-act=pin-in]')||$('[data-act=pin-create]')).click()}if(e.target.id==='sp-2'){e.preventDefault();$('[data-act=sp-save]').click()}});
+document.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='t-new'){e.preventDefault();$('[data-act=tadd]').click()}if(e.target.id==='ai-in'){e.preventDefault();aiSend(e.target.value);return}if(e.target.id==='ib-new'){e.preventDefault();$('[data-act=ib-add]').click()}if(e.target.id==='cl-p'){e.preventDefault();$('[data-act=cl-in]').click()}if(e.target.id==='cl-pin'||e.target.id==='cl-pin2'){e.preventDefault();($('[data-act=pin-in]')||$('[data-act=pin-create]')).click()}if(e.target.id==='sp-2'){e.preventDefault();$('[data-act=sp-save]').click()}});
 document.addEventListener('change',e=>{if(e.target.id==='bk-file'&&e.target.files[0]){readBackup(e.target.files[0]);e.target.value='';return}if(e.target.id==='ana-d'&&e.target.value){anaDay=e.target.value;render()}
   if(e.target.id==='al-s'){S.alarm.sound=e.target.value;save();unlockAudio();chime()}
   if(e.target.id==='al-v'){S.alarm.volume=+e.target.value;save();const y=window.scrollY;render();window.scrollTo(0,y);chime()}});
@@ -1856,6 +1876,187 @@ function maybeRituals(){
   if(!p.planned&&!p.skipped&&h>=4&&h<20&&!sess()){overlay={type:'morning'};return}
   const day=S.days[k],lastEnd=day&&day.blocks.length?Math.max(...day.blocks.map(b=>b.end)):null;
   if(!p.closed&&!p.eveSkipped&&(h>=21||(lastEnd&&Date.now()>lastEnd&&h>=17))&&(day&&(day.blocks.length||(day.tasks||[]).length))&&!sess()){overlay={type:'review',evening:true}}
+}
+
+/* ═════════════════════ ASISTENTE (gratis, sin internet) ═════════════════════
+   Entiende frases normales en español y las convierte en acciones sobre tus datos:
+   crear bloques/llamadas, tareas, marcar hecho/no hecho, mover, aplazar, borrar, empezar y consultar.
+   No usa ningún servicio externo: todo se interpreta aquí mismo. Cada acción se puede deshacer. */
+let aiMsgs=[],aiUndo=[];
+const nrmP=x=>(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ:\/\.\- ]/g,' ').replace(/\s+/g,' ').trim();
+const accRe=src=>{let o='';for(let i=0;i<src.length;i++){const ch=src[i];if(src[i-1]==='\\'){o+=ch;continue}o+=({a:'[aá]',e:'[eé]',i:'[ií]',o:'[oó]',u:'[uúü]',n:'[nñ]'})[ch]||ch}return o};
+const AI_STOP=new Set('el la los las un una unos unas de del al a en y o que con por para mi mis me te se lo le les ya he has ha hemos hecho hice esta este esto eso ese hoy manana pasado tengo tener quiero porfa favor por las los dia dias como muy mas pero sobre tambien bloque tarea tareas marca marcalo marcala ponlo ponla pon apunta anota anade agrega recuerdame terminado acabado completado listo hecha'.split(' '));
+const WD=['domingo','lunes','martes','miercoles','jueves','viernes','sabado'];
+const MON=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const NUMW={una:1,un:1,uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8,nueve:9,diez:10,once:11,doce:12};
+function aiDate(n){ // devuelve {k,txt} o null
+  const today=dayKey(Date.now());let m;
+  if(/\bpasado manana\b/.test(n))return {k:addDays(today,2),re:/\bpasado manana\b/};
+  if(/\bmanana\b/.test(n.replace(/\b(por|de|esta) la manana\b/g,'')))return {k:addDays(today,1),re:/\bmanana\b(?! *$)|\bmanana\b/};
+  if(/\bhoy\b|\besta (tarde|noche|manana)\b/.test(n))return {k:today,re:/\bhoy\b/};
+  if((m=n.match(/\b(?:dentro de|en) (\d+|una|un|dos|tres|cuatro|cinco|seis|siete) dias?\b/)))return {k:addDays(today,+m[1]||NUMW[m[1]]),re:new RegExp(m[0])};
+  if(/\b(la )?semana que viene\b|\bproxima semana\b/.test(n)){const wd=new Date().getDay();return {k:addDays(today,((8-wd)%7)||7),re:/\b(la )?semana que viene\b|\bproxima semana\b/}}
+  if((m=n.match(/\b(\d{1,2})\s*(?:de\s+)?(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\b/))){
+    const now=new Date();let d=new Date(now.getFullYear(),MON.indexOf(m[2]),+m[1]);if(dayKey(d)<today)d=new Date(now.getFullYear()+1,MON.indexOf(m[2]),+m[1]);return {k:dayKey(d),re:new RegExp(m[0])}}
+  if((m=n.match(/\b(\d{1,2})[\/\-](\d{1,2})(?:[\/\-](\d{2,4}))?\b/))){const now=new Date();let y=m[3]?(+m[3]<100?2000+ +m[3]:+m[3]):now.getFullYear();let d=new Date(y,+m[2]-1,+m[1]);if(!m[3]&&dayKey(d)<today)d=new Date(y+1,+m[2]-1,+m[1]);return {k:dayKey(d),re:new RegExp(m[0].replace(/[\/\-]/g,'[\\/\\-]'))}}
+  if((m=n.match(/\b(?:el |este |el proximo |proximo |el dia )?(?:domingo|lunes|martes|miercoles|jueves|viernes|sabado),? (?:dia )?(\d{1,2})\b(?! *(?:h\b|:|min|hora))/))){const now=new Date();let d=new Date(now.getFullYear(),now.getMonth(),+m[1]);if(dayKey(d)<today)d=new Date(now.getFullYear(),now.getMonth()+1,+m[1]);return {k:dayKey(d),re:new RegExp(m[0])}}
+  if((m=n.match(/\b(?:el |este |el proximo |proximo |el dia )?(domingo|lunes|martes|miercoles|jueves|viernes|sabado)( que viene| proximo)?\b/))){
+    const target=WD.indexOf(m[1]),cur=new Date().getDay();let diff=(target-cur+7)%7;if(diff===0||/proximo|que viene/.test(m[0])&&diff<7&&diff===0)diff=7;return {k:addDays(today,diff),re:new RegExp(m[0])}}
+  if((m=n.match(/\bel (?:dia )?(\d{1,2})\b(?! *(?:h|:|min|hora))/))){const now=new Date();let d=new Date(now.getFullYear(),now.getMonth(),+m[1]);if(dayKey(d)<today)d=new Date(now.getFullYear(),now.getMonth()+1,+m[1]);return {k:dayKey(d),re:new RegExp(m[0])}}
+  return null;
+}
+function aiHour(h,m,ctx){ // ajusta mañana/tarde
+  if(/de la tarde|por la tarde|esta tarde|de la noche|por la noche|esta noche|\bpm\b/.test(ctx)&&h<12)h+=12;
+  else if(!/de la manana|por la manana|\bam\b/.test(ctx)&&h>=1&&h<=7)h+=12;
+  return h*60+m;
+}
+function aiTime(n){ // {start,end,re} en minutos
+  let m;const num=x=>+x||NUMW[x];
+  const T='(\\d{1,2}|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce)(?:[:\\.h](\\d{2}))?(?: ?h)?( y media| y cuarto| menos cuarto)?';
+  const frac=(f)=>f===' y media'?30:f===' y cuarto'?15:f===' menos cuarto'?-15:0;
+  if((m=n.match(new RegExp('\\b(?:de|desde las?|entre las?) '+T+' (?:a|hasta|y) (?:las? )?'+T)))){
+    let s=aiHour(num(m[1]),+(m[2]||0)+frac(m[3]),n),e=aiHour(num(m[4]),+(m[5]||0)+frac(m[6]),n);if(e<=s)e+=12*60;if(e>24*60)e-=12*60;return {start:s,end:e,re:new RegExp(m[0])}}
+  if(/\b(a )?mediodia\b/.test(n))return {start:12*60,re:/\b(a )?mediodia\b/};
+  if((m=n.match(new RegExp('\\ba las? '+T)))||(m=n.match(/\b(\d{1,2})[:\.h](\d{2})\b/))||(m=n.match(/\b(\d{1,2}) ?h\b/)))
+    return {start:aiHour(num(m[1]),+(m[2]||0)+frac(m[3]),n),re:new RegExp(m[0].replace(/[.]/g,'\\.'))};
+  return null;
+}
+function aiDur(n){let m;
+  if((m=n.match(/\b(\d+|una|un|dos|tres)\s*(?:h|horas?)\s*(?:y\s*)?(\d+)\s*(?:min|minutos?)\b/)))return (+m[1]||NUMW[m[1]])*60+ +m[2];
+  if(/\bmedia hora\b/.test(n))return 30;if(/\bhora y media\b/.test(n))return 90;
+  if((m=n.match(/\b(\d+|una|un|dos|tres|cuatro)\s*(?:h|horas?)\b/)))return (+m[1]||NUMW[m[1]])*60;
+  if((m=n.match(/\b(\d+)\s*(?:min|minutos?|m)\b/)))return +m[1];
+  return null;
+}
+const stem=w=>w.slice(0,4);
+const aiWords=t=>nrm(t).split(' ').filter(w=>w.length>=3&&!AI_STOP.has(w)&&!/^\d+$/.test(w));
+function aiFind(text,k,kinds=['block','task']){ // mejor bloque o tarea de ese día que encaje con el texto
+  const words=aiWords(text),tt=topicsOf(text),day=ensureDay(k),c=[];
+  if(kinds.includes('block'))for(const b of day.blocks)c.push({type:'block',o:b,title:b.title});
+  if(kinds.includes('task'))for(const t of dayTasks(k))if(!t.postponedTo)c.push({type:'task',o:t,title:t.title});
+  let best=null,bs=0;
+  for(const x of c){const tw=aiWords(x.title),bt=topicsOf(x.title);
+    let sc=words.filter(w=>tw.some(y=>stem(y)===stem(w))).length*2+tt.filter(z=>bt.includes(z)).length;
+    if(nrm(text).includes(nrm(x.title)))sc+=3;
+    if(sc>bs||(sc===bs&&sc>0&&x.type==='task'&&best&&best.type==='block'&&words.length>1)){bs=sc;best=x}}
+  return bs>=2?best:null;
+}
+function aiSnap(){aiUndo.push(JSON.stringify(syncData(S)));if(aiUndo.length>10)aiUndo.shift();return aiUndo.length-1}
+function aiCleanTitle(raw,cuts){
+  let t=' '+raw+' ';
+  for(const re of cuts)if(re)t=t.replace(new RegExp(accRe(re.source.replace(/\\b/g,'')),'i'),' ');
+  t=t.replace(/[,.;!?¿¡]/g,' ').replace(/\b(oye|hey|ey|porfa|por favor|vale|ok)\b/gi,' ')
+     .replace(/\b(tengo|hay|me toca|ponme|pon|agendame|agenda|apuntame|apunta|anota|anade|añade|agrega|crea|crear|programa|recuerdame|recordar|que|una|un|el|la|a las?|de la (manana|tarde|noche)|por la (manana|tarde|noche)|mañana|manana|hoy|esta tarde|esta noche|durante|tarea|nueva|nuevo|bloque)\b/gi,' ')
+     .replace(/\b(\d+\s*(h|horas?|min|minutos?)|media hora)\b/gi,' ').replace(/\s+/g,' ').trim();
+  t=t.replace(/^(de|para|con|el|la|y)\s+/i,'').replace(/\s+(de|para|el|la|y|a)$/i,'');
+  return t?t.charAt(0).toUpperCase()+t.slice(1):'';
+}
+function aiDayTxt(k){const l=dayLabel(k);return l==='hoy'||l==='ayer'?l:l==='mañana'?'mañana ('+keyToDate(k).toLocaleDateString('es-ES',{weekday:'long'})+')':'el '+l}
+function aiRun(raw){
+  const n=' '+nrmP(raw)+' ',today=dayKey(Date.now());const reply=(html,acts=[])=>({html,acts});
+  const date=aiDate(n),time=aiTime(n),durM=aiDur(n),k=date?date.k:today;
+  // Consultas
+  if(/^ *(que|cual|cuales|como|cuanto|ensename|dime|resumen|agenda)\b/.test(n)&&!/\b(marca|pon|anade|mueve|borra)\b/.test(n)){
+    const day=ensureDay(k),bl=day.blocks.filter(b=>b.kind!=='rest'),ts=dayTasks(k).filter(t=>!t.postponedTo);
+    if(/como voy|que tal voy|como llevo|progreso|efectividad/.test(n)){const r=score(today);return reply(`Hoy llevas <b>${r.done}/${r.total}</b> bloques y <b>${r.tasksDone}/${r.tasksTotal}</b> tareas. Efectividad: <b>${r.sc==null?'—':Math.round(r.sc*100)+'%'}</b>.${r.tasksTotal>r.tasksDone?` Te ${r.tasksTotal-r.tasksDone>1?'faltan':'falta'} ${r.tasksTotal-r.tasksDone} tarea${r.tasksTotal-r.tasksDone>1?'s':''}.`:''}`)}
+    const pend=/queda|falta|pendiente/.test(n);
+    const B=bl.filter(b=>!pend||b.status!=='completed'),T=ts.filter(t=>!pend||!t.done);
+    if(!B.length&&!T.length)return reply(pend?`No te queda nada ${aiDayTxt(k)}. 🔥`:`No tienes nada ${aiDayTxt(k)}.`);
+    return reply(`${pend?'Te queda':'Tienes'} ${aiDayTxt(k)}:<br>${B.map(b=>`${b.status==='completed'?'✓':'•'} <b>${hhmm(b.start)}</b> ${esc(b.title)}`).join('<br>')}${T.length?`${B.length?'<br>':''}${T.map(t=>`${t.done?'✓':'○'} ${esc(t.title)}${t.time?' · '+t.time:''}`).join('<br>')}`:''}`);
+  }
+  // Deshacer
+  if(/^ *(deshaz|deshacer|anula|vuelve atras)\b/.test(n)){if(!aiUndo.length)return reply('No hay nada que deshacer.');aiRestore(aiUndo.length-1);return reply('↩ Deshecho.')}
+  // Empezar
+  if(/^ *(empieza|empezar|comienza|inicia|arranca|empiezo|voy a empezar)\b/.test(n)){const f=aiFind(raw,today,['block']);if(!f)return reply('¿Qué bloque quieres empezar? No lo he encontrado en tu día.');overlay=null;startBlock(f.o.id);return reply(`▶ Empezado «${esc(f.title)}».`)}
+  // Borrar
+  if(/\b(borra|borrar|elimina|eliminar|quita|quitar|cancela|cancelar|anula)\b/.test(n)){
+    const f=aiFind(raw,k)||(!date?aiFind(raw,addDays(today,1)):null);if(!f)return reply('No he encontrado qué borrar. Dime el nombre del bloque o la tarea, y el día si no es hoy.');
+    const u=aiSnap(),kk=f.type==='block'?findBlock(f.o.id)[1]:k;
+    if(f.type==='block'){S.days[kk].blocks=S.days[kk].blocks.filter(b=>b.id!==f.o.id)}else{const d=S.days[kk]||S.days[k];d.tasks=d.tasks.filter(t=>t.id!==f.o.id);if(f.o.tplId)(d.skipTpl=d.skipTpl||[]).push(f.o.tplId)}
+    save();return reply(`🗑 Borrado ${f.type==='block'?'el bloque':'la tarea'} «${esc(f.title)}».`,[['Deshacer','ai-undo',u]]);
+  }
+  // Mover / aplazar
+  if(/\b(mueve|mover|muevelo|pasa|pasalo|pasala|cambia|aplaza|aplazar|aplazalo|retrasa|adelanta|reprograma|posponer|pospon)\b/.test(n)){
+    const parts=n.split(/ (?=(?:a|al|para|hasta) (?:las?|manana|pasado|el|la|lunes|martes|miercoles|jueves|viernes|sabado|domingo|hoy|\d))/);
+    const what=parts[0],to=' '+parts.slice(1).join(' ')+' ';
+    const f=aiFind(what,today)||aiFind(what,addDays(today,1));if(!f)return reply('No he encontrado qué mover. Dime el nombre tal y como está en tu día.');
+    const nd=aiDate(to),nt=aiTime(to);if(!nd&&!nt&&!/aplaza|pospon|retrasa/.test(n))return reply(`¿A cuándo muevo «${esc(f.title)}»? Por ejemplo: «a las 18» o «a mañana».`);
+    const u=aiSnap();
+    if(f.type==='task'){const [,src]=[0,Object.keys(S.days).find(dk=>(S.days[dk].tasks||[]).includes(f.o))];const target=nd?nd.k:(nt?src:addDays(src,1));
+      if(target!==src)moveTaskTo(f.o.id,src,target);const t2=dayTasks(target).find(x=>x.title===f.o.title&&!x.done)||f.o;if(nt){t2.time=hhmm(atMin(target,nt.start))}save();
+      return reply(`↪ «${esc(f.title)}» pasada a ${aiDayTxt(target)}${nt?' a las '+hhmm(atMin(target,nt.start)):''}.`,[['Deshacer','ai-undo',u]])}
+    const [b,src]=findBlock(f.o.id),len=b.end-b.start,target=nd?nd.k:(nt?src:addDays(src,1)),startMin=nt?nt.start:minOf(b.start);
+    if(target!==src){S.days[src].blocks=S.days[src].blocks.filter(x=>x.id!==b.id);ensureDay(target).blocks.push(b);
+      for(const t of dayTasks(src).filter(t=>t.blockId===b.id)){t.blockId=null}}
+    b.start=atMin(target,startMin);b.end=nt&&nt.end?atMin(target,nt.end):b.start+len;if(b.status!=='completed'){b.status='pending';b.actualStart=null}
+    S.days[target].blocks.sort((a,c)=>a.start-c.start);settle(target,b.id);save();
+    return reply(`↪ «${esc(b.title)}» movido a ${aiDayTxt(target)} a las <b>${hhmm(b.start)}</b>–${hhmm(b.end)}.`,[['Deshacer','ai-undo',u]]);
+  }
+  // No hecho
+  if(/\bno (lo |la )?(he|hice|pude|hemos)\b|\bno me ha dado tiempo\b|\bno he podido\b/.test(n)){
+    const f=aiFind(raw,date?k:today)||aiFind(raw,addDays(today,-1));if(!f)return reply('¿Qué no has hecho? No lo he encontrado en tu día.');
+    const u=aiSnap();if(f.type==='block'){f.o.status=f.o.end<=Date.now()?'missed':'pending';f.o.byTasks=false;f.o.noAuto=true}else{f.o.done=false;f.o.doneAt=null}
+    save();return reply(`Anotado: «${esc(f.title)}» sin hacer.${f.type==='task'?' Si quieres, dime «aplaza '+esc(f.title.toLowerCase())+' a mañana».':''}`,[['Deshacer','ai-undo',u]]);
+  }
+  // Hecho
+  if(/\b(ya|he|hemos|hice|termine|acabe|complete|hecho|hecha|terminado|terminada|acabado|listo|lista|completado|completada|marca|marcar|tacha)\b/.test(n)&&/\b(ya|he \w+(ado|ido|cho|to|sto)|hice|termine|acabe|complete|hecho|hecha|terminad[oa]|acabad[oa]|list[oa]|completad[oa]|marca|marcar|tacha|tachar)\b/.test(n)){
+    const f=aiFind(raw,date?k:today)||(!date?aiFind(raw,addDays(today,-1)):null);if(!f)return reply('¡Bien! Pero no sé a qué bloque o tarea te refieres. Dime el nombre como aparece en tu día.');
+    const u=aiSnap();
+    if(f.type==='task'){if(!f.o.done){f.o.done=true;f.o.doneAt=Date.now()}const kk=Object.keys(S.days).find(dk=>(S.days[dk].tasks||[]).includes(f.o));let extra='';
+      if(f.o.blockId){const b=S.days[kk].blocks.find(x=>x.id===f.o.blockId);if(b&&syncBlockFromTasks(kk,b)&&b.status==='completed')extra=` Con eso «${esc(b.title)}» queda <b style="color:var(--ok)">completado</b>.`}
+      save();return reply(`✓ Tarea «${esc(f.title)}» hecha.${extra}`,[['Deshacer','ai-undo',u]])}
+    const b=f.o,kk=findBlock(b.id)[1],bt=blockTasks(kk,b.id).filter(t=>!t.done);
+    b.status='completed';b.actualEnd=b.actualEnd||Math.min(Date.now(),b.end);b.confirmedAt=Date.now();save();
+    return reply(`✓ Bloque «${esc(b.title)}» marcado como hecho.${bt.length?` Tiene ${bt.length} tarea${bt.length>1?'s':''} sin tachar: ${bt.map(t=>esc(t.title)).join(', ')}.`:''}`,[...(bt.length?[['Tachar también sus tareas','ai-btasks',b.id+'|'+kk]]:[]),['Deshacer','ai-undo',u]]);
+  }
+  // Crear: bloque/evento o tarea
+  const isEvent=/\b(llamada|llamar|reunion|cita|evento|quedada|quedo|meet|zoom|videollamada|dentista|medico|entreno|entrenamiento|gimnasio|gym|clase|bloque|sesion|comida|cena)\b/.test(n);
+  const isTask=/\b(tarea|recuerdame|recordar|tengo que|hay que|apunta|anota|no olvidar|debo|necesito)\b/.test(n);
+  if(isEvent&&(time||date)&&!(/\btarea\b/.test(n))||(time&&!isTask)){
+    if(!time)return reply(`¿A qué hora es? Dímelo así: «${esc(raw)} a las 10».`);
+    const meet=/\b(llamada|llamar|reunion|cita|meet|zoom|videollamada|dentista|medico)\b/.test(n);
+    const s=time.start,e=time.end||s+(durM||(/\b(llamada|llamar)\b/.test(n)?30:60));
+    let title=aiCleanTitle(raw,[date&&date.re,time.re])||(meet?'Llamada':'Bloque');
+    if(/^(llamar|llamada) /i.test(title)===false&&/\bllamada\b/.test(n)&&!/llamada/i.test(title))title='Llamada '+title.charAt(0).toLowerCase()+title.slice(1);
+    const u=aiSnap(),d=ensureDay(k);
+    const b={id:uid(),tplId:null,title,kind:meet?'meeting':/\b(entreno|entrenamiento|gimnasio|gym|comida|cena)\b/.test(n)?'rest':'work',color:meet?'4C8DFF':/\b(entreno|entrenamiento|gimnasio|gym)\b/.test(n)?'35D07F':'FF9F0A',obj:'',start:atMin(k,s),end:atMin(k,Math.min(e,24*60-1)),status:'pending',actualStart:null,actualEnd:null,worked:0,distraction:0,paused:0};
+    if(b.kind==='rest'&&/\b(entreno|entrenamiento|gimnasio|gym)\b/.test(n))b.kind='work';
+    d.blocks.push(b);d.blocks.sort((a,c)=>a.start-c.start);const moved=settle(k,b.id);save();
+    return reply(`📅 Agendado: <b>${esc(title)}</b> ${aiDayTxt(k)} de <b>${hhmm(b.start)}</b> a ${hhmm(b.end)}${moved?` (he recolocado ${moved} bloque${moved>1?'s':''} para que no se solapen)`:''}.`,[['Ver en Schedule','ai-see',k],['Deshacer','ai-undo',u]]);
+  }
+  if(isTask||date){
+    const title=aiCleanTitle(raw.replace(/\b(tengo que|hay que|recuérdame|recuerdame|recordar|no olvidar|debo|necesito)\b/gi,' '),[date&&date.re,time&&time.re]);
+    if(!title)return reply('¿Cuál es la tarea? Ejemplo: «recuérdame enviar la factura mañana».');
+    const u=aiSnap(),d=ensureDay(k);d.tasks=d.tasks||[];const bid=matchBlock(k,title);
+    d.tasks.push({id:uid(),tplId:null,title,time:time?hhmm(atMin(k,time.start)):'',done:false,doneAt:null,blockId:bid});sortTasks(d);save();
+    const bb=bid&&d.blocks.find(x=>x.id===bid);
+    return reply(`☑ Tarea añadida para ${aiDayTxt(k)}: <b>${esc(title)}</b>${time?' · antes de las '+hhmm(atMin(k,time.start)):''}${bb?` · dentro de «${esc(bb.title)}»`:''}.`,[['Deshacer','ai-undo',u]]);
+  }
+  return reply(`No te he entendido del todo. 🤔 ¿Quieres que lo apunte como tarea de hoy?`,[['Sí, añadir como tarea','ai-astask',raw]]);
+}
+function aiRestore(i){const keep={};LOCAL_ONLY.forEach(x=>keep[x]=S[x]);S=normalizeState(JSON.parse(aiUndo[i]));Object.assign(S,keep);aiUndo=aiUndo.slice(0,i);save()}
+function aiSend(txt){
+  txt=(txt||'').trim();if(!txt)return;aiMsgs.push({me:true,html:esc(txt)});
+  let r;try{r=aiRun(txt)}catch(e){r={html:'Algo ha fallado al hacerlo. No he cambiado nada.',acts:[]}}
+  aiMsgs.push({me:false,...r});if(aiMsgs.length>40)aiMsgs=aiMsgs.slice(-40);
+  if(!overlay)overlay={type:'ai'};render();setTimeout(()=>{const l=$('#ai-log');if(l)l.scrollTop=l.scrollHeight;const i=$('#ai-in');if(i&&window.innerWidth>=900)i.focus()},30);
+}
+const AI_EX=['Tengo una llamada mañana a las 10','Ya he creado el contenido','Recuérdame enviar la factura el viernes','Mueve el gimnasio a las 19','¿Qué me queda hoy?','Reunión con Marta el jueves de 17 a 18'];
+function aiSheet(){
+  const hasSR='webkitSpeechRecognition' in window||'SpeechRecognition' in window;
+  return `<div class="between"><span class="over acc">✨ Asistente</span><span class="chip">gratis · sin internet</span></div>
+  <div id="ai-log" class="ai-log">${aiMsgs.length?aiMsgs.map(m=>`<div class="ai-m ${m.me?'me':''}"><div>${m.html}</div>${m.acts&&m.acts.length?`<div class="row" style="gap:6px;flex-wrap:wrap;margin-top:8px">${m.acts.map(([l,a,v])=>`<button class="chip ${a==='ai-undo'?'':'acc'}" data-act="${a}" data-v="${esc(String(v))}">${l}</button>`).join('')}</div>`:''}</div>`).join('')
+   :`<div class="ai-m"><div>Hola 👋 Escríbeme o díctame lo que quieras y lo hago en tu agenda. Por ejemplo:</div></div>`}</div>
+  <div class="row" style="gap:6px;flex-wrap:wrap">${AI_EX.slice(0,aiMsgs.length?3:6).map(x=>`<button class="chip" data-act="ai-ex" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+  <div class="row" style="gap:8px"><input id="ai-in" placeholder="Escribe o dicta…" enterkeyhint="send" autocomplete="off" aria-label="Mensaje para el asistente">${hasSR?`<button class="round" data-act="ai-mic" aria-label="Dictar" style="width:46px;height:46px;flex:none">🎤</button>`:''}<button class="round acc" data-act="ai-send" aria-label="Enviar" style="width:46px;height:46px;flex:none">↑</button></div>
+  <p class="muted" style="font-size:11.5px">Entiende frases sencillas: agendar llamadas o bloques, añadir tareas, marcar hecho o no hecho, mover, aplazar, borrar y preguntar qué tienes. Todo se puede deshacer.${hasSR?'':' Para dictar, usa el micrófono del teclado del iPhone.'}</p>`;
+}
+function aiMic(btn){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;
+  const r=new SR();r.lang='es-ES';r.interimResults=false;r.maxAlternatives=1;btn.textContent='●';btn.style.color='var(--bad)';
+  r.onresult=e=>{const t=e.results[0][0].transcript;aiSend(t)};
+  r.onerror=()=>{toast('No he podido escucharte. Prueba con el micrófono del teclado.')};r.onend=()=>{btn.textContent='🎤';btn.style.color=''};
+  try{r.start()}catch(e){toast('No se pudo activar el micrófono.')}
 }
 
 function boot(){
