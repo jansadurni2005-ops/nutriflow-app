@@ -67,7 +67,17 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   #_nf_lg_btn span,#_nf_lg_btn{font-size:10px !important;}
 }
 </style><style id="nf-mobile-fixes">@media (max-width:640px){html,body{overflow-x:hidden!important;max-width:100%!important;}body{padding-bottom:76px!important;}header{flex-wrap:wrap!important;height:auto!important;min-height:56px!important;padding:8px 12px!important;row-gap:6px!important;}header>div[style*="position: absolute"]{position:static!important;transform:none!important;left:auto!important;top:auto!important;right:auto!important;width:100%!important;max-width:100%!important;margin:2px 0 0 0!important;box-sizing:border-box!important;}[style*="padding: 24px 28px"]{padding:16px 13px!important;}[style*="padding: 28px 28px 20px"]{padding:16px 13px 14px!important;}[style*="padding: 24px 28px 40px"]{padding:16px 13px 28px!important;}[style*="padding: 28px 28px"]{padding:16px 13px!important;}[style*="max-width: 450px"],[style*="max-width: 440px"],[style*="max-width: 430px"],[style*="max-width: 420px"],[style*="max-width: 480px"],[style*="max-width: 500px"]{max-width:94vw!important;}input,select,textarea{max-width:100%!important;box-sizing:border-box!important;}}</style>
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NutriFlow"><link rel="apple-touch-icon" href="icon-192.png"><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").then(function(reg){if(!reg)return;try{setInterval(function(){reg.update();},60000);}catch(e){}navigator.serviceWorker.addEventListener("controllerchange",function(){try{if(sessionStorage.getItem("_nf_swrl"))return;sessionStorage.setItem("_nf_swrl","1");}catch(e){}location.reload();});}).catch(function(){});});}</script><style id="nf-black-theme">:root{--bg:#000000!important;--bg2:#0c0d11!important;--bg3:#15171d!important;--bg4:#23262e!important;--bg5:#2c303a!important;--border:#ffffff12!important;--border2:#ffffff20!important;--text:#f3f4f6!important;--text2:#aeb4bf!important;--muted:#7b818d!important;--blue:#a3e635!important;--blue2:#84cc16!important;--blue3:#4d7c0f!important;}html,body{background:#000!important;}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#26262e;border-radius:8px}::-webkit-scrollbar-track{background:transparent}[style*="background:#a3e635;"],[style*="background: #a3e635;"],[style*="background:#84cc16;"],[style*="background: #84cc16;"],[style*="background:var(--blue)"],[style*="background: var(--blue)"],[style*="background:var(--blue2)"],[style*="background: var(--blue2)"]{color:#0e1a05!important;}[style*="width: 36px"][style*="height: 36px"][style*="border-radius: 10px"]{background:#a3e635!important;color:#0e1a05!important;}</style></head>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NutriFlow"><link rel="apple-touch-icon" href="icon-192.png"><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").then(function(reg){if(!reg)return;try{setInterval(function(){reg.update();},60000);}catch(e){}navigator.serviceWorker.addEventListener("controllerchange",function(){try{if(sessionStorage.getItem("_nf_swrl"))return;sessionStorage.setItem("_nf_swrl","1");}catch(e){}location.reload();});}).catch(function(){});});}</script><style id="nf-black-theme">:root{--bg:#000000!important;--bg2:#0c0d11!important;--bg3:#15171d!important;--bg4:#23262e!important;--bg5:#2c303a!important;--border:#ffffff12!important;--border2:#ffffff20!important;--text:#f3f4f6!important;--text2:#aeb4bf!important;--muted:#7b818d!important;--blue:#a3e635!important;--blue2:#84cc16!important;--blue3:#4d7c0f!important;}html,body{background:#000!important;}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#26262e;border-radius:8px}::-webkit-scrollbar-track{background:transparent}[style*="background:#a3e635;"],[style*="background: #a3e635;"],[style*="background:#84cc16;"],[style*="background: #84cc16;"],[style*="background:var(--blue)"],[style*="background: var(--blue)"],[style*="background:var(--blue2)"],[style*="background: var(--blue2)"]{color:#0e1a05!important;}[style*="width: 36px"][style*="height: 36px"][style*="border-radius: 10px"]{background:#a3e635!important;color:#0e1a05!important;}</style><script>/* __nf_paynet_v1 — Claude 02/12: misma comisión de Stripe en todos los paneles */
+(function(){
+ function fee(a){return a*0.015+0.25;}
+ window._nf_stripeFee=fee;
+ // Comisión de UN cobro: la REAL de Stripe si está guardada en el pago (p.fee, cuadrada con Stripe), si no la estimada.
+ window._nf_feeOf=function(p){var a=parseFloat(p&&p.amount)||0,f=p&&p.fee;if(f!=null&&f!==''&&isFinite(+f))return +f;return a>0?fee(a):0;};
+ window._nf_payNet=function(p){var a=parseFloat(p&&p.amount)||0;if(!(a>0))return a;var st=p.method==='stripe'||(p._auto&&window._nf_cmethod&&window._nf_cmethod[p.clientId]==='stripe');return st?a-window._nf_feeOf(p):a;};
+ window._nf_cycleNet=function(cid,total){var t=parseFloat(total)||0;if(t>0&&window._nf_cmethod&&window._nf_cmethod[cid]==='stripe')t=t-fee(t);return t;};
+})();
+</script>
+</head>
 <body>
 <div id="root"></div>
 
@@ -1186,7 +1196,7 @@ CÓMO RESPONDER (PRIORITARIO)
   var CID='_nf_wkchart';
   var off=0;
   function monday(d){var day=d.getDay(),diff=d.getDate()-day+(day===0?-6:1);var m=new Date(d);m.setDate(diff);m.setHours(0,0,0,0);return m;}
-  function ymd(d){return d.toISOString().slice(0,10);}
+  function ymd(d){/*nf-wk-cash*/return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
   function fmtE(v){var a=Math.abs(v);return(v<0?'-':'')+(a>=1000?(a/1000).toFixed(1)+'k':a.toFixed(0))+'€';}
   var DAYS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
 
@@ -1199,6 +1209,31 @@ CÓMO RESPONDER (PRIORITARIO)
   }
   function getEmail(){try{return JSON.parse(localStorage.getItem('nf_session')||'{}').email||'';}catch(e){return '';}}
 
+  // same commission per source as the dashboard (sources config, else the split partner)
+  function cashFrac(src,sp,spPct){var cp=null;try{if(window._nf_getSourcePct)cp=window._nf_getSourcePct(src);}catch(e){}if(cp!=null)return (100-cp)/100;return src===sp?spPct:1;}
+  // cash per day between two dates — exactly the _cashForMonth rule, day by day
+  function cashByDay(ld,pre,sp,spPct,from,to){
+    var pays=[],paused={},pmap={},out={};
+    try{pays=JSON.parse(localStorage.getItem(pre+'payments')||'[]');}catch(e){}
+    try{paused=JSON.parse(localStorage.getItem(pre+'paused')||'{}');}catch(e){}
+    try{pmap=JSON.parse(localStorage.getItem(pre+'paiddates')||'{}');}catch(e){}
+    ld.clients.forEach(function(c){
+      if(!c||c.active===false||!c.startDate)return;
+      var mine=pays.filter(function(p){return p&&p.clientId===c.id&&typeof p.date==='string';});
+      mine.forEach(function(p){var d=p.date.slice(0,10);if(d>=from&&d<=to)out[d]=(out[d]||0)+(window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0));});
+      if(paused[c.id]&&paused[c.id].pausedAt)return;
+      var pd=String(pmap[c.id]||c.paidDate||c.startDate).slice(0,10);
+      if(pd<from||pd>to)return;
+      var mo=pd.slice(0,7);
+      if(mine.some(function(p){return p.date.slice(0,7)===mo&&(parseFloat(p.amount)||0)>0;}))return;
+      var bm=c.billing==='quarterly'?3:c.billing==='semiannual'?6:c.billing==='annual'?12:1;
+      var g=(parseFloat(c.price)||0)*bm;if(!(g>0))return;
+      var net=window._nf_cycleNet?window._nf_cycleNet(c.id,g):g;
+      out[pd]=(out[pd]||0)+net*cashFrac(c.source,sp,spPct);
+    });
+    return out;
+  }
+
   function getData(){
     var mon=monday(new Date());
     mon.setDate(mon.getDate()+off*7);
@@ -1209,23 +1244,8 @@ CÓMO RESPONDER (PRIORITARIO)
     var ld=loadLS(pre);
     var sp=ld.cfg.partnerSource||ld.cfg.splitPartner||'GEIEG';
     var spPct=(ld.cfg.splitPercent||70)/100;
-    ld.clients.forEach(function(c){
-      if(!c.startDate||c.active===false)return;
-      var sd=new Date(c.startDate);
-      var bm=c.billing==='quarterly'?3:c.billing==='semiannual'?6:c.billing==='annual'?12:1;
-      var g=c.price*bm;
-      var th=c.source===sp?spPct*g:g;
-      days.forEach(function(d){
-        var dd=new Date(d.date);
-        if(sd>dd)return;
-        if(bm>1){
-          var mDiff=(dd.getFullYear()-sd.getFullYear())*12+(dd.getMonth()-sd.getMonth());
-          if(mDiff>=0&&mDiff%bm===0&&dd.getDate()===sd.getDate())d.v+=th;
-        }else{
-          if(dd.getDate()===sd.getDate())d.v+=th;
-        }
-      });
-    });
+    var cash=cashByDay(ld,pre,sp,spPct,days[0].date,days[6].date);
+    days.forEach(function(d){d.v+=cash[d.date]||0;});
     ld.antrop.forEach(function(a){
       var di=days.findIndex(function(d){return d.date===(a.date||'').slice(0,10);});
       if(di>=0)days[di].v+=(parseFloat(a.price)||0);
@@ -1245,19 +1265,11 @@ CÓMO RESPONDER (PRIORITARIO)
     var pm=now.getMonth()===0?11:now.getMonth()-1;
     var dpm=new Date(py,pm+1,0).getDate();
     var total=0;
-    ld.clients.forEach(function(c){
-      if(!c.startDate||c.active===false)return;
-      var sd=new Date(c.startDate),sy=sd.getFullYear(),sm=sd.getMonth();
-      if(sy>py||(sy===py&&sm>pm))return;
-      var bm=c.billing==='quarterly'?3:c.billing==='semiannual'?6:c.billing==='annual'?12:1;
-      var di=(py-sy)*12+(pm-sm);
-      if(di%bm!==0)return;
-      var g=c.price*bm;
-      total+=c.source===sp?spPct*g:g;
-    });
+    if(window._nf_cashForMonth){total=window._nf_cashForMonth(ld.clients,function(t,src){return t*cashFrac(src,sp,spPct);},py,pm,false);}
+    else{var first=py+'-'+('0'+(pm+1)).slice(-2)+'-01',last=py+'-'+('0'+(pm+1)).slice(-2)+'-'+('0'+dpm).slice(-2),m=cashByDay(ld,pre,sp,spPct,first,last);Object.keys(m).forEach(function(k){total+=m[k];});}
     ld.antrop.forEach(function(a){
-      var d=new Date(a.date);
-      if(d.getFullYear()===py&&d.getMonth()===pm)total+=(parseFloat(a.price)||0);
+      var d=String(a.date||'').slice(0,7);
+      if(d===py+'-'+('0'+(pm+1)).slice(-2))total+=(parseFloat(a.price)||0);
     });
     return{total:total,avg:total/dpm};
   }
@@ -1322,7 +1334,7 @@ CÓMO RESPONDER (PRIORITARIO)
   });
   obs.observe(document.documentElement,{childList:true,subtree:true});
   window.addEventListener('storage',function(e){
-    if(e.key&&(e.key.indexOf('clients')>-1||e.key.indexOf('antrop')>-1))render();
+    if(e.key&&(e.key.indexOf('clients')>-1||e.key.indexOf('antrop')>-1||e.key.indexOf('payments')>-1||e.key.indexOf('paiddates')>-1||e.key.indexOf('paused')>-1))render();
   });
 })();
 </script>
@@ -2037,7 +2049,7 @@ CÓMO RESPONDER (PRIORITARIO)
         if(!p.date||typeof p.date!=='string'||p.date.slice(0,7)!==mStr)return false;
         return true;
       });
-      var realSum=realInMonth.reduce(function(s,p){var _a=parseFloat(p.amount)||0;if(p.method==='stripe'){_a=_a-(_a*0.015+0.25);}return s+_a;},0);
+      var realSum=realInMonth.reduce(function(s,p){var _a=parseFloat(p.amount)||0;if(p.method==='stripe'){_a=_a-((p.fee!=null&&p.fee!==''&&isFinite(+p.fee))?+p.fee:(_a*0.015+0.25));}return s+_a;},0);
       if(realSum>0){
         total+=realSum;
         return;
@@ -2110,7 +2122,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var crv=0;
     var clientsSet={};
     paysInMo.forEach(function(p){
-      var amt=parseFloat(p.amount)||0;
+      var amt=window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0);
       var c=clientMap[p.clientId];
       var take=amt;
       if(c){
@@ -2197,7 +2209,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var clientMapForOrigin={};clients.forEach(function(c){clientMapForOrigin[c.id]=c;});
     var byOrigin={};
     (selData.paymentsInMonth||[]).forEach(function(p){
-      var amt=parseFloat(p.amount)||0;
+      var amt=window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0);
       var c=clientMapForOrigin[p.clientId];
       if(!c)return;
       var rawSrc=c.source||'Other';
@@ -2231,7 +2243,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var paysList=(selData.paymentsInMonth||[]).slice().sort(function(a,b){return (a.date||'').localeCompare(b.date||'');});
     var clientsHtml=paysList.length?
       paysList.map(function(p){
-        var amt=parseFloat(p.amount)||0;
+        var amt=window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0);
         var c=clientMapForOrigin[p.clientId];
         var name=c?c.name:'(client eliminat)';
         var rawSrc=(c&&c.source)||'Other',src=window._nf_displaySource?window._nf_displaySource(rawSrc):rawSrc,col=srcColor(src);
@@ -2982,7 +2994,7 @@ CÓMO RESPONDER (PRIORITARIO)
       var notes=p.notes?'<div style="font-size:11px;color:var(--muted);margin-top:2px;font-style:italic">'+esc(p.notes)+'</div>':'';
       var mt=p.method||'other';
       var mlabel=METHOD_LABELS[mt]||'Altres';
-      var mcol=METHOD_COLORS[mt]||'#94a3b8';var stripeNote=(mt==='stripe')?('<div style="font-size:11px;color:#635bff;margin-top:2px">Neto Stripe: <b>'+fmtE((parseFloat(p.amount)||0)-((parseFloat(p.amount)||0)*0.015+0.25))+'</b> <span style="color:var(--muted)">(-'+fmtE((parseFloat(p.amount)||0)*0.015+0.25)+')</span></div>'):'';
+      var mcol=METHOD_COLORS[mt]||'#94a3b8';var stripeNote=(mt==='stripe')?('<div style="font-size:11px;color:#635bff;margin-top:2px">Neto Stripe: <b>'+fmtE((parseFloat(p.amount)||0)-(window._nf_feeOf?window._nf_feeOf(p):((parseFloat(p.amount)||0)*0.015+0.25)))+'</b> <span style="color:var(--muted)">(-'+fmtE(window._nf_feeOf?window._nf_feeOf(p):((parseFloat(p.amount)||0)*0.015+0.25))+')</span></div>'):'';
       var methodBadge='<span style="display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:'+mcol+';background:'+mcol+'22;border:1px solid '+mcol+'44;border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:middle">'+mlabel+'</span>';
       return '<div style="display:flex;justify-content:space-between;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--bg3)">'+
         '<div style="flex:1">'+
@@ -3904,7 +3916,7 @@ CÓMO RESPONDER (PRIORITARIO)
     payments.forEach(function(p){
       if(!p.date||typeof p.date!=='string'||p.date.slice(0,7)!==mStr)return;
       var c=clientById[p.clientId];
-      rows.push({name:c?c.name:'(cliente eliminado)',source:c?c.source:'',amount:parseFloat(p.amount)||0,method:p.method||'',date:p.date,real:true});
+      rows.push({name:c?c.name:'(cliente eliminado)',source:c?c.source:'',amount:parseFloat(p.amount)||0,net:window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0),method:p.method||'',date:p.date,real:true});
     });
     var realClientMonth={};payments.forEach(function(p){if(p.date&&p.date.slice(0,7)===mStr)realClientMonth[p.clientId]=true;});
     // auto cycle
@@ -3914,14 +3926,14 @@ CÓMO RESPONDER (PRIORITARIO)
       if(realClientMonth[c.id])return;
       var total=(parseFloat(c.price)||0)*billingMonths(c.billing);
       if(total<=0)return;
-      rows.push({name:c.name,source:c.source,amount:total,method:'',date:c.startDate,real:false});
+      rows.push({name:c.name,source:c.source,amount:total,cid:c.id,method:'',date:c.startDate,real:false});
     });
 
     var antropMonth=antrop.filter(function(a){return a.date&&a.date.slice(0,7)===mStr;});
     var antropSum=antropMonth.reduce(function(s,a){return s+(parseFloat(a.price)||0);},0);
 
     var brutoClients=rows.reduce(function(s,r){return s+r.amount;},0);
-    var netoClients=rows.reduce(function(s,r){return s+(r.real?r.amount:R(r.amount,r.source));},0);
+    var netoClients=rows.reduce(function(s,r){return s+(r.real?(r.net!=null?r.net:r.amount):R(window._nf_cycleNet?window._nf_cycleNet(r.cid,r.amount):r.amount,r.source));},0);
     var bruto=brutoClients+antropSum;
     var neto=netoClients+antropSum;
     var comision=brutoClients-netoClients;
@@ -3930,7 +3942,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var byOrigin={};
     rows.forEach(function(r){
       var s=dispSrc(r.source)||'Sin origen';
-      var take=r.real?r.amount:R(r.amount,r.source);
+      var take=(r.real?(r.net!=null?r.net:r.amount):R(window._nf_cycleNet?window._nf_cycleNet(r.cid,r.amount):r.amount,r.source));
       if(!byOrigin[s])byOrigin[s]={count:0,take:0};
       byOrigin[s].take+=take;byOrigin[s].count++;
     });
@@ -4369,10 +4381,10 @@ CÓMO RESPONDER (PRIORITARIO)
     clients.forEach(function(c){
       if(c.active===false||!c.startDate)return;
       var real=pays.filter(function(p){return p.clientId===c.id&&p.date&&String(p.date).slice(0,7)===mStr;});
-      if(real.length){real.forEach(function(p){wk[wIdx(p.date)]+=(parseFloat(p.amount)||0);});return;}
+      if(real.length){real.forEach(function(p){wk[wIdx(p.date)]+=(window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0));});return;}
       if(String(c.startDate).slice(0,7)!==mStr)return;
       var bm=c.billing==='quarterly'?3:c.billing==='semiannual'?6:c.billing==='annual'?12:1;
-      var g=(parseFloat(c.price)||0)*bm;wk[wIdx(c.startDate)]+=myR(g,c.source);
+      var g=(parseFloat(c.price)||0)*bm;wk[wIdx(c.startDate)]+=myR(window._nf_cycleNet?window._nf_cycleNet(c.id,g):g,c.source);
     });
     var wkMax=1;for(var wm=0;wm<wk.length;wm++){if(wk[wm]>wkMax)wkMax=wk[wm];}
     var cmpHtml='<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px">'+
@@ -5086,8 +5098,8 @@ CÓMO RESPONDER (PRIORITARIO)
   function eur(n){n=Math.round(n||0);try{return n.toLocaleString("es-ES")+" €";}catch(e){return n+" €";}}
   function incomeInRange(start,end){
     var total=0,pays=payments(),pm=paidMap(),cs=clients(),paidC={};
-    pays.forEach(function(p){if(!p||!p.date)return;var d=new Date(String(p.date).slice(0,10));if(isNaN(d.getTime()))return;if(d>=start&&d<end){total+=parseFloat(p.amount)||0;paidC[p.clientId]=1;}});
-    cs.forEach(function(c){if(!c||c.active===false||!c.startDate)return;if(paidC[c.id])return;var pd=(pm&&pm[c.id])||c.paidDate||c.startDate;if(!pd)return;var d=new Date(String(pd).slice(0,10));if(isNaN(d.getTime()))return;if(d>=start&&d<end){var ct=(parseFloat(c.price)||0)*bm(c.billing);if(ct>0)total+=R(ct,c.source);}});
+    pays.forEach(function(p){if(!p||!p.date)return;var d=new Date(String(p.date).slice(0,10));if(isNaN(d.getTime()))return;if(d>=start&&d<end){total+=window._nf_payNet?window._nf_payNet(p):(parseFloat(p.amount)||0);paidC[p.clientId]=1;}});
+    cs.forEach(function(c){if(!c||c.active===false||!c.startDate)return;if(paidC[c.id])return;var pd=(pm&&pm[c.id])||c.paidDate||c.startDate;if(!pd)return;var d=new Date(String(pd).slice(0,10));if(isNaN(d.getTime()))return;if(d>=start&&d<end){var ct=(parseFloat(c.price)||0)*bm(c.billing);if(ct>0)total+=R(window._nf_cycleNet?window._nf_cycleNet(c.id,ct):ct,c.source);}});
     return total;
   }
   function monthIncome(yr,mo){if(window._nf_cashForMonth){try{return window._nf_cashForMonth(clients(),R,yr,mo,false)||0;}catch(e){}}return incomeInRange(new Date(yr,mo,1),new Date(yr,mo+1,1));}
