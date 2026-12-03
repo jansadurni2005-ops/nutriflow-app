@@ -76,6 +76,28 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
  window._nf_payNet=function(p){var a=parseFloat(p&&p.amount)||0;if(!(a>0))return a;var st=p.method==='stripe'||(p._auto&&window._nf_cmethod&&window._nf_cmethod[p.clientId]==='stripe');return st?a-window._nf_feeOf(p):a;};
  window._nf_cycleNet=function(cid,total){var t=parseFloat(total)||0;if(t>0&&window._nf_cmethod&&window._nf_cmethod[cid]==='stripe')t=t-fee(t);return t;};
 })();
+// ¿Hay que (re)dibujar un panel? Sí si está vacío o si los datos han cambiado desde que se dibujó (window._nf_dataRev
+// sube con cada cambio real, propio o llegado de la nube). Antes Cobrado/Ventas/Embudo solo se dibujaban al entrar en
+// la pestaña y se quedaban con cifras viejas (p. ej. 0 €) hasta cambiar de pestaña. No se redibuja si estás escribiendo dentro.
+window._nf_needsRedraw=function(root){
+  if(!root)return false;
+  var rev=window._nf_dataRev||0;
+  if(root.children.length===0){root.__nfRev=rev;return true;}
+  if(root.__nfRev===rev)return false;
+  var a=document.activeElement;
+  if(a&&root.contains(a)&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return false;
+  var f=root.querySelectorAll('input,textarea');
+  for(var i=0;i<f.length;i++){var x=f[i];if(!/^(button|submit|checkbox|radio|hidden)$/.test(x.type)&&x.value!==x.defaultValue)return false;} // a half-filled form: wait
+  root.__nfRev=rev;return true;
+};
+// Clave de localStorage de un dato del usuario con la sesión iniciada: nf_<email>_<suf>.
+// (2026-12-03) Antes cada panel "adivinaba" la cuenta con la PRIMERA clave que acababa en _clients. En iPhone el orden
+// de las claves es aleatorio y a veces salía nf_<email>_syncedids_clients (una lista de ids) → facturación/saldo en 0.
+window._nf_lsKey=function(suf){
+  try{var s=JSON.parse(localStorage.getItem('nf_session')||'null');if(s&&s.email)return 'nf_'+s.email+'_'+suf;}catch(e){}
+  var end='_'+suf;
+  return Object.keys(localStorage).find(function(k){return k.indexOf('nf_')===0&&k.indexOf('nf__')!==0&&k.length>3+end.length&&k.slice(-end.length)===end&&k.indexOf('_syncedids_')<0;});
+};
 </script>
 </head>
 <body>
@@ -139,11 +161,21 @@ function authForEmail(email){
   }).catch(function(){return null;});
 }
 // Get a valid token for the CURRENT user (refresh if expired).
+// Several callers ask at once when the app opens: share ONE renewal instead of firing two with the same refresh token.
+var _tokInflight=null;
 function getToken(){
   var email=EM||currentEmail();
   if(!email)return Promise.resolve(null);
   var cached=getCachedTok(email);
   if(cached&&cached.tok&&cached.exp>Date.now()+60000)return Promise.resolve(cached.tok);
+  if(_tokInflight&&_tokInflight.email===email)return _tokInflight.p;
+  var p=_renewToken(email,cached);
+  var slot={email:email,p:p};_tokInflight=slot;
+  function done(){if(_tokInflight===slot)_tokInflight=null;}
+  p.then(done,done);
+  return p;
+}
+function _renewToken(email,cached){
   if(cached&&cached.refresh){
     return fetch2('/auth/v1/token?grant_type=refresh_token','POST',null,{refresh_token:cached.refresh}).then(function(d){
       if(d&&d.access_token){storeTok(email,d);return d.access_token;}
@@ -291,6 +323,7 @@ function pushExtrasNow(token,keepalive){
     }finally{window._nf_applyingExtras=false;}
     saveExSnap(sn);
     _exLastPushOk=Date.now();_exFails=0;_exPushing=false;
+    rtNotify('extras');
     if(wrote)_refreshBillingUI();
     if(_exAgain){_exAgain=false;getToken().then(function(t){if(t)pushExtrasNow(t);});}
   }).catch(function(err){
@@ -488,14 +521,16 @@ function syncRead(token){
 // ── LIVE REFRESH: re-pull cloud data without a reload, update React state directly.
 // Runs when the tab becomes visible and periodically, so every device always shows
 // the same (cloud) data — e.g. clients dados de baja disappear everywhere.
-var _refreshing=false;
+var _refreshing=false,_refAgain=false;
 // A device must PULL the latest cloud data before it is allowed to PUSH, so an app that
 // opens with stale local data can never overwrite a newer change made on another device.
 // Turns true after the first successful refresh; 8s fallback so pushes are never blocked forever.
 var _pullReady=false;
 setTimeout(function(){_pullReady=true;try{flushPending();}catch(e){}},8000);
-function refreshFromCloud(){
-  if(_refreshing){if(Date.now()-(window._nf_refStart||0)>20000){_refreshing=false;}else return;}
+// again=true (a change notice from another device): if a pull is already running, run one more right after it,
+// so the notified change is never missed.
+function refreshFromCloud(again){
+  if(_refreshing){if(Date.now()-(window._nf_refStart||0)>20000){_refreshing=false;}else{if(again===true)_refAgain=true;return;}}
   window._nf_refStart=Date.now();
   var tokData=null;try{tokData=JSON.parse(localStorage.getItem('_nf_sb_tok')||'null');}catch(e){}
   var tok=tokData&&tokData.exp>Date.now()+5000?tokData.tok:null;
@@ -550,9 +585,10 @@ function refreshFromCloud(){
       }finally{window._nf_syncing=false;window._nf_pullWriting=false;}
       return pullExtras(token);
     });
-  }).then(function(){_refreshing=false;_pullReady=true;try{flushPending();}catch(e){}})
-   .catch(function(){window._nf_syncing=false;window._nf_pullWriting=false;_refreshing=false;});
+  }).then(function(){_refreshing=false;_pullReady=true;try{flushPending();}catch(e){}_refNext();})
+   .catch(function(){window._nf_syncing=false;window._nf_pullWriting=false;_refreshing=false;_refNext();});
 }
+function _refNext(){try{rtEnsure();}catch(e){}if(_refAgain){_refAgain=false;setTimeout(function(){refreshFromCloud();},30);}}
 window._nf_refreshFromCloud=refreshFromCloud;
 window._nf_getToken=getToken;
 window._nf_loginCloud=async function(email,password){
@@ -641,6 +677,7 @@ function pushClientsDirty(token,keepalive){
     saveClSnap(sn);
     try{localStorage.setItem(syncedIdsKey('clients'),JSON.stringify(Object.keys(localClientRows())));}catch(e){}
     _clLastPushOk=Date.now();_clFails=0;_clPushing=false;
+    rtNotify('clients');
     try{backupClients();}catch(e){}
     if(_clAgain){_clAgain=false;getToken().then(function(t){if(t)pushClientsDirty(t);});}
   }).catch(function(err){
@@ -693,6 +730,7 @@ function syncTable(table,records,storageKey,token){
     headers:{apikey:KEY,Authorization:'Bearer '+token,'Content-Type':'application/json','Prefer':'return=minimal,resolution=merge-duplicates'},
     body:JSON.stringify(records)
   }).then(function(res){
+    if(res&&res.ok)rtNotify(table);
     // 2) DELETE only the records that were removed (targeted, safe)
     if(toDelete.length&&currentIds.length){
       var idList=toDelete.map(function(id){return '"'+String(id).replace(/"/g,'')+'"';}).join(',');
@@ -734,6 +772,7 @@ window._nf_deleteLead=async function(id){
  if(!result||result.deleted!==true||result.id!==id)throw Error('El servidor no ha confirmado el borrado. Inténtalo de nuevo.');
  if(owner!==UID||email!==currentEmail())throw Error('El lead se ha eliminado en la cuenta anterior. La sesión ha cambiado.');
  clearTimeout(_syncLeadsTimer);
+ rtNotify('leads');
  var removed=removedLeadIds();if(removed.indexOf(id)<0)removed.push(id);
  localStorage.setItem(prefix+'deletedleads',JSON.stringify(removed));
  return true;
@@ -776,7 +815,16 @@ function isExtraKey(key){
 function setupInterceptor(){
   var orig=Storage.prototype.setItem;
   Storage.prototype.setItem=function(key,value){
+    // (2026-12-03) A write that leaves the value exactly as it was (e.g. the app re-saving the list a pull has just
+    // applied) changes nothing: it must not upload anything nor count as "you are editing" — that echo was making
+    // the next refreshes skip, so changes from the other device arrived late. Pending uploads still go out in flushPending.
+    // window._nf_dataRev goes up on every REAL change of an nf_… data key (local edit or data arriving from the
+    // cloud), so the panels can redraw as soon as anything changes (the Resumen only looked at text lengths).
+    var isNf=typeof key==='string'&&key.indexOf('nf_')===0,same=false;
+    if(isNf){try{same=(this.getItem(key)===String(value));}catch(e){}}
     orig.call(this,key,value);
+    if(same)return;
+    if(isNf)window._nf_dataRev=(window._nf_dataRev||0)+1;
     // Not authenticated yet → never sync (avoids saving to the wrong/no account)
     if(!EM||!UID||!PRE)return;
     var isClients=(key===PRE+'clients'||key===PRE+'lostClients');
@@ -893,7 +941,11 @@ function bootUser(){
   showOverlay();
   authForEmail(email).then(function(ctx){
     if(!ctx){ // auth failed (no password / offline) → local-only, don't block the app
-      sessionStorage.setItem(okKey(email),'1'); hideOverlay(); _repairDone=true; _booting=false; return;
+      sessionStorage.setItem(okKey(email),'1'); hideOverlay(); _repairDone=true; _booting=false;
+      // Cloud login (no password kept on the device, session token instead): start syncing NOW with that session,
+      // instead of waiting for the next 5s tick (each time the app was opened, the first pull came late).
+      var _ct=getCachedTok(email);if(_ct&&_ct.uid){try{bootUser();}catch(e){}}
+      return;
     }
     EM=ctx.email; UID=ctx.uid; PRE='nf_'+EM+'_';
     window._nf_syncing=true;
@@ -929,14 +981,95 @@ setInterval(function(){
   if(e!==_lastEmail){
     _lastEmail=e;
     if(e){ bootUser(); }
-    else { EM=null;UID=null;PRE=null;_repairDone=false; } // logged out
+    else { EM=null;UID=null;PRE=null;_repairDone=false;rtStop(); } // logged out
   }
 },1000);
 
-// ── Keep every device in sync: re-pull cloud data on focus + periodically ──
-function safeRefresh(){if(window._nf_lastLocalWrite&&Date.now()-window._nf_lastLocalWrite<6000)return;var _e=EM||currentEmail();if(!_e)return;if(_repairDone&&EM&&sessionStorage.getItem(okKey(_e))){refreshFromCloud();}else{try{bootUser();}catch(e){}}}
-document.addEventListener('visibilitychange',function(){if(!document.hidden)safeRefresh();});
-window.addEventListener('focus',safeRefresh);
+// ── Keep every device in sync: re-pull cloud data on focus, on change notices and periodically ──
+// While you are editing on THIS device the pull waits until you stop, instead of being dropped (before, it was
+// simply skipped and the other device's change only arrived several polls later). The wait is 6s for the periodic
+// pull and 2.5s for a change notice from the other device (by then your own change is already uploaded: 0.3-0.5s
+// debounce + the request, and the merge keeps anything still pending).
+var _deferRef=null,_deferAgain=false;
+function safeRefresh(again){
+  again=again===true;
+  var since=window._nf_lastLocalWrite?Date.now()-window._nf_lastLocalWrite:Infinity,win=again?2500:6000;
+  if(since<win){
+    if(_deferRef&&_deferAgain&&!again)return; // a change notice is already waiting (shorter wait): keep it
+    clearTimeout(_deferRef);_deferAgain=again;
+    _deferRef=setTimeout(function(){_deferRef=null;_deferAgain=false;safeRefresh(again);},win-since+50);return;
+  }
+  var _e=EM||currentEmail();if(!_e)return;
+  if(_repairDone&&EM&&sessionStorage.getItem(okKey(_e))){refreshFromCloud(again);}else{try{bootUser();}catch(e){}}
+}
+document.addEventListener('visibilitychange',function(){if(!document.hidden){safeRefresh();_rt.gaveUp=false;_rt.fails=0;rtEnsure();}});
+window.addEventListener('focus',function(){safeRefresh();});
+
+// ── INSTANT SYNC (2026-12-03): change notices between devices over Supabase Realtime (broadcast) ──
+// When a device saves something in the cloud it sends a tiny notice ("changed", no data at all) on this account's
+// channel. The other open devices get it in well under a second and pull the new data right away, instead of
+// waiting for the next periodic pull. The data itself still comes only from the normal, safe pull + merge.
+// If Realtime can't connect (network, old browser…) everything keeps working with the periodic pull.
+var _rt={ws:null,topic:'',jref:null,ref:0,joined:false,hb:null,hbPending:null,retry:null,waiting:false,fails:0,gaveUp:false,
+         dev:Date.now().toString(36)+Math.random().toString(36).slice(2,8)};
+function rtSend(m){var ws=_rt.ws;if(!ws||ws.readyState!==1)return false;try{ws.send(JSON.stringify(m));return true;}catch(e){return false;}}
+function rtStop(){
+  var ws=_rt.ws;_rt.ws=null;_rt.joined=false;_rt.hbPending=null;
+  clearInterval(_rt.hb);_rt.hb=null;
+  if(ws){ws.onopen=ws.onmessage=ws.onclose=ws.onerror=null;try{ws.close();}catch(e){}}
+}
+function rtLater(){
+  clearTimeout(_rt.retry);_rt.waiting=false;
+  if(_rt.fails>=8){_rt.gaveUp=true;return;} // keeps failing → stop trying until the app comes back to the foreground
+  var d=Math.min(30000,1000*Math.pow(2,_rt.fails));_rt.fails++;
+  _rt.waiting=true;_rt.retry=setTimeout(function(){_rt.waiting=false;rtEnsure();},d);
+}
+function rtEnsure(){
+  if(_rt.ws&&_rt.topic!=='realtime:nf-sync-'+UID)rtStop(); // the account changed
+  if(!UID||_rt.ws||_rt.waiting||_rt.gaveUp||typeof WebSocket==='undefined')return;
+  rtStart();
+}
+function rtStart(){
+  var topic='realtime:nf-sync-'+UID,ws;
+  _rt.topic=topic;
+  try{ws=new WebSocket(SB.replace(/^http/,'ws')+'/realtime/v1/websocket?apikey='+encodeURIComponent(KEY)+'&vsn=1.0.0');}catch(e){rtLater();return;}
+  _rt.ws=ws;
+  ws.onopen=function(){
+    _rt.jref=String(++_rt.ref);
+    rtSend({topic:topic,event:'phx_join',payload:{config:{broadcast:{self:false,ack:false},presence:{key:''},postgres_changes:[],private:false},access_token:KEY},ref:_rt.jref,join_ref:_rt.jref});
+    clearInterval(_rt.hb);
+    _rt.hb=setInterval(function(){
+      if(_rt.hbPending){rtStop();rtLater();return;} // the last heartbeat got no answer → dead connection: reconnect
+      _rt.hbPending=String(++_rt.ref);
+      rtSend({topic:'phoenix',event:'heartbeat',payload:{},ref:_rt.hbPending});
+    },25000);
+  };
+  ws.onmessage=function(ev){
+    var m;try{m=JSON.parse(ev.data);}catch(e){return;}
+    if(!m||_rt.ws!==ws)return;
+    if(m.topic==='phoenix'){if(m.event==='phx_reply'&&m.ref===_rt.hbPending)_rt.hbPending=null;return;}
+    if(m.topic!==topic)return;
+    if(m.event==='phx_reply'&&m.ref===_rt.jref){
+      if(m.payload&&m.payload.status==='ok'){_rt.joined=true;_rt.fails=0;safeRefresh();} // (re)connected: catch up on anything missed
+      else{rtStop();rtLater();}
+      return;
+    }
+    if(m.event==='broadcast'&&m.payload&&m.payload.event==='changed'){
+      var p=m.payload.payload||{};
+      if(p.dev!==_rt.dev)safeRefresh(true);
+      return;
+    }
+    if(m.event==='phx_error'||m.event==='phx_close'){rtStop();rtLater();}
+  };
+  ws.onclose=function(){if(_rt.ws!==ws)return;rtStop();rtLater();};
+  ws.onerror=function(){};
+}
+// Tell the other devices "something changed in the cloud" (after a confirmed save).
+function rtNotify(what){
+  if(!_rt.joined)return;
+  rtSend({topic:_rt.topic,event:'broadcast',payload:{type:'broadcast',event:'changed',payload:{dev:_rt.dev,what:String(what||'')}},ref:String(++_rt.ref),join_ref:_rt.jref});
+}
+window._nf_liveSync=function(){return{connected:!!_rt.joined,fails:_rt.fails,gaveUp:_rt.gaveUp,lastPull:window._nf_refStart?new Date(window._nf_refStart).toLocaleTimeString():null};};
 // Flush unsaved changes to the cloud NOW (skip the 300ms debounce) so a renovation made right before you leave always reaches the cloud (fixes the revert).
 function _nfPushNow(tok,keep){try{clearTimeout(_syncClientsTimer);pushClientsDirty(tok,keep);}catch(e){}try{clearTimeout(_extrasTimer);pushExtrasNow(tok,keep);}catch(e){}}
 // After every pull: upload whatever this device changed and the cloud still doesn't have (also acts as retry).
@@ -944,9 +1077,15 @@ function flushPending(){try{window._nf_pendingCore=false;window._nf_pendingExtra
 function nfFlushNow(){try{if(!_pullReady)return;var td=getCachedTok(EM);var t=td&&td.exp>Date.now()?td.tok:null;if(!t)return;_nfPushNow(t,true);}catch(e){}}
 document.addEventListener('visibilitychange',function(){if(document.hidden)nfFlushNow();});
 window.addEventListener('pagehide',nfFlushNow);
-// Near-real-time sync: re-pull cloud data every 5s while the app is visible (was 45s).
+// Periodic pull while the app is visible: every 5s, or every 15s while the live channel is connected (changes
+// then arrive instantly by notice; the pull is only a safety net and saves a lot of mobile data and battery).
 // The _refreshing guard prevents pile-ups on slow networks; hidden tabs don't poll (battery).
-setInterval(function(){if(!document.hidden)safeRefresh();},5000);
+setInterval(function(){
+  rtEnsure();
+  if(document.hidden)return;
+  if(_rt.joined&&Date.now()-(window._nf_refStart||0)<14500)return;
+  safeRefresh();
+},5000);
 
 // ── TEAM / CLOSERS: helpers for the closer feature (SB/KEY/fetch2/getToken/currentEmail in scope) ──
 window._nf_sbEmail=function(){return EM||currentEmail();};
@@ -1761,7 +1900,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function getPre(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function getPre(){var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function getClients(){try{return JSON.parse(localStorage.getItem(getPre()+'clients')||'[]');}catch(e){return[];}}
   function getLeads(){try{return JSON.parse(localStorage.getItem(getPre()+'leads')||'[]');}catch(e){return[];}}
   function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
@@ -1849,7 +1988,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function getPre(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function getPre(){var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function getClients(){try{return JSON.parse(localStorage.getItem(getPre()+'clients')||'[]');}catch(e){return[];}}
   function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   function ymd(){return new Date().toISOString().slice(0,10);}
@@ -1908,7 +2047,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function getPre(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_leads$/.test(k);});return k?k.replace(/_leads$/,'')+'_':'';}
+  function getPre(){var k=window._nf_lsKey('leads');return k?k.replace(/_leads$/,'')+'_':'';}
   function getLeads(){try{return JSON.parse(localStorage.getItem(getPre()+'leads')||'[]');}catch(e){return[];}}
   function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   function daysAgo(ds){var d=new Date(ds);d.setHours(0,0,0,0);var n=new Date();n.setHours(0,0,0,0);return Math.round((n-d)/864e5);}
@@ -1966,7 +2105,7 @@ CÓMO RESPONDER (PRIORITARIO)
   var MESLONG=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
   var _histOff=0; // 0=mes actual, -1=mes pasado, etc.
 
-  function getPre(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function getPre(){var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function getLS(suf){var pre=getPre();if(!pre)return[];try{return JSON.parse(localStorage.getItem(pre+suf)||'[]');}catch(e){return[];}}
   function getCfg(){var pre=getPre();if(!pre)return{};try{return JSON.parse(localStorage.getItem(pre+'config')||'{}');}catch(e){return{};}}
   function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
@@ -1976,13 +2115,13 @@ CÓMO RESPONDER (PRIORITARIO)
   function offMo(off){var now=new Date();var tm=now.getFullYear()*12+now.getMonth()+off;return{yr:Math.floor(tm/12),mo:((tm%12)+12)%12};}
 
   // Load registered payments (PATCH 37 storage)
-  function loadPayments(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_payments$/.test(k);});if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
-  function loadPaused(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_paused$/.test(k);});if(!k)return{};try{return JSON.parse(localStorage.getItem(k)||'{}');}catch(e){return{};}}
-  function callsKey(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_calls':null;}
+  function loadPayments(){var k=window._nf_lsKey('payments');if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
+  function loadPaused(){var k=window._nf_lsKey('paused');if(!k)return{};try{return JSON.parse(localStorage.getItem(k)||'{}');}catch(e){return{};}}
+  function callsKey(){var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_calls':null;}
   function loadCalls(){var k=callsKey();if(!k)return{};try{return JSON.parse(localStorage.getItem(k)||'{}');}catch(e){return{};}}
   function saveCalls(o){var k=callsKey();if(k)localStorage.setItem(k,JSON.stringify(o));}
-  function loadLost(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_lostClients$/.test(k);});if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
-  function baseKey(suf){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_'+suf:null;}
+  function loadLost(){var k=window._nf_lsKey('lostClients');if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
+  function baseKey(suf){var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_'+suf:null;}
   function loadGoal(){var k=baseKey('goal');if(!k)return 3000;var v=parseFloat(localStorage.getItem(k));return isNaN(v)?3000:v;}
   function saveGoal(v){var k=baseKey('goal');if(k)localStorage.setItem(k,String(v));}
   function loadLeadClosed(){var k=baseKey('leadclosed');if(!k)return{};try{return JSON.parse(localStorage.getItem(k)||'{}');}catch(e){return{};}}
@@ -3584,7 +3723,7 @@ CÓMO RESPONDER (PRIORITARIO)
   setInterval(ensureButton,2000);
 
   // ─── COMMISSION CARDS FOR CUSTOM SOURCES ───
-  function getClientsLS(){var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
+  function getClientsLS(){var k=window._nf_lsKey('clients');if(!k)return[];try{return JSON.parse(localStorage.getItem(k)||'[]');}catch(e){return[];}}
   function fmtEur(v){if(v==null)return'0€';return (Math.round(v*100)/100).toFixed(2).replace(/.00$/,'').replace(/(.d)0$/,'$1')+'€';}
 
   function findGEIEGCard(){
@@ -4085,7 +4224,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function getPre(){try{var e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;if(e)return 'nf_'+e+'_';}catch(x){}var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});if(k)return k.replace(/_clients$/,'')+'_';return '';}
+  function getPre(){try{var e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;if(e)return 'nf_'+e+'_';}catch(x){}var k=window._nf_lsKey('clients');if(k)return k.replace(/_clients$/,'')+'_';return '';}
   function loadCalls(){var p=getPre();if(!p)return{};try{return JSON.parse(localStorage.getItem(p+'calls')||'{}');}catch(e){return{};}}
   function saveCalls(o){var p=getPre();if(p)localStorage.setItem(p+'calls',JSON.stringify(o));}
   function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
@@ -4317,12 +4456,12 @@ CÓMO RESPONDER (PRIORITARIO)
       };
     });
   }
-  setInterval(function(){var root=document.getElementById('_nf_ventas_root');if(root&&root.children.length===0)render();},800);
+  setInterval(function(){var root=document.getElementById('_nf_ventas_root');if(window._nf_needsRedraw(root))render();},800);
 })();
 </script>
 <script>
 (function(){
-  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function getClients(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'clients')||'[]');}catch(e){return[];}}
   function getCfg(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'config')||'{}');}catch(e){return{};}}
   function fmt(n){try{return (Math.round((n||0)*100)/100).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' \u20ac';}catch(e){return (n||0).toFixed(2)+' \u20ac';}}
@@ -4451,7 +4590,7 @@ CÓMO RESPONDER (PRIORITARIO)
       _ec.onmouseleave=function(){_tip.style.opacity='0';_vl.style.opacity='0';_dd.forEach(function(dn){dn.style.transform='translate(-50%,-50%) scale(1)';});};
     }
   }
-  function sync(){var root=document.getElementById('_nf_hist_root');if(!root)return;hideNative();if(root.children.length===0)render();}
+  function sync(){var root=document.getElementById('_nf_hist_root');if(!root)return;hideNative();if(window._nf_needsRedraw(root))render();}
   // MutationObserver runs SYNCHRONOUSLY (microtask, before paint) so the native panel is hidden
   // and ours is drawn before anything shows on screen — no flash of the old panel.
   try{new MutationObserver(function(){sync();}).observe(document.body,{childList:true,subtree:true});}catch(e){}
@@ -4537,7 +4676,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=Object.keys(localStorage).find(function(k){return /^nf_.+_config$/.test(k);});return k?k.replace(/_config$/,'')+'_':'';}
+  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=window._nf_lsKey('config');return k?k.replace(/_config$/,'')+'_':'';}
   function cfg(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'config')||'{}');}catch(e){return{};}}
   function saveCfg(o){var p=pre();if(p)localStorage.setItem(p+'config',JSON.stringify(o));}
   function findHeading(){
@@ -4581,7 +4720,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function getLS(s){var p=pre();try{return JSON.parse(localStorage.getItem(p+s)||'[]');}catch(e){return[];}}
   function getCfg(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'config')||'{}');}catch(e){return{};}}
   function fmt(n){try{return (Math.round((n||0)*100)/100).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' \u20ac';}catch(e){return (n||0).toFixed(2)+' \u20ac';}}
@@ -4647,12 +4786,12 @@ CÓMO RESPONDER (PRIORITARIO)
       '<div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:18px 20px"><div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:14px">Rendimiento por canal (ROI)</div>'+cards+'</div>'+
     '</div>';
   }
-  setInterval(function(){var root=document.getElementById('_nf_embudo_root');if(root&&root.children.length===0)render();},900);
+  setInterval(function(){var root=document.getElementById('_nf_embudo_root');if(window._nf_needsRedraw(root))render();},900);
 })();
 </script>
 <script>
 (function(){
-  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function pre(){var e;try{e=JSON.parse(localStorage.getItem('nf_session')||'{}').email;}catch(x){}if(e)return 'nf_'+e+'_';var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function loadMap(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'paiddates')||'{}');}catch(e){return{};}}
   function saveMap(o){var p=pre();if(p)localStorage.setItem(p+'paiddates',JSON.stringify(o));}
   function loadClients(){var p=pre();try{return JSON.parse(localStorage.getItem(p+'clients')||'[]');}catch(e){return[];}}
@@ -4711,7 +4850,7 @@ CÓMO RESPONDER (PRIORITARIO)
 </script>
 <script>
 (function(){
-  function getPre(){try{var s=JSON.parse(localStorage.getItem('nf_session')||'{}');if(s&&s.email)return 'nf_'+s.email+'_';}catch(e){}var k=Object.keys(localStorage).find(function(k){return /^nf_.+_clients$/.test(k);});return k?k.replace(/_clients$/,'')+'_':'';}
+  function getPre(){try{var s=JSON.parse(localStorage.getItem('nf_session')||'{}');if(s&&s.email)return 'nf_'+s.email+'_';}catch(e){}var k=window._nf_lsKey('clients');return k?k.replace(/_clients$/,'')+'_':'';}
   function gj(key,def){try{return JSON.parse(localStorage.getItem(getPre()+key)||def);}catch(e){try{return JSON.parse(def);}catch(x){return null;}}}
   function getClients(){return gj('clients','[]')||[];}
   function getLeads(){return gj('leads','[]')||[];}
@@ -4820,7 +4959,7 @@ CÓMO RESPONDER (PRIORITARIO)
     };
   }
   var _last='';
-  function hash(){var p=getPre();if(!p)return'';return (localStorage.getItem(p+'clients')||'').length+':'+(localStorage.getItem(p+'calls')||'').length+':'+(localStorage.getItem(p+'config')||'').length+':'+(localStorage.getItem(p+'leads')||'').length;}
+  function hash(){var p=getPre();if(!p)return'';return (window._nf_dataRev||0)+'#'+(localStorage.getItem(p+'clients')||'').length+':'+(localStorage.getItem(p+'calls')||'').length+':'+(localStorage.getItem(p+'config')||'').length+':'+(localStorage.getItem(p+'leads')||'').length;}
   try{new MutationObserver(function(){var root=document.getElementById('_nf_overview_root');if(root){hideNative();if(!root.innerHTML.trim())render();}}).observe(document.body,{childList:true,subtree:true});}catch(e){}
   setInterval(function(){var root=document.getElementById('_nf_overview_root');if(!root)return;hideNative();var h=hash();if(!root.innerHTML.trim()||h!==_last){_last=h;render();}},600);
 })();
