@@ -322,6 +322,15 @@ body:has(.mini button) .aifab{bottom:calc(150px + env(safe-area-inset-bottom,0px
 .ai-m{align-self:flex-start;max-width:88%;padding:11px 14px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.07);border:1px solid var(--gline);font-size:14px;line-height:1.5}
 .ai-m.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:linear-gradient(160deg,rgba(255,101,0,.35),rgba(255,101,0,.18));border-color:rgba(255,101,0,.45)}
 @media (min-width:900px){.aifab{right:32px;bottom:32px}body:has(.mini button) .aifab{bottom:110px}.ai-log{max-height:52vh}}
+
+.tgrip{width:22px;height:34px;flex:none;display:grid;place-items:center;color:var(--fg3);font-size:13px;letter-spacing:-2px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:8px}
+.tgrip:hover{color:var(--fg);background:rgba(255,255,255,.06)}
+.tgroup.empty{display:none}
+body.tdragging .tgroup.empty{display:block;opacity:.75;border-style:dashed}
+body.tdragging,body.tdragging *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
+.trow.tsrc{opacity:.3}
+.tghost{background:rgba(30,30,30,.92);border:1px solid rgba(255,101,0,.6);border-radius:14px;padding:4px 10px!important;box-shadow:0 18px 40px rgba(0,0,0,.55);transform:scale(1.02)}
+[data-dropblock].dropover{outline:2px solid var(--accent)!important;outline-offset:2px;background:rgba(255,101,0,.14)!important}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -612,7 +621,7 @@ function home(){
   for(const b of day.blocks){
     if(!placed&&b.start>n){tlItems+=nowRow;placed=true}
     const isCur=b.id===curId,st=b.status==='completed'||(b.kind==='rest'&&b.end<=n)?'done':(b.status==='missed'||(b.end<=n&&b.status==='pending'))?'missed':'';
-    tlItems+=`<button class="tli ${st} ${isCur?'cur':''} ${b.end<=n&&!isCur?'gone':''}" data-edit="${b.id}"><div class="t1">${hhmm(b.start)}–${hhmm(b.end)} · ${KINDS[b.kind]}${isCur?` <span class="tag">${s&&s.blockId===b.id?'En curso':'Ahora'}</span>`:''}</div><div class="t2">${esc(b.title)}</div>${(()=>{const bt=blockTasks(k,b.id);if(!bt.length)return '';const dn=bt.filter(t=>t.done).length;return `<div class="tl-tasks">${bt.slice(0,4).map(t=>`<span class="${t.done?'d':''}">${t.done?'✓':'○'} ${esc(t.title)}</span>`).join('')}${bt.length>4?`<span>+${bt.length-4}</span>`:''}</div>`})()}${isCur||st?`<div class="t3" style="${st==='done'?'color:var(--ok)':isCur?'color:var(--fg2)':''}">${isCur?(b.kind==='rest'?`Descanso hasta las ${hhmm(b.end)}`:`Hasta las ${hhmm(b.end)} · quedan ${dur((b.end-n)/1e3)}`):st==='done'?'Hecho ✓':'Sin confirmar'}</div>`:''}</button>`;
+    tlItems+=`<button class="tli ${st} ${isCur?'cur':''} ${b.end<=n&&!isCur?'gone':''}" data-edit="${b.id}" ${b.kind!=='rest'?`data-dropblock="${b.id}"`:''}><div class="t1">${hhmm(b.start)}–${hhmm(b.end)} · ${KINDS[b.kind]}${isCur?` <span class="tag">${s&&s.blockId===b.id?'En curso':'Ahora'}</span>`:''}</div><div class="t2">${esc(b.title)}</div>${(()=>{const bt=blockTasks(k,b.id);if(!bt.length)return '';const dn=bt.filter(t=>t.done).length;return `<div class="tl-tasks">${bt.slice(0,4).map(t=>`<span class="${t.done?'d':''}">${t.done?'✓':'○'} ${esc(t.title)}</span>`).join('')}${bt.length>4?`<span>+${bt.length-4}</span>`:''}</div>`})()}${isCur||st?`<div class="t3" style="${st==='done'?'color:var(--ok)':isCur?'color:var(--fg2)':''}">${isCur?(b.kind==='rest'?`Descanso hasta las ${hhmm(b.end)}`:`Hasta las ${hhmm(b.end)} · quedan ${dur((b.end-n)/1e3)}`):st==='done'?'Hecho ✓':'Sin confirmar'}</div>`:''}</button>`;
   }
   if(!placed)tlItems+=nowRow;
   // ── Estadísticas
@@ -654,14 +663,18 @@ function groupedTasks(list,k){
   const day=S.days[k]||{blocks:[]},groups=[];
   for(const b of day.blocks.slice().sort((a,c)=>a.start-c.start)){const l=list.filter(t=>t.blockId===b.id);if(l.length)groups.push([b,l])}
   const rest=list.filter(t=>!t.blockId||!day.blocks.some(b=>b.id===t.blockId));
-  if(!groups.length)return `<div class="stack" style="gap:2px">${list.map(t=>taskItem(t,k)).join('')}</div>`;
-  return groups.map(([b,l])=>{const dn=l.filter(t=>t.done).length,all=dn===l.length;
-    return `<div class="tgroup ${all?'ok':''}" style="--bc:#${b.color}"><button class="tg-h" data-edit="${b.id}"><span class="tg-dot">${all?'✓':''}</span><span class="tg-t">${esc(b.title)}</span><span class="tg-m">${hhmm(b.start)} · ${dn}/${l.length}</span></button><div class="stack" style="gap:2px">${l.map(t=>taskItem(t,k,true)).join('')}</div></div>`}).join('')
-   +(rest.length?`<div class="tgroup"><div class="tg-h" style="cursor:default"><span class="tg-dot" style="border-color:rgba(255,255,255,.25)"></span><span class="tg-t">Otras tareas</span><span class="tg-m">${rest.filter(t=>t.done).length}/${rest.length}</span></div><div class="stack" style="gap:2px">${rest.map(t=>taskItem(t,k,true)).join('')}</div></div>`:'');
+  const canDrag=k>=dayKey(Date.now()),workB=day.blocks.filter(b=>b.kind!=='rest');
+  if(!workB.length||!canDrag&&!groups.length)return `<div class="stack" style="gap:2px">${list.map(t=>taskItem(t,k)).join('')}</div>`;
+  const empties=canDrag?workB.filter(b=>!groups.some(([g])=>g.id===b.id)).map(b=>[b,[]]):[];
+  const all=[...groups,...empties].sort((a,c)=>a[0].start-c[0].start);
+  return all.map(([b,l])=>{const dn=l.filter(t=>t.done).length,all=l.length&&dn===l.length;
+    return `<div class="tgroup ${all?'ok':''} ${l.length?'':'empty'}" data-dropblock="${b.id}" style="--bc:#${b.color}"><button class="tg-h" data-edit="${b.id}"><span class="tg-dot">${all?'✓':''}</span><span class="tg-t">${esc(b.title)}</span><span class="tg-m">${hhmm(b.start)}${l.length?` · ${dn}/${l.length}`:' · suelta aquí'}</span></button><div class="stack" style="gap:2px">${l.map(t=>taskItem(t,k,true)).join('')}</div></div>`}).join('')
+   +(rest.length||canDrag?`<div class="tgroup ${rest.length?'':'empty'}" data-dropblock="none"><div class="tg-h" style="cursor:default"><span class="tg-dot" style="border-color:rgba(255,255,255,.25)"></span><span class="tg-t">Otras tareas (sin bloque)</span><span class="tg-m">${rest.length?`${rest.filter(t=>t.done).length}/${rest.length}`:'suelta aquí'}</span></div><div class="stack" style="gap:2px">${rest.map(t=>taskItem(t,k,true)).join('')}</div></div>`:'');
 }
 function taskItem(t,k,inGroup){
   const n=Date.now(),late=!t.done&&!t.postponedTo&&((t.time&&n>=atMin(k,t2m(t.time)))||k<dayKey(n));
-  return `<div class="row" style="gap:12px;padding:4px 0">
+  const grab=inGroup&&k>=dayKey(n)?`<span class="tgrip" data-tgrab="${t.id}" data-tk="${k}" aria-label="Arrastrar ${esc(t.title)} a otro bloque" title="Arrastra para cambiar de bloque">⋮⋮</span>`:'';
+  return `<div class="row trow" style="gap:${grab?8:12}px;padding:4px 0">${grab}
     <button data-tcheck="${t.id}" data-tk="${k}" aria-label="${t.done?'Desmarcar':'Completar'} ${esc(t.title)}" style="width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;${t.done?'background:rgba(53,208,127,.18);border:1px solid rgba(53,208,127,.55);color:var(--ok)':'background:rgba(255,255,255,.04);border:1.5px solid '+(late?'var(--bad)':'rgba(255,255,255,.28)')}">${t.done?'✓':''}</button>
     <button data-tedit="${t.id}" data-tk="${k}" style="flex:1;min-width:0;text-align:left"><div style="font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${t.done?'color:var(--fg3);text-decoration:line-through':''}">${esc(t.title)}</div>${t.time||t.tplId||late||t.top||t.blockId||t.postponedTo||t.postponedFrom?`<div style="font-size:11.5px;color:${late?'var(--bad)':t.top?'var(--accent)':'var(--fg3)'}">${[t.postponedTo?`↪ aplazada a ${dayLabel(t.postponedTo)}`:'',t.postponedFrom?`↩ venía de ${dayLabel(t.postponedFrom)}`:'',t.top?'★ prioridad':'',late?'Vencida':'',t.time?(late?t.time:'Antes de las '+t.time):'',t.blockId&&!inGroup?'▦ '+((ensureDay(k).blocks.find(b=>b.id===t.blockId)||{}).title||'bloque'):'',t.tplId?'↻ se repite':'📅 solo este día'].filter(Boolean).join(' · ')}</div>`:''}</button>${!t.done&&!t.postponedTo?`<button class="chip" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar ${esc(t.title)}" style="flex:none">↪</button>`:''}</div>`;
 }
@@ -872,7 +885,7 @@ function schedule(){
       const left=`calc(52px + (100% - 54px) * ${col} / ${n})`,width=`calc((100% - 54px) / ${n} - ${n>1?3:0}px)`;
       const bt=blockTasks(k,b.id),badge=bt.length?` <span style="font-size:10.5px;color:var(--fg2)">☐ ${bt.filter(t=>t.done).length}/${bt.length}</span>`:'';
       const label=compact?`<div class="t">${esc(b.title)}${badge} <span style="color:var(--fg2);font-weight:500">· ${hhmm(b.start)}</span></div>`:`<div class="t">${esc(b.title)}${badge}</div><div class="s" data-tltime>${hhmm(b.start)}–${hhmm(b.end)}${n>1?'':' · '+KINDS[b.kind]}</div>`;
-      return `<div class="tl-blk${compact?' compact':''}${n>1?' narrow':''}" id="tl-${b.id}" style="top:${(b.start-start)*px+1}px;height:${h}px;left:${left};width:${width};background:#${b.color}${b.kind==='rest'?'1f':'38'};border-color:#${b.color};opacity:${b.status==='missed'?.55:1};${n>1?'box-shadow:inset 0 0 0 1px var(--warn)':b.status==='pending'&&b.kind!=='rest'&&b.end<=nowMs?'box-shadow:inset 0 0 0 1px rgba(255,176,32,.6)':''}"><button class="body" data-edit="${b.id}">${label}</button>${b.status==='pending'?`<span class="grip" data-drag="${b.id}" data-mode="move" aria-label="Arrastrar para mover">⋮⋮</span><span class="rs" data-drag="${b.id}" data-mode="resize" aria-label="Arrastrar para cambiar duración"></span>`:''}</div>`}).join('');
+      return `<div class="tl-blk${compact?' compact':''}${n>1?' narrow':''}" id="tl-${b.id}" ${b.kind!=='rest'?`data-dropblock="${b.id}"`:''} style="top:${(b.start-start)*px+1}px;height:${h}px;left:${left};width:${width};background:#${b.color}${b.kind==='rest'?'1f':'38'};border-color:#${b.color};opacity:${b.status==='missed'?.55:1};${n>1?'box-shadow:inset 0 0 0 1px var(--warn)':b.status==='pending'&&b.kind!=='rest'&&b.end<=nowMs?'box-shadow:inset 0 0 0 1px rgba(255,176,32,.6)':''}"><button class="body" data-edit="${b.id}">${label}</button>${b.status==='pending'?`<span class="grip" data-drag="${b.id}" data-mode="move" aria-label="Arrastrar para mover">⋮⋮</span><span class="rs" data-drag="${b.id}" data-mode="resize" aria-label="Arrastrar para cambiar duración"></span>`:''}</div>`}).join('');
     const nowTop=(nowMs-start)*px,showNow=isT&&nowTop>0&&nowTop<endH*PXH;
     body=`${isT?nowCard(day):''}<p class="muted" style="font-size:12px">Toca un bloque para editarlo · arrastra ⋮⋮ para moverlo · arrastra el borde inferior para cambiar su duración.</p><div class="timeline" id="tl" data-origin="${start}">${hours}${bl}${showNow?`<div class="past" id="pastzone" style="height:${nowTop}px"></div><div class="now" id="nowline" style="top:${nowTop}px"><span class="lbl" data-live="now">${hhmm(nowMs)}</span></div>`:''}</div>`;
   }
@@ -1372,6 +1385,48 @@ document.addEventListener('change',e=>{if(e.target.id==='bk-file'&&e.target.file
   if(e.target.id==='al-v'){S.alarm.volume=+e.target.value;save();const y=window.scrollY;render();window.scrollTo(0,y);chime()}});
 
 /* Arrastrar bloques en el calendario (mover / cambiar duración, ajuste a 5 min) */
+/* Arrastrar una tarea (asa ⋮⋮) y soltarla en otro bloque: en la lista de tareas, en la línea «Hoy» o en el calendario. */
+let tdrag=null;
+function tdZoom(){return parseFloat(getComputedStyle(document.documentElement).zoom)||1}
+document.addEventListener('pointerdown',e=>{
+  const h=e.target.closest('[data-tgrab]');if(!h)return;e.preventDefault();e.stopPropagation();
+  const row=h.closest('.trow'),r=row.getBoundingClientRect(),zm=tdZoom();
+  const ghost=row.cloneNode(true);ghost.classList.add('tghost');
+  Object.assign(ghost.style,{position:'fixed',left:r.left/zm+'px',top:r.top/zm+'px',width:r.width/zm+'px',zIndex:60,pointerEvents:'none'});
+  document.body.appendChild(ghost);row.classList.add('tsrc');document.body.classList.add('tdragging');
+  tdrag={id:h.dataset.tgrab,k:h.dataset.tk,ghost,row,dy:e.clientY-r.top,y:e.clientY,x:e.clientX,over:null};
+  tdrag.scroll=setInterval(()=>{if(!tdrag)return;const y=tdrag.y;if(y<80)window.scrollBy(0,-14);else if(y>innerHeight-110)window.scrollBy(0,14);tdPick()},30);
+  try{h.setPointerCapture(e.pointerId)}catch(_){}vibrate(10);
+},true);
+function tdPick(){
+  const el=document.elementFromPoint(tdrag.x,tdrag.y),t=el&&el.closest('[data-dropblock]');
+  if(tdrag.over&&tdrag.over!==t)tdrag.over.classList.remove('dropover');
+  if(t&&t!==tdrag.over)t.classList.add('dropover');tdrag.over=t||null;
+}
+document.addEventListener('pointermove',e=>{
+  if(!tdrag)return;e.preventDefault();tdrag.x=e.clientX;tdrag.y=e.clientY;
+  tdrag.ghost.style.top=(e.clientY-tdrag.dy)/tdZoom()+'px';tdPick();
+},{passive:false});
+function tdEnd(cancel){
+  if(!tdrag)return;const d=tdrag;tdrag=null;clearInterval(d.scroll);d.ghost.remove();document.body.classList.remove('tdragging');
+  if(d.over)d.over.classList.remove('dropover');
+  const day=S.days[d.k],t=day&&(day.tasks||[]).find(x=>x.id===d.id);
+  if(!cancel&&t&&d.over){
+    const target=d.over.dataset.dropblock,old=t.blockId;
+    const nb=target==='none'?null:day.blocks.find(b=>b.id===target);
+    if(target==='none'||nb){
+      if((nb?nb.id:null)!==old){
+        t.blockId=nb?nb.id:null;t.noLink=!nb;S.taskLinks=S.taskLinks||{};
+        if(nb)S.taskLinks[nrm(t.title)]=nrm(nb.title);else delete S.taskLinks[nrm(t.title)];
+        const ob=old&&day.blocks.find(b=>b.id===old);if(ob)syncBlockFromTasks(d.k,ob);if(nb)syncBlockFromTasks(d.k,nb);
+        save();vibrate(15);toast(nb?`«${t.title}» → ${nb.title}`:`«${t.title}» ya no está en ningún bloque`);
+      }
+    }else toast('Solo puedes soltarla en un bloque del mismo día.');
+  }
+  render();
+}
+document.addEventListener('pointerup',()=>tdEnd(false));
+document.addEventListener('pointercancel',()=>tdEnd(true));
 document.addEventListener('pointerdown',e=>{
   const h=e.target.closest('[data-drag]');if(!h)return;e.preventDefault();
   const [b]=findBlock(h.dataset.drag);if(!b)return;
@@ -1401,7 +1456,7 @@ setInterval(()=>{
    const hm=hhmm(Date.now());document.querySelectorAll('[data-live=now]').forEach(x=>{if(x.textContent!==hm)x.textContent=hm})}
   if(ticks%10===0)checkAlerts();
   if(ticks%15===0&&sbUser&&!cloudTimer&&document.visibilityState==='visible'&&(!overlay||overlay.type==='cloud')&&!drag)cloudPull();
-  if(ticks%15===0&&!overlay&&!drag&&!['INPUT','SELECT'].includes(document.activeElement?.tagName)){markMissed();render()}
+  if(ticks%15===0&&!overlay&&!drag&&!tdrag&&!['INPUT','SELECT'].includes(document.activeElement?.tagName)){markMissed();render()}
 },1000);
 
 /* ═════════════════════ 1 · 2  NUBE: CUENTA, SINCRONIZACIÓN Y AVISOS PUSH ═════════════════════
@@ -1505,7 +1560,7 @@ async function syncOnce(){
       }
       S.cloudOn=true;S.syncRev=rev;S.syncedAt=Date.now();if(!same(fin,merged))syncAgain=true;
       save(false);cloud={status:'ok',msg:'',last:Date.now()};
-      if(applied){if(!overlay&&!drag&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement?.tagName))render();if(S.pushOn)await pushAlerts()}
+      if(applied){if(!overlay&&!drag&&!tdrag&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement?.tagName))render();if(S.pushOn)await pushAlerts()}
       else if(!row||rev!==+row.client_updated_at){if(S.pushOn)await pushAlerts()}
       return;
     }
