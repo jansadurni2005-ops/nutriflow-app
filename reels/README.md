@@ -12,7 +12,7 @@ Sistema para producir 10 reels/día: guion → nota de voz de Jan → vídeo edi
 - `editor/` — proyecto Remotion + scripts.
 
 ## Drive
-`claude edició` → `REELS DIARIOS (Claude)` → `1_VOZ` (notas de voz), `2_BROLL_NUEVO`, `3_REELS_LISTOS` (MP4 finales).
+`claude edició` → `REELS DIARIOS (Claude)` → `1_VOZ` (notas de voz), `2_BROLL_NUEVO`, `3_REELS_LISTOS` (reservado: desde la sesión de Claude, Drive solo acepta subidas < 10 MB, así que los MP4 se entregan por el chat).
 
 ## Flujo técnico
 ```bash

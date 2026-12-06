@@ -3,7 +3,7 @@
 Todo va a Drive → `claude edició` → **REELS DIARIOS (Claude)**:
 - `1_VOZ` → notas de voz
 - `2_BROLL_NUEVO` → clips nuevos
-- `3_REELS_LISTOS` → aquí te dejo los MP4 finales
+- `3_REELS_LISTOS` → reservado. Los MP4 finales (~20-29 MB) te los entrego por el chat: desde aquí Drive solo acepta subidas de menos de 10 MB
 
 ## Lo que YA tengo (no me lo vuelvas a mandar)
 Revisé uno a uno los 118 clips de `Contingut - Jan`. Catálogo completo en `biblioteca/catalogo.json`.

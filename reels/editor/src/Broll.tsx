@@ -14,7 +14,7 @@ const ShotView: React.FC<{shot: Shot; frames: number}> = ({shot, frames}) => {
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: 'black'}}>
       <AbsoluteFill
         style={{
-          transform: `scale(${scale})${shot.mirror ? ' scaleX(-1)' : ''}`,
+          transform: `scale(${scale})`,
           transformOrigin: `${shot.x * 100}% ${shot.y * 100}%`,
         }}
       >
@@ -23,7 +23,7 @@ const ShotView: React.FC<{shot: Shot; frames: number}> = ({shot, frames}) => {
           muted
           trimBefore={Math.round(shot.clipStart * fps)}
           playbackRate={shot.rate}
-          style={{width: '100%', height: '100%', objectFit: 'cover'}}
+          style={{width: '100%', height: '100%', objectFit: 'cover', transform: shot.mirror ? 'scaleX(-1)' : undefined}}
         />
       </AbsoluteFill>
     </AbsoluteFill>
