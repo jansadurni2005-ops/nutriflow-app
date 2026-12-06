@@ -1,0 +1,56 @@
+{
+ "id": "R09-comer-igual",
+ "tema": "Timing: hidratos según el entreno",
+ "gancho": "Comer igual todos los días te está frenando.",
+ "locucion": "Comer igual todos los días te está frenando. Tu entreno no es igual cada día. Un día de series no tiene nada que ver con un rodaje suave o con un día de descanso. Entonces, ¿por qué tu plato es siempre el mismo? En los días duros necesitas más hidratos para rendir y recuperar. En los días suaves, menos. Ajustar el plato al entreno es de las cosas más simples que puedes hacer para notar la diferencia. Primero mira tu semana, luego llena el plato. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "igual": 2,
+  "frenando": 2,
+  "series": 1,
+  "descanso": 1,
+  "plato": 2,
+  "duros": 2,
+  "hidratos": 2,
+  "suaves": 1,
+  "semana": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "duros",
+   "texto": "Día duro → más hidratos",
+   "dura": 2.4
+  },
+  {
+   "type": "chip",
+   "ancla": "suaves",
+   "texto": "Día suave → menos",
+   "lado": "right",
+   "dura": 2.4
+  }
+ ],
+ "planos": [
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "detalle",
+  "comida",
+  "correr",
+  "comida",
+  "gym",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía media-alta, groove instrumental. Audio en tendencia. Música 10-15%.",
+ "caption": "Comer igual todos los días te está frenando 🍽️\n\nTu entreno no es igual cada día: un día de series no tiene nada que ver con un rodaje suave o un día de descanso.\n\n✅ Días duros → más hidratos para rendir y recuperar\n✅ Días suaves → menos\n\nAjustar el plato al entreno es de lo más simple que puedes hacer para notar la diferencia.\n\nPrimero mira tu semana. Luego llena el plato.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 99
+}

@@ -1,0 +1,64 @@
+{
+ "id": "R06-comer-poco",
+ "tema": "Error: comer de menos",
+ "gancho": "Comer poco no te hace mejor corredor. Te hace más lento.",
+ "locucion": "Comer poco no te hace mejor corredor. Te hace más lento. Si durante semanas comes menos energía de la que gastas, tu cuerpo entra en modo ahorro. Y muchos corredores lo hacen sin darse cuenta: entrenan más, pero no comen más. Rindes peor en los entrenos, recuperas peor entre sesiones y aumenta el riesgo de lesión. Las señales: cansancio que no se va, piernas pesadas y entrenos que antes sacabas y ahora no. Para correr más rápido necesitas gasolina, no un depósito vacío. Come para el entreno que haces. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "poco": 2,
+  "lento": 2,
+  "ahorro": 2,
+  "peor": 1,
+  "lesión": 2,
+  "cansancio": 1,
+  "pesadas": 1,
+  "gasolina": 2,
+  "vacío": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "check",
+   "ancla": "señales",
+   "titulo": "Señales",
+   "dura_final": 2.2,
+   "items": [
+    {
+     "ancla": "cansancio",
+     "texto": "Cansancio que no se va"
+    },
+    {
+     "ancla": "piernas",
+     "texto": "Piernas pesadas"
+    },
+    {
+     "ancla": "sacabas",
+     "texto": "Entrenos que ya no sacas"
+    }
+   ]
+  }
+ ],
+ "planos": [
+  "correr",
+  "recuperacion",
+  "correr",
+  "comida",
+  "correr",
+  "fisico",
+  "recuperacion",
+  "correr",
+  "comida",
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía media, tono serio/intenso (piano + beat o 'dark cinematic'). Audio en tendencia si encaja. Música 10-15%.",
+ "caption": "Comer poco no te hace mejor corredor. Te hace más LENTO 🐢\n\nSi durante semanas comes menos energía de la que gastas:\n❌ Rindes peor en los entrenos\n❌ Recuperas peor entre sesiones\n❌ Aumenta el riesgo de lesión\n\nSeñales de alerta:\n→ Cansancio que no se va\n→ Piernas pesadas\n→ Entrenos que antes sacabas y ahora no\n\nPara correr más rápido necesitas gasolina. Come para el entreno que haces.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 103
+}

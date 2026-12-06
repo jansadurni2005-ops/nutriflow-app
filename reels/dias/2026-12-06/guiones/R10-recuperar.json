@@ -1,0 +1,63 @@
+{
+ "id": "R10-recuperar",
+ "tema": "Recuperación",
+ "gancho": "No te falta entreno. Te falta recuperar.",
+ "locucion": "No te falta entreno. Te falta recuperar. Entrenar es el estímulo, pero mejoras cuando te recuperas de ese entreno. Y si encadenas sesiones sin recuperar, solo acumulas cansancio. Y el cansancio acumulado no te hace más fuerte, te frena. Tres cosas que no fallan. Una: dormir bien, porque es clave para recuperar y nada lo sustituye. Dos: hidratos después de las sesiones duras, para recargar. Tres: proteína repartida durante el día, para reparar. Antes de añadir más kilómetros, revisa esto. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "entreno": 1,
+  "recuperar": 2,
+  "estímulo": 1,
+  "mejoras": 2,
+  "cansancio": 2,
+  "dormir": 2,
+  "hidratos": 2,
+  "proteína": 2,
+  "kilómetros": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "check",
+   "ancla": "tres",
+   "titulo": "Recupera mejor",
+   "dura_final": 2.2,
+   "items": [
+    {
+     "ancla": "dormir",
+     "texto": "Dormir bien"
+    },
+    {
+     "ancla": "hidratos",
+     "texto": "Hidratos tras sesión dura"
+    },
+    {
+     "ancla": "proteína",
+     "texto": "Proteína repartida"
+    }
+   ]
+  }
+ ],
+ "planos": [
+  "correr",
+  "recuperacion",
+  "correr",
+  "recuperacion",
+  "correr",
+  "comida",
+  "recuperacion",
+  "correr",
+  "comida",
+  "gym",
+  "correr",
+  "comida",
+  "fisico",
+  "correr",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía media, inspiradora (piano + beat). Audio en tendencia. Música 10-15%.",
+ "caption": "No te falta entreno. Te falta RECUPERAR 😮‍💨\n\nEntrenar es el estímulo, pero mejoras cuando te recuperas. Si encadenas sesiones sin recuperar, solo acumulas cansancio.\n\n3 cosas que no fallan:\n1️⃣ Dormir bien\n2️⃣ Hidratos después de las sesiones duras (recargar)\n3️⃣ Proteína repartida durante el día (reparar)\n\nAntes de añadir más kilómetros, revisa esto.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 94
+}

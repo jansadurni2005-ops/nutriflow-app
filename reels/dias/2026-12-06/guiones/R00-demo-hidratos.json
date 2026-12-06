@@ -1,0 +1,19 @@
+{
+ "id": "R00-demo-hidratos",
+ "gancho": "Tu cuerpo te está pidiendo más hidratos y no te estás dando cuenta.",
+ "locucion": "Tu cuerpo te está pidiendo más hidratos y no te estás dando cuenta. Estas son las 5 señales que podría estar indicando. 1. Empiezas muy bien los entrenamientos, pero a las últimas series eres incapaz de mantener una intensidad. Una baja disponibilidad de glucógeno podría ser uno de los motivos. 2. Te cuesta recuperar en tu entrenamiento. Si no repones suficiente tus depósitos de glucógeno, puedes llegar a la siguiente sesión sin la energía necesaria. 3. Tienes sensación de piernas pesadas incluso antes de empezar a entrenar. 4. Llegas al final del día con muchísima hambre y antojos de dulce. Podrías estar comiendo menos energía de la que necesitas. 5. Cada vez te cuesta mantener ritmos que antes controlabas perfectamente. Comenta protocolo y te envío gratis mi guía de nutrición deportiva donde aprenderás a alimentarte según los entrenamientos para mejorar tu rendimiento.",
+ "enfasis": {"hidratos": 2, "señales": 1, "series": 1, "glucógeno": 2, "recuperar": 2, "energía": 1, "piernas": 1, "pesadas": 2, "hambre": 2, "dulce": 1, "ritmos": 2, "protocolo": 2, "gratis": 1, "rendimiento": 2},
+ "cajas": [
+  {"type": "check", "ancla": "señales", "titulo": "5 señales", "dura_final": 2.0, "items": [
+   {"ancla": "1", "texto": "Últimas series"},
+   {"ancla": "2", "texto": "Recuperas mal"},
+   {"ancla": "3", "texto": "Piernas pesadas"},
+   {"ancla": "4", "texto": "Hambre y dulce"},
+   {"ancla": "5", "texto": "Ritmos que cuestan"}
+  ]}
+ ],
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "planos": ["correr", "comida", "correr", "comida", "gym", "correr", "comida", "recuperacion", "correr", "comida", "detalle", "correr", "comida", "fisico", "correr", "comida", "correr", "hidratacion", "correr", "comida", "correr"],
+ "registrar_uso": false
+}

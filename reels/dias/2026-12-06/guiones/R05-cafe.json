@@ -1,0 +1,57 @@
+{
+ "id": "R05-cafe",
+ "tema": "Suplementos con evidencia: cafeína",
+ "gancho": "El café antes de entrenar no es un vicio. Es un suplemento.",
+ "locucion": "El café antes de entrenar no es un vicio. Es de los pocos suplementos con evidencia de verdad. La cafeína puede ayudarte a rendir más y a que el esfuerzo se te haga más llevadero. Pero no todo vale. Más no es mejor: pasarte puede darte nervios y molestias. Cada persona responde distinto, así que pruébala en entrenos, nunca por primera vez el día de la carrera. Y si entrenas por la tarde, vigila: si te quita sueño, te quita recuperación. Menos suplementos de moda y más de lo que funciona. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "café": 2,
+  "vicio": 1,
+  "evidencia": 2,
+  "rendir": 2,
+  "llevadero": 1,
+  "distinto": 1,
+  "entrenos": 2,
+  "sueño": 2,
+  "recuperación": 1,
+  "funciona": 2,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "evidencia",
+   "texto": "Cafeína: con evidencia",
+   "dura": 2.6
+  },
+  {
+   "type": "chip",
+   "ancla": "entrenos",
+   "texto": "Pruébala en entrenos",
+   "lado": "right",
+   "dura": 2.6
+  }
+ ],
+ "planos": [
+  "correr",
+  "cafe",
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "cafe",
+  "correr",
+  "recuperacion",
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía alta, beat electrónico con subidón. Audio en tendencia o 'energetic electronic'. Música 10-15%.",
+ "caption": "El café antes de entrenar no es un vicio: es de los pocos suplementos con evidencia ☕\n\n✅ Puede ayudarte a rendir más\n✅ Y a que el esfuerzo se haga más llevadero\n\nPero:\n⚠️ Cada persona responde distinto → pruébalo en entrenos\n⚠️ Nunca por primera vez el día de la carrera\n⚠️ Si entrenas por la tarde, vigila el sueño: si te quita sueño, te quita recuperación\n\nMenos suplementos de moda, más de lo que funciona.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 105
+}

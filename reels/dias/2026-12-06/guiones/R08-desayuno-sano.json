@@ -1,0 +1,63 @@
+{
+ "id": "R08-desayuno-sano",
+ "tema": "Pre-competición: desayuno",
+ "gancho": "Tu desayuno sano puede arruinarte la carrera.",
+ "locucion": "Tu desayuno sano puede arruinarte la carrera. Avena integral, frutos secos, mucha fibra. Para un día normal, genial. Para antes de competir, no tanto. La fibra y la grasa en exceso hacen la digestión más lenta y pueden darte molestias justo cuando menos las quieres. Y no hay nada peor que correr pensando en el baño. Antes de una carrera, sano significa fácil de digerir: hidratos sencillos, algo que ya hayas probado y con margen de tiempo. Por ejemplo, pan blanco con miel o un plátano. Nada nuevo el día de la carrera. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "sano": 2,
+  "arruinarte": 2,
+  "fibra": 2,
+  "competir": 1,
+  "lenta": 1,
+  "molestias": 2,
+  "digerir": 2,
+  "probado": 1,
+  "nuevo": 2,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "check",
+   "ancla": "significa",
+   "titulo": "Desayuno de carrera",
+   "dura_final": 2.2,
+   "items": [
+    {
+     "ancla": "digerir",
+     "texto": "Fácil de digerir"
+    },
+    {
+     "ancla": "probado",
+     "texto": "Ya probado"
+    },
+    {
+     "ancla": "margen",
+     "texto": "Con margen de tiempo"
+    }
+   ]
+  }
+ ],
+ "planos": [
+  "correr",
+  "comida",
+  "comida",
+  "correr",
+  "comida",
+  "competicion",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía media, buen rollo/mañanero (pop instrumental). Audio en tendencia. Música 10-15%.",
+ "caption": "Tu desayuno \"sano\" puede arruinarte la carrera 🥣\n\nAvena integral, frutos secos, mucha fibra… Para un día normal, genial. Para antes de competir, no tanto: la fibra y la grasa en exceso hacen la digestión más lenta y pueden darte molestias.\n\nAntes de una carrera, sano = fácil de digerir:\n✅ Hidratos sencillos\n✅ Algo que ya hayas probado\n✅ Con margen de tiempo\n\nNada nuevo el día de la carrera.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 107
+}

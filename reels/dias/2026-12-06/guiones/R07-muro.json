@@ -1,0 +1,56 @@
+{
+ "id": "R07-muro",
+ "tema": "Hidratos durante el esfuerzo",
+ "gancho": "El muro de la maratón no es mental.",
+ "locucion": "El muro de la maratón no es mental. Es falta de gasolina. Tu cuerpo guarda hidratos en forma de glucógeno, pero el depósito es limitado. En un esfuerzo largo se va vaciando, y cuando se agota, el ritmo se desploma por mucha cabeza que le pongas. Por eso en las tiradas largas y en carrera hay que meter hidratos durante el esfuerzo: geles, bebida o lo que te siente bien. No hace falta que sea sofisticado. Y esto también se entrena: practícalo en tus tiradas para que el estómago se acostumbre. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "muro": 2,
+  "mental": 1,
+  "gasolina": 2,
+  "glucógeno": 2,
+  "limitado": 1,
+  "desploma": 2,
+  "durante": 2,
+  "entrena": 1,
+  "estómago": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "glucógeno",
+   "texto": "Glucógeno = depósito limitado",
+   "dura": 2.8
+  },
+  {
+   "type": "chip",
+   "ancla": "durante",
+   "texto": "Hidratos durante el esfuerzo",
+   "lado": "right",
+   "dura": 3.0
+  }
+ ],
+ "planos": [
+  "correr",
+  "correr",
+  "recuperacion",
+  "correr",
+  "detalle",
+  "correr",
+  "recuperacion",
+  "correr",
+  "comida",
+  "correr",
+  "detalle",
+  "correr",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía alta, épica (tipo tráiler/remix motivacional). Audio en tendencia. Música 10-15%.",
+ "caption": "El muro de la maratón no es mental. Es falta de GASOLINA ⛽\n\nTu cuerpo guarda hidratos en forma de glucógeno, pero el depósito es limitado. En un esfuerzo largo se vacía… y el ritmo se desploma por mucha cabeza que le pongas.\n\n✅ En tiradas largas y en carrera: hidratos DURANTE el esfuerzo (geles, bebida o lo que te siente bien)\n✅ Y entrénalo: practícalo en tus tiradas para que el estómago se acostumbre\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 105
+}
