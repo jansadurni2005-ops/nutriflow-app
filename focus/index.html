@@ -325,6 +325,7 @@ body:has(.mini button) .aifab{bottom:calc(150px + env(safe-area-inset-bottom,0px
 
 .tgrip{width:22px;height:34px;flex:none;display:grid;place-items:center;color:var(--fg3);font-size:13px;letter-spacing:-2px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:8px}
 .tgrip:hover{color:var(--fg);background:rgba(255,255,255,.06)}
+.tpress{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .tgroup.empty{display:none}
 body.tdragging .tgroup.empty{display:block;opacity:.75;border-style:dashed}
 body.tdragging,body.tdragging *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
@@ -676,7 +677,7 @@ function taskItem(t,k,inGroup){
   const grab=inGroup&&k>=dayKey(n)?`<span class="tgrip" data-tgrab="${t.id}" data-tk="${k}" aria-label="Arrastrar ${esc(t.title)} a otro bloque" title="Arrastra para cambiar de bloque">⋮⋮</span>`:'';
   return `<div class="row trow" style="gap:${grab?8:12}px;padding:4px 0">${grab}
     <button data-tcheck="${t.id}" data-tk="${k}" aria-label="${t.done?'Desmarcar':'Completar'} ${esc(t.title)}" style="width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;${t.done?'background:rgba(53,208,127,.18);border:1px solid rgba(53,208,127,.55);color:var(--ok)':'background:rgba(255,255,255,.04);border:1.5px solid '+(late?'var(--bad)':'rgba(255,255,255,.28)')}">${t.done?'✓':''}</button>
-    <button data-tedit="${t.id}" data-tk="${k}" style="flex:1;min-width:0;text-align:left"><div style="font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${t.done?'color:var(--fg3);text-decoration:line-through':''}">${esc(t.title)}</div>${t.time||t.tplId||late||t.top||t.blockId||t.postponedTo||t.postponedFrom?`<div style="font-size:11.5px;color:${late?'var(--bad)':t.top?'var(--accent)':'var(--fg3)'}">${[t.postponedTo?`↪ aplazada a ${dayLabel(t.postponedTo)}`:'',t.postponedFrom?`↩ venía de ${dayLabel(t.postponedFrom)}`:'',t.top?'★ prioridad':'',late?'Vencida':'',t.time?(late?t.time:'Antes de las '+t.time):'',t.blockId&&!inGroup?'▦ '+((ensureDay(k).blocks.find(b=>b.id===t.blockId)||{}).title||'bloque'):'',t.tplId?'↻ se repite':'📅 solo este día'].filter(Boolean).join(' · ')}</div>`:''}</button>${!t.done&&!t.postponedTo?`<button class="chip" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar ${esc(t.title)}" style="flex:none">↪</button>`:''}</div>`;
+    <button data-tedit="${t.id}" data-tk="${k}" ${grab?`data-tpress="${t.id}" class="tpress"`:''} style="flex:1;min-width:0;text-align:left"><div style="font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${t.done?'color:var(--fg3);text-decoration:line-through':''}">${esc(t.title)}</div>${t.time||t.tplId||late||t.top||t.blockId||t.postponedTo||t.postponedFrom?`<div style="font-size:11.5px;color:${late?'var(--bad)':t.top?'var(--accent)':'var(--fg3)'}">${[t.postponedTo?`↪ aplazada a ${dayLabel(t.postponedTo)}`:'',t.postponedFrom?`↩ venía de ${dayLabel(t.postponedFrom)}`:'',t.top?'★ prioridad':'',late?'Vencida':'',t.time?(late?t.time:'Antes de las '+t.time):'',t.blockId&&!inGroup?'▦ '+((ensureDay(k).blocks.find(b=>b.id===t.blockId)||{}).title||'bloque'):'',t.tplId?'↻ se repite':'📅 solo este día'].filter(Boolean).join(' · ')}</div>`:''}</button>${!t.done&&!t.postponedTo?`<button class="chip" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar ${esc(t.title)}" style="flex:none">↪</button>`:''}</div>`;
 }
 /* Tarjeta de tareas de un día (HOME usa hoy; SCHEDULE el día elegido). */
 /* Mueve una tarea a otro día. Si era de un día pasado, allí queda como «aplazada» (historial honesto). */
@@ -1388,16 +1389,37 @@ document.addEventListener('change',e=>{if(e.target.id==='bk-file'&&e.target.file
 /* Arrastrar una tarea (asa ⋮⋮) y soltarla en otro bloque: en la lista de tareas, en la línea «Hoy» o en el calendario. */
 let tdrag=null;
 function tdZoom(){return parseFloat(getComputedStyle(document.documentElement).zoom)||1}
+/* También se puede arrastrar pulsando el texto de la tarea: con el ratón basta con empezar a moverla;
+   con el dedo, mantén pulsado un momento (así el desplazamiento normal de la página sigue funcionando). */
+let tpress=null,tdSkipClick=0;
+document.addEventListener('pointerdown',e=>{
+  const h=e.target.closest('[data-tpress]');if(!h||tdrag)return;
+  tpress={h,id:h.dataset.tpress,k:h.dataset.tk,x:e.clientX,y:e.clientY,pid:e.pointerId,touch:e.pointerType!=='mouse'};
+  if(tpress.touch)tpress.timer=setTimeout(()=>{if(tpress)tdStart(tpress.h,tpress.id,tpress.k,tpress.x,tpress.y,tpress.pid)},320);
+},true);
+document.addEventListener('pointermove',e=>{
+  if(!tpress||tdrag)return;const d=Math.hypot(e.clientX-tpress.x,e.clientY-tpress.y);
+  if(tpress.touch){if(d>10){clearTimeout(tpress.timer);tpress=null}}
+  else if(d>6){const q=tpress;tpress=null;tdStart(q.h,q.id,q.k,q.x,q.y,q.pid);tdrag.x=e.clientX;tdrag.y=e.clientY;tdrag.ghost.style.top=(e.clientY-tdrag.dy)/tdZoom()+'px';tdPick()}
+},true);
+function tpEnd(){if(tpress){clearTimeout(tpress.timer);tpress=null}}
+document.addEventListener('pointerup',tpEnd,true);document.addEventListener('pointercancel',tpEnd,true);
+document.addEventListener('touchmove',e=>{if(tdrag)e.preventDefault()},{passive:false});
+document.addEventListener('contextmenu',e=>{if(tdrag||e.target.closest('[data-tpress]'))e.preventDefault()});
+document.addEventListener('click',e=>{if(Date.now()<tdSkipClick){e.preventDefault();e.stopPropagation()}},true);
 document.addEventListener('pointerdown',e=>{
   const h=e.target.closest('[data-tgrab]');if(!h)return;e.preventDefault();e.stopPropagation();
+  tdStart(h,h.dataset.tgrab,h.dataset.tk,e.clientX,e.clientY,e.pointerId);
+},true);
+function tdStart(h,id,k,cx,cy,pid){
   const row=h.closest('.trow'),r=row.getBoundingClientRect(),zm=tdZoom();
   const ghost=row.cloneNode(true);ghost.classList.add('tghost');
   Object.assign(ghost.style,{position:'fixed',left:r.left/zm+'px',top:r.top/zm+'px',width:r.width/zm+'px',zIndex:60,pointerEvents:'none'});
   document.body.appendChild(ghost);row.classList.add('tsrc');document.body.classList.add('tdragging');
-  tdrag={id:h.dataset.tgrab,k:h.dataset.tk,ghost,row,dy:e.clientY-r.top,y:e.clientY,x:e.clientX,over:null};
+  tdrag={id,k,ghost,row,dy:cy-r.top,y:cy,x:cx,over:null};
   tdrag.scroll=setInterval(()=>{if(!tdrag)return;const y=tdrag.y;if(y<80)window.scrollBy(0,-14);else if(y>innerHeight-110)window.scrollBy(0,14);tdPick()},30);
-  try{h.setPointerCapture(e.pointerId)}catch(_){}vibrate(10);
-},true);
+  try{h.setPointerCapture(pid)}catch(_){}vibrate(10);
+}
 function tdPick(){
   const el=document.elementFromPoint(tdrag.x,tdrag.y),t=el&&el.closest('[data-dropblock]');
   if(tdrag.over&&tdrag.over!==t)tdrag.over.classList.remove('dropover');
@@ -1408,7 +1430,7 @@ document.addEventListener('pointermove',e=>{
   tdrag.ghost.style.top=(e.clientY-tdrag.dy)/tdZoom()+'px';tdPick();
 },{passive:false});
 function tdEnd(cancel){
-  if(!tdrag)return;const d=tdrag;tdrag=null;clearInterval(d.scroll);d.ghost.remove();document.body.classList.remove('tdragging');
+  if(!tdrag)return;const d=tdrag;tdrag=null;tdSkipClick=Date.now()+400;clearInterval(d.scroll);d.ghost.remove();document.body.classList.remove('tdragging');
   if(d.over)d.over.classList.remove('dropover');
   const day=S.days[d.k],t=day&&(day.tasks||[]).find(x=>x.id===d.id);
   if(!cancel&&t&&d.over){
