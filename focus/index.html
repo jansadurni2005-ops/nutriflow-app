@@ -594,7 +594,7 @@ function home(){
   // ── Te necesita
   const needs=[];
   if(cur&&!(s&&s.blockId===cur.id))needs.push({hl:1,ic:KIC[cur.kind],title:cur.title,sub:cur.actualStart?`En pausa · hasta las ${hhmm(cur.end)}`:`Toca ahora · hasta las ${hhmm(cur.end)}`,chip:'Ahora',acts:`<button class="go" data-act="bdone" data-id="${cur.id}" aria-label="Ya está hecho">✓</button><button class="go acc" data-start="${cur.id}" aria-label="Empezar">▶</button>`});
-  if(!(S.plans[k]||{}).planned&&h<14)needs.push({ic:'☀️',title:'Elige tus 3 prioridades',sub:'Plan del día · 2 minutos',chip:'Hoy',acts:`<button class="go" data-act="morning" aria-label="Abrir plan del día">→</button>`});
+  if(S.autoRituals&&!(S.plans[k]||{}).planned&&h<14)needs.push({ic:'☀️',title:'Elige tus 3 prioridades',sub:'Plan del día · 2 minutos',chip:'Hoy',acts:`<button class="go" data-act="morning" aria-label="Abrir plan del día">→</button>`});
   for(const b of pendingBlocks(k).filter(b=>b.end<=n).sort((a,b)=>a.start-b.start)){const bt=blockTasks(k,b.id),dn=bt.filter(t=>t.done).length;needs.push({ic:KIC[b.kind],title:b.title,sub:`¿Lo hiciste? · ${hhmm(b.start)}–${hhmm(b.end)}${bt.length?` · ${dn}/${bt.length} tareas`:''}`,chip:'Confirmar',warn:1,acts:`<button class="go" data-act="bno" data-id="${b.id}" aria-label="No lo hice">✕</button><button class="go acc" data-act="bconfirm" data-id="${b.id}" aria-label="Sí, lo hice">✓</button>`})}
   for(const t of tasks.filter(t=>!t.done&&!t.postponedTo&&t.time&&n>=atMin(k,t2m(t.time))))needs.push({ic:'☐',title:t.title,sub:`Tarea vencida · antes de las ${t.time}`,chip:'Vencida',warn:1,acts:`<button class="go" data-act="postpone" data-id="${t.id}" data-k="${k}" aria-label="Aplazar">↪</button><button class="go acc" data-tcheck="${t.id}" data-tk="${k}" aria-label="Completar">✓</button>`});
   const lo=leftovers().length+pastBlocks().length;
@@ -978,7 +978,7 @@ function settings(){
   <div class="card stack"><span class="over">Avisos</span><p class="muted">${notif==='granted'?'Avisos activados: al empezar y terminar cada bloque y a los 90 min de concentración, <b>mientras la app esté abierta</b>.':notif==='denied'?'Has bloqueado los avisos. Actívalos en Ajustes del iPhone › Notificaciones › FOCUS OS.':notif==='unsupported'?'Para recibir avisos en iPhone, primero instala la app en la pantalla de inicio (iOS 16.4 o superior).':'Activa los avisos para que te avise al empezar y terminar cada bloque mientras la app está abierta.'}</p>${notif==='default'?'<button class="btn2 acc" data-act="notif">Activar avisos</button>':''}<p class="muted" style="font-size:12px">Una app web no puede programar alarmas con el móvil bloqueado ni bloquear TikTok o Instagram: eso solo lo hace la versión nativa (carpeta FocusOS del repositorio).</p></div>
   ${cloudCard()}
   ${backupCard()}
-  <div class="card stack"><span class="over">Rituales</span><button class="between" data-act="rituals" style="font-size:14px;text-align:left"><span>Plan de la mañana, cierre del día y revisión semanal</span><span class="chip ${S.rituals!==false?'acc':''}">${S.rituals!==false?'Sí':'No'}</span></button><div class="grid2"><button class="btn2" data-act="morning">☀️ Plan del día</button><button class="btn2" data-act="weekly">📊 Revisión semanal</button></div></div>
+  <div class="card stack"><span class="over">Rituales</span><button class="between" data-act="rituals" style="font-size:14px;text-align:left"><span>Abrir solo el plan del día, el cierre y la revisión semanal al entrar</span><span class="chip ${S.autoRituals?'acc':''}">${S.autoRituals?'Sí':'No'}</span></button><div class="grid2"><button class="btn2" data-act="morning">☀️ Plan del día</button><button class="btn2" data-act="weekly">📊 Revisión semanal</button></div></div>
   <div class="card stack"><span class="over">Datos</span><p class="muted">Todo se guarda solo en este dispositivo y navegador.</p><button class="btn2" data-act="csv">Exportar CSV</button><button class="btn2 bad" data-act="wipe">Borrar todos los datos</button></div>`;
 }
 function deepView(){
@@ -1324,7 +1324,7 @@ document.addEventListener('click',e=>{
     case 'weekly':overlay={type:'weekly',k:reviewWeekStart()};break;
     case 'wk-save':{const mon=d.k,next=addDays(mon,7),f=($('#wk-focus')?.value||'').trim();S.weekly[mon]={done:true,at:Date.now()};if(f)S.weekly[next+'-focus']=f;else delete S.weekly[next+'-focus'];save();overlay=null;toast('📊 Revisión semanal guardada');break}
     case 'wk-skip':S.weekly[d.k]=Object.assign(S.weekly[d.k]||{},{skipped:true});save();overlay=null;break;
-    case 'rituals':S.rituals=S.rituals===false;save();break;
+    case 'rituals':S.autoRituals=!S.autoRituals;save();break;
     case 'bconfirm':{const [b]=findBlock(d.id);if(b){b.status='completed';b.actualEnd=b.actualEnd||b.end;b.confirmedAt=Date.now()}save();toast(`✓ «${b?b.title:''}» hecho`);break}
     case 'bno':{const [b]=findBlock(d.id);if(b){b.status='missed';b.noAuto=true}save();toast('Anotado: no lo hiciste');break}
     case 'notdone':{const [b]=findBlock(overlay.id);if(b){b.status=b.end<=Date.now()?'missed':'pending';b.byTasks=false;b.noAuto=true;b.worked=0}save();overlay=null;toast('Marcado como no hecho');break}
@@ -1693,7 +1693,7 @@ function buildAlerts(){
       add(at-15*60e3,`Tarea pendiente: ${t.title}`,`Te quedan 15 min (antes de las ${t.time}).`,'t15-'+t.id);
       add(at,`⏰ Se acabó el plazo: ${t.title}`,'Márcala como hecha o pásala a mañana.','t0-'+t.id)}
     const plan=(S.plans||{})[k]||{};
-    if(S.rituals!==false){
+    if(S.autoRituals){
       const first=d.blocks.find(b=>b.kind!=='rest');
       if(!plan.planned)add(first?Math.min(first.start-15*60e3,atMin(k,9*60)):atMin(k,8*60),'☀️ Planifica tu día','2 minutos: lo pendiente de ayer y tus 3 prioridades.','am-'+k);
       if(!plan.closed)add(atMin(k,21*60),'🌙 Cierra el día','Revisa lo hecho y pasa lo pendiente a mañana.','pm-'+k);
@@ -1703,7 +1703,7 @@ function buildAlerts(){
     if(S.alarm.onEnd&&!s.alarmDone)add(s.plannedEnd,'⏰ Tiempo terminado',s.title,'send-'+s.startedAt);
     if(!s.pauseAt&&!s.restAt&&!(s.notified||{})[90]){const f=sFocused(s,n);add(n+(90*60-f)*1e3,'Llevas 90 minutos concentrado','Sigue así.','m90-'+s.startedAt)}
   }
-  if(S.rituals!==false){const wd=new Date(n).getDay(),sun=addDays(today,(7-wd)%7),wk=weekOf(sun);
+  if(S.autoRituals){const wd=new Date(n).getDay(),sun=addDays(today,(7-wd)%7),wk=weekOf(sun);
     if(!((S.weekly||{})[wk]||{}).done)add(atMin(sun,19*60),'📊 Tu revisión semanal','Cómo ha ido la semana y el foco de la próxima.','wk-'+wk)}
   return out.sort((a,b)=>a.fire_at<b.fire_at?-1:1).slice(0,190);
 }
@@ -1943,9 +1943,9 @@ function weeklySheet(mon){
   <button class="btn" data-act="wk-save" data-k="${mon}">Guardar revisión</button><button style="color:var(--fg3);font-size:14px" data-act="wk-skip" data-k="${mon}">Ahora no</button>`;
 }
 
-/* Decide qué ritual mostrar al abrir la app. */
+/* Decide qué ritual mostrar al abrir la app. Desactivado por defecto: solo si lo activas en Ajustes. */
 function maybeRituals(){
-  if(overlay||deep||S.rituals===false)return;
+  if(overlay||deep||!S.autoRituals)return;
   const now=new Date(),h=now.getHours(),k=dayKey(now),p=plan(k);
   const mon=reviewWeekStart(),wk=S.weekly[mon]||{};
   const wd=now.getDay();
