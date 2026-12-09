@@ -2987,13 +2987,13 @@ CÓMO RESPONDER (PRIORITARIO)
     var barCol=pct>=100?'#34d399':pct>=50?'#a3e635':'#f59e0b';
     var endDate=client.renewalDate||cycleEnd(cycle,client.billing);
 
-    var METHOD_LABELS={cash:'Efectiu',bizum:'Bizum',transfer:'Transferència',card:'Targeta',stripe:'Stripe',other:'Altres'};
+    var METHOD_LABELS={cash:'Efectivo',bizum:'Bizum',transfer:'Transferencia',card:'Tarjeta',stripe:'Stripe',other:'Otro'};
     var METHOD_COLORS={cash:'#34d399',bizum:'#06b6d4',transfer:'#a78bfa',card:'#f59e0b',stripe:'#635bff',other:'#94a3b8'};
     var paymentList=thisCycle.sort(function(a,b){return (a.date||'').localeCompare(b.date||'');}).map(function(p){
       var rem=p.reminderDate?'<div style="font-size:11px;color:#f59e0b;margin-top:3px">🔔 Recordatorio: '+fmtD(p.reminderDate)+'</div>':'';
       var notes=p.notes?'<div style="font-size:11px;color:var(--muted);margin-top:2px;font-style:italic">'+esc(p.notes)+'</div>':'';
       var mt=p.method||'other';
-      var mlabel=METHOD_LABELS[mt]||'Altres';
+      var mlabel=METHOD_LABELS[mt]||'Otro';
       var mcol=METHOD_COLORS[mt]||'#94a3b8';var stripeNote=(mt==='stripe')?('<div style="font-size:11px;color:#635bff;margin-top:2px">Neto Stripe: <b>'+fmtE((parseFloat(p.amount)||0)-(window._nf_feeOf?window._nf_feeOf(p):((parseFloat(p.amount)||0)*0.015+0.25)))+'</b> <span style="color:var(--muted)">(-'+fmtE(window._nf_feeOf?window._nf_feeOf(p):((parseFloat(p.amount)||0)*0.015+0.25))+')</span></div>'):'';
       var methodBadge='<span style="display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:'+mcol+';background:'+mcol+'22;border:1px solid '+mcol+'44;border-radius:4px;padding:1px 6px;margin-left:7px;vertical-align:middle">'+mlabel+'</span>';
       return '<div style="display:flex;justify-content:space-between;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--bg3)">'+
@@ -3145,7 +3145,7 @@ CÓMO RESPONDER (PRIORITARIO)
     var clients=getClients();
     var clientMap={};clients.forEach(function(c){clientMap[c.id]=c;});
     var due=all.filter(function(p){
-      if(!p.reminderDate)return false;
+      if(!p.reminderDate||String(p.reminderDate)<=String(p.date||''))return false;
       var c=clientMap[p.clientId];if(!c||c.active===false)return false;
       if(c.startDate!==p.cycleStart)return false;
       var _cyc=all.filter(function(q){return q.clientId===c.id&&q.cycleStart===c.startDate;});
@@ -3169,15 +3169,15 @@ CÓMO RESPONDER (PRIORITARIO)
     if(due.length){
       var dchips=due.slice(0,4).map(function(p){
         var c=clientMap[p.clientId];var d=daysTo(p.reminderDate);
-        var when=d<0?'fa '+Math.abs(d)+'d':d===0?'avui':d===1?'demà':'en '+d+'d';
+        var when=d<0?'hace '+Math.abs(d)+' d':d===0?'hoy':d===1?'mañana':'en '+d+' d';
         var _cyc=all.filter(function(q){return q.clientId===c.id&&q.cycleStart===c.startDate;});
         var _paid=_cyc.reduce(function(s,q){return s+(parseFloat(q.amount)||0);},0);
         var _rem=(parseFloat(c.price)||0)*billingMonths(c.billing)-_paid;
         if(!(_rem>0))_rem=parseFloat(p.amount)||0;
         return '<span style="background:rgba(255,255,255,.12);border-radius:6px;padding:3px 9px;font-size:12px;white-space:nowrap;color:#fff">'+esc((c&&c.name)||'?')+' — '+when+' · '+fmtE(_rem)+'</span>';
       }).join('');
-      var dmore=due.length>4?'<span style="font-size:11px;opacity:.85;color:#fff">+'+(due.length-4)+' més</span>':'';
-      rows+='<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap"><span style="white-space:nowrap;font-weight:700;color:#fff">🔔 Cobraments pendents:</span>'+dchips+dmore+'</div>';
+      var dmore=due.length>4?'<span style="font-size:11px;opacity:.85;color:#fff">+'+(due.length-4)+' más</span>':'';
+      rows+='<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap"><span style="white-space:nowrap;font-weight:700;color:#fff">🔔 Cobros pendientes:</span>'+dchips+dmore+'</div>';
     }
     if(pending.length){
       var totalPending=pending.reduce(function(s,p){return s+p.remaining;},0);
@@ -3185,12 +3185,12 @@ CÓMO RESPONDER (PRIORITARIO)
         var barCol=p.pct>=75?'#a7f3d0':p.pct>=40?'#fde68a':'#fecaca';
         return '<span style="display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.12);border-radius:6px;padding:3px 8px;font-size:11px;white-space:nowrap"><span style="color:#fff;font-weight:600">'+esc(p.client.name.split(' ')[0])+'</span><span style="color:'+barCol+';font-weight:700">'+p.pct+'%</span><span style="color:#e2e8f0;font-size:10px">('+fmtE(p.remaining)+')</span></span>';
       }).join('');
-      var pmore=pending.length>4?'<span style="opacity:.8;font-size:11px;color:#fff">+'+(pending.length-4)+' més</span>':'';
-      rows+='<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;'+(due.length?'border-top:1px solid rgba(255,255,255,.22);padding-top:8px':'')+'"><span style="white-space:nowrap;font-weight:700;color:#fff">💰 Pagaments pendents:</span>'+pchips+pmore+'<span style="font-size:11px;color:#fff;border-left:1px solid rgba(255,255,255,.28);padding-left:8px;white-space:nowrap">Total <strong style="color:#fde047">'+fmtE(totalPending)+'</strong></span></div>';
+      var pmore=pending.length>4?'<span style="opacity:.8;font-size:11px;color:#fff">+'+(pending.length-4)+' más</span>':'';
+      rows+='<div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;'+(due.length?'border-top:1px solid rgba(255,255,255,.22);padding-top:8px':'')+'"><span style="white-space:nowrap;font-weight:700;color:#fff">💰 Pagos pendientes:</span>'+pchips+pmore+'<span style="font-size:11px;color:#fff;border-left:1px solid rgba(255,255,255,.28);padding-left:8px;white-space:nowrap">Total <strong style="color:#fde047">'+fmtE(totalPending)+'</strong></span></div>';
     }
     if(!bar){bar=document.createElement('div');bar.id='_nf_pay_rem_bar';document.body.appendChild(bar);}
-    bar.innerHTML='<div style="position:fixed;top:110px;left:50%;transform:translateX(-50%);z-index:799;background:'+accent+';color:#fff;padding:11px 16px;border-radius:12px;box-shadow:0 6px 26px rgba(0,0,0,.42);max-width:92vw;font-size:13px;font-weight:600"><button id="_nf_pay_rem_x" style="position:absolute;top:6px;right:8px;background:rgba(0,0,0,.22);border:none;color:#fff;width:22px;height:22px;border-radius:5px;cursor:pointer;font-size:14px;line-height:1" title="Tancar fins demà">×</button><div style="display:flex;flex-direction:column;gap:8px;padding-right:24px">'+rows+'</div></div>';
-    var xb=document.getElementById('_nf_pay_rem_x');
+    bar.innerHTML='<div style="cursor:pointer;position:fixed;top:110px;left:50%;transform:translateX(-50%);z-index:799;background:'+accent+';color:#fff;padding:11px 16px;border-radius:12px;box-shadow:0 6px 26px rgba(0,0,0,.42);max-width:92vw;font-size:13px;font-weight:600"><button id="_nf_pay_rem_x" style="position:absolute;top:6px;right:8px;background:rgba(0,0,0,.22);border:none;color:#fff;width:22px;height:22px;border-radius:5px;cursor:pointer;font-size:14px;line-height:1" title="Cerrar hasta mañana">×</button><div style="display:flex;flex-direction:column;gap:8px;padding-right:24px">'+rows+'<div style="font-size:11px;font-weight:700;opacity:.9">Ver todos los pagos pendientes →</div></div></div>';
+    bar.onclick=function(ev){if(ev&&ev.target&&ev.target.id==='_nf_pay_rem_x')return;if(window._nf_openPendientes)window._nf_openPendientes();};var xb=document.getElementById('_nf_pay_rem_x');
     if(xb)xb.onclick=function(e){if(e){e.preventDefault();e.stopPropagation();}dismissPend();var b2=document.getElementById('_nf_pay_rem_bar');if(b2)b2.remove();};
   }
   function ymdToday(){return new Date().toISOString().slice(0,10);}
@@ -3298,9 +3298,9 @@ CÓMO RESPONDER (PRIORITARIO)
       // RESERVAT badge for future-startDate clients
       if(isFuture){
         var rsvCol=paid>0?'#06b6d4':'#a78bfa';
-        var rsvLbl=paid>0?'RESERVAT':'PER COMENÇAR';
+        var rsvLbl=paid>0?'RESERVADO':'POR EMPEZAR';
         var rsvTitle=paid>0
-          ?'Servicio reservado. Empieza el '+c.startDate+'. Pagat '+fmtE(paid)+' de '+fmtE(totalDue)
+          ?'Servicio reservado. Empieza el '+c.startDate+'. Pagado '+fmtE(paid)+' de '+fmtE(totalDue)
           :'Servicio por empezar el '+c.startDate+'. Sin pagos todavía.';
         var rsv=document.createElement('span');
         rsv.setAttribute('data-nf-rsv-bd','1');
@@ -3317,7 +3317,7 @@ CÓMO RESPONDER (PRIORITARIO)
         var bd=document.createElement('span');
         bd.setAttribute('data-nf-pend-bd','1');
         bd.className='nf-pend-badge';
-        bd.title='Pagament parcial: '+fmtE(remaining)+' pendent ('+pct+'% cobrat de '+fmtE(totalDue)+')';
+        bd.title='Pago parcial: faltan '+fmtE(remaining)+' ('+pct+'% cobrado de '+fmtE(totalDue)+')';
         bd.style.cssText='display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:rgba(239,68,68,0.18);border:1px solid rgba(239,68,68,0.55);color:#fca5a5;font-size:10px;font-weight:800;margin-left:6px;cursor:help;flex-shrink:0;vertical-align:middle;font-family:system-ui,sans-serif;line-height:1';
         bd.innerHTML='!';
         badges.push(bd);
@@ -5885,6 +5885,264 @@ CÓMO RESPONDER (PRIORITARIO)
  window.addEventListener('storage',function(){tick(false);});
  document.addEventListener('visibilitychange',function(){if(!document.hidden)tick(false);});
  window._nf_forecastRender=function(){tick(true);};
+})();
+</script>
+<script>/* __nf_pendientes_v1 — Claude 09/12/2026: «Pagos fraccionados pendientes».
+   Quién ha pagado solo una parte de su plan, cuánto le falta y cuándo le toca (el día del aviso que pusiste,
+   o 30 días después de su último pago). Botón «Cobrado» = el mismo pago que «+ Añadir pago» del perfil.
+   Se pinta en una tarjeta propia encima de «Previsión de renovaciones» (pestaña Ingresos). */
+(function(){
+ 'use strict';
+ var ST={open:null,mode:null,amt:'',method:'',date:'',next:'',due:'',err:''};
+ var MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+ var METH=[['stripe','Stripe'],['bizum','Bizum'],['cash','Efectivo'],['transfer','Transferencia'],['card','Tarjeta'],['other','Otro']];
+ var MLAB={stripe:'Stripe',bizum:'Bizum',cash:'Efectivo',transfer:'Transferencia',card:'Tarjeta',other:'Otro'};
+ function em(){try{return JSON.parse(localStorage.getItem('nf_session')||'{}').email||'';}catch(e){return '';}}
+ function raw(k){var e=em();if(!e)return '';try{return localStorage.getItem('nf_'+e+'_'+k)||'';}catch(x){return '';}}
+ function L(k,d){var v=raw(k);if(!v)return d;try{var o=JSON.parse(v);return o==null?d:o;}catch(x){return d;}}
+ function ymd(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+ function pd(s){var p=String(s).slice(0,10).split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+ function addD(s,n){var d=pd(s);d.setDate(d.getDate()+n);return ymd(d);}
+ function addM(s,k){var p=String(s).slice(0,10).split('-');var n=new Date(Date.UTC(+p[0],+p[1]-1+k,+p[2]));return isNaN(n.getTime())?'':n.toISOString().slice(0,10);}
+ function dayDiff(a,b){var p=a.split('-'),q=b.split('-');return Math.round((Date.UTC(+p[0],+p[1]-1,+p[2])-Date.UTC(+q[0],+q[1]-1,+q[2]))/864e5);}
+ function bm(b){return b==='quarterly'?3:b==='semiannual'?6:b==='annual'?12:b==='onetime'?0:1;}
+ function r2(n){return Math.round((+n||0)*100)/100;}
+ // la cuota se guarda al mes (58,33) y al multiplicar salen céntimos raros: si está a ≤10 cts de un euro entero, el euro entero
+ function nice(n){var r=Math.round(+n||0);return Math.abs((+n||0)-r)<=0.1?r:r2(n);}
+ function eur(n){return new Intl.NumberFormat('es-ES',{minimumFractionDigits:0,maximumFractionDigits:2}).format(r2(n))+' €';}
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+ function fdate(s){var p=String(s).slice(0,10).split('-');return (+p[2])+' '+MES[+p[1]-1];}
+ function isDate(s){return /^\d{4}-\d{2}-\d{2}$/.test(String(s||''));}
+ function fee(a){return a>0?a*0.015+0.25:0;}
+ function genId(){return 'pay_'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
+
+ // Mismo criterio que la ficha del cliente: pagos del ciclo actual = cycleStart igual a su inicio,
+ // o fecha de pago dentro del ciclo. Total = cuota × meses del plan.
+ function compute(){
+  var today=ymd(new Date()),clients=L('clients',[]),pays=L('payments',[]),paused=L('paused',{}),cm=L('cmethod',{});
+  var rows=[];
+  clients.forEach(function(c){
+   if(!c||c.active===false||!c.startDate)return;
+   if(paused[c.id]&&paused[c.id].pausedAt)return;
+   var k=bm(c.billing);if(!k)return;
+   var total=nice((parseFloat(c.price)||0)*k);if(!(total>0))return;   // 58,33×6 = 349,98 → 350
+   var start=String(c.startDate).slice(0,10),end=addM(start,k);
+   var cyc=pays.filter(function(p){return p&&p.clientId===c.id&&(p.cycleStart===start||(typeof p.date==='string'&&p.date>=start&&p.date<end));});
+   if(!cyc.length)return;
+   var paid=r2(cyc.reduce(function(s,p){return s+(parseFloat(p.amount)||0);},0));
+   if(!(paid>0))return;
+   var rem=nice(total-paid);
+   if(rem<1)return;                                   // pagado (o céntimos de redondeo)
+   cyc.sort(function(a,b){return String(a.date||'').localeCompare(String(b.date||''));});
+   var last=cyc[cyc.length-1],lastDate=isDate(last.date)?last.date:start;
+   var due,set=false;
+   if(isDate(last.reminderDate)&&last.reminderDate>lastDate){due=last.reminderDate;set=true;}
+   else due=addD(lastDate,30);                         // regla: lo que falta, a los 30 días del último pago
+   rows.push({c:c,start:start,total:total,paid:paid,rem:rem,due:due,set:set,days:dayDiff(due,today),n:cyc.length,last:last,
+    method:cm[c.id]||last.method||''});
+  });
+  rows.sort(function(a,b){return a.due<b.due?-1:a.due>b.due?1:a.c.name<b.c.name?-1:1;});
+  var t={all:0,late:0,lateN:0,week:0,weekN:0};
+  rows.forEach(function(r){t.all+=r.rem;if(r.days<0){t.late+=r.rem;t.lateN++;}else if(r.days<=7){t.week+=r.rem;t.weekN++;}});
+  return {rows:rows,t:t,today:today};
+ }
+
+ function css(){
+  if(document.getElementById('_nf_dp_css'))return;
+  var st=document.createElement('style');st.id='_nf_dp_css';
+  st.textContent='#_nf_debt_root{font-size:13px}'+
+  '._dp_head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}'+
+  '._dp_kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}'+
+  '._dp_k{background:var(--bg3);border-radius:10px;padding:12px 14px}'+
+  '._dp_kl{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}'+
+  '._dp_kv{font-size:22px;font-weight:800;letter-spacing:-.01em}'+
+  '._dp_ks{font-size:11px;color:var(--muted);margin-top:3px}'+
+  '._dp_list{display:flex;flex-direction:column;gap:7px}'+
+  '._dp_row{background:var(--bg3);border-radius:8px;border-left:3px solid var(--green2);padding:10px 12px}'+
+  '._dp_top{display:flex;align-items:center;gap:10px}'+
+  '._dp_bar{height:5px;background:var(--bg2);border-radius:3px;overflow:hidden;margin-top:6px;max-width:260px}'+
+  '._dp_bar>div{height:100%;border-radius:3px;background:var(--blue)}'+
+  '._dp_btn{flex-shrink:0;border-radius:20px;padding:6px 11px;font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap;border:1px solid var(--border);background:var(--bg2);color:var(--text)}'+
+  '._dp_ok{background:rgba(29,158,117,.15);border-color:rgba(29,158,117,.45);color:#6ee7b7}'+
+  '._dp_form{margin-top:10px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:9px}'+
+  '._dp_lbl{font-size:11px;color:var(--muted);margin-bottom:4px}'+
+  '._dp_in{background:var(--bg2);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:7px 9px;font-size:13px;width:100%;max-width:200px;box-sizing:border-box;color-scheme:dark}'+
+  '._dp_chips{display:flex;gap:6px;flex-wrap:wrap}'+
+  '._dp_chip{border-radius:16px;padding:5px 10px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:var(--bg2);color:var(--text2)}'+
+  '._dp_chip_on{background:rgba(59,130,246,.18);border-color:rgba(59,130,246,.6);color:var(--text)}'+
+  '._dp_err{color:#fca5a5;font-size:12px;font-weight:600}'+
+  '._dp_flash{animation:_dpFlash 1.6s ease-out 1}'+
+  '@keyframes _dpFlash{0%{box-shadow:0 0 0 3px rgba(59,130,246,.65)}100%{box-shadow:0 0 0 0 rgba(59,130,246,0)}}'+
+  '@media(max-width:520px){._dp_kpis{grid-template-columns:repeat(3,1fr);gap:7px}._dp_k{padding:10px}._dp_kv{font-size:17px}._dp_kl{font-size:9px;letter-spacing:.03em}'+
+  '._dp_top{flex-wrap:wrap;row-gap:8px}._dp_top>div:first-child{flex:1 1 100%!important}._dp_amt{text-align:left!important}._dp_btns{margin-left:auto}}';
+  document.head.appendChild(st);
+ }
+
+ function formPay(r){
+  var amt=parseFloat(String(ST.amt).replace(',','.'));
+  var chips=METH.map(function(m){return '<button class="_dp_chip'+(ST.method===m[0]?' _dp_chip_on':'')+'" data-dp-m="'+m[0]+'">'+m[1]+'</button>';}).join('');
+  var feeLine='';
+  if(ST.method==='stripe'&&amt>0)feeLine='<div class="_dp_ks">Comisión Stripe −'+eur(fee(amt))+' · te llega '+eur(amt-fee(amt))+'</div>';
+  var partial=amt>0&&amt<r.rem-0.009;
+  var next=partial?'<div><div class="_dp_lbl">Aún faltarán '+eur(r.rem-amt)+'. ¿Cuándo te paga el resto?</div><input type="date" class="_dp_in" data-dp-f="next" value="'+esc(ST.next)+'"></div>':'';
+  return '<div class="_dp_form">'+
+   '<div style="display:flex;gap:12px;flex-wrap:wrap"><div><div class="_dp_lbl">¿Cuánto te ha pagado?</div><input type="text" inputmode="decimal" class="_dp_in" style="max-width:120px" data-dp-f="amt" value="'+esc(ST.amt)+'"></div>'+
+   '<div><div class="_dp_lbl">Pagado el</div><input type="date" class="_dp_in" data-dp-f="date" max="'+ymd(new Date())+'" value="'+esc(ST.date)+'"></div></div>'+
+   '<div><div class="_dp_lbl">¿Cómo te ha pagado?</div><div class="_dp_chips">'+chips+'</div>'+feeLine+'</div>'+next+
+   (ST.err?'<div class="_dp_err">'+esc(ST.err)+'</div>':'')+
+   '<div style="display:flex;gap:8px"><button class="_dp_btn _dp_ok" data-dp-save="pay">Guardar cobro</button><button class="_dp_btn" data-dp-cancel="1">Cancelar</button></div></div>';
+ }
+ function formDate(){
+  return '<div class="_dp_form"><div><div class="_dp_lbl">¿Cuándo te paga lo que falta?</div><input type="date" class="_dp_in" data-dp-f="due" value="'+esc(ST.due)+'"></div>'+
+   (ST.err?'<div class="_dp_err">'+esc(ST.err)+'</div>':'')+
+   '<div style="display:flex;gap:8px"><button class="_dp_btn _dp_ok" data-dp-save="date">Guardar fecha</button><button class="_dp_btn" data-dp-cancel="1">Cancelar</button></div></div>';
+ }
+
+ function render(root){
+  css();
+  var D=compute(),n=D.rows.length;
+  var head='<div class="_dp_head"><div><div style="font-size:13px;font-weight:700">Pagos fraccionados pendientes</div>'+
+   '<div class="_dp_ks" style="margin-top:2px">Clientes que han pagado solo una parte. Lo que falta toca 30 días después de su último pago, o el día que pusiste en el aviso.</div></div></div>';
+  if(!n){root.innerHTML=head+'<div style="text-align:center;padding:14px 0 6px;font-size:12px;color:var(--muted)">Nadie te debe nada de pagos fraccionados 🎉</div>';return;}
+  var kp='<div class="_dp_kpis">'+
+   '<div class="_dp_k"><div class="_dp_kl">Te deben</div><div class="_dp_kv" style="color:var(--blue)">'+eur(D.t.all)+'</div><div class="_dp_ks">'+n+' cliente'+(n>1?'s':'')+'</div></div>'+
+   '<div class="_dp_k"'+(D.t.lateN?' style="background:rgba(239,68,68,.10);border:1px solid rgba(239,68,68,.3)"':'')+'><div class="_dp_kl">Vencidos</div><div class="_dp_kv" style="color:'+(D.t.lateN?'#fca5a5':'var(--text)')+'">'+eur(D.t.late)+'</div><div class="_dp_ks">'+(D.t.lateN?D.t.lateN+' por reclamar ya':'ninguno')+'</div></div>'+
+   '<div class="_dp_k"><div class="_dp_kl">Próximos 7 días</div><div class="_dp_kv">'+eur(D.t.week)+'</div><div class="_dp_ks">'+(D.t.weekN?D.t.weekN+' cliente'+(D.t.weekN>1?'s':''):'ninguno')+'</div></div></div>';
+  var list='<div class="_dp_list">'+D.rows.map(function(r){
+   var d=r.days,col=d<0?'var(--red2)':d<=3?'var(--amber2)':'var(--green2)';
+   var when=d<0?'<span style="color:var(--red2);font-weight:700">vencido hace '+(-d)+' d</span>':d===0?'<span style="color:var(--amber2);font-weight:700">toca hoy</span>':d===1?'<span style="color:var(--amber2);font-weight:700">mañana</span>':'en '+d+' d';
+   var pct=Math.max(0,Math.min(100,r.paid/r.total*100));
+   var mlab=MLAB[r.last.method]||'';
+   var open=ST.open===r.c.id;
+   return '<div class="_dp_row" style="border-left-color:'+col+'" data-dp-row="'+esc(r.c.id)+'">'+
+    '<div class="_dp_top"><div style="flex:1;min-width:0">'+
+     // ​: que el «!» de pago parcial de la lista de clientes no se pegue también aquí
+     '<div style="font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(r.c.name)+'​</div>'+
+     '<div style="font-size:11px;color:var(--muted)">Le toca el '+fdate(r.due)+' · '+when+'</div>'+
+     '<div style="font-size:11px;color:var(--muted);margin-top:2px">Pagó '+eur(r.paid)+' de '+eur(r.total)+(mlab?' · último por '+mlab:'')+' el '+fdate(r.last.date||r.start)+'</div>'+
+     '<div class="_dp_bar"><div style="width:'+pct.toFixed(1)+'%"></div></div></div>'+
+    '<div class="_dp_amt" style="text-align:right;flex-shrink:0"><div style="font-size:10px;color:var(--muted)">Falta</div><div style="font-weight:800;font-size:15px;color:'+(d<0?'#fca5a5':'var(--text)')+'">'+eur(r.rem)+'</div></div>'+
+    '<div class="_dp_btns" style="display:flex;gap:6px;flex-shrink:0">'+
+     '<button class="_dp_btn _dp_ok" data-dp-act="pay" data-dp-id="'+esc(r.c.id)+'">✓ Cobrado</button>'+
+     '<button class="_dp_btn" data-dp-act="date" data-dp-id="'+esc(r.c.id)+'" title="Cambiar el día que le toca">📅</button></div></div>'+
+    (open?(ST.mode==='pay'?formPay(r):formDate()):'')+
+   '</div>';
+  }).join('')+'</div>';
+  root.innerHTML=head+kp+list;
+ }
+
+ function rowOf(id){var D=compute();for(var i=0;i<D.rows.length;i++)if(D.rows[i].c.id===id)return D.rows[i];return null;}
+ function refreshApp(){
+  // los totales de React (Resumen, «Cobrado este mes») se recalculan cuando cambia la lista de clientes
+  try{if(window._nf_setClients){var cs=L('clients',[]);window._nf_setClients(cs.slice());}}catch(e){}
+  // el resumen del mes de arriba solo se repinta cuando está vacío: se vacía y se repinta solo con el cobro nuevo
+  try{var h=document.getElementById('_nf_hist_root');if(h)h.innerHTML='';}catch(e){}
+  try{if(window._nf_forecastRender)window._nf_forecastRender();}catch(e){}
+ }
+ function savePay(){
+  var r=rowOf(ST.open);if(!r){ST.open=null;return true;}
+  var amt=r2(parseFloat(String(ST.amt).replace(',','.')));
+  var today=ymd(new Date());
+  if(!(amt>0)){ST.err='Pon cuánto te ha pagado.';return false;}
+  if(amt>r.rem+0.01){ST.err='Es más de lo que falta ('+eur(r.rem)+').';return false;}
+  if(!ST.method){ST.err='Elige cómo te ha pagado (la comisión de Stripe depende de esto).';return false;}
+  if(!isDate(ST.date)||ST.date>today){ST.err='La fecha del pago no puede ser futura.';return false;}
+  var partial=amt<r.rem-0.009;
+  if(partial&&(!isDate(ST.next)||ST.next<=ST.date)){ST.err='Pon cuándo te paga el resto.';return false;}
+  var e=em();if(!e){ST.err='No hay sesión.';return false;}
+  var all=L('payments',[]);
+  all.push({id:genId(),clientId:r.c.id,cycleStart:r.start,amount:amt,date:ST.date,
+   notes:partial?'Otro pago (fraccionado)':'Último pago (fraccionado)',method:ST.method,reminderDate:partial?ST.next:''});
+  localStorage.setItem('nf_'+e+'_payments',JSON.stringify(all));
+  try{if(window._nf_setCMethod)window._nf_setCMethod(r.c.id,ST.method==='other'?'otro':ST.method);}catch(x){}
+  refreshApp();
+  return true;
+ }
+ function saveDate(){
+  var r=rowOf(ST.open);if(!r){ST.open=null;return true;}
+  var lastDate=isDate(r.last.date)?r.last.date:r.start;
+  if(!isDate(ST.due)){ST.err='Elige una fecha.';return false;}
+  if(ST.due<=lastDate){ST.err='Tiene que ser después de su último pago ('+fdate(lastDate)+').';return false;}
+  var e=em();if(!e){ST.err='No hay sesión.';return false;}
+  var all=L('payments',[]),ok=false;
+  all=all.map(function(p){if(p&&p.id===r.last.id){ok=true;var q={};for(var k in p)q[k]=p[k];q.reminderDate=ST.due;return q;}return p;});
+  if(!ok){ST.err='No encuentro su último pago.';return false;}
+  localStorage.setItem('nf_'+e+'_payments',JSON.stringify(all));
+  refreshApp();
+  return true;
+ }
+
+ function sig(){return [em(),raw('clients'),raw('payments'),raw('paused'),raw('cmethod'),JSON.stringify(ST),ymd(new Date())].join('§');}
+ // Sitio: en Ingresos, justo debajo del resumen del mes (_nf_hist_root + su botón «informe mensual»);
+ // si no estuviera, encima de «Previsión de renovaciones». Estilo de tarjeta copiado de la Previsión.
+ function mount(){
+  var fr=document.getElementById('_nf_forecast_root'),fcard=fr&&fr.parentElement;
+  if(!fcard||!fcard.parentElement)return null;
+  var P=fcard.parentElement,hist=document.getElementById('_nf_hist_root');
+  var mine=document.getElementById('_nf_debt_card');
+  if(!mine){
+   mine=document.createElement('div');mine.id='_nf_debt_card';
+   if(fcard.className)mine.className=fcard.className;
+   var st=fcard.getAttribute('style');if(st)mine.setAttribute('style',st);
+   var root=document.createElement('div');root.id='_nf_debt_root';mine.appendChild(root);
+  }
+  var after=null;
+  if(hist&&hist.parentElement===P){
+   after=hist;var nx=hist.nextElementSibling;
+   if(nx&&nx!==mine&&/informe mensual/i.test(nx.textContent||'')&&(nx.textContent||'').length<80)after=nx;
+  }
+  if(after){if(mine.parentElement===P&&mine.previousElementSibling===after)return mine;P.insertBefore(mine,after.nextElementSibling);}
+  else{if(mine.parentElement===P&&mine.nextElementSibling===fcard)return mine;P.insertBefore(mine,fcard);}
+  return mine;
+ }
+ function tick(force){
+  var card=mount();if(!card)return;
+  var root=document.getElementById('_nf_debt_root');if(!root)return;
+  var h=sig();if(!force&&root._dpSig===h&&root.firstChild)return;
+  var ae=document.activeElement,keep=ae&&root.contains(ae)&&ae.getAttribute?ae.getAttribute('data-dp-f'):null,pos=null;
+  if(keep){try{pos=ae.selectionStart;}catch(e){}}
+  try{render(root);root._dpSig=h;}catch(e){root.innerHTML='';try{console.warn('pendientes',e);}catch(_){}}
+  if(keep){var el=root.querySelector('[data-dp-f="'+keep+'"]');if(el){el.focus();try{if(pos!=null)el.setSelectionRange(pos,pos);}catch(e){}}}
+  if(!root._dpBound){root._dpBound=true;
+   root.addEventListener('click',function(ev){
+    var t=ev.target.closest&&ev.target.closest('[data-dp-act],[data-dp-m],[data-dp-save],[data-dp-cancel]');if(!t)return;
+    if(t.dataset.dpAct){
+     var id=t.dataset.dpId,r=rowOf(id);if(!r)return;
+     if(ST.open===id&&ST.mode===t.dataset.dpAct){ST.open=null;ST.mode=null;}
+     else{
+      var today=ymd(new Date());
+      ST.open=id;ST.mode=t.dataset.dpAct;ST.err='';
+      ST.amt=String(r.rem).replace('.',',');ST.date=today;ST.method=(r.method==='otro'?'other':r.method)||'';
+      ST.next=addD(today,30);ST.due=r.due;
+     }
+    }
+    else if(t.dataset.dpM){ST.method=t.dataset.dpM;ST.err='';}
+    else if(t.dataset.dpCancel){ST.open=null;ST.mode=null;ST.err='';}
+    else if(t.dataset.dpSave){
+     var done=t.dataset.dpSave==='pay'?savePay():saveDate();
+     if(done){ST.open=null;ST.mode=null;ST.err='';}
+    }
+    tick(true);
+   });
+   root.addEventListener('input',function(ev){
+    var f=ev.target&&ev.target.getAttribute&&ev.target.getAttribute('data-dp-f');if(!f)return;
+    ST[f]=ev.target.value;ST.err='';
+    if(f==='amt'||f==='date'){if(f==='date'&&isDate(ST.date))ST.next=addD(ST.date,30);tick(true);}
+   });
+  }
+ }
+ // Abrir el apartado desde el aviso flotante: va a Ingresos y baja hasta la tarjeta
+ window._nf_openPendientes=function(){
+  var go=function(){var c=document.getElementById('_nf_debt_card');if(!c)return false;c.scrollIntoView({behavior:'smooth',block:'start'});c.classList.remove('_dp_flash');void c.offsetWidth;c.classList.add('_dp_flash');return true;};
+  if(go())return;
+  var bs=document.querySelectorAll('button');
+  for(var i=0;i<bs.length;i++){var tx=(bs[i].textContent||'').trim();if(tx.length<24&&/(^|\s|\W)Ingresos$/.test(tx)){bs[i].click();break;}}
+  var n=0,iv=setInterval(function(){tick(true);if(go()||++n>20)clearInterval(iv);},150);
+ };
+ setInterval(function(){tick(false);},1500);
+ window.addEventListener('storage',function(){tick(false);});
+ document.addEventListener('visibilitychange',function(){if(!document.hidden)tick(false);});
+ window._nf_pendientesRender=function(){tick(true);};
 })();
 </script>
 </body>
