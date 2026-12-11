@@ -1,0 +1,35 @@
+export type Word = {
+  text: string;
+  start: number; // segundos (audio ya sin silencios)
+  end: number;
+  emph?: 0 | 1 | 2; // 1 = más grande, 2 = más grande + ROJO
+};
+
+export type Shot = {
+  src: string; // ruta dentro de public/, p. ej. lib/c045.mp4
+  from: number; // segundo del reel en el que entra
+  dur: number; // duración en el reel (s)
+  clipStart: number; // segundo del clip original donde empieza
+  rate: number; // velocidad (0.5 = cámara lenta)
+  zoom: number; // zoom base (1 = encuadre completo)
+  x: number; // foco horizontal 0..1 (0.5 = centro)
+  y: number; // foco vertical 0..1
+  kb: 'in' | 'out' | 'none'; // ken burns sutil
+  mirror?: boolean;
+};
+
+export type Box =
+  | {type: 'chip'; text: string; sub?: string; at: number; until: number; side?: 'left' | 'right'}
+  | {type: 'check'; title?: string; items: {text: string; at: number}[]; at: number; until: number}
+  | {type: 'protocolo'; keyword: string; at: number; until: number};
+
+export type ReelProps = {
+  id: string;
+  voice: string; // ruta dentro de public/
+  music?: string;
+  musicVolume?: number;
+  duration: number; // s
+  words: Word[];
+  shots: Shot[];
+  boxes: Box[];
+};

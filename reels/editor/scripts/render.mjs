@@ -1,0 +1,53 @@
+// Renderiza uno o varios reels: node scripts/render.mjs <public_dir> <out_dir> plan1.json [plan2.json ...]
+import {bundle} from '@remotion/bundler';
+import {renderMedia, selectComposition} from '@remotion/renderer';
+import {execFileSync} from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const [publicDir, outDir, ...plans] = process.argv.slice(2);
+const CHROME = process.env.REMOTION_CHROME || '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
+const MAX_MB = 29;
+
+fs.mkdirSync(outDir, {recursive: true});
+const serveUrl = await bundle({
+  entryPoint: path.join(__dirname, '../src/index.ts'),
+  publicDir: path.resolve(publicDir),
+  symlinkPublicDir: true,
+});
+
+for (const planPath of plans) {
+  const inputProps = JSON.parse(fs.readFileSync(planPath, 'utf8'));
+  const composition = await selectComposition({serveUrl, id: 'Reel', inputProps, browserExecutable: CHROME});
+  const out = path.join(outDir, `${inputProps.id}.mp4`);
+  const t0 = Date.now();
+  await renderMedia({
+    composition,
+    serveUrl,
+    codec: 'h264',
+    outputLocation: out,
+    inputProps,
+    browserExecutable: CHROME,
+    crf: 19,
+    x264Preset: 'medium',
+    audioBitrate: '192k',
+    pixelFormat: 'yuv420p',
+    concurrency: Number(process.env.CONCURRENCY || 4),
+    onProgress: ({progress}) => {
+      if (Math.round(progress * 100) % 25 === 0) process.stdout.write(`\r${inputProps.id} ${Math.round(progress * 100)}%`);
+    },
+  });
+  let mb = fs.statSync(out).size / 1e6;
+  if (mb > MAX_MB) {
+    // recomprime a bitrate fijo para quedar < 30 MB
+    const dur = inputProps.duration;
+    const kbps = Math.floor(((MAX_MB - 1) * 8000) / dur) - 200;
+    const tmp = out.replace('.mp4', '.tmp.mp4');
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-b:v', `${kbps}k`, '-maxrate', `${kbps}k`, '-bufsize', `${kbps * 2}k`, '-preset', 'medium', '-c:a', 'copy', '-movflags', '+faststart', tmp]);
+    fs.renameSync(tmp, out);
+    mb = fs.statSync(out).size / 1e6;
+  }
+  console.log(`\n${inputProps.id}: ${mb.toFixed(1)} MB en ${Math.round((Date.now() - t0) / 1000)} s -> ${out}`);
+}

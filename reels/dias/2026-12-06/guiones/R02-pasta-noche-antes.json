@@ -1,0 +1,66 @@
+{
+ "id": "R02-pasta-noche-antes",
+ "tema": "Pre-competición: carga de hidratos",
+ "gancho": "El plato de pasta de la noche antes no te salva la carrera.",
+ "locucion": "El plato de pasta de la noche antes no te salva la carrera. La carga de hidratos no es una cena gigante. Es algo que se construye en los días previos, cuando bajas el volumen de entreno y subes los hidratos. Así llegas con el depósito lleno. Si lo dejas todo para la última cena, llegas pesado, duermes peor y no llenas el depósito. La noche antes, cena normal, algo que ya conozcas y fácil de digerir. Sin experimentos. La carrera se prepara en los días anteriores, no en el último plato. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "pasta": 2,
+  "salva": 1,
+  "gigante": 2,
+  "previos": 2,
+  "pesado": 2,
+  "peor": 1,
+  "normal": 1,
+  "experimentos": 2,
+  "anteriores": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "check",
+   "ancla": "carga",
+   "titulo": "Carga bien hecha",
+   "dura_final": 2.4,
+   "items": [
+    {
+     "ancla": "previos",
+     "texto": "Días previos"
+    },
+    {
+     "ancla": "conozcas",
+     "texto": "Cena conocida"
+    },
+    {
+     "ancla": "experimentos",
+     "texto": "Sin experimentos"
+    }
+   ]
+  }
+ ],
+ "planos": [
+  "correr",
+  "comida",
+  "comida",
+  "correr",
+  "comida",
+  "competicion",
+  "correr",
+  "comida",
+  "correr",
+  "recuperacion",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "correr"
+ ],
+ "musica": "Energía media, épica/cinemática (rollo 'día de carrera'). Busca en Audio 'cinematic motivation' o un audio en tendencia. Música 10-15%.",
+ "caption": "El plato de pasta la noche antes NO te salva la carrera 🍝\n\nLa carga de hidratos no es una cena gigante. Se construye en los días previos:\n1️⃣ Bajas el volumen de entreno\n2️⃣ Subes los hidratos\n3️⃣ La noche antes: cena normal, conocida y fácil de digerir\n\nSi lo dejas todo para la última cena: llegas pesado, duermes peor y no llenas el depósito.\n\nSin experimentos antes de competir.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 106
+}

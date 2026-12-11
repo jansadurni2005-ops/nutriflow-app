@@ -1,0 +1,65 @@
+{
+ "id": "R04-batido-proteina",
+ "tema": "Recuperación: proteína",
+ "gancho": "No necesitas el batido de proteína nada más acabar de entrenar.",
+ "locucion": "No necesitas el batido de proteína nada más acabar de entrenar. La famosa ventana mágica después del entreno está sobrevalorada. Lo que más pesa en tu recuperación es cuánta proteína comes en todo el día y cómo la repartes entre tus comidas. Si después de entrenar comes en un rato, perfecto. No hace falta correr a la cocina. Y como corredor, después de una sesión dura no te olvides de lo otro: los hidratos, para recargar. Proteína para reparar, hidratos para recargar. Menos prisa por el batido y más atención al plato. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "batido": 2,
+  "mágica": 1,
+  "sobrevalorada": 2,
+  "día": 2,
+  "repartes": 2,
+  "hidratos": 2,
+  "reparar": 1,
+  "recargar": 2,
+  "plato": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "check",
+   "ancla": "pesa",
+   "titulo": "Recupera bien",
+   "dura_final": 2.4,
+   "items": [
+    {
+     "ancla": "día",
+     "texto": "Proteína en todo el día"
+    },
+    {
+     "ancla": "repartes",
+     "texto": "Repartida en comidas"
+    },
+    {
+     "ancla": "hidratos",
+     "texto": "+ hidratos tras sesión dura"
+    }
+   ]
+  }
+ ],
+ "planos": [
+  "correr",
+  "gym",
+  "comida",
+  "correr",
+  "comida",
+  "recuperacion",
+  "comida",
+  "correr",
+  "gym",
+  "comida",
+  "correr",
+  "comida",
+  "fisico",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr"
+ ],
+ "musica": "Energía media, hip hop instrumental / lo-fi con pegada. Audio en tendencia o 'hip hop instrumental'. Música 10-15%.",
+ "caption": "No necesitas el batido nada más acabar 🥤\n\nLa \"ventana mágica\" post-entreno está sobrevalorada. Lo que más pesa en tu recuperación:\n1️⃣ Cuánta proteína comes en TODO el día\n2️⃣ Cómo la repartes entre comidas\n3️⃣ Y como corredor: hidratos después de las sesiones duras\n\nProteína para reparar. Hidratos para recargar.\n\nMenos prisa por el batido y más atención al plato.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 106
+}

@@ -1,0 +1,22 @@
+# Registro de ganchos y formatos (aprendizaje)
+
+Regla: repetir lo que supera 100k visitas; descartar lo que no. Pedir números cada 3-4 días.
+
+Formato base (v1, 2026-12-06): voz de Jan + b-roll (abre corriendo) + subtítulos Anton palabra a palabra (pop) + 1-2 cajas (chip o checklist) + tarjeta final "EL PROTOCOLO" · 30-40 s · cortes 1,5-2 s · música en la app al 10-15 %.
+
+| Fecha | ID | Gancho | Tema | Estructura | Cajas | Subido | Visitas | Retención | Guard. | Compart. | "PROTOCOLO" | Decisión |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-04 | 8_hidratos (anterior) | Tu cuerpo te está pidiendo más hidratos y no te estás dando cuenta | Señales falta de hidratos | Lista 5 señales | — | sí | ? | ? | ? | ? | ? | — |
+| 2026-12-06 | R01-ayunas | Correr en ayunas no te hace más rápido. | Mito ayunas | Creencia falsa → verdad | 2 chips | | | | | | | |
+| 2026-12-06 | R02-pasta-noche-antes | El plato de pasta de la noche antes no te salva la carrera. | Carga de hidratos | Creencia falsa → verdad | Checklist 3 | | | | | | | |
+| 2026-12-06 | R03-solo-agua | Beber solo agua en las tiradas largas se te queda corto. | Hidratación / sales | Creencia falsa → verdad | 2 chips | | | | | | | |
+| 2026-12-06 | R04-batido-proteina | No necesitas el batido de proteína nada más acabar de entrenar. | Proteína / recuperación | Creencia falsa → verdad | Checklist 3 | | | | | | | |
+| 2026-12-06 | R05-cafe | El café antes de entrenar no es un vicio. Es un suplemento. | Cafeína | Creencia falsa → verdad | 2 chips | | | | | | | |
+| 2026-12-06 | R06-comer-poco | Comer poco no te hace mejor corredor. Te hace más lento. | Baja disponibilidad energética | Creencia falsa → verdad + señales | Checklist 3 | | | | | | | |
+| 2026-12-06 | R07-muro | El muro de la maratón no es mental. | Hidratos durante | Creencia falsa → verdad | 2 chips | | | | | | | |
+| 2026-12-06 | R08-desayuno-sano | Tu desayuno sano puede arruinarte la carrera. | Pre-competición | Creencia falsa → verdad | Checklist 3 | | | | | | | |
+| 2026-12-06 | R09-comer-igual | Comer igual todos los días te está frenando. | Periodización hidratos | Creencia falsa → verdad | 2 chips | | | | | | | |
+| 2026-12-06 | R10-recuperar | No te falta entreno. Te falta recuperar. | Recuperación | Creencia falsa → 3 claves | Checklist 3 | | | | | | | |
+
+## Aprendizajes
+- (pendiente de los primeros números)

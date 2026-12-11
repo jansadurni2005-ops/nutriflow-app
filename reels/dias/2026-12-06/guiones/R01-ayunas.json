@@ -1,0 +1,60 @@
+{
+ "id": "R01-ayunas",
+ "tema": "Mito: ayunas",
+ "gancho": "Correr en ayunas no te hace más rápido.",
+ "locucion": "Correr en ayunas no te hace más rápido. Te hace entrenar peor. Mucha gente cree que si sale sin desayunar, el cuerpo se adapta y luego vuela. Pero lo que te hace más rápido es poder entrenar fuerte. Y si vas a hacer series o un tempo sin combustible, las últimas repeticiones caen, el ritmo baja y la sesión pierde calidad. Y las mejoras vienen de las sesiones que haces bien. Un rodaje suave en ayunas puede tener su sitio. Una sesión clave, no. Antes de entrenar duro, algo fácil de digerir y con hidratos. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "ayunas": 2,
+  "rápido": 1,
+  "peor": 2,
+  "fuerte": 2,
+  "combustible": 2,
+  "calidad": 1,
+  "suave": 1,
+  "clave": 2,
+  "hidratos": 2,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "rodaje",
+   "texto": "Rodaje suave → ayunas OK",
+   "dura": 2.4
+  },
+  {
+   "type": "chip",
+   "ancla": "clave",
+   "texto": "Sesión clave → con hidratos",
+   "lado": "right",
+   "dura": 3.0
+  }
+ ],
+ "planos": [
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "correr",
+  "recuperacion",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "detalle",
+  "correr",
+  "comida",
+  "correr",
+  "comida",
+  "correr",
+  "correr",
+  "comida"
+ ],
+ "musica": "Energía alta. Instrumental tipo phonk/drill suave o un audio en tendencia (icono ↗ en Audio). Volumen música 10-15%.",
+ "caption": "Correr en ayunas no te hace más rápido 👇\n\nLo que te hace mejorar es poder entrenar FUERTE. Y en una sesión de series o tempo sin combustible:\n❌ Las últimas repeticiones caen\n❌ El ritmo baja\n❌ La sesión pierde calidad\n\n✅ Rodaje suave: en ayunas puede tener su sitio.\n✅ Sesión clave: llega con algo fácil de digerir y con hidratos.\n\nEntrena con gasolina, no con el depósito vacío.\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 109
+}

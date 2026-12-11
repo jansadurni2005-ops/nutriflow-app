@@ -1,0 +1,57 @@
+{
+ "id": "R03-solo-agua",
+ "tema": "Hidratación: sales",
+ "gancho": "Beber solo agua en las tiradas largas se te queda corto.",
+ "locucion": "Beber solo agua en las tiradas largas se te queda corto. Cuando sudas no pierdes solo agua. También pierdes sales, sobre todo sodio. Y si en una tirada larga o con calor solo repones agua, no estás reponiendo todo lo que se va. Por eso hay corredores que beben y aun así acaban fundidos. No es falta de piernas. La solución no es beber más. Es beber mejor: agua con sales en las sesiones largas y en los días de calor. Pruébalo en entrenos antes de usarlo en carrera. Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.",
+ "enfasis": {
+  "agua": 2,
+  "corto": 1,
+  "sales": 2,
+  "sodio": 2,
+  "calor": 1,
+  "fundidos": 2,
+  "mejor": 2,
+  "entrenos": 1,
+  "protocolo": 2
+ },
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "sales",
+   "texto": "Sudor = agua + sales",
+   "dura": 2.6
+  },
+  {
+   "type": "chip",
+   "ancla": "mejor",
+   "texto": "Sesión larga → agua con sales",
+   "lado": "right",
+   "dura": 3.0
+  }
+ ],
+ "planos": [
+  "correr",
+  "hidratacion",
+  "correr",
+  "detalle",
+  "correr",
+  "recuperacion",
+  "correr",
+  "fisico",
+  "correr",
+  "hidratacion",
+  "correr",
+  "detalle",
+  "correr",
+  "recuperacion",
+  "correr",
+  "correr",
+  "comida",
+  "correr"
+ ],
+ "musica": "Energía media-alta, veraniega/house instrumental. Audio en tendencia o 'summer house instrumental'. Música 10-15%.",
+ "caption": "Beber SOLO agua en las tiradas largas se te queda corto 💧\n\nCuando sudas no pierdes solo agua: también pierdes sales, sobre todo sodio.\n\nPor eso hay corredores que beben y aun así acaban fundidos.\n\n✅ La clave no es beber más, es beber mejor:\n→ Agua con sales en sesiones largas y días de calor\n→ Pruébalo en entrenos antes de usarlo en carrera\n\n📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.\n\n#running #corredores #nutriciondeportiva #runners #rendimiento",
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "palabras": 103
+}
