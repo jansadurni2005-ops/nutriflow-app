@@ -6560,7 +6560,7 @@ window.__nf_ren_v1=1;
 
 <script>/* __nf_renrate_v1 — Claude 11/12/2026: «Tasa de renovación» en el Resumen (debajo de «Renovaciones del mes»).
    Tasa = renuevan ÷ (renuevan + no renuevan) de los clientes a los que se les acababa el plan ese mes.
-   · De toda la vida, mes pasado y este mes (en curso), con veredicto: Baja <40% · Mejorable 40-60% · Sana 60-75% · Excelente ≥75%.
+   · De toda la vida, mes pasado y este mes (en curso), con veredicto: Baja <40% · Mejorable 40-55% · Sana 55-75% · Excelente ≥75%.
    · Mes a mes (toca un mes para ver quién renovó, quién no y quién está pendiente).
    Histórico: hasta hoy se reconstruye con las fechas de la ficha (inicio que ha saltado después del alta), los pagos de
    «Renovacion» y los ciclos de pago; bajas = clientes inactivos en el mes en que les tocaba renovar. Desde hoy, cada vez
@@ -6577,7 +6577,7 @@ window.__nf_renrate_v1=1;
  var MESL=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
  var LV=[ // umbrales de salud
   {min:75,k:'exc',t:'Excelente',i:'★'},
-  {min:60,k:'ok',t:'Sana',i:'✓'},
+  {min:55,k:'ok',t:'Sana',i:'✓'},
   {min:40,k:'mej',t:'Mejorable',i:'!'},
   {min:0,k:'low',t:'Baja',i:'✕'}];
  var ST={open:'',all:false,info:false,sig:''};
@@ -6813,7 +6813,7 @@ window.__nf_renrate_v1=1;
   var of10=Math.round(p/10);
   var msg={
    low:'Tu tasa de toda la vida es del <b>'+p+'%</b>: <b>baja</b>. Renuevan menos de '+Math.max(of10,1)+' de cada 10 clientes. Es la prioridad: videollamada antes de que acabe el plan, enseñarle sus resultados y proponerle el siguiente objetivo.',
-   mej:'Tu tasa de toda la vida es del <b>'+p+'%</b>: <b>mejorable</b>. Renuevan unos '+of10+' de cada 10 clientes. Lo sano en un servicio de nutrición 1 a 1 es a partir del <b>60%</b> (6 de cada 10).',
+   mej:'Tu tasa de toda la vida es del <b>'+p+'%</b>: <b>mejorable</b>. Renuevan unos '+of10+' de cada 10 clientes. Lo sano en un servicio de nutrición 1 a 1 es a partir del <b>55%</b> (algo más de 5 de cada 10).',
    ok:'Tu tasa de toda la vida es del <b>'+p+'%</b>: <b>sana</b>. Renuevan unos '+of10+' de cada 10 clientes. El siguiente nivel es el <b>75%</b> (excelente).',
    exc:'Tu tasa de toda la vida es del <b>'+p+'%</b>: <b>excelente</b>. Renuevan más de 7 de cada 10 clientes. Toca mantenerla.'};
   h+='<p>'+msg[l.k]+'</p>';
@@ -6823,9 +6823,9 @@ window.__nf_renrate_v1=1;
    h+='<p>Últimos '+last3.n+' meses cerrados: <b>'+p3+'%</b>'+(Math.abs(df)<3?' — igual que tu media.':df>0?' — <b>mejor</b> que tu media (+'+df+' puntos), vas en buena dirección.':' — <b>peor</b> que tu media ('+df+' puntos), ojo.')+'</p>';
   }
   if(cur.p>0){
-   var tot=cur.r+cur.b+cur.p,need=Math.ceil(0.6*tot-cur.r-1e-9),mes=MESL[+D.curM.split('-')[1]-1];
-   if(need<=0)h+='<p>Este mes ya estás en zona sana: aunque no renueve ninguno de los <b>'+cur.p+'</b> pendientes, cierras '+mes+' por encima del 60%.</p>';
-   else if(need<=cur.p)h+='<p>Este mes te quedan <b>'+cur.p+'</b> renovaciones pendientes: si renuevan <b>'+need+'</b>, cierras '+mes+' en el <b>60%</b> (sana).</p>';
+   var tot=cur.r+cur.b+cur.p,need=Math.ceil(0.55*tot-cur.r-1e-9),mes=MESL[+D.curM.split('-')[1]-1];
+   if(need<=0)h+='<p>Este mes ya estás en zona sana: aunque no renueve ninguno de los <b>'+cur.p+'</b> pendientes, cierras '+mes+' en el 55% o más.</p>';
+   else if(need<=cur.p)h+='<p>Este mes te quedan <b>'+cur.p+'</b> renovaciones pendientes: si renuevan <b>'+need+'</b>, llegas al <b>55%</b> y cierras '+mes+' en zona sana.</p>';
    else h+='<p>Este mes te quedan <b>'+cur.p+'</b> pendientes: aunque renueven todos, cerrarías '+mes+' en el <b>'+Math.round(100*(cur.r+cur.p)/tot)+'%</b>.</p>';
   }
   return h;
@@ -6859,15 +6859,15 @@ window.__nf_renrate_v1=1;
   // escala de salud con tu tasa de toda la vida
   var pl=pct(life.r,life.b);
   h+='<div class="_rr_sc"><div class="_rr_scbar">'+
-   '<span style="flex:40;background:#dc3c3d"></span><span style="flex:20;background:#fbb315"></span><span style="flex:15;background:#0aac23"></span><span style="flex:25;background:#34d399"></span>'+
+   '<span style="flex:40;background:#dc3c3d"></span><span style="flex:15;background:#fbb315"></span><span style="flex:20;background:#0aac23"></span><span style="flex:25;background:#34d399"></span>'+
    (pl!=null?'<div class="_rr_mk" style="left:'+Math.max(4,Math.min(96,pl))+'%">Tú: '+pl+'%</div>':'')+
-   '</div><div class="_rr_scl"><span style="flex:40"><b>Baja</b>0-40%</span><span style="flex:20"><b>Mejorable</b>40-60%</span><span style="flex:15"><b>Sana</b>60-75%</span><span style="flex:25"><b>Excelente</b>75%+</span></div></div>';
+   '</div><div class="_rr_scl"><span style="flex:40"><b>Baja</b>0-40%</span><span style="flex:15"><b>Mejorable</b>40-55%</span><span style="flex:20"><b>Sana</b>55-75%</span><span style="flex:25"><b>Excelente</b>75%+</span></div></div>';
   h+='<div class="_rr_vd">'+verdict(D,life,cur,last3)+'</div>';
   if(ST.info){
    h+='<div class="_rr_vd"><p><b>Cómo se calcula.</b> Cada mes miro a los clientes a los que se les acababa el plan: tasa = los que renovaron ÷ (los que renovaron + los que no). Los pendientes (aún no has marcado «Ha renovado» o «No renueva») no cuentan hasta que se decidan. Los pagos únicos y los clientes en pausa quedan fuera.</p>'+
     '<p>«De toda la vida» suma todos los meses desde '+mLabel(D.from,true)+', el primer mes completo con tus clientes en el CRM (el mes en que los pasaste está incompleto y lo dejo fuera).</p>'+
     '<p>Hasta el 11 de diciembre de 2026 el histórico está <b>reconstruido</b> con las fechas de inicio de cada ficha y los pagos de renovación, así que es una muy buena aproximación pero no exacta al 100%. Desde ese día cada renovación se registra en el momento.</p>'+
-    '<p><b>Referencia</b> (nutrición 1 a 1, planes de 3-6 meses): por debajo del 40% es baja, 40-60% mejorable, 60-75% sana y 75% o más excelente.</p></div>';
+    '<p><b>Referencia</b> (nutrición 1 a 1, planes de 3-6 meses): por debajo del 40% es baja, 40-55% mejorable, 55-75% sana y 75% o más excelente.</p></div>';
   }
   // mes a mes (el más reciente arriba)
   var rows=ms.slice().reverse(),shown=ST.all?rows:rows.slice(0,6);
