@@ -104,7 +104,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 5.5,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 177.7,
+    "YLOW": 116.0,
+    "YHIGH": 210.0
+   },
+   "ajuste": {
+    "gamma": 0.92,
+    "contraste": 1.05
+   }
   },
   {
    "id": "c009",
@@ -117,7 +126,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 9.8,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 158.1,
+    "YLOW": 91.0,
+    "YHIGH": 217.5
+   }
   },
   {
    "id": "c010",
@@ -169,7 +183,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 9.8,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 195.6,
+    "YLOW": 156.0,
+    "YHIGH": 216.0
+   },
+   "ajuste": {
+    "gamma": 0.85,
+    "contraste": 1.08
+   }
   },
   {
    "id": "c014",
@@ -195,7 +218,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 2.9,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 175.4,
+    "YLOW": 105.0,
+    "YHIGH": 223.0
+   },
+   "ajuste": {
+    "gamma": 0.92,
+    "contraste": 1.05
+   }
   },
   {
    "id": "c016",
@@ -247,7 +279,12 @@
    "alto": 2816,
    "fps": 30.0,
    "duracion": 8.3,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 141.8,
+    "YLOW": 79.0,
+    "YHIGH": 227.0
+   }
   },
   {
    "id": "c020",
@@ -312,7 +349,12 @@
    "alto": 3840,
    "fps": 60.0,
    "duracion": 6.7,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 109.6,
+    "YLOW": 23.0,
+    "YHIGH": 186.0
+   }
   },
   {
    "id": "c025",
@@ -520,7 +562,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 7.0,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 170.6,
+    "YLOW": 83.5,
+    "YHIGH": 218.0
+   },
+   "ajuste": {
+    "gamma": 0.92,
+    "contraste": 1.05
+   }
   },
   {
    "id": "c041",
@@ -585,7 +636,12 @@
    "alto": 2816,
    "fps": 58.3,
    "duracion": 6.7,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 94.2,
+    "YLOW": 34.0,
+    "YHIGH": 178.0
+   }
   },
   {
    "id": "c046",
@@ -598,7 +654,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 3.4,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 167.5,
+    "YLOW": 79.0,
+    "YHIGH": 221.0
+   },
+   "ajuste": {
+    "gamma": 0.92,
+    "contraste": 1.05
+   }
   },
   {
    "id": "c047",
@@ -611,7 +676,12 @@
    "alto": 2816,
    "fps": 57.0,
    "duracion": 6.4,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 102.5,
+    "YLOW": 26.0,
+    "YHIGH": 188.0
+   }
   },
   {
    "id": "c048",
@@ -637,7 +707,12 @@
    "alto": 2816,
    "fps": 30.0,
    "duracion": 10.6,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 141.8,
+    "YLOW": 74.0,
+    "YHIGH": 227.0
+   }
   },
   {
    "id": "c050",
@@ -650,7 +725,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 6.1,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 136.2,
+    "YLOW": 66.0,
+    "YHIGH": 202.0
+   }
   },
   {
    "id": "c051",
@@ -741,7 +821,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 9.6,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 149.7,
+    "YLOW": 65.0,
+    "YHIGH": 225.0
+   }
   },
   {
    "id": "c058",
@@ -780,7 +865,16 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 5.1,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 191.6,
+    "YLOW": 137.5,
+    "YHIGH": 221.5
+   },
+   "ajuste": {
+    "gamma": 0.85,
+    "contraste": 1.08
+   }
   },
   {
    "id": "c061",
@@ -793,7 +887,16 @@
    "alto": 1920,
    "fps": 60.2,
    "duracion": 23.6,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 192.0,
+    "YLOW": 154.0,
+    "YHIGH": 229.0
+   },
+   "ajuste": {
+    "gamma": 0.85,
+    "contraste": 1.08
+   }
   },
   {
    "id": "c062",
@@ -845,7 +948,12 @@
    "alto": 2816,
    "fps": 60.0,
    "duracion": 11.0,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 121.1,
+    "YLOW": 43.0,
+    "YHIGH": 188.5
+   }
   },
   {
    "id": "c066",
@@ -858,7 +966,17 @@
    "alto": 3840,
    "fps": 24.0,
    "duracion": 27.3,
-   "hdr": false
+   "hdr": false,
+   "luz": {
+    "YAVG": 77.0,
+    "YLOW": 55.0,
+    "YHIGH": 96.0
+   },
+   "ajuste": {
+    "gamma": 1.5,
+    "contraste": 1.2,
+    "saturacion": 1.2
+   }
   },
   {
    "id": "c067",
@@ -910,7 +1028,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 6.9,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 105.5,
+    "YLOW": 36.5,
+    "YHIGH": 159.5
+   }
   },
   {
    "id": "c071",
@@ -923,7 +1046,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 16.5,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 164.2,
+    "YLOW": 92.0,
+    "YHIGH": 212.0
+   }
   },
   {
    "id": "c072",
@@ -1079,7 +1207,16 @@
    "alto": 2816,
    "fps": 30.0,
    "duracion": 18.3,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 166.6,
+    "YLOW": 115.0,
+    "YHIGH": 212.0
+   },
+   "ajuste": {
+    "gamma": 0.92,
+    "contraste": 1.05
+   }
   },
   {
    "id": "c084",
@@ -1274,7 +1411,12 @@
    "alto": 3840,
    "fps": 30.0,
    "duracion": 14.2,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 157.9,
+    "YLOW": 87.0,
+    "YHIGH": 231.5
+   }
   },
   {
    "id": "c099",
@@ -1443,7 +1585,12 @@
    "alto": 2816,
    "fps": 30.0,
    "duracion": 24.6,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 148.0,
+    "YLOW": 86.0,
+    "YHIGH": 203.0
+   }
   },
   {
    "id": "c112",
@@ -1508,7 +1655,12 @@
    "alto": 2816,
    "fps": 57.1,
    "duracion": 5.0,
-   "hdr": true
+   "hdr": true,
+   "luz": {
+    "YAVG": 92.5,
+    "YLOW": 33.0,
+    "YHIGH": 194.5
+   }
   },
   {
    "id": "c117",

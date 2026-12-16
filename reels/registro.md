@@ -4,6 +4,8 @@ Regla: repetir lo que supera 100k visitas; descartar lo que no. Pedir números c
 
 Formato base (v1, 2026-12-06): voz de Jan + b-roll (abre corriendo) + subtítulos Anton palabra a palabra (pop) + 1-2 cajas (chip o checklist) + tarjeta final "EL PROTOCOLO" · 30-40 s · cortes 1,5-2 s · música en la app al 10-15 %.
 
+Formato v2 (2026-12-16): igual que v1 pero con luz corregida (tone-mapping HDR), subtítulos en el tercio inferior, rótulos sin cajas blancas (texto + barra roja) y CTA a pantalla oscurecida. Voz con pausas naturales.
+
 | Fecha | ID | Gancho | Tema | Estructura | Cajas | Subido | Visitas | Retención | Guard. | Compart. | "PROTOCOLO" | Decisión |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-04 | 8_hidratos (anterior) | Tu cuerpo te está pidiendo más hidratos y no te estás dando cuenta | Señales falta de hidratos | Lista 5 señales | — | sí | ? | ? | ? | ? | ? | — |
@@ -17,6 +19,9 @@ Formato base (v1, 2026-12-06): voz de Jan + b-roll (abre corriendo) + subtítulo
 | 2026-12-06 | R08-desayuno-sano | Tu desayuno sano puede arruinarte la carrera. | Pre-competición | Creencia falsa → verdad | Checklist 3 | | | | | | | |
 | 2026-12-06 | R09-comer-igual | Comer igual todos los días te está frenando. | Periodización hidratos | Creencia falsa → verdad | 2 chips | | | | | | | |
 | 2026-12-06 | R10-recuperar | No te falta entreno. Te falta recuperar. | Recuperación | Creencia falsa → 3 claves | Checklist 3 | | | | | | | |
+| 2026-12-16 | R11-comer-sano | Comer sano podría no ser suficiente para correr más rápido. | Comer para rendir (qué + cuándo) | Creencia falsa → verdad · audio de Jan | Checklist 3 + chip | | | | | | | |
+| 2026-12-16 | R11b-comer-sano-titulo | (igual) + título fijo "COMER SANO ≠ RENDIR" | Comer para rendir | Variación de montaje | 3 chips | | | | | | | |
+| 2026-12-16 | R11c-comer-sano-gancho2 | Puedes comer ensaladas, verduras, frutas… y aún así estar limitando tu rendimiento. | Comer para rendir | Variación de gancho (sin 1.ª frase) | Checklist 4 + 2 chips | | | | | | | |
 
 ## Aprendizajes
 - (pendiente de los primeros números)

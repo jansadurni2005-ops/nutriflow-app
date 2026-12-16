@@ -3,7 +3,8 @@
 python planificar.py <guion.json> <voz.(m4a|wav|mp3|ogg)> <public_dir> <plan_out.json>
 
 1. Transcribe la voz con Whisper (marcas de tiempo por palabra).
-2. Corta silencios y huecos (> 0,18 s) -> ritmo alto, cero relleno.
+2. Quita tropiezos marcados en el guion ("voz_quitar": [[ini, fin], ...] en s del audio original)
+   y acorta pausas sin dejar la voz robótica ("ritmo": "natural" por defecto, o "rapido").
 3. Alinea lo transcrito con el guion para que los subtítulos salgan bien escritos.
 4. Marca palabras clave (más grandes / en ROJO), ancla cajas a palabras.
 5. Monta la lista de planos (~1,5-2 s, cortes en arranque de palabra) desde la biblioteca,
@@ -24,12 +25,12 @@ WHISPER_DIR = os.environ.get('WHISPER_DIR')
 # Evitan cielo/plano vacío, corredor diminuto, blur o gente. Varios tramos por clip = más variedad.
 TRAMOS = {
     'c019': [(0.9, 8.0)], 'c045': [(0.5, 6.6)], 'c047': [(2.4, 6.3)], 'c049': [(3.8, 10.5)],
-    'c065': [(1.0, 10.5)], 'c066': [(1.0, 25.0)], 'c070': [(2.8, 5.6)], 'c083': [(0.9, 2.8), (11.3, 13.3)],
-    'c111': [(7.8, 9.6)], 'c116': [(0.0, 4.9)],
+    'c065': [(1.0, 10.5)], 'c066': [(1.0, 25.0)], 'c070': [(2.8, 5.6)], 'c083': [(1.6, 3.6), (11.0, 12.7)],
+    'c111': [(8.4, 10.3)], 'c116': [(0.0, 4.9)],
     'c017': [(2.0, 5.5)], 'c024': [(3.6, 5.3)], 'c025': [(1.6, 3.2)], 'c026': [(1.9, 4.0)], 'c030': [(4.2, 5.4)],
     'c058': [(5.6, 10.2)],
     'c003': [(3.0, 5.6)], 'c014': [(0.0, 4.5)], 'c022': [(10.3, 13.6)], 'c064': [(3.4, 6.3)], 'c089': [(0.0, 9.0)],
-    'c098': [(8.0, 10.5)], 'c061': [(8.0, 23.0)], 'c113': [(0.0, 4.0)], 'c052': [(0.0, 14.0)],
+    'c098': [(8.0, 10.5)], 'c013': [(0.3, 5.6)], 'c061': [(8.0, 23.0)], 'c113': [(0.0, 4.0)], 'c052': [(0.0, 14.0)],
 }
 # Planos de apertura: tú corriendo, cerca y nítido (nunca cielo ni plano vacío)
 APERTURA = ['c045', 'c116', 'c065', 'c019', 'c047', 'c049', 'c070']
@@ -60,7 +61,23 @@ def whisper_words(r):
                 ws.append({'text': txt, 'start': float(w['start']), 'end': float(w['end'])})
     return ws
 
-def cut_silences(words, src_audio, out_audio, gap=0.18, pad=0.07):
+RITMOS = {'natural': (0.30, 0.11), 'rapido': (0.18, 0.07)}  # (pausa que se respeta, margen por lado)
+
+def quitar_tramos(src, dst, quitar):
+    """Elimina del audio los tramos [ini, fin] (frases repetidas, trabas) con microfundidos."""
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src],
+                               capture_output=True, text=True, check=True).stdout)
+    keep, t = [], 0.0
+    for a, b in sorted(quitar):
+        if a > t: keep.append((t, a))
+        t = max(t, b)
+    if t < dur: keep.append((t, dur))
+    parts = [f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={max(0, b - a - 0.012):.3f}:d=0.012[k{i}]"
+             for i, (a, b) in enumerate(keep)]
+    fc = ';'.join(parts) + ';' + ''.join(f'[k{i}]' for i in range(len(keep))) + f'concat=n={len(keep)}:v=0:a=1[out]'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-ac', '1', dst], check=True)
+
+def cut_silences(words, src_audio, out_audio, gap=0.30, pad=0.11):
     """Junta tramos de voz y elimina pausas. Devuelve palabras con tiempos remapeados."""
     segs = []
     for w in words:
@@ -82,8 +99,8 @@ def cut_silences(words, src_audio, out_audio, gap=0.18, pad=0.07):
     out = [{**w, 'start': round(remap(w['start']), 3), 'end': round(remap(w['end']), 3)} for w in words]
     parts = []
     for i, (s, e) in enumerate(segs):
-        parts.append(f"[0:a]atrim={s:.3f}:{e:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0, e - s - 0.015):.3f}:d=0.015[a{i}]")
-    fc = ';'.join(parts) + ';' + ''.join(f'[a{i}]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=0:a=1,loudnorm=I=-14:TP=-1.0:LRA=9[out]'
+        parts.append(f"[0:a]atrim={s:.3f}:{e:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0, e - s - 0.025):.3f}:d=0.025[a{i}]")
+    fc = ';'.join(parts) + ';' + ''.join(f'[a{i}]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=0:a=1,highpass=f=70,loudnorm=I=-14:TP=-1.0:LRA=9[out]'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src_audio, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-ac', '1', out_audio], check=True)
     return out, round(acc, 3)
 
@@ -137,7 +154,7 @@ def pick_clip(spec, cats, used_today, uso, rng):
     pool = sorted(pool, key=lambda c: (c['calidad'] != 'A', uso.get(c['id'], 0) + rng.random() * 0.9))
     return pool[0]
 
-def build_shots(words, duration, planos, seed, uso, lib_dir=None):
+def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None):
     rng = random.Random(seed)
     cat = json.load(open(CATALOGO))['clips']
     if lib_dir:  # solo clips ya preparados en 1080x1920
@@ -155,19 +172,44 @@ def build_shots(words, duration, planos, seed, uso, lib_dir=None):
         near = [s for s in starts if target - 0.35 <= s <= target + 0.35 and s - t >= 1.2]
         t = min(near, key=lambda s: abs(s - target)) if near else target
         cuts.append(round(t, 3))
-    cuts.append(round(duration, 3))
+    # planos anclados a palabras: el corte cae justo en la palabra y se usa ese clip/categoría
+    forced, cursor = {}, 0.0
+    for tok, spec in (anclas or []):
+        w = find_word(words, tok, cursor)
+        if not w:
+            print(f"  ! ancla de plano '{tok}' no encontrada"); continue
+        a = round(max(0.0, w['start'] - 0.04), 3); cursor = w['start']
+        if a < 0.3:
+            forced[0.0] = spec; continue
+        cuts = [c for c in cuts if c == 0.0 or abs(c - a) >= 0.8]
+        cuts.append(a); forced[a] = spec
+    cuts = sorted(set(cuts))
+    # ningún plano > 2,4 s: parte los largos
+    fixed = [cuts[0]]
+    for c in cuts[1:] + [round(duration, 3)]:
+        while c - fixed[-1] > 2.4:
+            fixed.append(round(fixed[-1] + (c - fixed[-1]) / 2 if c - fixed[-1] < 3.6 else fixed[-1] + 1.8, 3))
+        fixed.append(c)
+    cuts = fixed
     shots, used_today = [], set()
+    reservados = {v for v in forced.values() if re.fullmatch(r'c\d{3}', v)}  # no gastarlos antes de su palabra
+    k_plan = 0
     plan = list(planos)
     for i in range(len(cuts) - 1):
-        spec = plan[i % len(plan)] if plan else 'correr'
+        if cuts[i] in forced:
+            spec = forced[cuts[i]]
+        else:
+            spec = plan[k_plan % len(plan)] if plan else 'correr'; k_plan += 1
         if i == 0 and not re.fullmatch(r'c\d{3}', spec):
             spec = 'correr'
         if i == 0 and spec == 'correr':
-            cand = [cid for cid in APERTURA if cid not in used_today and cid in cats['_by_id']]
+            cand = [cid for cid in APERTURA if cid not in used_today | reservados and cid in cats['_by_id']]
             cand.sort(key=lambda cid: uso.get(cid, 0) + rng.random() * 0.9)
             clip = cats['_by_id'][cand[0]]
         else:
-            clip = pick_clip(spec, cats, used_today, uso, rng)
+            clip = pick_clip(spec, cats, used_today | (reservados - {spec}), uso, rng)
+            if clip['id'] in used_today and not re.fullmatch(r'c\d{3}', spec):
+                clip = pick_clip('correr', cats, used_today, uso, rng)
         used_today.add(clip['id'])
         dur = cuts[i + 1] - cuts[i]
         slow = clip['fps'] >= 50 and clip['categoria'] in ('correr', 'detalle', 'competicion') and rng.random() < 0.6
@@ -195,10 +237,13 @@ def main():
     work = os.path.join(os.path.dirname(os.path.abspath(plan_out)), rid); os.makedirs(work, exist_ok=True)
     wav = os.path.join(work, 'voz_original.wav')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', voice, '-vn', '-ac', '1', '-ar', '48000', wav], check=True)
+    if g.get('voz_quitar'):
+        limpio = os.path.join(work, 'voz_sin_trabas.wav')
+        quitar_tramos(wav, limpio, g['voz_quitar']); wav = limpio
     r = transcribe(wav, os.path.join(work, 'whisper.json'))
     ww = whisper_words(r)
     cut_wav = os.path.join(vdir, f'{rid}.wav')
-    ww, dur_voice = cut_silences(ww, wav, cut_wav)
+    ww, dur_voice = cut_silences(ww, wav, cut_wav, *RITMOS[g.get('ritmo', 'natural')])
     words = align_to_script(ww, g['locucion'])
     # énfasis
     for w in words:
@@ -206,7 +251,7 @@ def main():
         for token, lvl in g.get('enfasis', {}).items():
             if k == norm(token) or (len(norm(token)) > 4 and k.startswith(norm(token))):
                 w['emph'] = lvl
-    end = round(dur_voice + 0.5, 3)
+    end = round(dur_voice + g.get('cierre', 0.5), 3)
     boxes, cursor = [], 0.0
     for b in g.get('cajas', []):
         w = find_word(words, b['ancla'], cursor)
@@ -228,7 +273,7 @@ def main():
     if cta:
         boxes.append({'type': 'protocolo', 'keyword': g.get('palabra_clave', 'PROTOCOLO'), 'at': round(cta['start'] - 0.1, 3), 'until': end})
     uso = load_uso()
-    shots = build_shots(words, end, g.get('planos', ['correr', 'comida']), g.get('seed', rid), uso, os.path.join(public_dir, 'lib'))
+    shots = build_shots(words, end, g.get('planos', ['correr', 'comida']), g.get('seed', rid), uso, os.path.join(public_dir, 'lib'), g.get('planos_ancla'))
     plan = {'id': rid, 'voice': f'voz/{rid}.wav', 'duration': end, 'words': words, 'shots': shots, 'boxes': boxes}
     if g.get('musica_archivo'):
         plan['music'] = g['musica_archivo']; plan['musicVolume'] = g.get('musica_volumen', 0.12)

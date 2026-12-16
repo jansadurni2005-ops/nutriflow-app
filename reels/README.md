@@ -33,3 +33,15 @@ Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `m
 2. **2-3 líneas** con la idea del reel (gancho + verdad + qué hacer). Sin rollo, sin datos inventados.
 3. **Cierre**: `👇 Solo escribe PROTOCOLO y te lo mando por DM.`
 4. 3 hashtags: `#running #corredores #nutriciondeportiva`.
+
+## Campos extra del guion (audio que manda Jan)
+- `voz_quitar`: `[[ini, fin], ...]` en segundos del audio original → quita trabas o frases repetidas (localizarlas con Whisper + energía).
+- `ritmo`: `natural` (por defecto: respeta pausas ≤ 0,30 s y deja 0,22 s en las largas) o `rapido`.
+- `planos_ancla`: `[[palabra, clip|categoría], ...]` → corte justo en esa palabra (ensaladas → plato con ensalada).
+- `cierre`: segundos que se mantiene la tarjeta de EL PROTOCOLO tras la voz (1,8 s si la voz no dice "comenta").
+
+## Estilo v2 (2026-12-16, feedback de Jan)
+- **Luz**: los clips HDR del iPhone se pasan a SDR con tone-mapping (reinhard) → no se queman cielos, platos ni caras; luego `iluminacion.py` corrige los clips muy claros u oscuros. Revisar siempre la hoja de fotogramas antes de entregar.
+- **Subtítulos**: tercio inferior (no tapan cara ni cuerpo, por encima del texto y botones de IG), palabra a palabra, blanco con contorno; clave más grande y a veces en rojo.
+- **Rótulos sin cajas blancas**: texto grande con contorno + barra roja que barre; listas que se construyen con ✓ rojos; CTA final con la imagen oscurecida y etiqueta roja "PROTOCOLO" que late.
+- **Voz natural**: se respetan pausas cortas (≤ 0,30 s) y las largas quedan en ~0,22 s; trabas/repeticiones fuera con `voz_quitar`.

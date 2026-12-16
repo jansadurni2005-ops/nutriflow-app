@@ -12,6 +12,7 @@ for p in sorted(glob.glob(os.path.join(d, 'guiones', 'R[0-9]*.json'))):
     if 'demo' in r['id']: continue
     out.append(f"\n---\n\n## {r['id']} · {r.get('tema','')}\n")
     out.append(f"**Gancho (0-2 s):** {r['gancho']}\n")
+    if r.get('variante'): out.append(f"**Versión:** {r['variante']}\n")
     out.append(f"**Guion para grabar (~{r['palabras']} palabras ≈ {round(r['palabras']/3.2)} s):**\n\n> {r['locucion']}\n")
     # beats: frases con la palabra clave en MAYÚSCULA (rojo = nivel 2)
     beats = []

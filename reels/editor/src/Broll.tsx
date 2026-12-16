@@ -43,11 +43,11 @@ export const Broll: React.FC<{shots: Shot[]}> = ({shots}) => {
           </Sequence>
         );
       })}
-      {/* velo para que el texto siempre se lea */}
+      {/* velo suave solo donde va texto (arriba rótulos, abajo subtítulos); el centro queda limpio */}
       <AbsoluteFill
         style={{
           background:
-            'linear-gradient(to bottom, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.32) 56%, rgba(0,0,0,0.32) 72%, rgba(0,0,0,0.1) 88%, rgba(0,0,0,0.25) 100%)',
+            'linear-gradient(to bottom, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.06) 24%, rgba(0,0,0,0) 46%, rgba(0,0,0,0.16) 60%, rgba(0,0,0,0.24) 74%, rgba(0,0,0,0.1) 88%, rgba(0,0,0,0.18) 100%)',
         }}
       />
     </AbsoluteFill>

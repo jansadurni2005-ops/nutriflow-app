@@ -49,7 +49,7 @@ const WordView: React.FC<{w: Word; size: number}> = ({w, size}) => {
   const scale = visible ? interpolate(s, [0, 1], [0.45, 1]) : 1;
   const lift = visible ? interpolate(s, [0, 1], [28, 0]) : 0;
   const emph = w.emph ?? 0;
-  const fs = emph ? size * 1.32 : size;
+  const fs = emph ? size * 1.28 : size;
   return (
     <span
       style={{
@@ -85,10 +85,11 @@ export const Captions: React.FC<{words: Word[]; top: number; hookUntil?: number}
   });
   if (idx < 0) return null;
   const page = pages[idx];
-  const size = page.start < hookUntil ? 142 : 124; // el gancho entra más grande
+  const size = page.start < hookUntil ? 134 : 116; // el gancho entra más grande
   return (
-    <AbsoluteFill style={{top, height: 520, justifyContent: 'center', alignItems: 'center', padding: '0 70px'}}>
-      <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', maxWidth: 960}}>
+    // tercio inferior: no tapa cara ni cuerpo y queda por encima del texto/botones de Instagram (zona segura)
+    <AbsoluteFill style={{top, height: 400, justifyContent: 'center', alignItems: 'center', padding: '0 150px 0 70px'}}>
+      <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', maxWidth: 880}}>
         {page.words.map((w, i) => (
           <WordView key={`${idx}-${i}`} w={w} size={size} />
         ))}

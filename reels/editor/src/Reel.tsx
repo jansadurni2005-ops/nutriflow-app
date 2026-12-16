@@ -13,7 +13,7 @@ export const Reel: React.FC<ReelProps> = ({voice, music, musicVolume = 0.12, wor
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       <Broll shots={shots} />
       <Boxes boxes={boxes} />
-      <Captions words={words} top={800} />
+      <Captions words={words} top={1110} />
       <Audio src={staticFile(voice)} />
       {music ? <Audio src={staticFile(music)} volume={musicVolume} /> : null}
     </AbsoluteFill>
