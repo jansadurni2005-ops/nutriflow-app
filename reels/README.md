@@ -27,3 +27,9 @@ node scripts/render.mjs $PUBLIC out planes/*.json
 python3 scripts/fichas.py ../dias/<fecha>
 ```
 Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `medium`).
+
+## Descripción (caption) — formato directo
+1. **Línea 1 = CTA**: `Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇` (es lo único que se ve sin pulsar «más»).
+2. **2-3 líneas** con la idea del reel (gancho + verdad + qué hacer). Sin rollo, sin datos inventados.
+3. **Cierre**: `👇 Solo escribe PROTOCOLO y te lo mando por DM.`
+4. 3 hashtags: `#running #corredores #nutriciondeportiva`.

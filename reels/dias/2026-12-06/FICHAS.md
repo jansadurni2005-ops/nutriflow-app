@@ -41,21 +41,17 @@ Cada ficha: gancho · guion para grabar · texto en pantalla · caption · plano
 **Caption:**
 
 ```
-Correr en ayunas no te hace más rápido 👇
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Lo que te hace mejorar es poder entrenar FUERTE. Y en una sesión de series o tempo sin combustible:
-❌ Las últimas repeticiones caen
-❌ El ritmo baja
-❌ La sesión pierde calidad
+Correr en ayunas no te hace más rápido.
+Lo que te hace mejorar es poder entrenar FUERTE.
 
-✅ Rodaje suave: en ayunas puede tener su sitio.
-✅ Sesión clave: llega con algo fácil de digerir y con hidratos.
+Rodaje suave → en ayunas puede tener su sitio.
+Sesión clave → llega con hidratos.
 
-Entrena con gasolina, no con el depósito vacío.
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -93,20 +89,15 @@ Entrena con gasolina, no con el depósito vacío.
 **Caption:**
 
 ```
-El plato de pasta la noche antes NO te salva la carrera 🍝
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-La carga de hidratos no es una cena gigante. Se construye en los días previos:
-1️⃣ Bajas el volumen de entreno
-2️⃣ Subes los hidratos
-3️⃣ La noche antes: cena normal, conocida y fácil de digerir
+La pasta de la noche antes NO te salva la carrera.
+La carga de hidratos se hace en los días previos.
+La noche antes: cena normal, conocida y fácil de digerir.
 
-Si lo dejas todo para la última cena: llegas pesado, duermes peor y no llenas el depósito.
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Sin experimentos antes de competir.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -147,19 +138,15 @@ Sin experimentos antes de competir.
 **Caption:**
 
 ```
-Beber SOLO agua en las tiradas largas se te queda corto 💧
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Cuando sudas no pierdes solo agua: también pierdes sales, sobre todo sodio.
+Beber SOLO agua en las tiradas largas se te queda corto.
+Con el sudor también pierdes sales, sobre todo sodio.
+Agua con sales en sesiones largas y días de calor. Pruébalo antes en entrenos.
 
-Por eso hay corredores que beben y aun así acaban fundidos.
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-✅ La clave no es beber más, es beber mejor:
-→ Agua con sales en sesiones largas y días de calor
-→ Pruébalo en entrenos antes de usarlo en carrera
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -198,20 +185,15 @@ Por eso hay corredores que beben y aun así acaban fundidos.
 **Caption:**
 
 ```
-No necesitas el batido nada más acabar 🥤
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-La "ventana mágica" post-entreno está sobrevalorada. Lo que más pesa en tu recuperación:
-1️⃣ Cuánta proteína comes en TODO el día
-2️⃣ Cómo la repartes entre comidas
-3️⃣ Y como corredor: hidratos después de las sesiones duras
+No necesitas el batido nada más acabar.
+Lo que más pesa: la proteína de TODO el día y cómo la repartes.
+Y tras las sesiones duras: hidratos para recargar.
 
-Proteína para reparar. Hidratos para recargar.
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Menos prisa por el batido y más atención al plato.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -252,21 +234,15 @@ Menos prisa por el batido y más atención al plato.
 **Caption:**
 
 ```
-El café antes de entrenar no es un vicio: es de los pocos suplementos con evidencia ☕
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-✅ Puede ayudarte a rendir más
-✅ Y a que el esfuerzo se haga más llevadero
+El café antes de entrenar no es un vicio: es un suplemento con evidencia.
+Pruébalo en entrenos, nunca por primera vez el día de la carrera.
+Si entrenas por la tarde, vigila el sueño.
 
-Pero:
-⚠️ Cada persona responde distinto → pruébalo en entrenos
-⚠️ Nunca por primera vez el día de la carrera
-⚠️ Si entrenas por la tarde, vigila el sueño: si te quita sueño, te quita recuperación
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Menos suplementos de moda, más de lo que funciona.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -306,23 +282,15 @@ Menos suplementos de moda, más de lo que funciona.
 **Caption:**
 
 ```
-Comer poco no te hace mejor corredor. Te hace más LENTO 🐢
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Si durante semanas comes menos energía de la que gastas:
-❌ Rindes peor en los entrenos
-❌ Recuperas peor entre sesiones
-❌ Aumenta el riesgo de lesión
+Comer poco no te hace mejor corredor. Te hace más LENTO.
+Rindes peor, recuperas peor y aumenta el riesgo de lesión.
+Come para el entreno que haces.
 
-Señales de alerta:
-→ Cansancio que no se va
-→ Piernas pesadas
-→ Entrenos que antes sacabas y ahora no
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Para correr más rápido necesitas gasolina. Come para el entreno que haces.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -362,16 +330,15 @@ Para correr más rápido necesitas gasolina. Come para el entreno que haces.
 **Caption:**
 
 ```
-El muro de la maratón no es mental. Es falta de GASOLINA ⛽
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Tu cuerpo guarda hidratos en forma de glucógeno, pero el depósito es limitado. En un esfuerzo largo se vacía… y el ritmo se desploma por mucha cabeza que le pongas.
+El muro de la maratón no es mental. Es falta de GASOLINA.
+Tu depósito de glucógeno es limitado y en un esfuerzo largo se vacía.
+Hidratos DURANTE la carrera. Y entrénalo en tus tiradas.
 
-✅ En tiradas largas y en carrera: hidratos DURANTE el esfuerzo (geles, bebida o lo que te siente bien)
-✅ Y entrénalo: practícalo en tus tiradas para que el estómago se acostumbre
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -411,20 +378,15 @@ Tu cuerpo guarda hidratos en forma de glucógeno, pero el depósito es limitado.
 **Caption:**
 
 ```
-Tu desayuno "sano" puede arruinarte la carrera 🥣
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Avena integral, frutos secos, mucha fibra… Para un día normal, genial. Para antes de competir, no tanto: la fibra y la grasa en exceso hacen la digestión más lenta y pueden darte molestias.
+Tu desayuno "sano" puede arruinarte la carrera.
+Mucha fibra y grasa = digestión más lenta y posibles molestias.
+Antes de competir: hidratos sencillos, algo ya probado y con margen.
 
-Antes de una carrera, sano = fácil de digerir:
-✅ Hidratos sencillos
-✅ Algo que ya hayas probado
-✅ Con margen de tiempo
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Nada nuevo el día de la carrera.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -463,20 +425,15 @@ Nada nuevo el día de la carrera.
 **Caption:**
 
 ```
-Comer igual todos los días te está frenando 🍽️
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Tu entreno no es igual cada día: un día de series no tiene nada que ver con un rodaje suave o un día de descanso.
-
-✅ Días duros → más hidratos para rendir y recuperar
-✅ Días suaves → menos
-
-Ajustar el plato al entreno es de lo más simple que puedes hacer para notar la diferencia.
-
+Comer igual todos los días te está frenando.
+Días duros → más hidratos. Días suaves → menos.
 Primero mira tu semana. Luego llena el plato.
 
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -519,18 +476,13 @@ Primero mira tu semana. Luego llena el plato.
 **Caption:**
 
 ```
-No te falta entreno. Te falta RECUPERAR 😮‍💨
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
 
-Entrenar es el estímulo, pero mejoras cuando te recuperas. Si encadenas sesiones sin recuperar, solo acumulas cansancio.
+No te falta entreno. Te falta RECUPERAR.
+Dormir bien. Hidratos tras las sesiones duras. Proteína repartida en el día.
+Antes de añadir kilómetros, revisa esto.
 
-3 cosas que no fallan:
-1️⃣ Dormir bien
-2️⃣ Hidratos después de las sesiones duras (recargar)
-3️⃣ Proteína repartida durante el día (reparar)
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-Antes de añadir más kilómetros, revisa esto.
-
-📩 Comenta PROTOCOLO y te envío gratis El Protocolo, mi biblioteca de nutrición para corredores.
-
-#running #corredores #nutriciondeportiva #runners #rendimiento
+#running #corredores #nutriciondeportiva
 ```
