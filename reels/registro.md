@@ -4,7 +4,7 @@ Regla: repetir lo que supera 100k visitas; descartar lo que no. Pedir números c
 
 Formato base (v1, 2026-12-06): voz de Jan + b-roll (abre corriendo) + subtítulos Anton palabra a palabra (pop) + 1-2 cajas (chip o checklist) + tarjeta final "EL PROTOCOLO" · 30-40 s · cortes 1,5-2 s · música en la app al 10-15 %.
 
-Formato v2 (2026-12-16): igual que v1 pero con luz corregida (tone-mapping HDR), subtítulos en el tercio inferior, rótulos sin cajas blancas (texto + barra roja) y CTA a pantalla oscurecida. Voz con pausas naturales.
+Formato v3 (2026-12-16): imagen natural sin filtros (HDR bien convertido), subtítulos en el tercio inferior, rótulos sin cajas blancas (texto + barra roja), CTA con etiqueta roja. Voz dopamínica: todos los silencios cortados.
 
 | Fecha | ID | Gancho | Tema | Estructura | Cajas | Subido | Visitas | Retención | Guard. | Compart. | "PROTOCOLO" | Decisión |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

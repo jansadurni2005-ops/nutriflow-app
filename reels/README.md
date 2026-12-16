@@ -36,12 +36,14 @@ Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `m
 
 ## Campos extra del guion (audio que manda Jan)
 - `voz_quitar`: `[[ini, fin], ...]` en segundos del audio original → quita trabas o frases repetidas (localizarlas con Whisper + energía).
-- `ritmo`: `natural` (por defecto: respeta pausas ≤ 0,30 s y deja 0,22 s en las largas) o `rapido`.
+- `ritmo`: `dopamina` (por defecto: corta todos los silencios por volumen), `natural` o `rapido`.
 - `planos_ancla`: `[[palabra, clip|categoría], ...]` → corte justo en esa palabra (ensaladas → plato con ensalada).
 - `cierre`: segundos que se mantiene la tarjeta de EL PROTOCOLO tras la voz (1,8 s si la voz no dice "comenta").
 
-## Estilo v2 (2026-12-16, feedback de Jan)
-- **Luz**: los clips HDR del iPhone se pasan a SDR con tone-mapping (reinhard) → no se queman cielos, platos ni caras; luego `iluminacion.py` corrige los clips muy claros u oscuros. Revisar siempre la hoja de fotogramas antes de entregar.
-- **Subtítulos**: tercio inferior (no tapan cara ni cuerpo, por encima del texto y botones de IG), palabra a palabra, blanco con contorno; clave más grande y a veces en rojo.
-- **Rótulos sin cajas blancas**: texto grande con contorno + barra roja que barre; listas que se construyen con ✓ rojos; CTA final con la imagen oscurecida y etiqueta roja "PROTOCOLO" que late.
-- **Voz natural**: se respetan pausas cortas (≤ 0,30 s) y las largas quedan en ~0,22 s; trabas/repeticiones fuera con `voz_quitar`.
+## Estilo v3 (2026-12-16, feedback de Jan)
+- **Imagen natural, SIN filtros**: los clips HDR del iPhone se convierten con el blanco a 203 nits (medios tonos como en el móvil) y solo se comprimen las altas luces (mobius) → no se queman cielos ni platos y los colores no se inventan. Nada de saturación, contraste ni viñetas.
+- **Nitidez**: zoom máximo ×1,06 (+3 % de Ken Burns), fotogramas intermedios al 100 % y vídeo final a bitrate objetivo (< 30 MB) en una sola pasada.
+- **Clips con mala luz fuera** (calidad C): oscuros/apagados (c006, c039, c066, c084, c096).
+- **Voz dopamínica**: se cortan TODOS los silencios midiendo el volumen real (umbral -33 dB, huecos de ~0,07 s); trabas fuera con `voz_quitar`. Comprobar con Whisper que no se pierde ninguna palabra.
+- **Subtítulos**: tercio inferior (no tapan cara ni cuerpo, por encima del texto y botones de IG).
+- **Rótulos sin cajas blancas**: texto con contorno + barra roja que barre; listas con ✓ rojos; CTA con etiqueta roja "PROTOCOLO" que late.

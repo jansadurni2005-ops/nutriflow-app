@@ -5,10 +5,10 @@ import type {Shot} from './types';
 const ShotView: React.FC<{shot: Shot; frames: number}> = ({shot, frames}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const kb = shot.kb === 'in' ? [1, 1.08] : shot.kb === 'out' ? [1.08, 1] : [1.02, 1.02];
+  const kb = shot.kb === 'in' ? [1, 1.03] : shot.kb === 'out' ? [1.03, 1] : [1, 1];
   const base = interpolate(frame, [0, frames], kb, {extrapolateRight: 'clamp'});
-  // "punch" de energía en el corte: entra 5% más grande y asienta en 5 frames
-  const punch = interpolate(frame, [0, 5], [1.05, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  // "punch" de energía en el corte: entra 3% más grande y asienta en 4 frames (poco zoom = nítido)
+  const punch = interpolate(frame, [0, 4], [1.03, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const scale = shot.zoom * base * punch;
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: 'black'}}>
@@ -43,13 +43,6 @@ export const Broll: React.FC<{shots: Shot[]}> = ({shots}) => {
           </Sequence>
         );
       })}
-      {/* velo suave solo donde va texto (arriba rótulos, abajo subtítulos); el centro queda limpio */}
-      <AbsoluteFill
-        style={{
-          background:
-            'linear-gradient(to bottom, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.06) 24%, rgba(0,0,0,0) 46%, rgba(0,0,0,0.16) 60%, rgba(0,0,0,0.24) 74%, rgba(0,0,0,0.1) 88%, rgba(0,0,0,0.18) 100%)',
-        }}
-      />
     </AbsoluteFill>
   );
 };

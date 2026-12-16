@@ -144,7 +144,7 @@ const Lista: React.FC<{b: Extract<Box, {type: 'check'}>}> = ({b}) => {
 const Protocolo: React.FC<{b: Extract<Box, {type: 'protocolo'}>}> = ({b}) => {
   const {visible, local, t, fps} = useLife(b.at, b.until + 1);
   if (!visible || t >= b.until) return null;
-  const dim = interpolate(local, [0, 8], [0, 0.42], {extrapolateRight: 'clamp'});
+  const dim = interpolate(local, [0, 8], [0, 0.3], {extrapolateRight: 'clamp'});
   const line = (k: number) => {
     const s = spring({frame: Math.max(0, local - k * 3), fps, config: {damping: 13, stiffness: 190}});
     return {opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'}), transform: `translateY(${interpolate(s, [0, 1], [70, 0])}px)`};

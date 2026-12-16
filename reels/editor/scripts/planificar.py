@@ -4,7 +4,8 @@ python planificar.py <guion.json> <voz.(m4a|wav|mp3|ogg)> <public_dir> <plan_out
 
 1. Transcribe la voz con Whisper (marcas de tiempo por palabra).
 2. Quita tropiezos marcados en el guion ("voz_quitar": [[ini, fin], ...] en s del audio original)
-   y acorta pausas sin dejar la voz robótica ("ritmo": "natural" por defecto, o "rapido").
+   y corta TODOS los silencios midiendo el volumen real ("ritmo": "dopamina" por defecto: huecos de ~0,08 s;
+   "natural" o "rapido" usan las marcas de Whisper).
 3. Alinea lo transcrito con el guion para que los subtítulos salgan bien escritos.
 4. Marca palabras clave (más grandes / en ROJO), ancla cajas a palabras.
 5. Monta la lista de planos (~1,5-2 s, cortes en arranque de palabra) desde la biblioteca,
@@ -62,6 +63,47 @@ def whisper_words(r):
     return ws
 
 RITMOS = {'natural': (0.30, 0.11), 'rapido': (0.18, 0.07)}  # (pausa que se respeta, margen por lado)
+
+def cut_silences_energia(words, src_audio, out_audio, umbral_db=-33, min_sil=0.07, pad=0.035):
+    """Detecta silencios por volumen (ffmpeg silencedetect) y los elimina dejando ~2*pad de aire.
+    Ritmo continuo, sin huecos muertos; nunca corta voz porque solo quita lo que está por debajo del umbral."""
+    txt = subprocess.run(['ffmpeg', '-v', 'info', '-i', src_audio, '-af', f'silencedetect=noise={umbral_db}dB:d={min_sil}', '-f', 'null', '-'],
+                         capture_output=True, text=True).stderr
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src_audio],
+                               capture_output=True, text=True, check=True).stdout)
+    sil, s0 = [], None
+    for line in txt.splitlines():
+        m = re.search(r'silence_start: ([\d.]+)', line)
+        if m: s0 = float(m.group(1))
+        m = re.search(r'silence_end: ([\d.]+)', line)
+        if m and s0 is not None: sil.append((s0, float(m.group(1)))); s0 = None
+    if s0 is not None: sil.append((s0, dur))
+    segs, t = [], 0.0
+    for a, b in sil:
+        lo, hi = (a + pad if a > 0.01 else a), (b - pad if b < dur - 0.01 else b)
+        if hi > lo and lo > t: segs.append([t, lo])
+        t = max(t, hi)
+    if t < dur: segs.append([t, dur])
+    segs = [s for s in segs if s[1] - s[0] > 0.03]
+    offs, acc = [], 0.0
+    for s, e in segs:
+        offs.append((s, e, acc)); acc += e - s
+    def remap(x):
+        for s, e, a in offs:
+            if s - 1e-6 <= x <= e + 1e-6:
+                return a + (x - s)
+        best = min(offs, key=lambda o: min(abs(x - o[0]), abs(x - o[1])))
+        return best[2] + (min(max(x, best[0]), best[1]) - best[0])
+    out = []
+    for w in words:
+        st, en = remap(w['start']), remap(w['end'])
+        out.append({**w, 'start': round(st, 3), 'end': round(max(en, st + 0.06), 3)})
+    parts = [f"[0:a]atrim={s:.3f}:{e:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.008,afade=t=out:st={max(0, e - s - 0.01):.3f}:d=0.01[a{i}]"
+             for i, (s, e) in enumerate(segs)]
+    fc = ';'.join(parts) + ';' + ''.join(f'[a{i}]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=0:a=1,highpass=f=70,loudnorm=I=-14:TP=-1.0:LRA=9[out]'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src_audio, '-filter_complex', fc, '-map', '[out]', '-ar', '48000', '-ac', '1', out_audio], check=True)
+    print(f"  silencios: {len(sil)} huecos quitados, {dur:.1f} s -> {acc:.1f} s")
+    return out, round(acc, 3)
 
 def quitar_tramos(src, dst, quitar):
     """Elimina del audio los tramos [ini, fin] (frases repetidas, trabas) con microfundidos."""
@@ -223,7 +265,7 @@ def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None):
         start = round(rng.uniform(lo, max(lo, hi - need)), 2)
         shots.append({
             'src': f"lib/{clip['id']}.mp4", 'clip': clip['id'], 'from': cuts[i], 'dur': round(dur, 3),
-            'clipStart': start, 'rate': rate, 'zoom': round(rng.choice([1.0, 1.06, 1.12, 1.2]), 2),
+            'clipStart': start, 'rate': rate, 'zoom': round(rng.choice([1.0, 1.0, 1.03, 1.06]), 2),  # poco zoom = imagen nítida
             'x': round(rng.uniform(0.38, 0.62), 2), 'y': round(rng.uniform(0.4, 0.6), 2),
             'kb': rng.choice(['in', 'out']), 'mirror': clip['categoria'] in ('comida',) and rng.random() < 0.35,
         })
@@ -243,7 +285,11 @@ def main():
     r = transcribe(wav, os.path.join(work, 'whisper.json'))
     ww = whisper_words(r)
     cut_wav = os.path.join(vdir, f'{rid}.wav')
-    ww, dur_voice = cut_silences(ww, wav, cut_wav, *RITMOS[g.get('ritmo', 'natural')])
+    ritmo = g.get('ritmo', 'dopamina')
+    if ritmo == 'dopamina':
+        ww, dur_voice = cut_silences_energia(ww, wav, cut_wav)
+    else:
+        ww, dur_voice = cut_silences(ww, wav, cut_wav, *RITMOS[ritmo])
     words = align_to_script(ww, g['locucion'])
     # énfasis
     for w in words:
