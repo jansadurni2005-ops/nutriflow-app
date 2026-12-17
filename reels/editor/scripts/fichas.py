@@ -57,5 +57,11 @@ for p in textos:
         elif t == 'protocolo': out.append(f"- COMENTA **{r.get('palabra_clave','PROTOCOLO')}** y te envío EL PROTOCOLO por DM")
     out.append(f"\n**Música:** {r['musica']}\n")
     out.append("**Caption:**\n\n```\n" + r['caption'] + "\n```\n")
+for p in sorted(glob.glob(os.path.join(d, 'guiones', 'B[0-9]*.json'))):
+    r = json.load(open(p))
+    out.append(f"\n---\n\n## {r['id']} · BÁSICO\n")
+    out.append(f"**Frase:** {r['gancho']}  \n**Prueba:** {r.get('tipo_gancho','')} · {r.get('estilo','')}\n")
+    out.append(f"**Música:** {r['musica']}\n")
+    out.append("**Descripción:**\n\n```\n" + r['caption'] + "\n```\n")
 open(os.path.join(d, 'FICHAS.md'), 'w').write('\n'.join(out))
 print('ok', os.path.join(d, 'FICHAS.md'))

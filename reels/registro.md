@@ -29,6 +29,18 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-17 | T03-dia-carrera-nada-nuevo | ¿Por qué el día de la carrera rindes peor que en los entrenos? | Nutrición día de competición | SIN VOZ · pregunta → errores ✕ → regla | Lista ✕3 + lista ✓3 | | | | | | | |
 | 2026-12-17 | T04-suplemento-gratis-dormir | ¿Cuál es el suplemento gratis que muchos corredores descuidan? | Sueño y recuperación | SIN VOZ · adivinanza + cuenta 3-2-1 | Lista 3 | | | | | | | |
 | 2026-12-17 | T05-hidratos-o-proteina | Después de un entreno duro… ¿hidratos o proteína? | Recuperación hidratos + proteína | SIN VOZ · elige una + cuenta 3-2-1 | Lista 3 | | | | | | | |
+| 2026-12-17 | B01-que-comer-despues-de-correr | Qué comer después de correr (y qué evitar) | Qué comer después de correr: | BÁSICO · curiosidad · serif blanca | — | | | | | | | |
+| 2026-12-17 | B02-3-errores-marcas | 3 errores que no te dejan mejorar tus marcas | 3 errores que no te dejan mejorar tus ma | BÁSICO · lista · serif roja + sans blanca mayúsculas | — | | | | | | | |
+| 2026-12-17 | B03-km30-empezo-el-viernes | Si te quedas vacío en el km 30, el problema empezó el viernes | Si te quedas vacío en el km 30, el probl | BÁSICO · causa oculta en el tiempo · serif blanca | — | | | | | | | |
+| 2026-12-17 | B04-desayuno-que-arruina-la-carrera | El desayuno que te arruina la carrera es el que nunca has probado | El día de la carrera tu estómago también | BÁSICO · paradoja · sans blanca (Clásica) | — | | | | | | | |
+| 2026-12-17 | B05-series-en-ayunas-medio-gas | series en ayunas = series a medio gas | Correr en ayunas no es igual para todos  | BÁSICO · ecuación (réplica de "limitar el azúcar = limitar rendimiento") · roja con contorno blanco | — | | | | | | | |
+| 2026-12-17 | B06-tu-cafe-no-es-un-vicio | Tu café antes de entrenar no es un vicio | La cafeína es de las ayudas para el rend | BÁSICO · reencuadre de una creencia · serif blanca | — | | | | | | | |
+| 2026-12-17 | B07-entrenas-a-las-7-no-te-entra-nada | ¿Entrenas a las 7 de la mañana y no te entra nada? | Si entrenas temprano y no te entra comid | BÁSICO · segmentación + problema · sans blanca (Clásica) | — | | | | | | | |
+| 2026-12-17 | B08-entrenas-mas-rindes-peor | Entrenas más que nunca y rindes peor que nunca | Si has subido entrenos y sigues comiendo | BÁSICO · paradoja de esfuerzo · sans blanca (Clásica) | — | | | | | | | |
+| 2026-12-17 | B09-miedo-al-azucar | Le tienes miedo al azúcar… y es tu gasolina en carrera | En una carrera larga, el azúcar es energ | BÁSICO · creencia/miedo (variación de tu reel del azúcar) · roja con contorno blanco | — | | | | | | | |
+| 2026-12-17 | B10-4-errores-recuperar-peor | 4 errores que te hacen recuperar peor | 4 errores que te hacen recuperar peor: | BÁSICO · lista N ERRORES (réplica de "5 ERRORES") · serif roja + sans blanca mayúsculas | — | | | | | | | |
 
 ## Aprendizajes
+- Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.
+- Método de test (BÁSICO): cada reel prueba un tipo de gancho y un estilo de letra. A las 48-72 h, con números: el que funcione → 3 variaciones (mismo gancho/otro tema, mismo tema/otro gancho, mismo texto/otro clip). El que no → se descarta.
 - (pendiente de los primeros números)

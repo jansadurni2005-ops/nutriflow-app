@@ -1,0 +1,46 @@
+{
+ "id": "B03-km30-empezo-el-viernes",
+ "tipo_gancho": "causa oculta en el tiempo",
+ "estilo": "serif blanca",
+ "gancho": "Si te quedas vacío en el km 30, el problema empezó el viernes",
+ "duration": 7.5,
+ "shots": [
+  {
+   "src": "lib/c049.mp4",
+   "clip": "c049",
+   "from": 0,
+   "dur": 7.5,
+   "clipStart": 3.4,
+   "rate": 0.92,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si te quedas vacío en el km 30,\nel problema empezó el viernes",
+   "at": 0,
+   "until": 4.6,
+   "font": "serif",
+   "weight": 700,
+   "size": 60,
+   "y": 1130,
+   "maxWidth": 980
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.6,
+   "until": 7.5,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi te quedas vacío en el km 30, el problema no empezó en la carrera.\nEmpezó en los días previos.\n\n✅ Días antes: sube los hidratos (arroz, pasta, pan, patata…) y baja la fibra para que te sienten bien.\n✅ La noche antes: cena normal y conocida. No es una cena 'especial'.\n✅ Durante: hidratos también (geles, bebida, dátiles…), probados antes en tus tiradas.\n\nSi llegas con el depósito a medias, el muro llega antes.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Épica/cinemática (rollo película). Una canción conocida que suba.",
+ "formato": "basico"
+}

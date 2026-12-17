@@ -1,0 +1,46 @@
+{
+ "id": "B08-entrenas-mas-rindes-peor",
+ "tipo_gancho": "paradoja de esfuerzo",
+ "estilo": "sans blanca (Clásica)",
+ "gancho": "Entrenas más que nunca y rindes peor que nunca",
+ "duration": 7.0,
+ "shots": [
+  {
+   "src": "lib/c010.mp4",
+   "clip": "c010",
+   "from": 0,
+   "dur": 7.0,
+   "clipStart": 4.0,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Entrenas más que nunca\ny rindes peor que nunca",
+   "at": 0,
+   "until": 4.2,
+   "font": "sans",
+   "weight": 700,
+   "size": 62,
+   "y": 640,
+   "maxWidth": 980
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.2,
+   "until": 7.0,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi has subido entrenos y sigues comiendo igual, puede que te falte energía.\n\nSeñales:\n• Piernas pesadas incluso en rodajes\n• Te cuesta recuperar de una sesión a otra\n• Ritmos que antes controlabas ahora te cuestan\n• Más cansancio general\n\nComer para entrenar no es un capricho: es parte del entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Melancólica/épica (tu rollo 'Time').",
+ "formato": "basico"
+}

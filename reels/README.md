@@ -60,10 +60,12 @@ node editor/scripts/render.mjs <public> <out> <planes>/T01-x.json      # usa la 
 ```
 Los MP4 salen sin audio: la música se pone en Instagram (audio en tendencia, al 100 %).
 
-## Reels "frase" (estilo de Jan) — `formato: "frase"`
+## Reels BÁSICOS (estilo de Jan) — cuando Jan dice «básico» → `formato: "basico"`
 
-Como los que sube Jan: 1-2 clips naturales (sin zoom ni efectos), una sola frase con letra tipo Instagram
+5-10 s. Como los que sube Jan: 1-2 clips naturales (sin zoom ni efectos), una sola frase con letra tipo Instagram
 (serif blanca, sans "Clásica" o "N ERRORES" en serif roja + sans blanca en mayúsculas), sin animaciones,
-y al final "lee la descripción". El contenido va en la descripción. 8-9 s para que se vea en bucle.
-El guion (`dias/<fecha>/guiones/F0X-*.json`) ya es el plan: `shots` + `textos` → `node editor/scripts/render.mjs <public> <out> guion.json`.
+y al final "lee la descripción". El contenido va en la descripción (que empieza con el CTA de PROTOCOLO).
+Texto siempre sobre zona limpia (cielo, pista, camiseta oscura, agua), nunca tapando la cara ni en el 20 % inferior (UI de Instagram).
+Ganchos concretos y nada genéricos; cada uno prueba un `tipo_gancho` y un `estilo` (se apuntan en registro.md).
+El guion (`dias/<fecha>/guiones/B0X-*.json`) ya es el plan: `shots` + `textos` → `node editor/scripts/render.mjs <public> <out> guion.json`.
 Música: canción conocida o en tendencia, en la app.

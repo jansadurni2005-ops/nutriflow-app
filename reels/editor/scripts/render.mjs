@@ -10,6 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const [publicDir, outDir, ...plans] = process.argv.slice(2);
 const CHROME = process.env.REMOTION_CHROME || '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const MAX_MB = 29;
+const MAX_KBPS = 16000; // de sobra para 1080x1920; en vídeos cortos evita archivos enormes
 
 fs.mkdirSync(outDir, {recursive: true});
 const serveUrl = await bundle({
@@ -31,7 +32,7 @@ for (const planPath of plans) {
     inputProps,
     browserExecutable: CHROME,
     jpegQuality: 100,
-    videoBitrate: `${Math.floor(((MAX_MB - 1.2) * 8000) / inputProps.duration) - 220}k`,
+    videoBitrate: `${Math.min(MAX_KBPS, Math.floor(((MAX_MB - 1.2) * 8000) / inputProps.duration) - 220)}k`,
     x264Preset: 'slow',
     audioBitrate: '192k',
     pixelFormat: 'yuv420p',
@@ -44,7 +45,7 @@ for (const planPath of plans) {
   if (mb > MAX_MB) {
     // recomprime a bitrate fijo para quedar < 30 MB
     const dur = inputProps.duration;
-    const kbps = Math.floor(((MAX_MB - 1) * 8000) / dur) - 200;
+    const kbps = Math.min(MAX_KBPS, Math.floor(((MAX_MB - 1) * 8000) / dur) - 200);
     const tmp = out.replace('.mp4', '.tmp.mp4');
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-b:v', `${kbps}k`, '-maxrate', `${kbps}k`, '-bufsize', `${kbps * 2}k`, '-preset', 'medium', '-c:a', 'copy', '-movflags', '+faststart', tmp]);
     fs.renameSync(tmp, out);

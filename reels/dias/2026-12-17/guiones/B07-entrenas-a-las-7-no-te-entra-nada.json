@@ -1,0 +1,46 @@
+{
+ "id": "B07-entrenas-a-las-7-no-te-entra-nada",
+ "tipo_gancho": "segmentación + problema",
+ "estilo": "sans blanca (Clásica)",
+ "gancho": "¿Entrenas a las 7 de la mañana y no te entra nada?",
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c112.mp4",
+   "clip": "c112",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 0.0,
+   "rate": 0.75,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Entrenas a las 7 de la mañana\ny no te entra nada?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 560,
+   "maxWidth": 980
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.0,
+   "until": 6.5,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 760
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi entrenas temprano y no te entra comida:\n\n✅ Algo pequeño y fácil de digerir: plátano, tostada con miel o mermelada, dátiles, tortitas de arroz…\n✅ Rodaje suave y corto → puede que no necesites nada.\n✅ Series o tirada larga → mejor no ir vacío.\n\nTu estómago también se entrena: empieza con poco y ve probando.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Mañanero y tranquilo (acústica o lo-fi).",
+ "formato": "basico"
+}
