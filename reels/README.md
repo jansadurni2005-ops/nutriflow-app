@@ -59,3 +59,11 @@ python3 editor/scripts/planificar_texto.py dias/<fecha>/guiones/T01-x.json <publ
 node editor/scripts/render.mjs <public> <out> <planes>/T01-x.json      # usa la composición "Texto"
 ```
 Los MP4 salen sin audio: la música se pone en Instagram (audio en tendencia, al 100 %).
+
+## Reels "frase" (estilo de Jan) — `formato: "frase"`
+
+Como los que sube Jan: 1-2 clips naturales (sin zoom ni efectos), una sola frase con letra tipo Instagram
+(serif blanca, sans "Clásica" o "N ERRORES" en serif roja + sans blanca en mayúsculas), sin animaciones,
+y al final "lee la descripción". El contenido va en la descripción. 8-9 s para que se vea en bucle.
+El guion (`dias/<fecha>/guiones/F0X-*.json`) ya es el plan: `shots` + `textos` → `node editor/scripts/render.mjs <public> <out> guion.json`.
+Música: canción conocida o en tendencia, en la app.

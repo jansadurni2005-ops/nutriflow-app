@@ -16,6 +16,7 @@ export type Shot = {
   y: number; // foco vertical 0..1
   kb: 'in' | 'out' | 'none'; // ken burns sutil
   mirror?: boolean;
+  punch?: boolean; // false = corte limpio, sin zoom de entrada
 };
 
 export type Box =
@@ -49,3 +50,22 @@ export type TextoProps = {
   cards: Card[];
   boxes: Box[];
 };
+
+// Reels "frase" (estilo de Jan): uno o pocos clips + una frase con letra tipo Instagram, sin animaciones.
+export type Texto = {
+  text: string;
+  at: number;
+  until: number;
+  font: 'sans' | 'serif' | 'times';
+  size: number;
+  y: number; // centro vertical (px)
+  weight?: number;
+  color?: string;
+  outline?: string;
+  shadow?: boolean;
+  lineHeight?: number;
+  tracking?: number;
+  maxWidth?: number;
+};
+
+export type FraseProps = {id: string; duration: number; shots: Shot[]; textos: Texto[]};

@@ -8,7 +8,7 @@ const ShotView: React.FC<{shot: Shot; frames: number}> = ({shot, frames}) => {
   const kb = shot.kb === 'in' ? [1, 1.03] : shot.kb === 'out' ? [1.03, 1] : [1, 1];
   const base = interpolate(frame, [0, frames], kb, {extrapolateRight: 'clamp'});
   // "punch" de energía en el corte: entra 3% más grande y asienta en 4 frames (poco zoom = nítido)
-  const punch = interpolate(frame, [0, 4], [1.03, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const punch = shot.punch === false ? 1 : interpolate(frame, [0, 4], [1.03, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const scale = shot.zoom * base * punch;
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: 'black'}}>
