@@ -31,6 +31,7 @@ TRAMOS = {
     'c017': [(2.0, 5.5)], 'c024': [(3.6, 5.3)], 'c025': [(1.6, 3.2)], 'c026': [(1.9, 4.0)], 'c030': [(4.2, 5.4)],
     'c058': [(5.6, 10.2)],
     'c003': [(3.0, 5.6)], 'c014': [(0.0, 4.5)], 'c022': [(10.3, 13.6)], 'c064': [(3.4, 6.3)], 'c089': [(0.0, 9.0)],
+    'c091': [(0.8, 4.4)],  # solo se ve la taza aquí (después: cara sin taza)
     'c098': [(8.0, 10.5)], 'c013': [(0.3, 5.6)], 'c061': [(8.0, 23.0)], 'c113': [(0.0, 4.0)], 'c052': [(0.0, 14.0)],
 }
 # Planos de apertura: tú corriendo, cerca y nítido (nunca cielo ni plano vacío)
@@ -184,19 +185,26 @@ def find_word(words, token, after=0.0):
 def load_uso():
     return json.load(open(USO)) if os.path.exists(USO) else {}
 
-def pick_clip(spec, cats, used_today, uso, rng):
+def pick_clip(spec, cats, used_today, uso, rng, orden=None):
     if re.fullmatch(r'c\d{3}', spec):
         return cats['_by_id'][spec]
     pool = cats.get(spec, [])
     if not pool:
         print(f'  ! sin clips de "{spec}" en la biblioteca: uso "correr"')
         pool = cats.get('correr', [])
-    pool = [c for c in pool if c['id'] not in used_today] or pool
+    libres = [c for c in pool if c['id'] not in used_today]
+    if not libres and orden:
+        # todos usados en este reel: el que hace más rato que salió (nunca uno de los 3 últimos)
+        recientes = orden[-3:]
+        cand = [c for c in pool if c['id'] not in recientes] or pool
+        return min(cand, key=lambda c: (max(i for i, x in enumerate(orden) if x == c['id']) if c['id'] in orden else -1))
+    pool = libres or pool
     # prioriza calidad A y lo menos usado últimamente
     pool = sorted(pool, key=lambda c: (c['calidad'] != 'A', uso.get(c['id'], 0) + rng.random() * 0.9))
     return pool[0]
 
-def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None):
+def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None, heredar=False):
+    """heredar=True: los cortes intermedios siguen la categoría del último plano anclado (reels de texto)."""
     rng = random.Random(seed)
     cat = json.load(open(CATALOGO))['clips']
     if lib_dir:  # solo clips ya preparados en 1080x1920
@@ -233,13 +241,17 @@ def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None):
             fixed.append(round(fixed[-1] + (c - fixed[-1]) / 2 if c - fixed[-1] < 3.6 else fixed[-1] + 1.8, 3))
         fixed.append(c)
     cuts = fixed
-    shots, used_today = [], set()
+    shots, used_today, orden = [], set(), []
     reservados = {v for v in forced.values() if re.fullmatch(r'c\d{3}', v)}  # no gastarlos antes de su palabra
     k_plan = 0
+    last_cat = None
     plan = list(planos)
     for i in range(len(cuts) - 1):
         if cuts[i] in forced:
             spec = forced[cuts[i]]
+            last_cat = cats['_by_id'][spec]['categoria'] if re.fullmatch(r'c\d{3}', spec) and spec in cats['_by_id'] else spec
+        elif heredar and last_cat:
+            spec = last_cat
         else:
             spec = plan[k_plan % len(plan)] if plan else 'correr'; k_plan += 1
         if i == 0 and not re.fullmatch(r'c\d{3}', spec):
@@ -249,10 +261,10 @@ def build_shots(words, duration, planos, seed, uso, lib_dir=None, anclas=None):
             cand.sort(key=lambda cid: uso.get(cid, 0) + rng.random() * 0.9)
             clip = cats['_by_id'][cand[0]]
         else:
-            clip = pick_clip(spec, cats, used_today | (reservados - {spec}), uso, rng)
-            if clip['id'] in used_today and not re.fullmatch(r'c\d{3}', spec):
-                clip = pick_clip('correr', cats, used_today, uso, rng)
-        used_today.add(clip['id'])
+            clip = pick_clip(spec, cats, used_today | (reservados - {spec}), uso, rng, orden)
+            if clip['id'] in used_today and not re.fullmatch(r'c\d{3}', spec) and spec != 'correr':
+                clip = pick_clip('correr', cats, used_today, uso, rng, orden)
+        used_today.add(clip['id']); orden.append(clip['id'])
         dur = cuts[i + 1] - cuts[i]
         slow = clip['fps'] >= 50 and clip['categoria'] in ('correr', 'detalle', 'competicion') and rng.random() < 0.6
         rate = 0.5 if slow else (0.85 if clip['categoria'] == 'correr' and rng.random() < 0.3 else 1.0)

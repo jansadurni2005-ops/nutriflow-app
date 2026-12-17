@@ -129,7 +129,7 @@ const Lista: React.FC<{b: Extract<Box, {type: 'check'}>}> = ({b}) => {
                   flexShrink: 0,
                 }}
               >
-                ✓
+                {b.mark === 'x' ? '✕' : '✓'}
               </div>
               <div style={{fontFamily: ANTON, fontSize: 88, color: 'white', lineHeight: 1.05, ...outline(88)}}>{it.text.toUpperCase()}</div>
             </div>

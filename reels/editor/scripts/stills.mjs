@@ -9,7 +9,7 @@ const [publicDir, planPath, outDir, ...times] = process.argv.slice(2);
 const CHROME = process.env.REMOTION_CHROME || '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const inputProps = JSON.parse(fs.readFileSync(planPath, 'utf8'));
 const serveUrl = await bundle({entryPoint: path.join(__dirname, '../src/index.ts'), publicDir: path.resolve(publicDir), symlinkPublicDir: true});
-const composition = await selectComposition({serveUrl, id: 'Reel', inputProps, browserExecutable: CHROME});
+const composition = await selectComposition({serveUrl, id: inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
 fs.mkdirSync(outDir, {recursive: true});
 for (const t of times) {
   const out = path.join(outDir, `${inputProps.id}_${t}.jpg`);

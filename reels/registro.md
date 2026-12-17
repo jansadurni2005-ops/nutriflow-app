@@ -6,6 +6,8 @@ Formato base (v1, 2026-12-06): voz de Jan + b-roll (abre corriendo) + subtítulo
 
 Formato v3 (2026-12-16): imagen natural sin filtros (HDR bien convertido), subtítulos en el tercio inferior, rótulos sin cajas blancas (texto + barra roja), CTA con etiqueta roja. Voz dopamínica: todos los silencios cortados.
 
+Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda fijada arriba) → intriga → respuesta en rojo que entra de golpe → lista → PROTOCOLO. Algunos con cuenta atrás 3-2-1 para que la gente piense su respuesta. ~30 s. Música en la app al 100 %.
+
 | Fecha | ID | Gancho | Tema | Estructura | Cajas | Subido | Visitas | Retención | Guard. | Compart. | "PROTOCOLO" | Decisión |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-04 | 8_hidratos (anterior) | Tu cuerpo te está pidiendo más hidratos y no te estás dando cuenta | Señales falta de hidratos | Lista 5 señales | — | sí | ? | ? | ? | ? | ? | — |
@@ -22,6 +24,11 @@ Formato v3 (2026-12-16): imagen natural sin filtros (HDR bien convertido), subt�
 | 2026-12-16 | R11-comer-sano | Comer sano podría no ser suficiente para correr más rápido. | Comer para rendir (qué + cuándo) | Creencia falsa → verdad · audio de Jan | Checklist 3 + chip | | | | | | | |
 | 2026-12-16 | R11b-comer-sano-titulo | (igual) + título fijo "COMER SANO ≠ RENDIR" | Comer para rendir | Variación de montaje | 3 chips | | | | | | | |
 | 2026-12-16 | R11c-comer-sano-gancho2 | Puedes comer ensaladas, verduras, frutas… y aún así estar limitando tu rendimiento. | Comer para rendir | Variación de gancho (sin 1.ª frase) | Checklist 4 + 2 chips | | | | | | | |
+| 2026-12-17 | T01-vacio-ultimos-km | ¿Por qué te quedas vacío en los últimos kilómetros? | Glucógeno en esfuerzos largos | SIN VOZ · pregunta → intriga → respuesta | Lista 3 | | | | | | | |
+| 2026-12-17 | T02-ayunas-depende | ¿Entrenar en ayunas te hace mejor corredor? | Ayunas vs calidad del entreno | SIN VOZ · pregunta → "depende" → respuesta | Lista 3 | | | | | | | |
+| 2026-12-17 | T03-dia-carrera-nada-nuevo | ¿Por qué el día de la carrera rindes peor que en los entrenos? | Nutrición día de competición | SIN VOZ · pregunta → errores ✕ → regla | Lista ✕3 + lista ✓3 | | | | | | | |
+| 2026-12-17 | T04-suplemento-gratis-dormir | ¿Cuál es el suplemento gratis que muchos corredores descuidan? | Sueño y recuperación | SIN VOZ · adivinanza + cuenta 3-2-1 | Lista 3 | | | | | | | |
+| 2026-12-17 | T05-hidratos-o-proteina | Después de un entreno duro… ¿hidratos o proteína? | Recuperación hidratos + proteína | SIN VOZ · elige una + cuenta 3-2-1 | Lista 3 | | | | | | | |
 
 ## Aprendizajes
 - (pendiente de los primeros números)

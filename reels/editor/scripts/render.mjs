@@ -20,7 +20,7 @@ const serveUrl = await bundle({
 
 for (const planPath of plans) {
   const inputProps = JSON.parse(fs.readFileSync(planPath, 'utf8'));
-  const composition = await selectComposition({serveUrl, id: 'Reel', inputProps, browserExecutable: CHROME});
+  const composition = await selectComposition({serveUrl, id: inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
   const out = path.join(outDir, `${inputProps.id}.mp4`);
   const t0 = Date.now();
   await renderMedia({

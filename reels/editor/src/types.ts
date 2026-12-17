@@ -20,7 +20,7 @@ export type Shot = {
 
 export type Box =
   | {type: 'chip'; text: string; sub?: string; at: number; until: number; side?: 'left' | 'right'}
-  | {type: 'check'; title?: string; items: {text: string; at: number}[]; at: number; until: number}
+  | {type: 'check'; title?: string; items: {text: string; at: number}[]; at: number; until: number; mark?: 'check' | 'x'}
   | {type: 'protocolo'; keyword: string; at: number; until: number};
 
 export type ReelProps = {
@@ -31,5 +31,21 @@ export type ReelProps = {
   duration: number; // s
   words: Word[];
   shots: Shot[];
+  boxes: Box[];
+};
+
+// Reels de solo texto (sin voz): tarjetas que se suceden sobre el b-roll.
+export type Card =
+  | {type: 'hook'; text: string; sub?: string; at: number; until: number}
+  | {type: 'beat'; text: string; at: number; until: number}
+  | {type: 'reveal'; pre?: string; text: string; at: number; until: number}
+  | {type: 'cuenta'; text?: string; at: number; until: number}
+  | {type: 'pin'; text: string; at: number; until: number};
+
+export type TextoProps = {
+  id: string;
+  duration: number; // s
+  shots: Shot[];
+  cards: Card[];
   boxes: Box[];
 };

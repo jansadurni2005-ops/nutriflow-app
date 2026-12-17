@@ -38,5 +38,24 @@ for p in sorted(glob.glob(os.path.join(d, 'guiones', 'R[0-9]*.json'))):
     out.append("\n**Planos (orden, cortes de 1,5-2 s; siempre abre corriendo):** " + ' → '.join(pl) + "\n")
     out.append(f"**Música:** {r['musica']}\n")
     out.append("**Caption:**\n\n```\n" + r['caption'] + "\n```\n")
+# Reels de solo texto (sin voz): T01, T02…
+textos = sorted(glob.glob(os.path.join(d, 'guiones', 'T[0-9]*.json')))
+if textos and not glob.glob(os.path.join(d, 'guiones', 'R[0-9]*.json')):
+    out = out[:1] + ["Cada ficha: pregunta · texto en pantalla · música · caption.\n", "**Reels sin voz:** solo texto sobre tus clips. Sube el MP4 y añade la música en Instagram al 100 %.\n"]
+for p in textos:
+    r = json.load(open(p))
+    out.append(f"\n---\n\n## {r['id']} · {r.get('tema','')} · SIN VOZ\n")
+    out.append(f"**Pregunta (0-3 s):** {r['gancho']}\n")
+    out.append("**Texto en pantalla, en orden** (MAYÚSCULAS = rojo):\n")
+    for c in r['tarjetas']:
+        t = c['tipo']
+        if t == 'hook': out.append(f"- PREGUNTA: {c['texto']}" + (f" · _{c['sub']}_" if c.get('sub') else ''))
+        elif t == 'beat': out.append(f"- {c['texto']}")
+        elif t == 'cuenta': out.append(f"- {c.get('texto','Piensa tu respuesta')} · cuenta atrás 3-2-1")
+        elif t == 'reveal': out.append(f"- RESPUESTA: {c.get('pre','')} **{c['texto']}**")
+        elif t == 'lista': out.append(f"- {c.get('titulo','')}: " + ' · '.join(('✕ ' if c.get('marca') == 'x' else '✓ ') + i for i in c['items']))
+        elif t == 'protocolo': out.append(f"- COMENTA **{r.get('palabra_clave','PROTOCOLO')}** y te envío EL PROTOCOLO por DM")
+    out.append(f"\n**Música:** {r['musica']}\n")
+    out.append("**Caption:**\n\n```\n" + r['caption'] + "\n```\n")
 open(os.path.join(d, 'FICHAS.md'), 'w').write('\n'.join(out))
 print('ok', os.path.join(d, 'FICHAS.md'))

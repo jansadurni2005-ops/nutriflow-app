@@ -1,0 +1,79 @@
+{
+ "formato": "texto",
+ "palabra_clave": "PROTOCOLO",
+ "registrar_uso": true,
+ "id": "T01-vacio-ultimos-km",
+ "tema": "Glucógeno / hidratos en esfuerzos largos",
+ "gancho": "¿Por qué te quedas vacío en los últimos kilómetros?",
+ "planos": [
+  "correr",
+  "correr",
+  "comida"
+ ],
+ "tarjetas": [
+  {
+   "tipo": "hook",
+   "texto": "¿Por qué te QUEDAS VACÍO en los últimos kilómetros?",
+   "sub": "Y no, no es falta de entreno",
+   "fijar": "¿Por qué te quedas vacío?",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Has hecho todas las tiradas.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Sales con buenas sensaciones…",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "…y de repente, las piernas NO RESPONDEN.",
+   "plano": "c118"
+  },
+  {
+   "tipo": "beat",
+   "texto": "No es la cabeza.",
+   "plano": "c083"
+  },
+  {
+   "tipo": "reveal",
+   "pre": "Te has quedado sin",
+   "texto": "GASOLINA",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Tus músculos usan GLUCÓGENO para correr fuerte.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Es una reserva limitada. En esfuerzos largos… SE AGOTA.",
+   "plano": "c111"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Cómo evitarlo",
+   "items": [
+    "Hidratos los días antes",
+    "Hidratos durante la carrera",
+    "Pruébalo en tus tiradas"
+   ],
+   "planos": [
+    "c028",
+    "c058",
+    "correr"
+   ]
+  },
+  {
+   "tipo": "protocolo",
+   "plano": "correr"
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi te quedas vacío en los últimos kilómetros, puede que no sea la cabeza: puede ser gasolina.\nTu glucógeno es una reserva limitada y en esfuerzos largos se agota.\nHidratos los días antes, hidratos durante la carrera… y pruébalo antes en tus tiradas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Cinemática/épica en tensión que suba hasta la palabra GASOLINA. Música al 100 % (no hay voz). En IG: Añadir audio → Tendencias (↗) → algo épico; si no, busca 'epic cinematic'.",
+ "seed": "T01-vacio-ultimos-km"
+}

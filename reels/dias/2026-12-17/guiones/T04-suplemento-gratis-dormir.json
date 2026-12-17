@@ -1,0 +1,88 @@
+{
+ "formato": "texto",
+ "palabra_clave": "PROTOCOLO",
+ "registrar_uso": true,
+ "id": "T04-suplemento-gratis-dormir",
+ "tema": "Sueño y recuperación",
+ "gancho": "¿Cuál es el suplemento gratis que muchos corredores descuidan?",
+ "planos": [
+  "correr",
+  "pista",
+  "correr"
+ ],
+ "tarjetas": [
+  {
+   "tipo": "hook",
+   "texto": "¿Cuál es el SUPLEMENTO GRATIS que muchos corredores descuidan?",
+   "sub": "Pista: lo haces cada día",
+   "fijar": "¿El suplemento gratis?",
+   "plano": "correr"
+  },
+  {
+   "tipo": "cuenta",
+   "texto": "Piensa tu respuesta",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "No es la CREATINA.",
+   "plano": "c057"
+  },
+  {
+   "tipo": "beat",
+   "texto": "No es la CAFEÍNA.",
+   "plano": "c091"
+  },
+  {
+   "tipo": "beat",
+   "texto": "No cuesta nada…",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "…y lo haces cada noche.",
+   "plano": "c010"
+  },
+  {
+   "tipo": "reveal",
+   "texto": "DORMIR",
+   "plano": "c118"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Entrenar es el ESTÍMULO.",
+   "plano": "c098"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Mejoras cuando te RECUPERAS.",
+   "plano": "c101"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Si duermes poco, recuperas PEOR… y rindes PEOR.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Esta noche",
+   "items": [
+    "Misma hora para acostarte",
+    "Pantallas fuera de la cama",
+    "Habitación oscura y fresca"
+   ],
+   "planos": [
+    "c015",
+    "correr",
+    "correr"
+   ]
+  },
+  {
+   "tipo": "protocolo",
+   "plano": "correr"
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl 'suplemento' gratis que muchos corredores descuidan: dormir.\nEntrenar es el estímulo; mejoras cuando te recuperas.\nSi duermes poco, recuperas peor y rindes peor. Esta noche: misma hora, pantallas fuera y habitación oscura y fresca.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #recuperacion",
+ "musica": "Empieza tranquila (lo-fi/ambient) y sube en DORMIR. Música al 100 %. En IG: Añadir audio → Tendencias (↗) o busca 'lofi'.",
+ "seed": "T04-suplemento-gratis-dormir"
+}

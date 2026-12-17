@@ -47,3 +47,15 @@ Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `m
 - **Voz dopamínica**: se cortan TODOS los silencios midiendo el volumen real (umbral -33 dB, huecos de ~0,07 s); trabas fuera con `voz_quitar`. Comprobar con Whisper que no se pierde ninguna palabra.
 - **Subtítulos**: tercio inferior (no tapan cara ni cuerpo, por encima del texto y botones de IG).
 - **Rótulos sin cajas blancas**: texto con contorno + barra roja que barre; listas con ✓ rojos; CTA con etiqueta roja "PROTOCOLO" que late.
+
+## Reels SIN VOZ (solo texto) — `formato: "texto"`
+
+Para días sin nota de voz. Guion en `dias/<fecha>/guiones/T0X-*.json` con `tarjetas` (ver `editor/scripts/planificar_texto.py`):
+`hook` (pregunta que abre un bucle; `fijar` la deja pequeña arriba hasta la respuesta) → `beat` (frases cortas) → `cuenta` (3-2-1 opcional, "piensa tu respuesta") → `reveal` (respuesta en rojo que entra de golpe) → `lista` (✓ o ✕) → `protocolo`.
+Duración por tiempo de lectura (~30 s). Cada tarjeta corta plano; `plano` = clip o categoría y los cortes dentro de la tarjeta siguen esa categoría.
+
+```
+python3 editor/scripts/planificar_texto.py dias/<fecha>/guiones/T01-x.json <public> <planes>/T01-x.json
+node editor/scripts/render.mjs <public> <out> <planes>/T01-x.json      # usa la composición "Texto"
+```
+Los MP4 salen sin audio: la música se pone en Instagram (audio en tendencia, al 100 %).
