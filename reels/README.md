@@ -66,6 +66,9 @@ Los MP4 salen sin audio: la música se pone en Instagram (audio en tendencia, al
 (serif blanca, sans "Clásica" o "N ERRORES" en serif roja + sans blanca en mayúsculas), sin animaciones,
 y al final "lee la descripción". El contenido va en la descripción (que empieza con el CTA de PROTOCOLO).
 Texto siempre sobre zona limpia (cielo, pista, camiseta oscura, agua), nunca tapando la cara ni en el 20 % inferior (UI de Instagram).
+
+**Zona segura de Reels (obligatoria, pedida por Jan):** en el lienzo 1080×1920 todo el texto va entre **y = 250 y y = 1350** (abajo tapa el perfil/descripción, arriba la barra de Reels) y cada línea mide **≤ 820 px de ancho** (márgenes laterales; a la derecha están los iconos). Si una línea no cabe, se baja el tamaño de letra, nunca se deja partir en una línea suelta. Antes de renderizar:
+`node editor/scripts/zona_segura.cjs dias/<fecha>/guiones` (y `render.mjs` avisa si algo se sale).
 Ganchos concretos y nada genéricos; cada uno prueba un `tipo_gancho` y un `estilo` (se apuntan en registro.md).
 El guion (`dias/<fecha>/guiones/B0X-*.json`) ya es el plan: `shots` + `textos` → `node editor/scripts/render.mjs <public> <out> guion.json`.
 Música: canción conocida o en tendencia, en la app.

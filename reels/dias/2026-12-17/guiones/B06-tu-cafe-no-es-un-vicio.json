@@ -40,8 +40,8 @@
    "font": "serif",
    "weight": 700,
    "size": 64,
-   "y": 1400,
-   "maxWidth": 980
+   "y": 1260,
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -50,7 +50,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 1300
+   "y": 1300,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa cafeína es de las ayudas para el rendimiento con más respaldo científico.\n\nBien usada:\n✅ Tómala un rato antes de la sesión clave\n✅ Prueba en entrenos cómo te sienta (cada uno la tolera distinto)\n✅ Si te quita el sueño, no la tomes tarde: dormir también es rendimiento\n❌ Más no siempre es mejor\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

@@ -32,7 +32,7 @@
    "outline": "white",
    "shadow": false,
    "lineHeight": 1.1,
-   "maxWidth": 980
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -41,7 +41,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 1300
+   "y": 1300,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nCorrer en ayunas no es igual para todos los entrenos.\n\nRodaje suave → en ayunas puede tener su sitio.\nSeries o entreno de calidad → sin hidratos te cuesta mantener la intensidad y sacas menos del entreno.\n\nAntes de series, algo fácil de digerir:\n🍌 Plátano\n🍞 Tostada con miel o mermelada\n🌴 Pan con dátiles\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

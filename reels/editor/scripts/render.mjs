@@ -19,8 +19,14 @@ const serveUrl = await bundle({
   symlinkPublicDir: true,
 });
 
+const SAFE = {top: 250, bottom: 1350, maxWidth: 840}; // zona segura de Reels
 for (const planPath of plans) {
   const inputProps = JSON.parse(fs.readFileSync(planPath, 'utf8'));
+  for (const t of inputProps.textos || []) {
+    const h = (t.text.split('\n').length * t.size * (t.lineHeight ?? 1.16)) / 2;
+    if (t.y - h < SAFE.top || t.y + h > SAFE.bottom || (t.maxWidth ?? 840) > SAFE.maxWidth)
+      console.warn(`\n! ${inputProps.id}: "${t.text.replace(/\n/g, ' ')}" se sale de la zona segura de Reels (y ${Math.round(t.y - h)}-${Math.round(t.y + h)})`);
+  }
   const composition = await selectComposition({serveUrl, id: inputProps.textos ? 'Frase' : inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
   const out = path.join(outDir, `${inputProps.id}.mp4`);
   const t0 = Date.now();

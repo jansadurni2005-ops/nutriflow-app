@@ -26,9 +26,10 @@
    "font": "times",
    "weight": 400,
    "size": 150,
-   "y": 320,
+   "y": 345,
    "color": "#E3262B",
-   "lineHeight": 1.0
+   "lineHeight": 1.0,
+   "maxWidth": 840
   },
   {
    "text": "QUE NO TE DEJAN\nMEJORAR TUS MARCAS",
@@ -37,8 +38,9 @@
    "font": "sans",
    "weight": 800,
    "size": 64,
-   "y": 468,
-   "lineHeight": 1.12
+   "y": 492,
+   "lineHeight": 1.12,
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -47,7 +49,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 1300
+   "y": 1300,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n3 errores que no te dejan mejorar tus marcas:\n\n1️⃣ Hacer series sin hidratos → te cuesta rendir y sacas menos del entreno.\n2️⃣ Comer igual un día de descanso que un día de series → cada día necesita su combustible.\n3️⃣ Dormir poco → recuperas peor y rindes peor.\n\nEntrenar bien es la mitad. La otra mitad es cómo comes y cómo recuperas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

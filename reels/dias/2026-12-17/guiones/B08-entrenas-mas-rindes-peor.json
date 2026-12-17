@@ -28,7 +28,7 @@
    "weight": 700,
    "size": 62,
    "y": 640,
-   "maxWidth": 980
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -37,7 +37,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 1300
+   "y": 1300,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi has subido entrenos y sigues comiendo igual, puede que te falte energía.\n\nSeñales:\n• Piernas pesadas incluso en rodajes\n• Te cuesta recuperar de una sesión a otra\n• Ritmos que antes controlabas ahora te cuestan\n• Más cansancio general\n\nComer para entrenar no es un capricho: es parte del entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

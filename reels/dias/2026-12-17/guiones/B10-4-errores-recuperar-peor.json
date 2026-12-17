@@ -27,9 +27,10 @@
    "font": "times",
    "weight": 400,
    "size": 150,
-   "y": 300,
+   "y": 700,
    "color": "#E3262B",
-   "lineHeight": 1.0
+   "lineHeight": 1.0,
+   "maxWidth": 840
   },
   {
    "text": "QUE TE HACEN\nRECUPERAR PEOR",
@@ -38,8 +39,9 @@
    "font": "sans",
    "weight": 800,
    "size": 64,
-   "y": 450,
-   "lineHeight": 1.12
+   "y": 852,
+   "lineHeight": 1.12,
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -48,7 +50,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 1300
+   "y": 1300,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n4 errores que te hacen recuperar peor:\n\n1️⃣ Dejar casi toda la proteína para la cena → mejor repartirla en las comidas del día.\n2️⃣ Pocos hidratos después de una sesión dura → llegas vacío al siguiente entreno.\n3️⃣ Comer poco los días de descanso → el descanso también es cuando te recuperas.\n4️⃣ Quitarle horas al sueño → recuperas peor y rindes peor.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

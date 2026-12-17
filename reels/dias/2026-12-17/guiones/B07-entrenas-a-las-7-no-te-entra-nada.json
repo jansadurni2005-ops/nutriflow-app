@@ -26,9 +26,9 @@
    "until": 4.0,
    "font": "sans",
    "weight": 700,
-   "size": 60,
+   "size": 55,
    "y": 560,
-   "maxWidth": 980
+   "maxWidth": 840
   },
   {
    "text": "lee la descripción",
@@ -37,7 +37,8 @@
    "font": "sans",
    "weight": 700,
    "size": 60,
-   "y": 760
+   "y": 760,
+   "maxWidth": 840
   }
  ],
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi entrenas temprano y no te entra comida:\n\n✅ Algo pequeño y fácil de digerir: plátano, tostada con miel o mermelada, dátiles, tortitas de arroz…\n✅ Rodaje suave y corto → puede que no necesites nada.\n✅ Series o tirada larga → mejor no ir vacío.\n\nTu estómago también se entrena: empieza con poco y ve probando.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",

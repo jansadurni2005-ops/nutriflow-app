@@ -9,6 +9,7 @@ ensureIGFonts();
 const FAMILY = {sans: IG_SANS, serif: IG_SERIF, times: IG_TIMES};
 
 // Texto como el de Instagram: centrado, sin animación, sombra suave. "\n" = salto de línea.
+// Zona segura de Reels (1080x1920): texto entre y=250 y y=1350, ancho máx. 840 px centrado (iconos a la derecha, perfil abajo).
 const Linea: React.FC<{t: Texto}> = ({t}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -27,8 +28,8 @@ const Linea: React.FC<{t: Texto}> = ({t}) => {
           color: t.color ?? 'white',
           textAlign: 'center',
           whiteSpace: 'pre-line',
-          maxWidth: t.maxWidth ?? 900,
-          textShadow: t.shadow === false ? undefined : '0 2px 10px rgba(0,0,0,0.38)',
+          maxWidth: t.maxWidth ?? 840,
+          textShadow: t.shadow === false ? undefined : '0 2px 12px rgba(0,0,0,0.5)',
           WebkitTextStroke: t.outline ? `${Math.max(2, Math.round(t.size * 0.06))}px ${t.outline}` : undefined,
           paintOrder: 'stroke fill',
         }}
