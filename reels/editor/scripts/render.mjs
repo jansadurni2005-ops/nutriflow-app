@@ -27,7 +27,7 @@ for (const planPath of plans) {
     if (t.y - h < SAFE.top || t.y + h > SAFE.bottom || (t.maxWidth ?? 840) > SAFE.maxWidth)
       console.warn(`\n! ${inputProps.id}: "${t.text.replace(/\n/g, ' ')}" se sale de la zona segura de Reels (y ${Math.round(t.y - h)}-${Math.round(t.y + h)})`);
   }
-  const composition = await selectComposition({serveUrl, id: inputProps.textos ? 'Frase' : inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
+  const composition = await selectComposition({serveUrl, id: inputProps.voice ? 'Reel' : inputProps.textos ? 'Frase' : inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
   const out = path.join(outDir, `${inputProps.id}.mp4`);
   const t0 = Date.now();
   await renderMedia({

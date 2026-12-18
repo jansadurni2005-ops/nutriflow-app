@@ -39,6 +39,7 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-17 | B08-entrenas-mas-rindes-peor | Entrenas más que nunca y rindes peor que nunca | Si has subido entrenos y sigues comiendo | BÁSICO · paradoja de esfuerzo · sans blanca (Clásica) | — | | | | | | | |
 | 2026-12-17 | B09-miedo-al-azucar | Le tienes miedo al azúcar… y es tu gasolina en carrera | En una carrera larga, el azúcar es energ | BÁSICO · creencia/miedo (variación de tu reel del azúcar) · roja con contorno blanco | — | | | | | | | |
 | 2026-12-17 | B10-4-errores-recuperar-peor | 4 errores que te hacen recuperar peor | 4 errores que te hacen recuperar peor: | BÁSICO · lista N ERRORES (réplica de "5 ERRORES") · serif roja + sans blanca mayúsculas | — | | | | | | | |
+| 2026-12-18 | V01-desayuno-antes-de-competir | Qué desayunar antes de competir | Crema de arroz con miel, fruta y canela | CLIP CON VOZ (tu IMG_5063) · pregunta «qué comer» (réplica de «Qué comer antes de correr», 4,2k) · título serif + subtítulos | — | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.

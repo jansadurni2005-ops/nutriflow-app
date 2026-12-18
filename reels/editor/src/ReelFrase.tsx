@@ -10,7 +10,7 @@ const FAMILY = {sans: IG_SANS, serif: IG_SERIF, times: IG_TIMES};
 
 // Texto como el de Instagram: centrado, sin animación, sombra suave. "\n" = salto de línea.
 // Zona segura de Reels (1080x1920): texto entre y=250 y y=1350, ancho máx. 840 px centrado (iconos a la derecha, perfil abajo).
-const Linea: React.FC<{t: Texto}> = ({t}) => {
+export const Linea: React.FC<{t: Texto}> = ({t}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = frame / fps;

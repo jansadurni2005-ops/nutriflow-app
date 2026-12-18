@@ -72,3 +72,8 @@ Texto siempre sobre zona limpia (cielo, pista, camiseta oscura, agua), nunca tap
 Ganchos concretos y nada genéricos; cada uno prueba un `tipo_gancho` y un `estilo` (se apuntan en registro.md).
 El guion (`dias/<fecha>/guiones/B0X-*.json`) ya es el plan: `shots` + `textos` → `node editor/scripts/render.mjs <public> <out> guion.json`.
 Música: canción conocida o en tendencia, en la app.
+
+## Clip propio con voz (Jan manda un vídeo en el que habla) → `formato: "clip_voz"`
+Imagen y voz del mismo vídeo: se cortan las pausas en los dos a la vez (siempre sincronizados), color natural, subtítulos palabra a palabra y título fijo opcional (`textos`, dentro de la zona segura).
+`WHISPER_PY=... WHISPER_DIR=... python3 editor/scripts/clip_voz.py dias/<fecha>/guiones/V01-x.json <clip.mov> $PUBLIC planes/V01.json` y después `render.mjs` con ese plan.
+Campos: `umbral_db` (-30), `min_pausa` (0,15 s), `pad` (0,04), `cola` (0,25 s al final), `capTop` (subtítulos; centro = capTop + 200, máx. ~1150), `enfasis`, `textos`.

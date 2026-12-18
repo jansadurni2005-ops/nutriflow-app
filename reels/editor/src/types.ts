@@ -33,6 +33,8 @@ export type ReelProps = {
   words: Word[];
   shots: Shot[];
   boxes: Box[];
+  textos?: Texto[]; // título fijo con letra tipo Instagram (opcional)
+  capTop?: number; // posición de los subtítulos (por defecto 1110); centro = capTop + 200
 };
 
 // Reels de solo texto (sin voz): tarjetas que se suceden sobre el b-roll.

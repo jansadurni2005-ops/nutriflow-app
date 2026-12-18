@@ -63,5 +63,12 @@ for p in sorted(glob.glob(os.path.join(d, 'guiones', 'B[0-9]*.json'))):
     out.append(f"**Frase:** {r['gancho']}  \n**Prueba:** {r.get('tipo_gancho','')} · {r.get('estilo','')}\n")
     out.append(f"**Música:** {r['musica']}\n")
     out.append("**Descripción:**\n\n```\n" + r['caption'] + "\n```\n")
+# Clips propios con voz: V01, V02…
+for p in sorted(glob.glob(os.path.join(d, 'guiones', 'V[0-9]*.json'))):
+    r = json.load(open(p))
+    out.append(f"\n---\n\n## {r['id']} · CLIP CON VOZ\n")
+    out.append(f"**Título en pantalla:** {r['gancho']}  \n**Lo que dices:** {r['locucion']}  \n**Prueba:** {r.get('tipo_gancho','')} · {r.get('estilo','')}\n")
+    out.append(f"**Música:** {r['musica']}\n")
+    out.append("**Descripción:**\n\n```\n" + r['caption'] + "\n```\n")
 open(os.path.join(d, 'FICHAS.md'), 'w').write('\n'.join(out))
 print('ok', os.path.join(d, 'FICHAS.md'))
