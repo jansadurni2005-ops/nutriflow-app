@@ -71,6 +71,8 @@ export type Texto = {
   lineHeight?: number;
   tracking?: number;
   maxWidth?: number;
+  halo?: boolean; // sombra más fuerte para fondos claros y con mucho detalle (hojas, cielo)
+  dx?: number; // desplazamiento horizontal del bloque (px), para esquivar zonas claras
 };
 
 export type FraseProps = {id: string; duration: number; shots: Shot[]; textos: Texto[]; overlay?: boolean};

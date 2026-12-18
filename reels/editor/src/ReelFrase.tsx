@@ -31,7 +31,7 @@ export const Linea: React.FC<{t: Texto}> = ({t}) => {
     <AbsoluteFill style={{top: t.y, height: 'auto', bottom: 'auto', alignItems: 'center', padding: '0 50px'}}>
       <div
         style={{
-          transform: 'translateY(-50%)',
+          transform: `translate(${t.dx ?? 0}px, -50%)`,
           fontFamily: FAMILY[t.font],
           fontWeight: t.weight ?? 700,
           fontSize: t.size,
@@ -41,7 +41,7 @@ export const Linea: React.FC<{t: Texto}> = ({t}) => {
           textAlign: 'center',
           whiteSpace: 'pre-line',
           maxWidth: t.maxWidth ?? 840,
-          textShadow: t.shadow === false ? undefined : '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.4)',
+          textShadow: t.shadow === false ? undefined : t.halo ? '0 0 22px rgba(0,0,0,0.75), 0 2px 8px rgba(0,0,0,0.7), 0 0 3px rgba(0,0,0,0.6)' : '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.4)',
           WebkitTextStroke: t.outline ? `${Math.max(2, Math.round(t.size * 0.06))}px ${t.outline}` : undefined,
           paintOrder: 'stroke fill',
         }}

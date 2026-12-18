@@ -1,0 +1,57 @@
+{
+ "id": "B17-calambres-y-bebes-agua",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/c058.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 5.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Bebes agua de sobra\ny aun así te dan calambres?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840
+  },
+  {
+   "text": "Quizá no te falte agua.\nQuizá te falte *sal*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 64,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 570,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "¿Bebes agua de sobra y aun así te dan calambres? Quizá no te falte agua.",
+ "tipo_gancho": "pregunta de problema + giro",
+ "estilo": "clip biblioteca (bebiendo en el bosque) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nCuando sudas mucho no solo pierdes agua: también pierdes sales (sobre todo sodio).\nEn sesiones largas o con calor, reponer solo con agua puede quedarse corto.\nLos calambres tienen varias causas, pero esta es una de las que más se olvidan.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}
