@@ -1,0 +1,47 @@
+{
+ "id": "B25-la-verdad-sobre-comer-para-correr",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.55,
+ "shots": [
+  {
+   "src": "lib/c024.mp4",
+   "from": 0,
+   "dur": 5.55,
+   "clipStart": 1.0,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Esta es la *verdad*\nque nadie te cuenta sobre\ncomer para correr.",
+   "at": 0,
+   "until": 5.55,
+   "font": "serif",
+   "size": 64,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.55,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 600,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "Esta es la verdad que nadie te cuenta sobre comer para correr.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c024 (pista de noche, viene corriendo hacia cámara, cámara lenta) · serif + cursiva",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa verdad: no hay alimento mágico. Lo que marca la diferencia es lo aburrido:\n\n• Comer suficiente para lo que entrenas.\n• Hidrato de carbono antes de las sesiones intensas.\n• Recargar después de entrenar.\n• Hacerlo igual de bien el lunes que el domingo.\n\nLos suplementos van después, no antes.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

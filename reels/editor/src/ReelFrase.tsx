@@ -9,10 +9,10 @@ ensureIGFonts();
 const FAMILY = {sans: IG_SANS, serif: IG_SERIF, times: IG_TIMES};
 
 // *palabra* -> cursiva serif editorial, un poco más grande (resalta sin gritar)
-export const rico = (text: string, size: number) =>
+export const rico = (text: string, size: number, sombra = true) =>
   text.split(/(\*[^*]+\*)/g).map((part, i) =>
     part.startsWith('*') && part.endsWith('*') ? (
-      <span key={i} style={{fontFamily: IG_EDIT, fontStyle: 'italic', fontWeight: 400, fontSize: size * 1.18, letterSpacing: 0, textShadow: '0 2px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.65)'}}>
+      <span key={i} style={{fontFamily: IG_EDIT, fontStyle: 'italic', fontWeight: 400, fontSize: size * 1.18, letterSpacing: 0, textShadow: sombra ? '0 2px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.65)' : undefined}}>
         {part.slice(1, -1)}
       </span>
     ) : (
@@ -46,7 +46,7 @@ export const Linea: React.FC<{t: Texto}> = ({t}) => {
           paintOrder: 'stroke fill',
         }}
       >
-        {rico(t.text, t.size)}
+        {rico(t.text, t.size, t.shadow !== false)}
       </div>
     </AbsoluteFill>
   );
