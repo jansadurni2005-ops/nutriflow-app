@@ -42,6 +42,7 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-18 | V01-desayuno-antes-de-competir | Qué desayunar antes de competir | Crema de arroz con miel, fruta y canela | ❌ DESCARTADO por Jan (color apagado, subtítulos feos, sin gancho) | — | | | | | | | |
 | 2026-12-18 | V02a-arroz-para-desayunar | ¿Arroz para desayunar antes de competir? | Sí, arroz para desayunar antes de competir | CLIP CON VOZ HDR · curiosidad: alimento inesperado · voz reordenada (frase gancho primero) · subtítulos aesthetic | — | | | | | | | |
 | 2026-12-18 | V02b-desayuna-esto | Desayuna esto antes de tu carrera | Tu desayuno antes de competir | CLIP CON VOZ HDR · orden directa + bucle abierto («esto») · voz reordenada · subtítulos aesthetic | — | | | | | | | |
+| 2026-12-18 | V02c-60-antes-de-correr | 60’ antes de correr. Hazlo así. | 60’ antes de correr | CLIP CON VOZ HDR · instrucción con tiempo concreto (texto de Jan) · texto en el centro | — | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.

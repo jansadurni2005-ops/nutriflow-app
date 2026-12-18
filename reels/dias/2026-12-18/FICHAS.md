@@ -82,3 +82,29 @@ Regla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se e
 
 #running #corredores #nutriciondeportiva
 ```
+
+
+---
+
+## V02c-60-antes-de-correr · CLIP CON VOZ
+
+**Título en pantalla:** 60’ antes de correr. Hazlo así.  
+**Lo que dices:** Una de las mejores opciones que puedes escoger antes de competir: crema de arroz con miel, con fruta y canela.  
+**Prueba:** instrucción con tiempo concreto (texto dictado por Jan) · clip con voz HDR · frase gancho abierta primero (voz reordenada) · subtítulos aesthetic (minúscula + cursiva serif)
+
+**Música:** Opcional: instrumental suave en tendencia al 10-15 % para que mande la voz (en IG: Añadir audio → Tendencias).
+
+**Descripción:**
+
+```
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+
+60’ antes de correr: crema de arroz con miel, fruta y canela.
+Hidrato de carbono fácil de digerir para llegar con energía y sin sentirte pesado.
+
+Regla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se estrena nada.
+
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
+
+#running #corredores #nutriciondeportiva
+```
