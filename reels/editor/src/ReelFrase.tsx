@@ -1,12 +1,24 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Broll} from './Broll';
-import {ensureIGFonts, IG_SANS, IG_SERIF, IG_TIMES} from './fontsIG';
+import {ensureIGFonts, IG_EDIT, IG_SANS, IG_SERIF, IG_TIMES} from './fontsIG';
 import type {FraseProps, Texto} from './types';
 
 ensureIGFonts();
 
 const FAMILY = {sans: IG_SANS, serif: IG_SERIF, times: IG_TIMES};
+
+// *palabra* -> cursiva serif editorial, un poco más grande (resalta sin gritar)
+export const rico = (text: string, size: number) =>
+  text.split(/(\*[^*]+\*)/g).map((part, i) =>
+    part.startsWith('*') && part.endsWith('*') ? (
+      <span key={i} style={{fontFamily: IG_EDIT, fontStyle: 'italic', fontWeight: 400, fontSize: size * 1.18, letterSpacing: 0, textShadow: '0 2px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.65)'}}>
+        {part.slice(1, -1)}
+      </span>
+    ) : (
+      <React.Fragment key={i}>{part}</React.Fragment>
+    ),
+  );
 
 // Texto como el de Instagram: centrado, sin animación, sombra suave. "\n" = salto de línea.
 // Zona segura de Reels (1080x1920): texto entre y=250 y y=1350, ancho máx. 840 px centrado (iconos a la derecha, perfil abajo).
@@ -29,20 +41,20 @@ export const Linea: React.FC<{t: Texto}> = ({t}) => {
           textAlign: 'center',
           whiteSpace: 'pre-line',
           maxWidth: t.maxWidth ?? 840,
-          textShadow: t.shadow === false ? undefined : '0 2px 12px rgba(0,0,0,0.5)',
+          textShadow: t.shadow === false ? undefined : '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.4)',
           WebkitTextStroke: t.outline ? `${Math.max(2, Math.round(t.size * 0.06))}px ${t.outline}` : undefined,
           paintOrder: 'stroke fill',
         }}
       >
-        {t.text}
+        {rico(t.text, t.size)}
       </div>
     </AbsoluteFill>
   );
 };
 
-export const ReelFrase: React.FC<FraseProps> = ({shots, textos}) => (
-  <AbsoluteFill style={{backgroundColor: 'black'}}>
-    <Broll shots={shots} />
+export const ReelFrase: React.FC<FraseProps> = ({shots, textos, overlay = false}) => (
+  <AbsoluteFill style={{backgroundColor: overlay ? 'transparent' : 'black'}}>
+    {overlay ? null : <Broll shots={shots} />}
     {textos.map((t, i) => (
       <Linea key={i} t={t} />
     ))}

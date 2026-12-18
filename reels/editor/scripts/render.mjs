@@ -28,8 +28,16 @@ for (const planPath of plans) {
       console.warn(`\n! ${inputProps.id}: "${t.text.replace(/\n/g, ' ')}" se sale de la zona segura de Reels (y ${Math.round(t.y - h)}-${Math.round(t.y + h)})`);
   }
   const composition = await selectComposition({serveUrl, id: inputProps.voice ? 'Reel' : inputProps.textos ? 'Frase' : inputProps.cards ? 'Texto' : 'Reel', inputProps, browserExecutable: CHROME});
-  const out = path.join(outDir, `${inputProps.id}.mp4`);
   const t0 = Date.now();
+  if (inputProps.overlay) {
+    // solo textos con transparencia (ProRes 4444) para montarlos encima del vídeo HDR original (render_hdr.py)
+    const ov = path.join(outDir, `${inputProps.id}.overlay.mov`);
+    await renderMedia({composition, serveUrl, codec: 'prores', proResProfile: '4444', imageFormat: 'png', pixelFormat: 'yuva444p10le',
+      muted: true, outputLocation: ov, inputProps, browserExecutable: CHROME, concurrency: Number(process.env.CONCURRENCY || 4)});
+    console.log(`\n${inputProps.id}: capa de textos en ${Math.round((Date.now() - t0) / 1000)} s -> ${ov}`);
+    continue;
+  }
+  const out = path.join(outDir, `${inputProps.id}.mp4`);
   await renderMedia({
     composition,
     serveUrl,

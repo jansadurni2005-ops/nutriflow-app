@@ -77,3 +77,8 @@ Música: canción conocida o en tendencia, en la app.
 Imagen y voz del mismo vídeo: se cortan las pausas en los dos a la vez (siempre sincronizados), color natural, subtítulos palabra a palabra y título fijo opcional (`textos`, dentro de la zona segura).
 `WHISPER_PY=... WHISPER_DIR=... python3 editor/scripts/clip_voz.py dias/<fecha>/guiones/V01-x.json <clip.mov> $PUBLIC planes/V01.json` y después `render.mjs` con ese plan.
 Campos: `umbral_db` (-30), `min_pausa` (0,15 s), `pad` (0,04), `cola` (0,25 s al final), `capTop` (subtítulos; centro = capTop + 200, máx. ~1150), `enfasis`, `textos`.
+
+### HDR (obligatorio desde 2026-12-18, feedback de Jan: «pierden todo su color»)
+Los clips del iPhone son HDR (HLG) e Instagram los reproduce en HDR; si se pasan a SDR se ven apagados. `render_hdr.py` monta el vídeo original en HLG (HEVC Main10, `hvc1`) y pone encima la capa de textos de Remotion (ProRes 4444 con transparencia; blanco del texto = 203 nits, como los textos de Instagram):
+`python3 editor/scripts/render_hdr.py $PUBLIC <salida> planes/V02a-x.json` → `<salida>/V02a-x.mov`.
+Subtítulos `capStyle: "ig"` (minúscula, letra limpia, sombra suave, palabras de `enfasis` en cursiva serif) y en `textos` `*palabra*` = cursiva serif. `tramos` permite reordenar frases para empezar por la más potente.

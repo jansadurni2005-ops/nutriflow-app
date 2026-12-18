@@ -30,3 +30,55 @@ Regla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se e
 
 #running #corredores #nutriciondeportiva
 ```
+
+
+---
+
+## V02a-arroz-para-desayunar · CLIP CON VOZ
+
+**Título en pantalla:** ¿Arroz para desayunar antes de competir?  
+**Lo que dices:** Una de las mejores opciones que puedes escoger antes de competir: crema de arroz con miel, con fruta y canela.  
+**Prueba:** curiosidad: alimento inesperado (arroz en el desayuno) · clip con voz HDR · frase gancho abierta primero (voz reordenada) · subtítulos aesthetic (minúscula + cursiva serif)
+
+**Música:** Opcional: instrumental suave en tendencia al 10-15 % para que mande la voz (en IG: Añadir audio → Tendencias).
+
+**Descripción:**
+
+```
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+
+Sí, arroz para desayunar antes de competir.
+Crema de arroz con miel, fruta y canela: hidrato de carbono fácil de digerir para llegar con energía y sin sentirte pesado.
+
+Regla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se estrena nada.
+
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
+
+#running #corredores #nutriciondeportiva
+```
+
+
+---
+
+## V02b-desayuna-esto · CLIP CON VOZ
+
+**Título en pantalla:** Desayuna esto antes de tu carrera  
+**Lo que dices:** Una de las mejores opciones que puedes escoger antes de competir: crema de arroz con miel, con fruta y canela.  
+**Prueba:** orden directa + bucle abierto («esto») · clip con voz HDR · frase gancho abierta primero (voz reordenada) · subtítulos aesthetic (minúscula + cursiva serif)
+
+**Música:** Opcional: instrumental suave en tendencia al 10-15 % para que mande la voz (en IG: Añadir audio → Tendencias).
+
+**Descripción:**
+
+```
+Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+
+Tu desayuno antes de competir: crema de arroz con miel, fruta y canela.
+Hidrato de carbono fácil de digerir para llegar con energía y sin sentirte pesado.
+
+Regla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se estrena nada.
+
+👇 Solo escribe PROTOCOLO y te lo mando por DM.
+
+#running #corredores #nutriciondeportiva
+```

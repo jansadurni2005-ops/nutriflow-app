@@ -35,6 +35,9 @@ export type ReelProps = {
   boxes: Box[];
   textos?: Texto[]; // título fijo con letra tipo Instagram (opcional)
   capTop?: number; // posición de los subtítulos (por defecto 1110); centro = capTop + 200
+  capStyle?: 'anton' | 'ig'; // 'ig' = subtítulos aesthetic (minúscula, letra limpia, cursiva en palabras clave)
+  capY?: number; // centro vertical de los subtítulos 'ig'
+  overlay?: boolean; // true = solo textos sobre fondo transparente (para montar encima del vídeo HDR original)
 };
 
 // Reels de solo texto (sin voz): tarjetas que se suceden sobre el b-roll.
@@ -70,4 +73,4 @@ export type Texto = {
   maxWidth?: number;
 };
 
-export type FraseProps = {id: string; duration: number; shots: Shot[]; textos: Texto[]};
+export type FraseProps = {id: string; duration: number; shots: Shot[]; textos: Texto[]; overlay?: boolean};
