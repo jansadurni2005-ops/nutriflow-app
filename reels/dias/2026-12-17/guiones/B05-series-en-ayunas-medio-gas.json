@@ -1,0 +1,51 @@
+{
+ "id": "B05-series-en-ayunas-medio-gas",
+ "tipo_gancho": "ecuación (réplica de \"limitar el azúcar = limitar rendimiento\")",
+ "estilo": "roja con contorno blanco",
+ "gancho": "series en ayunas = series a medio gas",
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c098.mp4",
+   "clip": "c098",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 4.0,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "series en ayunas\n=\nseries a medio gas",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "weight": 800,
+   "size": 84,
+   "y": 640,
+   "color": "#E3262B",
+   "outline": "white",
+   "shadow": false,
+   "lineHeight": 1.1,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.0,
+   "until": 6.5,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nCorrer en ayunas no es igual para todos los entrenos.\n\nRodaje suave → en ayunas puede tener su sitio.\nSeries o entreno de calidad → sin hidratos te cuesta mantener la intensidad y sacas menos del entreno.\n\nAntes de series, algo fácil de digerir:\n🍌 Plátano\n🍞 Tostada con miel o mermelada\n🌴 Pan con dátiles\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Phonk/slowed con energía.",
+ "formato": "basico"
+}

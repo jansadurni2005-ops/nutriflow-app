@@ -1,0 +1,58 @@
+{
+ "id": "B01-que-comer-despues-de-correr",
+ "formato": "basico",
+ "duration": 8.6,
+ "gancho": "Qué comer después de correr (y qué evitar)",
+ "shots": [
+  {
+   "src": "lib/c118.mp4",
+   "clip": "c118",
+   "from": 0.0,
+   "dur": 4.4,
+   "clipStart": 0.2,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c101.mp4",
+   "clip": "c101",
+   "from": 4.4,
+   "dur": 4.2,
+   "clipStart": 3.0,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Qué comer después de correr\n(y qué evitar)",
+   "at": 0,
+   "until": 5.2,
+   "font": "serif",
+   "weight": 700,
+   "size": 60,
+   "y": 1270,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.6,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1290,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nQué comer después de correr:\n✅ Hidratos → recargan la energía que has gastado (arroz, pasta, pan, patata, fruta)\n✅ Proteína → ayuda a reparar el músculo (huevos, yogur, pollo, pescado, legumbres)\n✅ Líquido → repone lo que has sudado\n\nQué evitar:\n❌ Retrasar mucho la comida si vuelves a entrenar pronto\n❌ Tomar solo un batido de proteína y olvidarte de los hidratos\n❌ Comer muy poco para “compensar” el entreno\n\nLo que comes después influye en cómo llegas al siguiente entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Canción conocida y tranquila/cinemática (tu rollo 'Time' de Pink Floyd). En IG: Añadir audio → busca o Tendencias (↗)."
+}

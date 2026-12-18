@@ -1,0 +1,60 @@
+{
+ "id": "B06-tu-cafe-no-es-un-vicio",
+ "tipo_gancho": "reencuadre de una creencia",
+ "estilo": "serif blanca",
+ "gancho": "Tu café antes de entrenar no es un vicio",
+ "duration": 7.4,
+ "shots": [
+  {
+   "src": "lib/c091.mp4",
+   "clip": "c091",
+   "from": 0,
+   "dur": 3.6,
+   "clipStart": 0.8,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c019.mp4",
+   "clip": "c019",
+   "from": 3.6,
+   "dur": 3.8,
+   "clipStart": 2.0,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Tu café antes de entrenar\nno es un vicio",
+   "at": 0,
+   "until": 4.4,
+   "font": "serif",
+   "weight": 700,
+   "size": 64,
+   "y": 1260,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.4,
+   "until": 7.4,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa cafeína es de las ayudas para el rendimiento con más respaldo científico.\n\nBien usada:\n✅ Tómala un rato antes de la sesión clave\n✅ Prueba en entrenos cómo te sienta (cada uno la tolera distinto)\n✅ Si te quita el sueño, no la tomes tarde: dormir también es rendimiento\n❌ Más no siempre es mejor\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Algo con buen rollo (lo-fi o una canción conocida tranquila).",
+ "formato": "basico"
+}

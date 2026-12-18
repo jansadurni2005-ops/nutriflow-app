@@ -1,0 +1,57 @@
+{
+ "id": "B15-acabas-asi-y-no-rindes",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/c118.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 0.2,
+   "rate": 0.53,
+   "zoom": 1.3,
+   "x": 0.5,
+   "y": 1.0,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Acabas cada sesión así…\n¿y al día siguiente no rindes?",
+   "at": 0,
+   "until": 4.0,
+   "font": "serif",
+   "size": 58,
+   "weight": 700,
+   "y": 1170,
+   "maxWidth": 840
+  },
+  {
+   "text": "La recuperación empieza antes\nde quitarte las *zapatillas*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "serif",
+   "size": 54,
+   "weight": 700,
+   "y": 1150,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 1290,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "Acabas cada sesión así… ¿y al día siguiente no rindes?",
+ "tipo_gancho": "identificación con la imagen + pregunta de problema",
+ "estilo": "clip biblioteca (tumbado agotado) · serif blanca",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLo que haces al terminar decide cómo llegas a la siguiente sesión:\n• Hidrato de carbono + proteína después de entrenar.\n• Reponer líquido.\n• Dormir.\nSi te saltas esto, la siguiente sesión la pagas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

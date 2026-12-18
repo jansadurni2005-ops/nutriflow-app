@@ -1,0 +1,60 @@
+{
+ "id": "B10-4-errores-recuperar-peor",
+ "tipo_gancho": "lista N ERRORES (réplica de \"5 ERRORES\")",
+ "estilo": "serif roja + sans blanca mayúsculas",
+ "gancho": "4 errores que te hacen recuperar peor",
+ "duration": 7.0,
+ "shots": [
+  {
+   "src": "lib/c089.mp4",
+   "clip": "c089",
+   "from": 0,
+   "dur": 7.0,
+   "clipStart": 0.5,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "4 ERRORES",
+   "at": 0,
+   "until": 4.2,
+   "font": "times",
+   "weight": 400,
+   "size": 150,
+   "y": 700,
+   "color": "#E3262B",
+   "lineHeight": 1.0,
+   "maxWidth": 840
+  },
+  {
+   "text": "QUE TE HACEN\nRECUPERAR PEOR",
+   "at": 0,
+   "until": 4.2,
+   "font": "sans",
+   "weight": 800,
+   "size": 64,
+   "y": 852,
+   "lineHeight": 1.12,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.2,
+   "until": 7.0,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n4 errores que te hacen recuperar peor:\n\n1️⃣ Dejar casi toda la proteína para la cena → mejor repartirla en las comidas del día.\n2️⃣ Pocos hidratos después de una sesión dura → llegas vacío al siguiente entreno.\n3️⃣ Comer poco los días de descanso → el descanso también es cuando te recuperas.\n4️⃣ Quitarle horas al sueño → recuperas peor y rindes peor.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Phonk/slowed o una canción conocida con fuerza.",
+ "formato": "basico"
+}

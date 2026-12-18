@@ -1,0 +1,51 @@
+{
+ "id": "B09-miedo-al-azucar",
+ "tipo_gancho": "creencia/miedo (variación de tu reel del azúcar)",
+ "estilo": "roja con contorno blanco",
+ "gancho": "Le tienes miedo al azúcar… y es tu gasolina en carrera",
+ "duration": 7.0,
+ "shots": [
+  {
+   "src": "lib/c048.mp4",
+   "clip": "c048",
+   "from": 0,
+   "dur": 7.0,
+   "clipStart": 1.5,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "le tienes miedo al azúcar…\ny es tu gasolina en carrera",
+   "at": 0,
+   "until": 4.2,
+   "font": "sans",
+   "weight": 800,
+   "size": 60,
+   "y": 960,
+   "color": "#E3262B",
+   "outline": "white",
+   "shadow": false,
+   "lineHeight": 1.1,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.2,
+   "until": 7.0,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEn una carrera larga, el azúcar es energía rápida para tus músculos.\n\nGeles, bebida isotónica, dátiles, gominolas… no son el enemigo: son combustible en el momento justo.\n\n✅ Úsalo en tiradas largas y competiciones\n✅ Practícalo en entrenos para que tu estómago lo tolere\n✅ El resto del día, tu alimentación de siempre\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "La misma vibra que tu reel del azúcar (audio original/tendencia).",
+ "formato": "basico"
+}

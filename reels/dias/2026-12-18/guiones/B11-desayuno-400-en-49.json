@@ -1,0 +1,61 @@
+{
+ "id": "B11-desayuno-400-en-49",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/u4727.png",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "raw": "/tmp/claude-0/s/068651428803/scratchpad/raw/propios/IMG_4727.jpg"
+  }
+ ],
+ "textos": [
+  {
+   "text": "Esto desayuna\nalguien que corre\nel 400 en *49 segundos*",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 760,
+   "dx": 120
+  },
+  {
+   "text": "¿Qué le *cambiarías*?",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 66,
+   "weight": 700,
+   "y": 320,
+   "maxWidth": 760,
+   "dx": 120
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 760,
+   "dx": 120
+  }
+ ],
+ "gancho": "Esto desayuna alguien que corre el 400 en 49 segundos. ¿Qué le cambiarías?",
+ "tipo_gancho": "autoridad real (su marca) + pregunta abierta que pide comentar",
+ "estilo": "foto propia · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nMi desayuno de hoy:\n• Pan → hidratos para llenar el depósito.\n• Dátiles y miel → hidrato rápido.\n• Huevos → proteína.\n• Nueces → grasa de calidad.\n• Café con leche.\n\n¿Le cambiarías algo? Te leo en comentarios.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

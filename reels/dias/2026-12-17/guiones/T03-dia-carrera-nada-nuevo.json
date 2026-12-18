@@ -1,0 +1,90 @@
+{
+ "formato": "texto",
+ "palabra_clave": "PROTOCOLO",
+ "registrar_uso": true,
+ "id": "T03-dia-carrera-nada-nuevo",
+ "tema": "Nutrición el día de competición",
+ "gancho": "¿Por qué el día de la carrera rindes peor que en los entrenos?",
+ "planos": [
+  "correr",
+  "pista",
+  "correr"
+ ],
+ "tarjetas": [
+  {
+   "tipo": "hook",
+   "texto": "¿Por qué el día de la carrera rindes PEOR que en los entrenos?",
+   "sub": "Puede que no sea el entreno",
+   "fijar": "¿Por qué rindes peor?",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Meses preparándola.",
+   "plano": "c098"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Llega el gran día…",
+   "plano": "c108"
+  },
+  {
+   "tipo": "beat",
+   "texto": "…y el ESTÓMAGO te la juega.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "¿Qué ha cambiado?",
+   "plano": "c013"
+  },
+  {
+   "tipo": "reveal",
+   "pre": "Has cambiado",
+   "texto": "LO QUE COMES",
+   "plano": "c041"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "El error",
+   "marca": "x",
+   "items": [
+    "Desayuno nuevo",
+    "Un gel que nunca probaste",
+    "Más café de lo normal"
+   ],
+   "planos": [
+    "c095",
+    "correr",
+    "c091"
+   ]
+  },
+  {
+   "tipo": "reveal",
+   "pre": "Regla de oro:",
+   "texto": "NADA NUEVO",
+   "plano": "correr"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Haz esto",
+   "items": [
+    "Prueba el desayuno en tus tiradas",
+    "Prueba los geles entrenando",
+    "Repite lo que te funciona"
+   ],
+   "planos": [
+    "c106",
+    "correr",
+    "correr"
+   ]
+  },
+  {
+   "tipo": "protocolo",
+   "plano": "correr"
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nMeses entrenando y el día de la carrera el estómago te la juega.\nDesayuno nuevo, un gel que nunca habías probado, más café de lo normal…\nTu intestino también se entrena: el día de la carrera, NADA NUEVO.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Cinemática 'día de carrera' (épica, tensión). Música al 100 %. En IG: Añadir audio → Tendencias (↗) o busca 'cinematic motivation'.",
+ "seed": "T03-dia-carrera-nada-nuevo"
+}

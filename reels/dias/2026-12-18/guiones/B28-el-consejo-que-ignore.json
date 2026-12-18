@@ -1,0 +1,49 @@
+{
+ "id": "B28-el-consejo-que-ignore",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 7.5,
+ "shots": [
+  {
+   "src": "lib/c058.mp4",
+   "from": 0,
+   "dur": 7.5,
+   "clipStart": 3.8,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El consejo que ignoré\ndurante años\ny hoy me *arrepiento*.",
+   "at": 0,
+   "until": 7.5,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 7.5,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 600,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "El consejo que ignoré durante años y hoy me arrepiento.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c058 (bosque de día: entra caminando y bebe) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl consejo: la recuperación empieza en cuanto terminas de entrenar.\n\n• Hidrato de carbono para recargar.\n• Proteína para recuperar el músculo.\n• Agua (y sal si has sudado mucho).\n• Y dormir.\n\nEntrenar es la mitad. La otra mitad es lo que haces después.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}
