@@ -125,7 +125,7 @@ def codificar(rid, ins, fc, mapa_fn, duracion, salida_hdr, audio):
     hevc = os.path.join(tmp, 'v.hevc')
     x265 = X265 + (':aud=1:bframes=0' if dovi else '')
     cmd = ['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fc), '-map', '[out]', '-frames:v', str(nframes),
-           '-c:v', 'libx265', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p10le', '-profile:v', 'main10',
+           '-c:v', 'libx265', '-preset', 'medium', '-crf', os.environ.get('CRF', '16'), '-pix_fmt', 'yuv420p10le', '-profile:v', 'main10',
            '-x265-params', x265, *HLG_TAGS, '-f', 'hevc', hevc]
     if audio:
         cmd += ['-map', '[aout]', '-t', f'{duracion:.3f}', '-c:a', 'aac', '-b:a', '192k', os.path.join(tmp, 'a.m4a')]
