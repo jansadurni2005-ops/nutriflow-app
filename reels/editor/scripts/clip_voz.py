@@ -30,7 +30,7 @@ os.makedirs(work, exist_ok=True)
 vid_rel = f'lib/{rid}.mp4'
 vid = os.path.join(public_dir, vid_rel)
 if not os.path.exists(vid):
-    trc = run('ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer', '-of', 'csv=p=0', clip).strip()
+    trc = run('ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=color_transfer', '-of', 'csv=p=0', clip).strip().strip(',')
     vf = ("scale=1080:1920:force_original_aspect_ratio=increase:flags=bicubic,crop=1080:1920,setsar=1,"
           + (HLG if trc == 'arib-std-b67' else '') + 'format=yuv420p')
     run('ffmpeg', '-v', 'error', '-y', '-i', clip, '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16',

@@ -78,11 +78,15 @@ Imagen y voz del mismo vídeo: se cortan las pausas en los dos a la vez (siempre
 `WHISPER_PY=... WHISPER_DIR=... python3 editor/scripts/clip_voz.py dias/<fecha>/guiones/V01-x.json <clip.mov> $PUBLIC planes/V01.json` y después `render.mjs` con ese plan.
 Campos: `umbral_db` (-30), `min_pausa` (0,15 s), `pad` (0,04), `cola` (0,25 s al final), `capTop` (subtítulos; centro = capTop + 200, máx. ~1150), `enfasis`, `textos`.
 
-### Color VIVO (obligatorio desde 2026-12-18, 2.º feedback de Jan: «tienen que ser vivos y no pueden estar quemados»)
-`render_hdr.py` sale por defecto en `SALIDA=vivo`: H.264 SDR desde los originales, con tonemap mobius (comprime las luces en vez de quemarlas, sin desaturar) + saturación 1,18 / contraste 1,04 en clips HDR, y saturación 1,06 en clips SDR (`sat` en un plano lo cambia). Se ve igual en cualquier visor. `SALIDA=hdr` deja la salida HLG de abajo solo para casos concretos.
+### Color ORIGINAL (obligatorio desde 2026-12-21, orden de Jan: «no me edites los colores»)
+NUNCA se toca el color: ni tonemap, ni saturación, ni contraste, ni filtros. `render_hdr.py` (por defecto `SALIDA=original`) monta desde los originales:
+- Clips del iPhone (HLG + Dolby Vision 8.4): mismos píxeles HLG y se copian del original los metadatos Dolby Vision de cada fotograma (RPU) y las cajas `dvvC`/`amve` (`dolby.py`). Salida `.mp4` HEVC Main10 `hvc1`. Sin esos metadatos el iPhone lo enseña distinto al original.
+- Clips/fotos SDR: H.264 SDR tal cual.
+Comprobar siempre: `ffprobe` muestra «DOVI configuration record» en el stream y «Dolby Vision RPU Data» en los fotogramas.
 Planos con `"reverse": true` = al revés. Boomerang de Jan (camina hacia atrás y vuelve): el mismo tramo dos veces, primero con `reverse`. Ganchos: SIEMPRE de `biblioteca/plantillas_ganchos.md`.
+Fallo corregido el 21/12: `ffprobe ... csv=p=0` devuelve `arib-std-b67,` (con coma) en los clips con Dolby Vision; sin quitar la coma los clips HDR se trataban como SDR y el color salía mal (B11-B30).
 
-### HDR (18/12, sustituido por el color VIVO: en visores sin HLG se veía lavado/quemado)
+### HDR sin Dolby Vision (18/12, sustituido por el color ORIGINAL)
 Los clips del iPhone son HDR (HLG) e Instagram los reproduce en HDR; si se pasan a SDR se ven apagados. `render_hdr.py` monta el vídeo original en HLG (HEVC Main10, `hvc1`) y pone encima la capa de textos de Remotion (ProRes 4444 con transparencia; blanco del texto = 203 nits, como los textos de Instagram):
 `python3 editor/scripts/render_hdr.py $PUBLIC <salida> planes/V02a-x.json` → `<salida>/V02a-x.mov`.
 Subtítulos `capStyle: "ig"` (minúscula, letra limpia, sombra suave, palabras de `enfasis` en cursiva serif) y en `textos` `*palabra*` = cursiva serif. `tramos` permite reordenar frases para empezar por la más potente.
