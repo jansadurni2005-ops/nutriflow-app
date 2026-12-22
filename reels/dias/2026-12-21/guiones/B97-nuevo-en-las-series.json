@@ -1,0 +1,63 @@
+{
+ "id": "B97-nuevo-en-las-series",
+ "formato": "basico",
+ "test_formato": "E · bucle corto (boomerang que empalma)",
+ "hdr": true,
+ "duration": 4.0,
+ "shots": [
+  {
+   "src": "lib/c045.mp4",
+   "from": 0,
+   "dur": 2.0,
+   "clipStart": 1.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c045.mp4",
+   "from": 2.0,
+   "dur": 2.0,
+   "clipStart": 1.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si eres nuevo en las series,\nnecesitas *escuchar* esto.",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 340,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 1.8,
+   "until": 4.0,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 450,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Si eres nuevo en las series, necesitas escuchar esto.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 2",
+ "estilo": "bucle c045 (noche, camiseta roja, travelling cercano)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLas series se ganan antes de empezar:\n\n• Llega con energía: comida con hidrato de carbono en las horas previas.\n• Si vas justo, algo pequeño y fácil de digerir.\n• Bebe antes y durante.\n• Al terminar, recarga: hidrato + proteína.\n\nSin depósito, la última serie siempre sale peor.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

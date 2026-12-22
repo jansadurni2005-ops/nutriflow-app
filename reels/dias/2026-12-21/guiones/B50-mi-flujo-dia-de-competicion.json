@@ -1,0 +1,49 @@
+{
+ "id": "B50-mi-flujo-dia-de-competicion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c089.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Mi flujo exacto para\nel día de *competición*\n(puedes copiarlo).",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Mi flujo exacto para el día de competición (puedes copiarlo).",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 5",
+ "estilo": "c089 (estadio de día, corriendo por la pista)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n• La noche antes: cena conocida, con hidrato de carbono y sin experimentos.\n• Al despertar: desayuno que ya hayas probado en entrenos, con tiempo para digerir.\n• Antes de la prueba: bebe a sorbos y, si queda mucho tiempo, algo pequeño y fácil de digerir.\n• Entre pruebas: hidrato fácil y agua.\n• Al terminar: recarga con hidrato + proteína.\n\nCero novedades ese día.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

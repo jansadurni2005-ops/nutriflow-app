@@ -1,0 +1,65 @@
+{
+ "id": "B100-mito-comer-antes-de-correr",
+ "formato": "basico",
+ "test_formato": "E · bucle corto (boomerang que empalma)",
+ "hdr": true,
+ "duration": 4.2,
+ "shots": [
+  {
+   "src": "lib/c019.mp4",
+   "from": 0,
+   "dur": 2.1,
+   "clipStart": 4.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c019.mp4",
+   "from": 2.1,
+   "dur": 2.1,
+   "clipStart": 4.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *mito* sobre comer antes\nde correr que mantiene\na la mayoría estancada.",
+   "at": 0,
+   "until": 4.2,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 1.8,
+   "until": 4.2,
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "El mito sobre comer antes de correr que mantiene a la mayoría estancada.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 17",
+ "estilo": "bucle c019 (atardecer, travelling lateral) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl mito: «si comes antes de correr, te sentará mal».\n\nLo que suele sentar mal es comer mucho, con mucha grasa o fibra, o justo antes.\n• Elige hidrato de carbono fácil de digerir.\n• Ajusta la cantidad al tiempo que falta.\n• Pruébalo en entrenos.\n\nLlegar con energía hace que la sesión rinda más.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

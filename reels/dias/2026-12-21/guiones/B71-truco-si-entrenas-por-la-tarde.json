@@ -1,0 +1,64 @@
+{
+ "id": "B71-truco-si-entrenas-por-la-tarde",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.6,
+ "shots": [
+  {
+   "src": "lib/c089.mp4",
+   "from": 0,
+   "dur": 2.8,
+   "clipStart": 5.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c089.mp4",
+   "from": 2.8,
+   "dur": 2.8,
+   "clipStart": 5.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *truco* que siempre uso\ncuando entreno\npor la tarde.",
+   "at": 0,
+   "until": 5.6,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.6,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "El truco que siempre uso cuando entreno por la tarde.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 18",
+ "estilo": "boomerang c089 (estadio de día, corriendo) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl truco: la merienda es mi comida precarrera.\n\nSi la comida fue hace muchas horas, llego vacío a la sesión.\n• Merienda con hidrato de carbono fácil: pan con miel, fruta, tortitas de arroz, yogur con cereales.\n• Con margen para digerir antes de entrenar.\n• Y después, cena con hidrato + proteína para recuperar.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

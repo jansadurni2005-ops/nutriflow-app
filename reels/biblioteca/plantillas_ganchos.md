@@ -109,3 +109,73 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B28 | Instantáneos 13 | El consejo que ignoré durante años y hoy me arrepiento. |
 | B29 | Instantáneos 15 | Esto frenaba mi progreso en silencio y no lo veía. |
 | B30 | Instantáneos 17 | El mito de los hidratos que mantiene a medio mundo estancado. |
+| B31 | Instantáneos 2 | Si eres nuevo corriendo, necesitas escuchar esto. |
+| B32 | Instantáneos 5 | Este pequeño cambio transforma por completo tus series. |
+| B33 | Instantáneos 9 | Si te sientes perdido comiendo para correr, esto te va a ayudar. |
+| B34 | Instantáneos 11 | Este ajuste simple en mi rutina cambió mi recuperación. |
+| B35 | Instantáneos 12 | Por qué casi dejas las series (y no es por falta de ganas). |
+| B36 | Instantáneos 14 | Todo el mundo complica demasiado comer para correr. Este es el verdadero secreto. |
+| B37 | Instantáneos 16 | Este tip infravalorado mejora tu recuperación desde esta noche. |
+| B38 | Instantáneos 18 | Si haces tiradas largas solo con agua, haz esto en su lugar. |
+| B39 | Instantáneos 19 | Nadie me dijo que entrenar dos veces al día iba a ser así de difícil. |
+| B40 | Instantáneos 6 | Probablemente estás recuperando mal (y ni siquiera te das cuenta). |
+| B41 | Instantáneos 3 | Esta es la verdad que nadie te cuenta sobre los geles. |
+| B42 | Instantáneos 17 | El mito sobre la proteína que mantiene a la mayoría estancada. |
+| B43 | Instantáneos 10 | Por qué tu recuperación no está funcionando (y cómo arreglarlo). |
+| B44 | Instantáneos 4 | Cometí este error antes de competir. No hagas lo mismo. |
+| B45 | Instantáneos 15 | Lo que está arruinando tu recuperación en silencio. |
+| B46 | Instantáneos 8 | Ojalá alguien me hubiera dicho esto antes de empezar a hacer fuerza. |
+| B47 | Principiantes 1 | Cómo empezar a comer para rendir sin abrumarte. |
+| B48 | Principiantes 2 | La guía que me habría gustado tener cuando empecé a correr. |
+| B49 | Principiantes 3 | El método de 3 pasos que uso para organizar un día de series. |
+| B50 | Principiantes 5 | Mi flujo exacto para el día de competición (puedes copiarlo). |
+| B51 | Principiantes 6 | Cómo construir un hábito de recuperación que de verdad se mantenga. |
+| B52 | Principiantes 7 | El error que todo principiante comete en las tiradas largas. |
+| B53 | Principiantes 8 | Cómo mantenerte constante entrenando sin agotarte. |
+| B54 | Principiantes 9 | Las 5 cosas que me habría gustado saber antes de empezar atletismo. |
+| B55 | Principiantes 10 | Cómo recuperar más rápido entre sesiones usando este método. |
+| B56 | Principiantes 11 | Cómo arreglar tu desayuno antes de entrenar de una vez por todas. |
+| B57 | Principiantes 13 | Cómo organizar tu semana para comer bien entrenando a diario. |
+| B58 | Principiantes 14 | La mayor trampa para principiantes en el running y cómo evitarla. |
+| B59 | Principiantes 15 | Cómo planear tu primera carrera como un profesional. |
+| B60 | Principiantes 17 | Mi forma simple de medir si estoy recuperando bien. |
+| B61 | Principiantes 19 | Cómo recuperarte cuando fallas en tu alimentación. |
+| B62 | Principiantes 18 | La habilidad que hace que correr sea mucho más fácil. |
+| B63 | Consejos 1 | 5 pequeños hábitos que mejoraron mi recuperación. |
+| B64 | Consejos 5 | La checklist que sigo antes de cada competición. |
+| B65 | Consejos 6 | La forma perezosa en la que organizo mis comidas (pero funciona). |
+| B66 | Consejos 9 | La forma más fácil de saber si estás bien hidratado. |
+| B67 | Consejos 10 | Si siempre se te olvida comer después de entrenar, prueba esto. |
+| B68 | Consejos 12 | Deja de complicar el precarrera. Aquí tienes una forma más simple. |
+| B69 | Consejos 13 | El setup que uso para entrenar dos veces al día. |
+| B70 | Consejos 17 | 3 errores que hicieron que recuperar fuera más difícil de lo necesario. |
+| B71 | Consejos 18 | El truco que siempre uso cuando entreno por la tarde. |
+| B72 | Consejos 20 | La fórmula que uso cada vez que preparo un plato para rendir. |
+| B73 | Consejos 16 | El hack que me ayuda a no quedarme vacío en las series. |
+| B74 | Narrativa 1 | Cuando empecé en el atletismo, no tenía idea de lo que estaba haciendo con la comida. |
+| B75 | Narrativa 3 | Antes pensaba que los hidratos eran un error. Ahora los veo como combustible. |
+| B76 | Narrativa 7 | Mi mayor revelación después de años entrenando. |
+| B77 | Narrativa 13 | Este cambio de mentalidad lo cambió todo en mis entrenos. |
+| B78 | Narrativa 14 | Así es como realmente se ve el progreso en el atletismo. |
+| B79 | Narrativa 19 | La lección que cambió por completo mi forma de ver la recuperación. |
+| B80 | Narrativa 20 | Lo que me digo a mí mismo cuando no tengo ganas de entrenar. |
+| B81 | Narrativa 5 | Ojalá hubiera sabido esto sobre la recuperación antes de empezar. |
+| B82 | Consejos 14 | El atajo que me ahorra tiempo cuando cocino para toda la semana. |
+| B83 | Instantáneos 18 | Si haces las series en ayunas, haz esto en su lugar. |
+| B84 | Narrativa 9 | La lección más dura sobre empezar a competir (no es lo que la gente cree). |
+| B85 | Consejos 4 | 3 herramientas que uso a diario para comer bien entrenando. |
+| B86 | Principiantes 16 | Cómo construir tu primer sistema de recuperación. |
+| B87 | Consejos 8 | Mi sistema paso a paso para mantenerme constante con la comida. |
+| B88 | Principiantes 12 | Las herramientas que uso para no improvisar el día de carrera. |
+| B89 | Principiantes 4 | Cómo planifico todo un día de entreno de principio a fin. |
+| B90 | Consejos 2 | La rutina de después de entrenar que cambió mi forma de recuperar. |
+| B91 | Principiantes 20 | Cómo empezar a comer para correr incluso sin experiencia. |
+| B92 | Consejos 11 | Mi herramienta favorita infravalorada para rendir más: la comida de después. |
+| B93 | Instantáneos 6 | Probablemente estás comiendo poco (y ni te das cuenta). |
+| B94 | Instantáneos 14 | Todo el mundo complica demasiado la recuperación. Este es el verdadero secreto. |
+| B95 | Instantáneos 5 | Este pequeño cambio transforma tus tiradas largas. |
+| B96 | Narrativa 13 | Este cambio de mentalidad lo cambió todo: comer también es entrenar. |
+| B97 | Instantáneos 2 | Si eres nuevo en las series, necesitas escuchar esto. |
+| B98 | Instantáneos 3 | Esta es la verdad que nadie te cuenta sobre la recuperación. |
+| B99 | Instantáneos 15 | Lo que está arruinando tus tiradas largas en silencio. |
+| B100 | Instantáneos 17 | El mito sobre comer antes de correr que mantiene a la mayoría estancada. |

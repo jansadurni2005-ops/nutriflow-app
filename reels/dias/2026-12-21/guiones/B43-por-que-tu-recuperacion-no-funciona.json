@@ -1,0 +1,62 @@
+{
+ "id": "B43-por-que-tu-recuperacion-no-funciona",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.4,
+ "shots": [
+  {
+   "src": "lib/c101.mp4",
+   "from": 0,
+   "dur": 2.7,
+   "clipStart": 0.3,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c101.mp4",
+   "from": 2.7,
+   "dur": 2.7,
+   "clipStart": 0.3,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Por qué tu recuperación\nno está funcionando\n(y cómo *arreglarlo*).",
+   "at": 0,
+   "until": 5.4,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.4,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Por qué tu recuperación no está funcionando (y cómo arreglarlo).",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 10",
+ "estilo": "boomerang c101 (pista de noche: se aleja caminando y vuelve)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nPor qué no funciona:\n• Entrenas fuerte y comes como un día de descanso.\n• Pasan horas hasta que comes después de entrenar.\n• Duermes poco.\n\nCómo arreglarlo:\n• Ajusta la comida a la carga del día.\n• Recarga al terminar: hidrato + proteína + agua.\n• Protege tus horas de sueño.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

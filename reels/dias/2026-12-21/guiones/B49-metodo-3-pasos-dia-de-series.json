@@ -1,0 +1,49 @@
+{
+ "id": "B49-metodo-3-pasos-dia-de-series",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.6,
+ "shots": [
+  {
+   "src": "lib/c045.mp4",
+   "from": 0,
+   "dur": 6.6,
+   "clipStart": 0.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El método de 3 pasos\nque uso para organizar\nun día de *series*.",
+   "at": 0,
+   "until": 6.6,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 348,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.6,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 476,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "El método de 3 pasos que uso para organizar un día de series.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 3",
+ "estilo": "c045 (noche, camiseta roja, travelling cercano)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Comida principal con hidrato de carbono en las horas previas.\n2. Si ha pasado tiempo, un pequeño extra antes de salir: fruta madura, tortitas de arroz con miel.\n3. Recarga al terminar: hidrato + proteína + agua.\n\nSimple, repetible y sin pesar nada.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

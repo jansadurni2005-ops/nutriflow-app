@@ -1,0 +1,50 @@
+{
+ "id": "B96-comer-tambien-es-entrenar",
+ "formato": "basico",
+ "test_formato": "D · texto grande abajo",
+ "hdr": true,
+ "duration": 5.71,
+ "shots": [
+  {
+   "src": "lib/c026.mp4",
+   "from": 0,
+   "dur": 5.714,
+   "clipStart": 0.0,
+   "rate": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este cambio de mentalidad\nlo cambió todo:\ncomer también es *entrenar*.",
+   "at": 0,
+   "until": 5.71,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 1120,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.71,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1310,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Este cambio de mentalidad lo cambió todo: comer también es entrenar.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 13",
+ "estilo": "c026 (pista de noche, corriendo en la curva, cámara lenta 0,7) · texto grande en el tercio inferior",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEntrenar es el estímulo. Comer y descansar es lo que te permite asimilarlo.\n\n• Planifica la comida igual que planificas las sesiones.\n• Más hidrato de carbono los días duros.\n• Recarga siempre al terminar.\n\nLas marcas se construyen en la pista y en la mesa.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

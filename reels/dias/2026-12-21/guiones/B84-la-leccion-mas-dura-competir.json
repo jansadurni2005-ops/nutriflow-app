@@ -1,0 +1,61 @@
+{
+ "id": "B84-la-leccion-mas-dura-competir",
+ "formato": "basico",
+ "test_formato": "A · gancho → respuesta en pantalla",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c022.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 10.0,
+   "rate": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "La lección más dura\nsobre empezar a competir\n(no es lo que la gente *cree*).",
+   "at": 0,
+   "until": 2.8,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 1110,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "No es el entreno.\nEs llegar con el depósito\nlleno el día de la *carrera*.",
+   "at": 2.8,
+   "until": 6.0,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 1110,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "y": 1260,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "La lección más dura sobre empezar a competir (no es lo que la gente cree).",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 9",
+ "estilo": "c022 (pértiga: carrera y salto, cámara lenta 0,6) · texto abajo para no tapar el salto",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nPuedes llegar muy bien entrenado y estropearlo en las últimas horas.\n\n• Los días previos, que el hidrato de carbono tenga protagonismo.\n• Cena y desayuno conocidos, probados en entrenos.\n• Bebe a sorbos hasta la prueba.\n• Nada nuevo ese día.\n\nEl trabajo está hecho. No lo tires en la mesa.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

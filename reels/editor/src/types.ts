@@ -71,7 +71,7 @@ export type Texto = {
   lineHeight?: number;
   tracking?: number;
   maxWidth?: number;
-  halo?: boolean; // sombra más fuerte para fondos claros y con mucho detalle (hojas, cielo)
+  halo?: boolean | 'fuerte'; // sombra más fuerte para fondos claros y con mucho detalle (hojas, cielo); 'fuerte' = aún más (bosque)
   dx?: number; // desplazamiento horizontal del bloque (px), para esquivar zonas claras
 };
 

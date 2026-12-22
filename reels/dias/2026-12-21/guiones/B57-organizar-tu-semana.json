@@ -1,0 +1,61 @@
+{
+ "id": "B57-organizar-tu-semana",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "from": 0,
+   "dur": 3.5,
+   "clipStart": 10.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c008.mp4",
+   "from": 3.5,
+   "dur": 3.0,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo organizar tu semana\npara comer bien\nentrenando a *diario*.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Cómo organizar tu semana para comer bien entrenando a diario.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 13",
+ "estilo": "c108 (pista de noche, viene caminando) + c008 (plato de pollo y ñoquis)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n• Un día a la semana, cocina bases: arroz, pasta o patata, y una o dos proteínas.\n• Mira qué días son los duros y dales más hidrato de carbono.\n• Deja preparados snacks para después de entrenar.\n• Ten siempre a mano fruta, yogur, pan y huevos.\n\nCuando la comida está resuelta, entrenar bien es más fácil.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

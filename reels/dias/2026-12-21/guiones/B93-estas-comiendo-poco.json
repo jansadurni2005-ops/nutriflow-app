@@ -1,0 +1,50 @@
+{
+ "id": "B93-estas-comiendo-poco",
+ "formato": "basico",
+ "test_formato": "D · texto grande abajo",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c111.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 9.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Probablemente estás\ncomiendo *poco*\n(y ni te das cuenta).",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 66,
+   "weight": 700,
+   "y": 1120,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1310,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Probablemente estás comiendo poco (y ni te das cuenta).",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 6",
+ "estilo": "c111 (bosque: corriendo a lo lejos) · texto grande en el tercio inferior",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSeñales de que comes menos de lo que tu entreno pide:\n• Las series te cuestan más que antes.\n• Tardas en recuperar de un día para otro.\n• Duermes peor o estás siempre cansado.\n• Te estancas aunque entrenes bien.\n\nSi entrenas más, come acorde. Empieza por el hidrato de carbono en los días duros.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#trailrunning #running #nutriciondeportiva"
+}

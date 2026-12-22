@@ -1,0 +1,49 @@
+{
+ "id": "B75-antes-pensaba-hidratos",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.76,
+ "shots": [
+  {
+   "src": "lib/c116.mp4",
+   "from": 0,
+   "dur": 5.765,
+   "clipStart": 0.0,
+   "rate": 0.85,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Antes pensaba que los\nhidratos eran un error.\nAhora los veo como\n*combustible*.",
+   "at": 0,
+   "until": 5.76,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 372,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.76,
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "y": 534,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Antes pensaba que los hidratos eran un error. Ahora los veo como combustible.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 3",
+ "estilo": "c116 (noche, camiseta roja, travelling, a 0,85)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl hidrato de carbono es la principal fuente de energía en los esfuerzos intensos: series, cambios de ritmo, sprints.\n\nSi lo recortas:\n• Las sesiones de calidad bajan de nivel.\n• Recuperas peor.\n• Y cuesta progresar.\n\nNo se trata de comerlo sin control, sino de ajustarlo a lo que entrenas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "B41-la-verdad-sobre-los-geles",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 7.14,
+ "shots": [
+  {
+   "src": "lib/c065.mp4",
+   "from": 0,
+   "dur": 7.143,
+   "clipStart": 4.5,
+   "rate": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Esta es la verdad\nque nadie te cuenta\nsobre los *geles*.",
+   "at": 0,
+   "until": 7.14,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 370,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 7.14,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 515,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Esta es la verdad que nadie te cuenta sobre los geles.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 3",
+ "estilo": "c065 (noche, camiseta roja, travelling, cámara lenta 0,7)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa verdad: el gel no funciona si tu estómago no está entrenado para tomarlo.\n\n• Pruébalos en tiradas largas, nunca por primera vez en carrera.\n• Sigue las indicaciones del gel: muchos se toman con agua.\n• Empieza a tomarlos antes de notar el bajón.\n• Si te sientan mal, prueba otro formato o ve aumentando poco a poco.\n\nEl día de la carrera, solo lo que ya has probado.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

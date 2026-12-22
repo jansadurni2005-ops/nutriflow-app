@@ -9,10 +9,10 @@ ensureIGFonts();
 const FAMILY = {sans: IG_SANS, serif: IG_SERIF, times: IG_TIMES};
 
 // *palabra* -> cursiva serif editorial, un poco más grande (resalta sin gritar)
-export const rico = (text: string, size: number, sombra = true) =>
+export const rico = (text: string, size: number, sombra = true, fuerte = false) =>
   text.split(/(\*[^*]+\*)/g).map((part, i) =>
     part.startsWith('*') && part.endsWith('*') ? (
-      <span key={i} style={{fontFamily: IG_EDIT, fontStyle: 'italic', fontWeight: 400, fontSize: size * 1.18, letterSpacing: 0, textShadow: sombra ? '0 2px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.65)' : undefined}}>
+      <span key={i} style={{fontFamily: IG_EDIT, fontStyle: 'italic', fontWeight: 400, fontSize: size * 1.18, letterSpacing: 0, textShadow: sombra ? (fuerte ? '0 0 24px rgba(0,0,0,0.9), 0 0 8px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)' : '0 2px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.65)') : undefined}}>
         {part.slice(1, -1)}
       </span>
     ) : (
@@ -41,12 +41,12 @@ export const Linea: React.FC<{t: Texto}> = ({t}) => {
           textAlign: 'center',
           whiteSpace: 'pre-line',
           maxWidth: t.maxWidth ?? 840,
-          textShadow: t.shadow === false ? undefined : t.halo ? '0 0 22px rgba(0,0,0,0.75), 0 2px 8px rgba(0,0,0,0.7), 0 0 3px rgba(0,0,0,0.6)' : '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.4)',
+          textShadow: t.shadow === false ? undefined : t.halo === 'fuerte' ? '0 0 26px rgba(0,0,0,0.9), 0 0 10px rgba(0,0,0,0.85), 0 2px 4px rgba(0,0,0,0.9), 0 0 2px rgba(0,0,0,0.9)' : t.halo ? '0 0 22px rgba(0,0,0,0.75), 0 2px 8px rgba(0,0,0,0.7), 0 0 3px rgba(0,0,0,0.6)' : '0 2px 12px rgba(0,0,0,0.5), 0 1px 3px rgba(0,0,0,0.4)',
           WebkitTextStroke: t.outline ? `${Math.max(2, Math.round(t.size * 0.06))}px ${t.outline}` : undefined,
           paintOrder: 'stroke fill',
         }}
       >
-        {rico(t.text, t.size, t.shadow !== false)}
+        {rico(t.text, t.size, t.shadow !== false, t.halo === 'fuerte')}
       </div>
     </AbsoluteFill>
   );

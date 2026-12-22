@@ -1,0 +1,49 @@
+{
+ "id": "B80-lo-que-me-digo-sin-ganas",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.33,
+ "shots": [
+  {
+   "src": "lib/c026.mp4",
+   "from": 0,
+   "dur": 5.333,
+   "clipStart": 0.0,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Lo que me digo a mí mismo\ncuando no tengo\nganas de *entrenar*.",
+   "at": 0,
+   "until": 5.33,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.33,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Lo que me digo a mí mismo cuando no tengo ganas de entrenar.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 20",
+ "estilo": "c026 (pista de noche, corriendo en la curva, a 0,75)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nMe pregunto: ¿he comido y dormido bien estos días?\n\nMuchas veces la falta de ganas es falta de energía:\n• Poco hidrato de carbono antes de la sesión.\n• Mala recuperación del entreno anterior.\n• Pocas horas de sueño.\n\nAntes de dudar de tu cabeza, revisa tu plato y tu descanso.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

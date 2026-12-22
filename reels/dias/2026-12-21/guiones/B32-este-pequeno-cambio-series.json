@@ -1,0 +1,49 @@
+{
+ "id": "B32-este-pequeno-cambio-series",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c047.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 0.0,
+   "rate": 0.7,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este pequeño cambio\ntransforma por completo\ntus *series*.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 370,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 515,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Este pequeño cambio transforma por completo tus series.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 5",
+ "estilo": "c047 (noche, camiseta roja, corriendo en lateral, cámara lenta 0,7)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl cambio: llegar a las series con energía.\n\nSi haces la sesión de calidad con el depósito a medias, las últimas repeticiones se caen.\n\n• Comida con hidrato de carbono en las horas previas.\n• Si vas justo de tiempo, algo pequeño y fácil de digerir: fruta madura, tortitas de arroz, pan con miel.\n• Pruébalo en entrenos hasta dar con lo que te sienta bien.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

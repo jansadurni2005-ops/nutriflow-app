@@ -1,0 +1,83 @@
+{
+ "id": "B85-3-herramientas-a-diario",
+ "formato": "basico",
+ "test_formato": "B · lista en pantalla",
+ "hdr": true,
+ "duration": 8.0,
+ "shots": [
+  {
+   "src": "lib/c111.mp4",
+   "from": 0,
+   "dur": 8.0,
+   "clipStart": 8.8,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "3 *herramientas* que uso\na diario para comer\nbien entrenando.",
+   "at": 0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "1. Botella de agua",
+   "at": 2.0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1000,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "2. Tápers con comida hecha",
+   "at": 3.5,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1082,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "3. Fruta en la mochila",
+   "at": 5.0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1164,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "más en la descripción",
+   "at": 6.8,
+   "until": 8.0,
+   "font": "sans",
+   "size": 40,
+   "weight": 700,
+   "y": 1256,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "3 herramientas que uso a diario para comer bien entrenando.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 4",
+ "estilo": "c111 (bosque: se aleja corriendo y se hace pequeño) · lista abajo sobre el camino",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Botella de agua: si la tienes delante, bebes.\n2. Tápers con comida ya hecha: no improvisas cuando llegas con hambre.\n3. Fruta en la mochila: recarga rápida al terminar o extra antes de entrenar.\n\nNo hace falta nada caro. Hace falta tenerlo preparado.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#trailrunning #running #nutriciondeportiva"
+}

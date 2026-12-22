@@ -1,0 +1,64 @@
+{
+ "id": "B83-series-en-ayunas-haz-esto",
+ "formato": "basico",
+ "test_formato": "A · gancho → respuesta en pantalla",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c098.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si haces las series\nen ayunas, haz esto\nen su *lugar*.",
+   "at": 0,
+   "until": 2.8,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "Come algo pequeño\ny fácil de digerir antes:\nfruta madura, pan con *miel*.",
+   "at": 2.8,
+   "until": 6.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 530,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Si haces las series en ayunas, haz esto en su lugar.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 18",
+ "estilo": "c098 (pista de día: series en grupo y salida en sprint) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLas sesiones intensas se hacen mejor con energía disponible.\n\nSi entrenas temprano y no te entra nada:\n• Algo pequeño y fácil: un plátano maduro, pan con miel, un zumo.\n• Déjate un margen para digerir.\n• Pruébalo primero en entrenos suaves.\n\nY después, recarga bien.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

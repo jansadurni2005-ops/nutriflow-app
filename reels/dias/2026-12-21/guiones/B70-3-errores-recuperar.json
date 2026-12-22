@@ -1,0 +1,62 @@
+{
+ "id": "B70-3-errores-recuperar",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.2,
+ "shots": [
+  {
+   "src": "lib/c070.mp4",
+   "from": 0,
+   "dur": 2.6,
+   "clipStart": 3.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c070.mp4",
+   "from": 2.6,
+   "dur": 2.6,
+   "clipStart": 3.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "3 errores que hicieron que\nrecuperar fuera más difícil\nde lo *necesario*.",
+   "at": 0,
+   "until": 5.2,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.2,
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "3 errores que hicieron que recuperar fuera más difícil de lo necesario.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 17",
+ "estilo": "boomerang c070 (pista de noche, corriendo hacia cámara)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Dejar pasar horas sin comer después de entrenar.\n2. Comer lo mismo un día de descanso que un día de series.\n3. Dormir poco pensando que no pasa nada.\n\nCorrige uno cada semana y nota la diferencia en tus piernas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

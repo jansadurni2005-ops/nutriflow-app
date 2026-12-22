@@ -1,0 +1,64 @@
+{
+ "id": "B68-deja-de-complicar-el-precarrera",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.6,
+ "shots": [
+  {
+   "src": "lib/c019.mp4",
+   "from": 0,
+   "dur": 2.8,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c019.mp4",
+   "from": 2.8,
+   "dur": 2.8,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Deja de complicar\nel *precarrera*. Aquí tienes\nuna forma más simple.",
+   "at": 0,
+   "until": 5.6,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.6,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Deja de complicar el precarrera. Aquí tienes una forma más simple.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 12",
+ "estilo": "boomerang c019 (atardecer, travelling lateral) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa forma simple:\n\n• Los días previos, que el hidrato de carbono tenga protagonismo en tus comidas.\n• La noche antes, una cena que ya conoces.\n• Por la mañana, el desayuno que has probado en entrenos.\n• Bebe a sorbos hasta la salida.\n\nSin inventos de última hora.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

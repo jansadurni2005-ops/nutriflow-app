@@ -1,0 +1,73 @@
+{
+ "id": "B82-atajo-cocinar-toda-la-semana",
+ "formato": "basico",
+ "test_formato": "A · gancho → respuesta en pantalla",
+ "hdr": true,
+ "duration": 6.8,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "from": 0,
+   "dur": 3.3,
+   "clipStart": 10.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c092.mp4",
+   "from": 3.3,
+   "dur": 3.5,
+   "clipStart": 1.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *atajo* que me ahorra\ntiempo cuando cocino\npara toda la semana.",
+   "at": 0,
+   "until": 2.8,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "Cocinar las bases una vez:\narroz, pasta o patata\n+ una *proteína*.",
+   "at": 2.8,
+   "until": 6.8,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.0,
+   "until": 6.8,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 510,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "El atajo que me ahorra tiempo cuando cocino para toda la semana.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 14",
+ "estilo": "c108 (pista de noche, viene caminando) + c092 (colocando tortitas de arroz)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nCocina una vez, combina toda la semana:\n\n• Una o dos fuentes de hidrato: arroz, pasta, patata, legumbre.\n• Una o dos proteínas: pollo, huevos cocidos, legumbre, pescado.\n• Verdura lista para añadir.\n\nCada día solo combinas y ajustas la cantidad de hidrato al entreno que toque.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "B88-no-improvisar-dia-de-carrera",
+ "formato": "basico",
+ "test_formato": "B · lista en pantalla",
+ "hdr": true,
+ "duration": 7.96,
+ "shots": [
+  {
+   "src": "lib/c024.mp4",
+   "from": 0,
+   "dur": 7.963,
+   "clipStart": 0.3,
+   "rate": 0.54,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Las herramientas que uso\npara no improvisar el\ndía de *carrera*.",
+   "at": 0,
+   "until": 7.96,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "1. Desayuno ya probado",
+   "at": 2.0,
+   "until": 7.96,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1060,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "2. Botella (y sales si hace calor)",
+   "at": 3.5,
+   "until": 7.96,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1134,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "3. Gel o snack ensayado",
+   "at": 5.0,
+   "until": 7.96,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1208,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "más en la descripción",
+   "at": 6.8,
+   "until": 7.96,
+   "font": "sans",
+   "size": 40,
+   "weight": 700,
+   "y": 1292,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Las herramientas que uso para no improvisar el día de carrera.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 12",
+ "estilo": "c024 (pista de noche, viene de lejos por la recta, cámara lenta 0,54) · lista abajo sobre el césped",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Un desayuno que ya has probado en entrenos, con tiempo para digerir.\n2. Botella de agua, con sales si hace calor o sudas mucho.\n3. Si la prueba es larga, el gel o snack que ya has ensayado.\n\nEl día de la carrera no se prueba nada: se repite lo que funciona.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "B40-estas-recuperando-mal",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.2,
+ "shots": [
+  {
+   "src": "lib/c026.mp4",
+   "from": 0,
+   "dur": 3.1,
+   "clipStart": 0.3,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c026.mp4",
+   "from": 3.1,
+   "dur": 3.1,
+   "clipStart": 0.3,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Probablemente estás\nrecuperando mal (y ni\nsiquiera te das *cuenta*).",
+   "at": 0,
+   "until": 6.2,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 370,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.2,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 510,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Probablemente estás recuperando mal (y ni siquiera te das cuenta).",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 6",
+ "estilo": "boomerang c026 (pista de noche: se aleja corriendo en la curva y vuelve)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSeñales de que no estás recuperando bien:\n• Las piernas pesadas no se van de un día para otro.\n• Las series te salen peor aunque entrenes igual.\n• Duermes mal o te despiertas cansado.\n• Siempre tienes hambre, o no tienes nada.\n\nQué revisar primero: si comes suficiente, si recargas después de entrenar y cuánto duermes.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

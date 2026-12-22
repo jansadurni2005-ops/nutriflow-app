@@ -1,0 +1,62 @@
+{
+ "id": "B38-tiradas-largas-solo-agua",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.2,
+ "shots": [
+  {
+   "src": "lib/c083.mp4",
+   "from": 0,
+   "dur": 2.6,
+   "clipStart": 10.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c083.mp4",
+   "from": 2.6,
+   "dur": 2.6,
+   "clipStart": 10.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si haces tiradas largas\nsolo con agua,\nhaz *esto* en su lugar.",
+   "at": 0,
+   "until": 5.2,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.2,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Si haces tiradas largas solo con agua, haz esto en su lugar.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 18",
+ "estilo": "boomerang c083 (bosque: viene corriendo hacia cámara)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEn las tiradas largas no solo pierdes agua: también gastas energía y pierdes sales con el sudor.\n\n• Lleva hidrato de carbono: geles, bebida deportiva, dátiles o lo que toleres.\n• Si sudas mucho o hace calor, añade sales.\n• Empieza a tomar antes de notar el bajón, no cuando ya ha llegado.\n• Practícalo en entrenos para que tu estómago se acostumbre.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#trailrunning #running #nutriciondeportiva"
+}

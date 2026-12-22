@@ -1,0 +1,50 @@
+{
+ "id": "B95-pequeno-cambio-tiradas-largas",
+ "formato": "basico",
+ "test_formato": "D · texto grande abajo",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c083.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 3.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este pequeño cambio\ntransforma tus\ntiradas *largas*.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 66,
+   "weight": 700,
+   "y": 1120,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 1310,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Este pequeño cambio transforma tus tiradas largas.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 5",
+ "estilo": "c083 (bosque: se aleja corriendo) · texto grande en el tercio inferior",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar el bajón.\n\n• Lleva geles, bebida deportiva o dátiles.\n• Toma pequeñas cantidades de forma regular.\n• Añade agua y sales si hace calor.\n• Practícalo en cada tirada larga para que tu estómago se acostumbre.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#trailrunning #running #nutriciondeportiva"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "B55-recuperar-mas-rapido-entre-sesiones",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c116.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "clipStart": 1.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c116.mp4",
+   "from": 3.0,
+   "dur": 3.0,
+   "clipStart": 1.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo recuperar más\n*rápido* entre sesiones\nusando este método.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 348,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 478,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Cómo recuperar más rápido entre sesiones usando este método.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 10",
+ "estilo": "boomerang c116 (noche, camiseta roja, travelling)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl método: recargar por partes.\n\n1. Nada más terminar: agua + algo con hidrato de carbono y proteína.\n2. En la siguiente comida: plato completo (hidrato, proteína, verdura).\n3. Por la noche: cena con hidrato si mañana vuelves a entrenar, y a dormir.\n\nCuanto menos tiempo hay entre sesiones, más importa empezar a recargar pronto.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

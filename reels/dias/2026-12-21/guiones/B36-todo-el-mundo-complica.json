@@ -1,0 +1,51 @@
+{
+ "id": "B36-todo-el-mundo-complica",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.24,
+ "shots": [
+  {
+   "src": "lib/c019.mp4",
+   "from": 0,
+   "dur": 6.235,
+   "clipStart": 3.0,
+   "rate": 0.85,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Todo el mundo complica\ndemasiado comer para correr.\nEste es el verdadero *secreto*.",
+   "at": 0,
+   "until": 6.24,
+   "font": "sans",
+   "size": 52,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.24,
+   "font": "sans",
+   "size": 42,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Todo el mundo complica demasiado comer para correr. Este es el verdadero secreto.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 14",
+ "estilo": "c019 (atardecer, travelling lateral, a 0,85) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl secreto es que no hay secreto:\n\n• Come suficiente para lo que entrenas.\n• Más hidrato de carbono los días duros, menos los suaves.\n• Proteína repartida en las comidas del día.\n• Agua siempre a mano.\n• Y repite.\n\nLa constancia en lo básico es lo que mueve las marcas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

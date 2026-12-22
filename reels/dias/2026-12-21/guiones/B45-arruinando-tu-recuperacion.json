@@ -1,0 +1,49 @@
+{
+ "id": "B45-arruinando-tu-recuperacion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c017.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 20.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Lo que está arruinando\ntu recuperación\nen *silencio*.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Lo que está arruinando tu recuperación en silencio.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 15",
+ "estilo": "c017 (pista de noche, camiseta roja, viene caminando hacia cámara)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nNo hace ruido, pero se nota:\n• Comer menos de lo que tu entreno pide.\n• Dormir poco o a deshoras.\n• Tardar mucho en comer después de entrenar.\n• Beber poco durante el día.\n\nNo necesitas hacerlo perfecto. Empieza por el punto que más falla en tu semana.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}
