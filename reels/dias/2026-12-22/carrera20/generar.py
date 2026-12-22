@@ -82,7 +82,7 @@ reel('E07-la-verdad-sobre-ganar', 'Instantáneos 3', 'caja', [
  'En este 1000 fui dos vueltas segundo. La carrera se decidió en la tercera.\n\nPara tener energía ahí:\n• Última comida con hidratos y poca grasa o fibra.\n• Con tiempo para digerirla.\n• Bebe durante la mañana, no todo de golpe.\n• Pruébalo antes en un entreno fuerte.')
 
 reel('E08-el-mito-del-sprint', 'Instantáneos 17', 'caja', [
-    (dict(t='El mito del *sprint*\n*final* que te hace\nperder carreras.'), [J(159.5, 5, .85, [600, 660], punch=.12)]),
+    (dict(t='El mito del *sprint*\n*final* que te hace\nperder carreras.'), [J(158.5, 5, .85, [600, 660], punch=.12)]),
     (dict(t='No se gana aquí.', pill='ÚLTIMA RECTA'), [J(162.2, 4, .6, **g)]),
     (dict(t='Se gana *aquí*.', **V(3)), [J(91.3, 6, FRENO, [540, 640], wi=4, **G)]),
     (dict(t='Donde más cuesta\ncambiar el ritmo.', cta=P, **V(3)), [J(95.2, 3, .8, **g), J(97.6, 3, .7, **g)])],
@@ -163,8 +163,8 @@ reel('E19-mira-al-de-rojo', 'Narrativa 14', '', [
  'Vuelta 1: segundo.\nVuelta 2: segundo.\nVuelta 3: primero. Y hasta el final.\n\nGanar no es ir delante todo el rato. Es saber guardar y tener con qué atacar cuando toca.\n\nEse «con qué» se entrena y se come.')
 
 reel('E20-tip-infravalorado', 'Instantáneos 16', '', [
-    (dict(t='Este tip *infravalorado*\ncambia tus\núltimos metros.'), [J(159.0, 4, .5, [600, 640], punch=.1)]),
-    (dict(t='Este tip *infravalorado*\ncambia tus\núltimos metros.', sigue=1, cta=D), [J(160.0, 8, .5, [640, 660])])],
+    (dict(t='Este tip *infravalorado*\ncambia tus\núltimos metros.'), [J(157.9, 4, .5, [600, 640], punch=.1)]),
+    (dict(t='Este tip *infravalorado*\ncambia tus\núltimos metros.', sigue=1, cta=D), [J(158.9, 8, .5, [640, 660])])],
  'El tip: come pensando en el final, no en la salida.\n\nAl principio vas bien con cualquier cosa. En los últimos metros se nota quién llegó con energía.\n\n• Última comida: hidratos fáciles de digerir.\n• Con tiempo para hacer la digestión.\n• Ensáyalo en tu próximo entreno fuerte y fíjate en la última serie.')
 
 
@@ -174,7 +174,7 @@ if __name__ == '__main__':
               'Datos: 2:41.29 (marcador), última prueba del heptatlón, 2.º en las vueltas 1-2 y 1.º desde la 3 (vídeo). Música: tendencia de ~120 BPM.', 'Están en el orden en que conviene publicarlos.', '',
               'Prueba A/B: letra limpia blanca (10) frente a caja blanca estilo Instagram (10) · «lee la descripción» frente a «comenta PROTOCOLO».', '']
     for f in os.listdir(AQ):
-        if f.endswith('.json'): os.remove(os.path.join(AQ, f))
+        if f.endswith('.json') and f[:-5] not in [r[0] for r in R]: os.remove(os.path.join(AQ, f))
     R.sort(key=lambda r: ORDEN.index(int(r[0][1:3])))
     for pos, (rid, pl, est, esc, cap, k) in enumerate(R, 1):
         tx, sg = [], []
@@ -184,7 +184,8 @@ if __name__ == '__main__':
         caption = 'Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n' + cap + '\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva'
         json.dump({'id': rid, 'src': SRC, 'cabeza': os.path.join(BASE, 'track_cabeza.json'), 'estilo_texto': est, 'y': 670, 'segs': sg, 'textos': tx,
                    'datos': {'t0': 2.46, 'pasos': [35.4, 68.95, 100.68, 131.72, 163.75], 'vuelta_m': 200, 'tiempo': 161.29}, 'orden': pos, 'plantilla': pl, 'caption': caption},
-                  open(os.path.join(AQ, rid + '.json'), 'w'), ensure_ascii=False, indent=1)
+                  open(os.path.join(AQ, rid + '.tmp'), 'w'), ensure_ascii=False, indent=1)
+        os.replace(os.path.join(AQ, rid + '.tmp'), os.path.join(AQ, rid + '.json'))
         d = sum(q['n'] for q in sg) / 2; gancho = tx[0]['t'].replace('\n', ' ').replace('*', '')
         fichas += [f'## {pos:02d}. {rid} · {d:g} s', '', f'**Gancho:** {gancho}  ', f'**Prueba:** {pl} · {"caja blanca" if est else "letra limpia"} · CTA «{cta}»', '', '```', caption, '```', '']
         print(rid, f'{d:g} s', len(sg), 'planos')

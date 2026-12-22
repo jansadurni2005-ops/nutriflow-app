@@ -27,7 +27,9 @@ def uno(pp):
     if B[:, 0].min() < 128 or B[:, 2].max() > 952: av.append(f'ANCHO {B[:, 0].min()}-{B[:, 2].max()}')
     if B[:, 1].min() < 250 or B[:, 3].max() > 1350: av.append(f'ALTURA {B[:, 1].min()}-{B[:, 3].max()}')
     if hueco.min() < 15: i = int(hueco.argmin()); av.append(f'CABEZA a {hueco.min():.0f}px en {i / 30:.1f}s (orig {T[i]:.1f})')
-    if K[:, 0].min() < 90 or K[:, 0].max() > 990: i = int(np.abs(K[:, 0] - 540).argmax()); av.append(f'JAN en x={K[i, 0]:.0f} en {i / 30:.1f}s (orig {T[i]:.1f})')
+    # cuerpo entero dentro del cuadro: brazos y pies ocupan ~0,24 alturas a cada lado de la cabeza
+    borde = np.minimum(K[:, 0], 1080 - K[:, 0]) - .24 * K[:, 2]
+    if borde.min() < 0: i = int(borde.argmin()); av.append(f'JAN CORTADO {-borde.min():.0f}px en {i / 30:.1f}s (orig {T[i]:.1f}), {int((borde < 0).sum())} fotogramas')
     m, i = [], 0
     for c in p['textos']: m.append(min(i + c['n'] * 15 // 2, len(T) - 1)); i += c['n'] * 15
     ims = []
