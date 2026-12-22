@@ -184,6 +184,11 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-22 | B118-la-leccion-de-comer-suficiente | La lección más dura sobre rendir (no es entrenar más): | nutrición (carrera de fondo) | RESPUESTA · Narrativa 9 · caja blanca · CTA «comenta PROTOCOLO» · color original | PROTOCOLO | | | | | | | |
 | 2026-12-22 | B119-desayunar-con-nervios | Nadie habla de lo difícil que es desayunar con nervios: | nutrición (carrera de fondo) | RESPUESTA · Narrativa 15 · letra limpia · CTA «lee la descripción» · color original | PROTOCOLO | | | | | | | |
 | 2026-12-22 | B120-si-te-vacias-al-final | Si siempre te vacías al final, revisa lo que comes antes. | nutrición (carrera de fondo) | BUCLE · Consejos 10 · caja blanca · CTA «comenta PROTOCOLO» · color original | PROTOCOLO | | | | | | | |
+| 2026-12-22 | R12-cafeina-km-35 | Probablemente tomas mal la cafeína en carrera | Cafeína en maratón | voz en off · Pregunta + error · Instantáneos 6 · PENDIENTE DE VOZ | PROTOCOLO | | | | | | | |
+| 2026-12-22 | R13-cual-de-los-tres | ¿Cuál de los 3 se hunde en el km 30? | Cuándo tomar los geles | voz en off · Juego: adivina · Pregunta directa · PENDIENTE DE VOZ | PROTOCOLO | | | | | | | |
+| 2026-12-22 | R14-tu-desayuno-no-te-deja-recuperar | Lo que frena tu recuperación en silencio | Proteína en el desayuno | voz en off · Pregunta + prueba en directo · Instantáneos 15 · PENDIENTE DE VOZ | PROTOCOLO | | | | | | | |
+| 2026-12-22 | R15-cuanto-tienes-que-beber | Todo el mundo complica cuánto beber. Se mide en 1 hora | Test del sudor | voz en off · Pregunta + paso a paso · Instantáneos 14 · PENDIENTE DE VOZ | PROTOCOLO | | | | | | | |
+| 2026-12-22 | R16-por-que-desayuno-arroz | ¿Arroz para desayunar el día que compito? | Su desayuno de competición | voz en off · Personal: conectar · Pregunta en primera persona · PENDIENTE DE VOZ | PROTOCOLO | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.
@@ -219,3 +224,5 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Antes de renderizar: `previa_carrera.py` mide márgenes y distancia a la cabeza en todos los fotogramas.
   Comparar: letra limpia (10) / caja blanca (10); «lee la descripción» / «comenta PROTOCOLO»; por vueltas / lista / reto / bucle corto.
 - 2026-12-22 · Feedback de Jan sobre E01-E20: «que sea de nutri como los otros, no que hable del 1000». **Regla: aunque el vídeo sea de una carrera, el texto y la descripción son SIEMPRE de nutrición para rendir.** La carrera es solo la imagen de fondo. Rehechos como B101-B120 (8 BÁSICO/BUCLE con gancho fijo, 8 RESPUESTA, 4 LISTA), con las mismas tomas, altura de texto y márgenes.
+- 2026-12-22 · Jan da por buenos B101-B120 y pide «un poco de todo»: esos para volumen y otros HABLADOS para conectar. R12-R16 = primer lote de voz en off: 5 formatos distintos (error, juego, prueba en directo, paso a paso, personal), gancho en pregunta y respuesta aplazada. Comparar entre ellos retención y comentarios PROTOCOLO.
+- 2026-12-22 · Descripciones: la 1ª línea dice el recurso concreto y debajo va la lista de apartados. Rehechas B31-B120. Comparar comentarios PROTOCOLO por visita con los reels publicados con la descripción antigua.

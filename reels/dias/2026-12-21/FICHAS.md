@@ -17,7 +17,7 @@ Cada ficha: gancho · guion para grabar · texto en pantalla · caption · plano
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 El mito: «si comes antes de correr, te sentará mal».
 
@@ -28,7 +28,14 @@ Lo que suele sentar mal es comer mucho, con mucha grasa o fibra, o justo antes.
 
 Llegar con energía hace que la sesión rinda más.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -46,7 +53,7 @@ Llegar con energía hace que la sesión rinda más.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Lo que de verdad importa al empezar:
 
@@ -58,7 +65,14 @@ Lo que de verdad importa al empezar:
 
 Lo básico, bien hecho y todos los días, gana a cualquier truco.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -76,7 +90,7 @@ Lo básico, bien hecho y todos los días, gana a cualquier truco.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 El cambio: llegar a las series con energía.
 
@@ -86,9 +100,16 @@ Si haces la sesión de calidad con el depósito a medias, las últimas repeticio
 • Si vas justo de tiempo, algo pequeño y fácil de digerir: fruta madura, tortitas de arroz, pan con miel.
 • Pruébalo en entrenos hasta dar con lo que te sienta bien.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -104,7 +125,7 @@ Si haces la sesión de calidad con el depósito a medias, las últimas repeticio
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Empieza por ordenar tres momentos:
 
@@ -114,9 +135,16 @@ Empieza por ordenar tres momentos:
 
 Cuando estos tres están bien, el resto son detalles.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -132,7 +160,7 @@ Cuando estos tres están bien, el resto son detalles.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El ajuste: no dejar pasar horas sin comer después de entrenar.
 
@@ -143,7 +171,14 @@ Al terminar:
 
 Si la siguiente comida queda lejos, lleva algo preparado en la mochila: un bocadillo, fruta o un yogur.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -161,7 +196,7 @@ Si la siguiente comida queda lejos, lleva algo preparado en la mochila: un bocad
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Cuando las series se te hacen cuesta arriba, muchas veces no es la cabeza: es que llegas sin energía.
 
@@ -172,9 +207,16 @@ Revisa:
 
 Con el depósito lleno, la sesión se afronta de otra manera.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -190,7 +232,7 @@ Con el depósito lleno, la sesión se afronta de otra manera.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 El secreto es que no hay secreto:
 
@@ -202,7 +244,14 @@ El secreto es que no hay secreto:
 
 La constancia en lo básico es lo que mueve las marcas.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -220,7 +269,7 @@ La constancia en lo básico es lo que mueve las marcas.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El tip: cuida la cena de los días de entreno.
 
@@ -231,7 +280,14 @@ El tip: cuida la cena de los días de entreno.
 
 Recuperar bien hoy es rendir mejor mañana.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -249,7 +305,7 @@ Recuperar bien hoy es rendir mejor mañana.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
 
 En las tiradas largas no solo pierdes agua: también gastas energía y pierdes sales con el sudor.
 
@@ -258,9 +314,16 @@ En las tiradas largas no solo pierdes agua: también gastas energía y pierdes s
 • Empieza a tomar antes de notar el bajón, no cuando ya ha llegado.
 • Practícalo en entrenos para que tu estómago se acostumbre.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -276,7 +339,7 @@ En las tiradas largas no solo pierdes agua: también gastas energía y pierdes s
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 Lo que marca la diferencia cuando haces doble sesión es lo que comes entre una y otra.
 
@@ -287,9 +350,16 @@ Lo que marca la diferencia cuando haces doble sesión es lo que comes entre una 
 
 Si llegas vacío a la segunda sesión, no la aprovechas igual.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -305,7 +375,7 @@ Si llegas vacío a la segunda sesión, no la aprovechas igual.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Señales de que no estás recuperando bien:
 • Las piernas pesadas no se van de un día para otro.
@@ -315,7 +385,14 @@ Señales de que no estás recuperando bien:
 
 Qué revisar primero: si comes suficiente, si recargas después de entrenar y cuánto duermes.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -333,7 +410,7 @@ Qué revisar primero: si comes suficiente, si recargas después de entrenar y cu
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
 
 La verdad: el gel no funciona si tu estómago no está entrenado para tomarlo.
 
@@ -344,7 +421,14 @@ La verdad: el gel no funciona si tu estómago no está entrenado para tomarlo.
 
 El día de la carrera, solo lo que ya has probado.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -362,7 +446,7 @@ El día de la carrera, solo lo que ya has probado.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El mito: «la proteína solo importa si vas al gimnasio» (o «cuanta más, mejor»).
 
@@ -373,9 +457,16 @@ Si corres, también la necesitas para recuperar. Lo que mejor funciona:
 
 Y sin olvidar el hidrato de carbono: es tu combustible.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -391,7 +482,7 @@ Y sin olvidar el hidrato de carbono: es tu combustible.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Por qué no funciona:
 • Entrenas fuerte y comes como un día de descanso.
@@ -403,7 +494,14 @@ Cómo arreglarlo:
 • Recarga al terminar: hidrato + proteína + agua.
 • Protege tus horas de sueño.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -421,7 +519,7 @@ Cómo arreglarlo:
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 El error: probar algo nuevo el día de la competición.
 
@@ -431,9 +529,17 @@ Un desayuno distinto, un gel que nunca habías tomado, una bebida nueva… y el 
 • Desayuna lo que ya sabes que te sienta bien.
 • Deja margen de tiempo entre comer y competir.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -449,7 +555,7 @@ Un desayuno distinto, un gel que nunca habías tomado, una bebida nueva… y el 
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 No hace ruido, pero se nota:
 • Comer menos de lo que tu entreno pide.
@@ -459,7 +565,14 @@ No hace ruido, pero se nota:
 
 No necesitas hacerlo perfecto. Empieza por el punto que más falla en tu semana.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -477,7 +590,7 @@ No necesitas hacerlo perfecto. Empieza por el punto que más falla en tu semana.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Lo que me habría ahorrado mucho tiempo:
 
@@ -488,9 +601,16 @@ Lo que me habría ahorrado mucho tiempo:
 
 La fuerza te hace mejor atleta si puedes recuperar de ella.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -506,7 +626,7 @@ La fuerza te hace mejor atleta si puedes recuperar de ella.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Sin contar nada y sin dietas raras. Un paso cada semana:
 
@@ -517,7 +637,14 @@ Semana 4: bebe a lo largo del día.
 
 Cuando un paso sea automático, pasa al siguiente.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -535,7 +662,7 @@ Cuando un paso sea automático, pasa al siguiente.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Guía rápida para comer y rendir:
 
@@ -545,9 +672,16 @@ Guía rápida para comer y rendir:
 4. Cada día: comidas completas, con fruta y verdura.
 5. Siempre: duerme bien y no estrenes nada en carrera.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -563,7 +697,7 @@ Guía rápida para comer y rendir:
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 1. Comida principal con hidrato de carbono en las horas previas.
 2. Si ha pasado tiempo, un pequeño extra antes de salir: fruta madura, tortitas de arroz con miel.
@@ -571,9 +705,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Simple, repetible y sin pesar nada.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -589,7 +730,7 @@ Simple, repetible y sin pesar nada.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 • La noche antes: cena conocida, con hidrato de carbono y sin experimentos.
 • Al despertar: desayuno que ya hayas probado en entrenos, con tiempo para digerir.
@@ -599,9 +740,17 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Cero novedades ese día.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -617,7 +766,7 @@ Cero novedades ese día.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Engánchalo a algo que ya haces:
 • Terminas de entrenar → bebes y tomas tu recarga (déjala preparada antes de salir).
@@ -626,7 +775,14 @@ Engánchalo a algo que ya haces:
 
 Si depende de acordarte, fallará. Si está preparado, se cumple.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -644,7 +800,7 @@ Si depende de acordarte, fallará. Si está preparado, se cumple.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
 
 El error: salir a hacer una tirada larga sin comer nada antes ni llevar nada encima.
 
@@ -655,9 +811,16 @@ A partir de cierto punto el depósito se vacía y el ritmo se cae.
 • Bebe, y añade sales si hace calor.
 • Usa las tiradas para probar lo que tomarás en carrera.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -673,7 +836,7 @@ A partir de cierto punto el depósito se vacía y el ritmo se cae.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 El agotamiento muchas veces no viene del entreno, sino de no recuperar de él.
 
@@ -684,7 +847,14 @@ El agotamiento muchas veces no viene del entreno, sino de no recuperar de él.
 
 Ser constante es poder entrenar bien muchas semanas seguidas.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -702,7 +872,7 @@ Ser constante es poder entrenar bien muchas semanas seguidas.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 1. Comer bien también es entrenar.
 2. El hidrato de carbono no es el enemigo: es el combustible.
@@ -710,9 +880,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 4. Dormir es parte del plan, no un extra.
 5. Antes de pensar en suplementos, asegura lo básico.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -728,7 +905,7 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El método: recargar por partes.
 
@@ -738,7 +915,14 @@ El método: recargar por partes.
 
 Cuanto menos tiempo hay entre sesiones, más importa empezar a recargar pronto.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -756,7 +940,7 @@ Cuanto menos tiempo hay entre sesiones, más importa empezar a recargar pronto.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Si entrenas por la mañana:
 • Hidrato de carbono fácil de digerir: pan con miel o mermelada, tortitas de arroz, fruta madura.
@@ -766,7 +950,14 @@ Si entrenas por la mañana:
 
 Pruébalo en entrenos suaves antes de usarlo en los duros.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -784,7 +975,7 @@ Pruébalo en entrenos suaves antes de usarlo en los duros.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 • Un día a la semana, cocina bases: arroz, pasta o patata, y una o dos proteínas.
 • Mira qué días son los duros y dales más hidrato de carbono.
@@ -793,7 +984,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Cuando la comida está resuelta, entrenar bien es más fácil.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -811,7 +1009,7 @@ Cuando la comida está resuelta, entrenar bien es más fácil.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 La trampa: aumentar los kilómetros y seguir comiendo igual.
 
@@ -822,7 +1020,14 @@ Cómo evitarla:
 • Recarga después de cada sesión.
 • Escucha el hambre: también es información.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -840,7 +1045,7 @@ Cómo evitarla:
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 Lo que hacen los profesionales y casi nadie copia: planificar la comida.
 
@@ -852,7 +1057,15 @@ Lo que hacen los profesionales y casi nadie copia: planificar la comida.
 
 Y todo, probado antes.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -870,7 +1083,7 @@ Y todo, probado antes.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Sin aparatos, cada mañana me pregunto:
 • ¿He dormido bien?
@@ -880,7 +1093,14 @@ Sin aparatos, cada mañana me pregunto:
 
 Si varias respuestas son «no» durante varios días seguidos, toca revisar comida, descanso y carga.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -898,7 +1118,7 @@ Si varias respuestas son «no» durante varios días seguidos, toca revisar comi
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 Un día malo no estropea nada. Lo que lo estropea es intentar compensarlo.
 
@@ -908,7 +1128,14 @@ Un día malo no estropea nada. Lo que lo estropea es intentar compensarlo.
 
 Lo que cuenta es la semana entera, no un día.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -926,7 +1153,7 @@ Lo que cuenta es la semana entera, no un día.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 La habilidad: planificar la comida según el entreno.
 
@@ -937,7 +1164,14 @@ La habilidad: planificar la comida según el entreno.
 
 No es comer perfecto, es comer con intención.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -955,7 +1189,7 @@ No es comer perfecto, es comer con intención.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 1. Llevar la recarga preparada en la mochila.
 2. Comer hidrato + proteína al terminar de entrenar.
@@ -965,9 +1199,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Ninguno es espectacular. Juntos, se notan.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -983,7 +1224,7 @@ Ninguno es espectacular. Juntos, se notan.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 ☐ Cena de la noche anterior: conocida y con hidrato de carbono.
 ☐ Desayuno probado en entrenos, con tiempo para digerir.
@@ -992,9 +1233,17 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 ☐ Recarga preparada para después.
 ☐ Nada que no haya probado antes.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1010,7 +1259,7 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 • Un plato base que se repite: una fuente de hidrato + una de proteína + verdura o fruta.
 • Cambio el ingrediente, no la estructura (arroz, pasta, patata, pan…).
@@ -1019,7 +1268,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 No es bonito. Es sostenible.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1037,7 +1293,7 @@ No es bonito. Es sostenible.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇
 
 Fíjate en el color de la orina: amarillo claro suele indicar que vas bien; oscuro, que te falta líquido.
 
@@ -1047,7 +1303,14 @@ Fíjate en el color de la orina: amarillo claro suele indicar que vas bien; oscu
 
 Ojo: algunos suplementos, como las vitaminas del grupo B, cambian el color.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1065,7 +1328,7 @@ Ojo: algunos suplementos, como las vitaminas del grupo B, cambian el color.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Prueba esto: deja la recarga preparada antes de salir a entrenar.
 
@@ -1076,7 +1339,14 @@ En la mochila o en el coche:
 
 Si ya está hecho, no depende de acordarte.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1094,7 +1364,7 @@ Si ya está hecho, no depende de acordarte.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 La forma simple:
 
@@ -1105,7 +1375,15 @@ La forma simple:
 
 Sin inventos de última hora.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1123,7 +1401,7 @@ Sin inventos de última hora.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 • Bolsa con la recarga de después de la primera sesión: algo con hidrato y algo con proteína.
 • Botella de agua que relleno durante el día.
@@ -1132,9 +1410,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Todo preparado la noche antes. Así no dependo de lo que encuentre.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1150,7 +1435,7 @@ Todo preparado la noche antes. Así no dependo de lo que encuentre.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 1. Dejar pasar horas sin comer después de entrenar.
 2. Comer lo mismo un día de descanso que un día de series.
@@ -1158,7 +1443,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Corrige uno cada semana y nota la diferencia en tus piernas.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1176,7 +1468,7 @@ Corrige uno cada semana y nota la diferencia en tus piernas.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 El truco: la merienda es mi comida precarrera.
 
@@ -1185,9 +1477,16 @@ Si la comida fue hace muchas horas, llego vacío a la sesión.
 • Con margen para digerir antes de entrenar.
 • Y después, cena con hidrato + proteína para recuperar.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1203,7 +1502,7 @@ Si la comida fue hace muchas horas, llego vacío a la sesión.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 La fórmula:
 • Una fuente de hidrato de carbono (arroz, pasta, patata, pan, legumbre).
@@ -1213,7 +1512,14 @@ La fórmula:
 
 Y la cantidad de hidrato se ajusta al entreno: más los días duros, menos los suaves.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1231,7 +1537,7 @@ Y la cantidad de hidrato se ajusta al entreno: más los días duros, menos los s
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 El hack: pensar la comida del día empezando por la sesión.
 
@@ -1242,9 +1548,16 @@ El hack: pensar la comida del día empezando por la sesión.
 
 Primero la sesión, luego el resto del día.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1260,7 +1573,7 @@ Primero la sesión, luego el resto del día.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Comía igual entrenara o no, llegaba a las sesiones sin energía y no recargaba después.
 
@@ -1271,9 +1584,16 @@ Lo que cambió:
 
 Nadie empieza sabiendo. Lo importante es empezar a hacerlo bien.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1289,7 +1609,7 @@ Nadie empieza sabiendo. Lo importante es empezar a hacerlo bien.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 El hidrato de carbono es la principal fuente de energía en los esfuerzos intensos: series, cambios de ritmo, sprints.
 
@@ -1300,9 +1620,16 @@ Si lo recortas:
 
 No se trata de comerlo sin control, sino de ajustarlo a lo que entrenas.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1318,7 +1645,7 @@ No se trata de comerlo sin control, sino de ajustarlo a lo que entrenas.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El progreso no ocurre mientras entrenas, sino mientras recuperas.
 
@@ -1326,9 +1653,16 @@ El entreno es el estímulo. La comida, el descanso y el sueño son lo que te per
 
 Si solo cuidas el entreno, te quedas a medias.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1344,7 +1678,7 @@ Si solo cuidas el entreno, te quedas a medias.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 El cambio: comer también es entrenar.
 
@@ -1355,7 +1689,14 @@ Antes veía la comida como algo aparte. Ahora la planifico igual que las sesione
 
 Entrenas con las piernas, pero rindes con todo lo demás.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1373,7 +1714,7 @@ Entrenas con las piernas, pero rindes con todo lo demás.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 No es una línea recta. Son días buenos, días malos y muchos días normales.
 
@@ -1384,9 +1725,16 @@ Lo que lo hace avanzar:
 
 Y repetirlo semana tras semana.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1402,7 +1750,7 @@ Y repetirlo semana tras semana.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 La lección: recuperar no es solo descansar.
 
@@ -1414,7 +1762,14 @@ Es lo que haces cuando terminas de entrenar:
 
 Si no recuperas, el siguiente entreno empieza con desventaja.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1432,7 +1787,7 @@ Si no recuperas, el siguiente entreno empieza con desventaja.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 Me pregunto: ¿he comido y dormido bien estos días?
 
@@ -1443,7 +1798,14 @@ Muchas veces la falta de ganas es falta de energía:
 
 Antes de dudar de tu cabeza, revisa tu plato y tu descanso.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1461,7 +1823,7 @@ Antes de dudar de tu cabeza, revisa tu plato y tu descanso.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 La recuperación no es «descansar mañana». Empieza en cuanto terminas:
 
@@ -1472,7 +1834,14 @@ La recuperación no es «descansar mañana». Empieza en cuanto terminas:
 
 Lo que haces en esas horas decide cómo llegas al siguiente entreno.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1490,7 +1859,7 @@ Lo que haces en esas horas decide cómo llegas al siguiente entreno.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 Cocina una vez, combina toda la semana:
 
@@ -1500,7 +1869,14 @@ Cocina una vez, combina toda la semana:
 
 Cada día solo combinas y ajustas la cantidad de hidrato al entreno que toque.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1518,7 +1894,7 @@ Cada día solo combinas y ajustas la cantidad de hidrato al entreno que toque.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Las sesiones intensas se hacen mejor con energía disponible.
 
@@ -1529,9 +1905,16 @@ Si entrenas temprano y no te entra nada:
 
 Y después, recarga bien.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1547,7 +1930,7 @@ Y después, recarga bien.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 Puedes llegar muy bien entrenado y estropearlo en las últimas horas.
 
@@ -1558,9 +1941,17 @@ Puedes llegar muy bien entrenado y estropearlo en las últimas horas.
 
 El trabajo está hecho. No lo tires en la mesa.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1576,7 +1967,7 @@ El trabajo está hecho. No lo tires en la mesa.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 1. Botella de agua: si la tienes delante, bebes.
 2. Tápers con comida ya hecha: no improvisas cuando llegas con hambre.
@@ -1584,9 +1975,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 No hace falta nada caro. Hace falta tenerlo preparado.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#trailrunning #running #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1602,7 +2000,7 @@ No hace falta nada caro. Hace falta tenerlo preparado.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 1. Al terminar: hidrato de carbono + proteína + agua.
 2. En la siguiente comida: plato completo (hidrato, proteína, verdura).
@@ -1610,7 +2008,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Es un sistema porque se repite igual después de cada entreno, no solo cuando te acuerdas.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1628,7 +2033,7 @@ Es un sistema porque se repite igual después de cada entreno, no solo cuando te
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 1. Miro la semana y marco los días de entreno duro: esos días, más hidrato de carbono.
 2. Cocino bases de hidrato y proteína para varios días.
@@ -1636,9 +2041,16 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Si depende de la motivación, falla. Si depende del sistema, se cumple.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1654,7 +2066,7 @@ Si depende de la motivación, falla. Si depende del sistema, se cumple.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
 
 1. Un desayuno que ya has probado en entrenos, con tiempo para digerir.
 2. Botella de agua, con sales si hace calor o sudas mucho.
@@ -1662,7 +2074,15 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 El día de la carrera no se prueba nada: se repite lo que funciona.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1680,7 +2100,7 @@ El día de la carrera no se prueba nada: se repite lo que funciona.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 • Mañana: desayuno con hidrato de carbono y algo de proteína.
 • Antes del entreno: comida o merienda con hidrato, con margen para digerir.
@@ -1690,7 +2110,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Lo que comes se organiza alrededor de la sesión, no al revés.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1708,7 +2135,7 @@ Lo que comes se organiza alrededor de la sesión, no al revés.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 1. Agua nada más terminar.
 2. Recarga rápida: algo con hidrato de carbono (y proteína si puedo).
@@ -1717,7 +2144,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Sencilla, repetible y sin gastar dinero.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1735,7 +2169,7 @@ Sencilla, repetible y sin gastar dinero.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Tres reglas para empezar:
 
@@ -1745,7 +2179,14 @@ Tres reglas para empezar:
 
 Cuando esto sea automático, ya afinamos el resto.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1763,7 +2204,7 @@ Cuando esto sea automático, ya afinamos el resto.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 La herramienta: la comida de después de entrenar.
 
@@ -1774,9 +2215,16 @@ Ni un suplemento ni un aparato. Un plato con:
 
 Es lo que convierte el entreno de hoy en rendimiento mañana.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1792,7 +2240,7 @@ Es lo que convierte el entreno de hoy en rendimiento mañana.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 Señales de que comes menos de lo que tu entreno pide:
 • Las series te cuestan más que antes.
@@ -1802,7 +2250,14 @@ Señales de que comes menos de lo que tu entreno pide:
 
 Si entrenas más, come acorde. Empieza por el hidrato de carbono en los días duros.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1820,7 +2275,7 @@ Si entrenas más, come acorde. Empieza por el hidrato de carbono en los días du
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 El secreto: hacer lo básico cada vez.
 
@@ -1831,7 +2286,14 @@ El secreto: hacer lo básico cada vez.
 
 Antes de cualquier aparato o suplemento, esto.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1849,7 +2311,7 @@ Antes de cualquier aparato o suplemento, esto.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
 
 El cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar el bajón.
 
@@ -1858,7 +2320,14 @@ El cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar e
 • Añade agua y sales si hace calor.
 • Practícalo en cada tirada larga para que tu estómago se acostumbre.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1876,7 +2345,7 @@ El cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar e
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇
 
 Entrenar es el estímulo. Comer y descansar es lo que te permite asimilarlo.
 
@@ -1886,9 +2355,16 @@ Entrenar es el estímulo. Comer y descansar es lo que te permite asimilarlo.
 
 Las marcas se construyen en la pista y en la mesa.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1904,7 +2380,7 @@ Las marcas se construyen en la pista y en la mesa.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇
 
 Las series se ganan antes de empezar:
 
@@ -1915,9 +2391,16 @@ Las series se ganan antes de empezar:
 
 Sin depósito, la última serie siempre sale peor.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
 
-#running #atletismo #nutriciondeportiva
+Escribe PROTOCOLO y te lo mando por DM 📩
+
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1933,7 +2416,7 @@ Sin depósito, la última serie siempre sale peor.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇
 
 La verdad: no recuperas descansando, recuperas comiendo, bebiendo y durmiendo.
 
@@ -1944,7 +2427,14 @@ La verdad: no recuperas descansando, recuperas comiendo, bebiendo y durmiendo.
 
 Descansar sin comer bien es recuperar a medias.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🏁 Geles km a km para maratón de 3h, 3h30 y 4h
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```
@@ -1962,7 +2452,7 @@ Descansar sin comer bien es recuperar a medias.
 **Descripción:**
 
 ```
-Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
 
 • Salir sin haber comido.
 • No llevar nada para tomar durante.
@@ -1971,7 +2461,14 @@ Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores
 
 Las tiradas largas también sirven para entrenar el estómago.
 
-👇 Solo escribe PROTOCOLO y te lo mando por DM.
+Y dentro también tienes:
+🍚 Cuántos hidratos comer según lo que entrenas ese día
+💧 El test para saber cuánto sudas y cuánto beber
+⏰ Qué comer antes, durante y después según tu horario
+💪 Cuánta proteína necesitas y cómo repartirla
+☕ 5 suplementos que sí funcionan, con dosis y momento
+
+Escribe PROTOCOLO y te lo mando por DM 📩
 
 #running #corredores #nutriciondeportiva
 ```

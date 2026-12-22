@@ -28,11 +28,17 @@ python3 scripts/fichas.py ../dias/<fecha>
 ```
 Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `medium`).
 
-## Descripción (caption) — formato directo
-1. **Línea 1 = CTA**: `Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇` (es lo único que se ve sin pulsar «más»).
-2. **2-3 líneas** con la idea del reel (gancho + verdad + qué hacer). Sin rollo, sin datos inventados.
-3. **Cierre**: `👇 Solo escribe PROTOCOLO y te lo mando por DM.`
-4. 3 hashtags: `#running #corredores #nutriciondeportiva`.
+## Descripción (caption) — dice QUÉ se llevan (Jan, 22/12)
+«No pongas "te mando mi guía", porque no sabe qué hay. Especifica los apartados… que sea irresistible comentar.» La genera `editor/scripts/descripcion.py`:
+1. **Línea 1 = CTA con el recurso concreto del tema del reel**: `Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇` (es lo único que se ve sin pulsar «más»).
+2. **El valor** del reel, sin rollo y sin datos inventados.
+3. **Y dentro también tienes:** los otros apartados reales de El Protocolo (geles, hidratos, sudor, horario, proteína, suplementos).
+4. **Cierre**: `Escribe PROTOCOLO y te lo mando por DM 📩` y 3 hashtags.
+Solo se promete lo que está de verdad en El Protocolo. Si Jan añade un módulo, se suma en `DENTRO`.
+
+## Dos líneas de contenido (Jan, 22/12)
+- **Volumen**: B31-B120 (texto en pantalla, sin voz).
+- **Hablados**: `dias/<fecha>/voz5` (R12+). Gancho en forma de pregunta, la respuesta no llega hasta la mitad o el final, y CTA con un recurso concreto. Jan manda la voz en off y yo pongo vídeo, subtítulos y ritmo.
 
 ## Campos extra del guion (audio que manda Jan)
 - `voz_quitar`: `[[ini, fin], ...]` en segundos del audio original → quita trabas o frases repetidas (localizarlas con Whisper + energía).

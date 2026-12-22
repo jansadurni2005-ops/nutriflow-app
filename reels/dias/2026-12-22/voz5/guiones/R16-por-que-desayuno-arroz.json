@@ -1,0 +1,30 @@
+{
+ "id": "R16-por-que-desayuno-arroz",
+ "tema": "Su desayuno de competición",
+ "tipo": "Personal: conectar",
+ "plantilla": "Pregunta en primera persona",
+ "gancho": "¿*Arroz* para desayunar el día que compito?",
+ "enfasis": {
+  "arroz": 2,
+  "compito": 1,
+  "energía": 2,
+  "estómago": 1,
+  "secreto": 2,
+  "estreno": 2,
+  "antes": 1,
+  "protocolo": 2
+ },
+ "planos": [
+  "comida",
+  "correr"
+ ],
+ "falta": "tú preparando la crema de arroz (mejor aún: tú contándolo a cámara)",
+ "confirmar": "que es lo que desayunas el día que compites y que lo has probado antes en entrenos",
+ "locucion": "¿Por qué el día que compito desayuno arroz? Sí, arroz. Crema de arroz, con miel, fruta y canela. Ese día no busco el desayuno más sano del mundo. Busco dos cosas: que me dé energía y que no me dé guerra en el estómago. El arroz blanco es casi todo hidrato, con muy poca fibra y muy poca grasa. Se digiere fácil. La miel suma energía rápida. ¿Y la canela? Porque está buenísima. Pero el secreto no es el arroz. El secreto es que no lo estreno ese día. Ya lo he probado antes, entrenando. Sé cómo me sienta. Puedes copiarme el desayuno, pero copia sobre todo eso. Comenta PROTOCOLO y te mando qué comer antes, durante y después, según la hora a la que entrenas.",
+ "palabras": 126,
+ "cajas": [],
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "musica": "Fondo suave en tendencia, al 10-15 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nMi desayuno el día que compito: crema de arroz con miel, fruta y canela.\n\nPor qué funciona:\n• Casi todo hidrato: energía.\n• Poca fibra y poca grasa: se digiere fácil.\n• Ya probado en entrenos: cero sorpresas.\n\nSi no te gusta el arroz, vale pan blanco con miel o mermelada y un plátano. Pruébalo antes en un entreno.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

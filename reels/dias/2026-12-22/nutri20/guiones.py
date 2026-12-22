@@ -4,6 +4,8 @@ Uso: python3 guiones.py <original.MOV>"""
 import json, os, sys
 AQ = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(AQ), 'carrera20'))
 from generar import J, S, G, g, FRENO, D, P, BASE, SRC, tam
+sys.path.insert(0, os.path.join(AQ, '..', '..', '..', 'editor', 'scripts'))
+from descripcion import descripcion
 R = []
 
 
@@ -119,6 +121,9 @@ reel(120, 'si-te-vacias-al-final', 'Consejos 10', 'caja', ('BUCLE', lambda cta: 
 
 # Orden de publicación: alterna formato y letra para que dos seguidos no se parezcan
 ORDEN = [101, 110, 116, 103, 112, 115, 114, 105, 108, 113, 102, 109, 117, 104, 111, 106, 119, 118, 107, 120]
+# Qué recurso del Protocolo se promete en la 1ª línea de cada descripción
+TEMA = {101: 'hidratos', 102: 'geles', 103: 'horario', 104: 'suplementos', 105: 'hidratos', 106: 'horario', 107: 'agua', 108: 'previa', 109: 'horario', 110: 'hidratos',
+        111: 'previa', 112: 'proteina', 113: 'geles', 114: 'previa', 115: 'previa', 116: 'horario', 117: 'agua', 118: 'hidratos', 119: 'previa', 120: 'horario'}
 if __name__ == '__main__':
     R.sort(key=lambda r: ORDEN.index(r[0]))
     fichas = ['# B101-B120 · 20 reels de nutrición con la carrera de fondo (22/12/2026)', '',
@@ -128,7 +133,7 @@ if __name__ == '__main__':
         rid = f'B{n}-{rid}'; cta = D if pos % 2 else P; tx, sg = [], []
         if fmt == 'LISTA': cta = 'guárdalo y ' + P if cta == P else 'guárdalo y ' + D
         for t, s in f(cta): tx.append({**({} if 'lista' in t else {'tam': tam(t['t'], est)}), 'n': sum(q['n'] for q in s), **t}); sg += s
-        caption = 'Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n' + cap + '\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva'
+        caption = descripcion(TEMA[n], cap)
         gancho = tx[0]['t'].replace('\n', ' ').replace('*', ''); d = sum(q['n'] for q in sg) / 2
         json.dump({'id': rid, 'orden': pos, 'src': SRC, 'cabeza': os.path.join(BASE, 'track_cabeza.json'), 'estilo_texto': est, 'y': 640 if fmt in ('BÁSICO', 'BUCLE') else 670, 'segs': sg, 'textos': tx, 'formato': fmt, 'plantilla': pl, 'cta': cta, 'gancho': gancho, 'caption': caption},
                   open(os.path.join(AQ, rid + '.json'), 'w'), ensure_ascii=False, indent=1)
