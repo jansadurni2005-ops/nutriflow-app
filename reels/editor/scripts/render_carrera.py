@@ -18,6 +18,32 @@ os.makedirs(out_dir, exist_ok=True)
 FPS, W, H, PULSO, SR = 30, 1080, 1920, 15, 48000
 
 
+SR_MODELO = os.environ.get('SR')  # ruta a sr_*.onnx (Real-ESRGAN general x4v3, ver sr_pesos.py): reescalado con IA
+_net = None
+
+
+def nitido(fr, x0, y0, cw, ch):
+    """Recorta y reescala x4 con IA; luego ajusta a 1080x1920 y corrige el color para que sea EXACTAMENTE el del original."""
+    global _net
+    if _net is None:
+        import openvino as ov
+        c = ov.Core(); _net = c.compile_model(c.read_model(SR_MODELO), 'CPU', {'PERFORMANCE_HINT': 'LATENCY', 'INFERENCE_NUM_THREADS': int(os.environ.get('HILOS', 4))})
+    sh, sw = fr.shape[:2]
+    w = min(sw, (math.ceil(cw) + 8 + 31) // 32 * 32); h = min(sh, (math.ceil(ch) + 8 + 63) // 64 * 64)
+    X = int(min(max(x0 + cw / 2 - w / 2, 0), sw - w)); Y = int(min(max(y0 + ch / 2 - h / 2, 0), sh - h))
+    p = fr[Y:Y + h, X:X + w]
+    o = _net((p.transpose(2, 0, 1)[None] / 255).astype(np.float32))[0][0].transpose(1, 2, 0)
+    big = Image.fromarray((o.clip(0, 1) * 255 + 0.5).astype(np.uint8))
+    caja = ((x0 - X) * 4, (y0 - Y) * 4, (x0 - X + cw) * 4, (y0 - Y + ch) * 4)
+    ia = big.resize((W, H), Image.LANCZOS, box=tuple(max(0, q) for q in caja))
+    base = Image.fromarray(fr).resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
+    m = np.asarray(ia).astype(np.float32) * 0.85 + np.asarray(base).astype(np.float32) * 0.15
+    lo = lambda im: np.asarray(im.resize((W // 24, H // 24), Image.BOX)).astype(np.float32)
+    dif = (lo(base) - lo(Image.fromarray(m.astype(np.uint8))))
+    dif = np.stack([np.asarray(Image.fromarray(dif[..., k]).resize((W, H), Image.BICUBIC)) for k in range(3)], -1)
+    return Image.fromarray((m + dif).round().clip(0, 255).astype(np.uint8))
+
+
 def probe(src):
     o = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:stream_side_data=rotation',
                         '-of', 'json', src], capture_output=True, text=True, check=True).stdout
@@ -66,7 +92,7 @@ def video(plan, sw, sh, ruta):
     mbps = min(14, 28 * 8 / dur * 0.92 - 0.2)  # siempre < 30 MB
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-vf', 'scale=in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p',
-                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-maxrate', f'{mbps:.2f}M', '-bufsize', f'{mbps:.2f}M', '-profile:v', 'high',
+                            '-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '18'), '-maxrate', f'{mbps:.2f}M', '-bufsize', f'{mbps:.2f}M', '-profile:v', 'high',
                             '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', ruta], stdin=subprocess.PIPE)
     rng = np.random.default_rng(7)
     for sg in plan['segs']:
@@ -80,6 +106,7 @@ def video(plan, sw, sh, ruta):
         dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-i', plan['src'], '-t', f'{fin - a + 0.3:.3f}', '-an',
                                 '-vf', 'fps=60,scale=in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         z = sg.get('z', 1); z0, z1 = z if isinstance(z, list) else (z, z)
+        kz = float(os.environ.get('ZOOM', 1)); z0, z1 = 1 + (z0 - 1) * kz, 1 + (z1 - 1) * kz  # ZOOM=0.8 -> menos zoom, más nitidez
         fase = rng.uniform(0, 6.28, 4); k = -1; cola = []
         for i, t in enumerate(ts):
             sig = ts[i + 1] if i + 1 < n else fin
@@ -95,7 +122,7 @@ def video(plan, sw, sh, ruta):
             zz *= 1 + sg.get('punch', 0) * math.exp(-i / 3.5)
             if sg.get('pulse') and i >= PULSO: zz *= 1 + sg['pulse'] * math.exp(-(i % PULSO) / 3.5)
             zz = max(1.0, zz); cw, ch = sw / zz, sh / zz
-            cx, cy = pos(t)
+            cx, cy = pos(t); cx *= sw / 720; cy *= sh / 1280  # las posiciones están marcadas sobre 720x1280
             x0 = cx - cw * sg.get('ax', 0.5); y0 = cy - ch * sg.get('ay', 0.42)
             if sg.get('shake'):
                 e = sg['shake'] * math.exp(-i / 5) / zz * sw / W
@@ -106,10 +133,11 @@ def video(plan, sw, sh, ruta):
             elif len(sel) > nmez: sel = [sel[int(j)] for j in np.linspace(0, len(sel) - 1, nmez)]
             if len(sel) == 1: src = Image.frombuffer('RGB', (sw, sh), sel[0][1], 'raw', 'RGB', 0, 1)
             else: src = Image.fromarray(np.mean([np.frombuffer(q[1], np.uint8) for q in sel], axis=0).astype(np.uint8).reshape(sh, sw, 3))
-            im = src.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
             wi, wo = sg.get('wi', 0), sg.get('wo', 0); f = 0
             if i < wi: f = (1 - i / wi) ** 2; d = -1
             elif i >= n - wo: f = ((i - (n - wo) + 1) / wo) ** 2; d = 1
+            if SR_MODELO and nmez == 1 and f < 0.1: im = nitido(np.asarray(src), x0, y0, cw, ch)
+            else: im = src.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
             if f > 0.01: im = Image.fromarray(barrido(np.asarray(im), 620 * f, d * 330 * f))
             enc.stdin.write(im.tobytes())
         dec.stdout.close(); dec.terminate(); dec.wait()
