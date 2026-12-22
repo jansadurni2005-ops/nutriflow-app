@@ -13,43 +13,21 @@ import json, math, os, subprocess, sys, tempfile, wave
 import numpy as np
 from PIL import Image
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dolby
+
 out_dir, *plans = sys.argv[1:]
 os.makedirs(out_dir, exist_ok=True)
 FPS, W, H, PULSO, SR = 30, 1080, 1920, 15, 48000
 
 
-SR_MODELO = os.environ.get('SR')  # ruta a sr_*.onnx (Real-ESRGAN general x4v3, ver sr_pesos.py): reescalado con IA
-_net = None
-
-
-def nitido(fr, x0, y0, cw, ch):
-    """Recorta y reescala x4 con IA; luego ajusta a 1080x1920 y corrige el color para que sea EXACTAMENTE el del original."""
-    global _net
-    if _net is None:
-        import openvino as ov
-        c = ov.Core(); _net = c.compile_model(c.read_model(SR_MODELO), 'CPU', {'PERFORMANCE_HINT': 'LATENCY', 'INFERENCE_NUM_THREADS': int(os.environ.get('HILOS', 4))})
-    sh, sw = fr.shape[:2]
-    w = min(sw, (math.ceil(cw) + 8 + 31) // 32 * 32); h = min(sh, (math.ceil(ch) + 8 + 63) // 64 * 64)
-    X = int(min(max(x0 + cw / 2 - w / 2, 0), sw - w)); Y = int(min(max(y0 + ch / 2 - h / 2, 0), sh - h))
-    p = fr[Y:Y + h, X:X + w]
-    o = _net((p.transpose(2, 0, 1)[None] / 255).astype(np.float32))[0][0].transpose(1, 2, 0)
-    big = Image.fromarray((o.clip(0, 1) * 255 + 0.5).astype(np.uint8))
-    caja = ((x0 - X) * 4, (y0 - Y) * 4, (x0 - X + cw) * 4, (y0 - Y + ch) * 4)
-    ia = big.resize((W, H), Image.LANCZOS, box=tuple(max(0, q) for q in caja))
-    base = Image.fromarray(fr).resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
-    m = np.asarray(ia).astype(np.float32) * 0.85 + np.asarray(base).astype(np.float32) * 0.15
-    lo = lambda im: np.asarray(im.resize((W // 24, H // 24), Image.BOX)).astype(np.float32)
-    dif = (lo(base) - lo(Image.fromarray(m.astype(np.uint8))))
-    dif = np.stack([np.asarray(Image.fromarray(dif[..., k]).resize((W, H), Image.BICUBIC)) for k in range(3)], -1)
-    return Image.fromarray((m + dif).round().clip(0, 255).astype(np.uint8))
-
-
 def probe(src):
-    o = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:stream_side_data=rotation',
+    o = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,color_transfer:stream_side_data=rotation',
                         '-of', 'json', src], capture_output=True, text=True, check=True).stdout
     s = json.loads(o)['streams'][0]
     rot = next((abs(int(d.get('rotation', 0))) for d in s.get('side_data_list', []) if 'rotation' in d), 0)
-    return (s['height'], s['width']) if rot in (90, 270) else (s['width'], s['height'])
+    w, h = (s['height'], s['width']) if rot in (90, 270) else (s['width'], s['height'])
+    return w, h, s.get('color_transfer') == 'arib-std-b67'
 
 
 def camino(pts, suave=0.16, fps=60):
@@ -80,69 +58,87 @@ def tiempos(sg):
 
 
 def barrido(a, largo, desp):
-    """Desenfoque horizontal (barrido de cámara) con bordes en espejo."""
-    L = max(1, int(largo)); h = np.pad(a, ((0, 0), (W, W), (0, 0)), mode='reflect').astype(np.float32)
-    cs = np.cumsum(h, axis=1); x = np.arange(W) + W + int(desp)
-    return ((cs[:, np.clip(x + L // 2, 0, 3 * W - 1)] - cs[:, np.clip(x + L // 2 - L, 0, 3 * W - 1)]) / L).astype(np.uint8)
+    """Desenfoque horizontal (barrido de cámara) con bordes en espejo, sobre un plano (Y, U o V)."""
+    w = a.shape[1]; L = max(1, int(largo)); cs = np.cumsum(np.pad(a, ((0, 0), (w, w)), mode='reflect'), axis=1, dtype=np.float64)
+    x = np.arange(w) + w + int(desp)
+    return (cs[:, np.clip(x + L // 2, 0, 3 * w - 1)] - cs[:, np.clip(x + L // 2 - L, 0, 3 * w - 1)]) / L
 
 
-def video(plan, sw, sh, ruta):
-    tr = json.load(open(plan['track']))
-    dur = sum(q['n'] for q in plan['segs']) * PULSO / FPS
-    mbps = min(14, 28 * 8 / dur * 0.92 - 0.2)  # siempre < 30 MB
-    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-vf', 'scale=in_range=full:out_color_matrix=bt709:out_range=tv,format=yuv420p',
-                            '-c:v', 'libx264', '-preset', 'slow', '-crf', os.environ.get('CRF', '18'), '-maxrate', f'{mbps:.2f}M', '-bufsize', f'{mbps:.2f}M', '-profile:v', 'high',
-                            '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', ruta], stdin=subprocess.PIPE)
-    rng = np.random.default_rng(7)
+def encuadres(sg, tr, sw, sh, rng, rid):
+    """Instante del original y recorte (x0, y0, ancho, alto) de cada fotograma de salida del tramo."""
+    ts, fin = tiempos(sg); n = len(ts)
+    if sg.get('xy', 'track') == 'track':
+        cand = [c for c in tr if c[0][0] - 0.3 <= sg['a'] <= c[-1][0] + 0.3]
+        if not cand: raise SystemExit(f"{rid}: sin seguimiento en {sg['a']}")
+        pos = camino(cand[0])
+    else: pos = camino(sg['xy'], 0.3)
+    z = sg.get('z', 1); z0, z1 = z if isinstance(z, list) else (z, z); fase = rng.uniform(0, 6.28, 4); cajas = []
+    for i, t in enumerate(ts):
+        u = i / max(1, n - 1); zz = z0 + (z1 - z0) * u * u * (3 - 2 * u)
+        zz *= 1 + sg.get('punch', 0) * math.exp(-i / 3.5)
+        if sg.get('pulse') and i >= PULSO: zz *= 1 + sg['pulse'] * math.exp(-(i % PULSO) / 3.5)
+        zz = max(1.0, zz); cw, ch = sw / zz, sh / zz
+        cx, cy = pos(t); x0 = cx * sw / 720 - cw * sg.get('ax', 0.5); y0 = cy * sh / 1280 - ch * sg.get('ay', 0.42)  # track sobre 720x1280
+        if sg.get('shake'):
+            e = sg['shake'] * math.exp(-i / 5) * cw / W
+            x0 += e * math.sin(i * 2.3 + fase[0]); y0 += e * math.sin(i * 2.9 + fase[1])
+        cajas.append((min(max(x0, 0), sw - cw), min(max(y0, 0), sh - ch), cw, ch))
+    return ts, fin, cajas
+
+
+def video(plan, sw, sh, hlg, ruta):
+    """Recorta y escala los planos Y, U y V del original en 10 bits: nunca se convierte a RGB ni a otro espacio de color.
+    Devuelve el instante del original de cada fotograma (para copiar su Dolby Vision)."""
+    tr = json.load(open(plan['track'])); dur = sum(q['n'] for q in plan['segs']) * PULSO / FPS
+    mbps = min(18, float(os.environ.get('MAX_MB', 29)) * 8 / dur * 0.93 - 0.2); vbv = f'{int(mbps * 1000)}'; crf = os.environ.get('CRF', '17')
+    if hlg:
+        cod = ['-c:v', 'libx265', '-preset', 'medium', '-crf', crf, '-pix_fmt', 'yuv420p10le', '-profile:v', 'main10', '-x265-params',
+               f'colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error:aud=1:bframes=0:vbv-maxrate={vbv}:vbv-bufsize={vbv}',
+               '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv', '-f', 'hevc']
+    else:
+        cod = ['-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-maxrate', vbv + 'k', '-bufsize', vbv + 'k', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
+               '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-f', 'mp4']
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p10le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *cod, ruta], stdin=subprocess.PIPE)
+    rng = np.random.default_rng(7); origen = []
     for sg in plan['segs']:
-        ts, fin = tiempos(sg); n = len(ts)
-        a = max(0, sg['a'] - 0.02)
-        if sg.get('xy', 'track') == 'track':
-            cand = [c for c in tr if c[0][0] - 0.3 <= sg['a'] <= c[-1][0] + 0.3]
-            if not cand: raise SystemExit(f"{plan['id']}: sin seguimiento en {sg['a']}")
-            pos = camino(cand[0])
-        else: pos = camino(sg['xy'] if len(sg['xy']) > 1 else sg['xy'] + [[sg['xy'][0][0] + 1, *sg['xy'][0][1:]]], 0.3)
-        dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-i', plan['src'], '-t', f'{fin - a + 0.3:.3f}', '-an',
-                                '-vf', 'fps=60,scale=in_color_matrix=bt709:in_range=tv:out_range=full,format=rgb24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
-        z = sg.get('z', 1); z0, z1 = z if isinstance(z, list) else (z, z)
-        kz = float(os.environ.get('ZOOM', 1)); z0, z1 = 1 + (z0 - 1) * kz, 1 + (z1 - 1) * kz  # ZOOM=0.8 -> menos zoom, más nitidez
-        fase = rng.uniform(0, 6.28, 4); k = -1; cola = []
-        for i, t in enumerate(ts):
-            sig = ts[i + 1] if i + 1 < n else fin
-            want = round((t - a) * 60)
-            nmez = min(8, max(1, round((sig - t) * 60))) if (sig - t) * 60 >= 6 else 1  # muy acelerado: mezcla = estela natural
-            tope = max(want, round((sig - a) * 60) - 1) if nmez > 1 else want
+        ts, fin, cajas = encuadres(sg, tr, sw, sh, rng, plan['id']); n = len(ts); a = max(0, sg['a'] - 0.02); origen += ts
+        hiper = (fin - ts[0]) / n * FPS >= 6; red = 2 if hiper and sw >= 2160 else 1; fd = 30 if hiper else 60
+        # solo se saca de ffmpeg la zona que se va a ver (4K entero sería carísimo)
+        X = int(min(c[0] for c in cajas)) // 4 * 4; Y = int(min(c[1] for c in cajas)) // 4 * 4
+        w = min(sw - X, (math.ceil(max(c[0] + c[2] for c in cajas)) - X + 7) // 4 * 4); h = min(sh - Y, (math.ceil(max(c[1] + c[3] for c in cajas)) - Y + 7) // 4 * 4)
+        dec = subprocess.Popen(['ffmpeg', '-v', 'error', *(['-skip_frame', 'noref'] if hiper else []), '-ss', f'{a:.3f}', '-i', plan['src'], '-t', f'{fin - a + 0.3:.3f}',
+                                '-map', '0:v:0', '-vf', f'fps={fd},crop={w}:{h}:{X}:{Y}' + (f',scale={w // red}:{h // red}:flags=area' if red > 1 else '') + ',format=yuv420p10le',
+                                '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        w //= red; h //= red; tam = w * h * 3; k = -1; cola = []
+
+        def planos(b):
+            v = np.frombuffer(b, '<u2'); q = w * h
+            return v[:q].reshape(h, w), v[q:q + q // 4].reshape(h // 2, w // 2), v[q + q // 4:].reshape(h // 2, w // 2)
+        for i, (t, (x0, y0, cw, ch)) in enumerate(zip(ts, cajas)):
+            want = round((t - a) * fd); sig = ts[i + 1] if i + 1 < n else fin; pasos = (sig - t) * fd
+            tope = max(want, round((sig - a) * fd) - 1) if hiper else want
             while k < tope:
-                b = dec.stdout.read(sw * sh * 3)
-                if len(b) < sw * sh * 3: break
-                k += 1; cola.append((k, b)); cola = cola[-60:]
-            u = i / max(1, n - 1); s = u * u * (3 - 2 * u)
-            zz = z0 + (z1 - z0) * s
-            zz *= 1 + sg.get('punch', 0) * math.exp(-i / 3.5)
-            if sg.get('pulse') and i >= PULSO: zz *= 1 + sg['pulse'] * math.exp(-(i % PULSO) / 3.5)
-            zz = max(1.0, zz); cw, ch = sw / zz, sh / zz
-            cx, cy = pos(t); cx *= sw / 720; cy *= sh / 1280  # las posiciones están marcadas sobre 720x1280
-            x0 = cx - cw * sg.get('ax', 0.5); y0 = cy - ch * sg.get('ay', 0.42)
-            if sg.get('shake'):
-                e = sg['shake'] * math.exp(-i / 5) / zz * sw / W
-                x0 += e * math.sin(i * 2.3 + fase[0]); y0 += e * math.sin(i * 2.9 + fase[1])
-            x0 = min(max(x0, 0), sw - cw); y0 = min(max(y0, 0), sh - ch)
-            sel = [q for q in cola if want <= q[0] <= tope] or cola[-1:]
-            if nmez == 1: sel = [min(cola, key=lambda q: abs(q[0] - want))]
-            elif len(sel) > nmez: sel = [sel[int(j)] for j in np.linspace(0, len(sel) - 1, nmez)]
-            if len(sel) == 1: src = Image.frombuffer('RGB', (sw, sh), sel[0][1], 'raw', 'RGB', 0, 1)
-            else: src = Image.fromarray(np.mean([np.frombuffer(q[1], np.uint8) for q in sel], axis=0).astype(np.uint8).reshape(sh, sw, 3))
-            wi, wo = sg.get('wi', 0), sg.get('wo', 0); f = 0
-            if i < wi: f = (1 - i / wi) ** 2; d = -1
-            elif i >= n - wo: f = ((i - (n - wo) + 1) / wo) ** 2; d = 1
-            if SR_MODELO and nmez == 1 and f < 0.1: im = nitido(np.asarray(src), x0, y0, cw, ch)
-            else: im = src.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
-            if f > 0.01: im = Image.fromarray(barrido(np.asarray(im), 620 * f, d * 330 * f))
-            enc.stdin.write(im.tobytes())
+                b = dec.stdout.read(tam)
+                if len(b) < tam: break
+                k += 1; cola.append((k, b)); cola = cola[-40:]
+            if not cola: raise SystemExit(f"{plan['id']}: no se pudo leer el original en {t:.2f}")
+            sel = [q for q in cola if want <= q[0] <= tope] if hiper else []
+            if len(sel) > 8: sel = [sel[int(j)] for j in np.linspace(0, len(sel) - 1, 8)]
+            if not sel: sel = [min(cola, key=lambda q: abs(q[0] - want))]
+            fr = planos(sel[0][1]) if len(sel) == 1 else [np.mean(c, axis=0, dtype=np.float32) for c in zip(*(planos(q[1]) for q in sel))]
+            wi, wo = sg.get('wi', 0), sg.get('wo', 0); f = d = 0
+            if i < wi: f, d = (1 - i / wi) ** 2, -1
+            elif i >= n - wo: f, d = ((i - (n - wo) + 1) / wo) ** 2, 1
+            for pl, e in zip(fr, (1, 2, 2)):
+                r = red * e; caja = [(x0 - X) / r, (y0 - Y) / r, (x0 - X + cw) / r, (y0 - Y + ch) / r]
+                caja[2] = min(caja[2], pl.shape[1]); caja[3] = min(caja[3], pl.shape[0])
+                im = np.asarray(Image.fromarray(np.ascontiguousarray(pl, np.float32)).resize((W // e, H // e), Image.LANCZOS, box=caja))
+                if f > 0.01: im = barrido(im, 620 * f / e, d * 330 * f / e)
+                enc.stdin.write(np.rint(im).clip(4, 1019).astype('<u2').tobytes())
         dec.stdout.close(); dec.terminate(); dec.wait()
     enc.stdin.close()
     if enc.wait(): raise SystemExit('error de ffmpeg al codificar')
+    return origen
 
 
 # ---------- sonido: ambiente real de la carrera + efectos sintetizados (libres de derechos) ----------
@@ -201,9 +197,16 @@ def audio(plan, ruta):
 
 
 for pp in plans:
-    plan = json.load(open(pp)); sw, sh = probe(plan['src']); tmp = tempfile.mkdtemp(dir=out_dir)
-    v, a, out = os.path.join(tmp, 'v.mp4'), os.path.join(tmp, 'a.m4a'), os.path.join(out_dir, plan['id'] + '.mp4')
-    video(plan, sw, sh, v); audio(plan, a)
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', out], check=True)
-    os.remove(v); os.remove(a); os.rmdir(tmp)
-    print(f"{plan['id']}: {sum(s['n'] for s in plan['segs']) * PULSO / FPS:.1f} s · {os.path.getsize(out) / 1e6:.1f} MB", flush=True)
+    plan = json.load(open(pp)); sw, sh, hlg = probe(plan['src']); tmp = tempfile.mkdtemp(dir=out_dir)
+    v, a, out = os.path.join(tmp, 'v.hevc' if hlg else 'v.mp4'), os.path.join(tmp, 'a.m4a'), os.path.join(out_dir, plan['id'] + '.mp4')
+    origen = video(plan, sw, sh, hlg, v); audio(plan, a); cajas = dolby.cajas_dovi(plan['src']) if hlg else None
+    if cajas:  # Dolby Vision del iPhone: el RPU de cada fotograma del original
+        fu = dolby.Fuente(plan['src'], min(origen), max(origen)); dv = os.path.join(tmp, 'dv.hevc')
+        dolby.inyectar(v, dv, [fu.en(t) for t in origen]); os.remove(v); v = dv
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *(['-f', 'hevc', '-r', str(FPS)] if hlg else []), '-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-c', 'copy',
+                    *(['-tag:v', 'hvc1', '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv'] if hlg
+                      else ['-movflags', '+faststart']), out], check=True)
+    if cajas: dolby.anadir_cajas(out, cajas)
+    for f in os.listdir(tmp): os.remove(os.path.join(tmp, f))
+    os.rmdir(tmp)
+    print(f"{plan['id']}: {len(origen) / FPS:.1f} s · {os.path.getsize(out) / 1e6:.1f} MB · {'HDR original + Dolby Vision' if cajas else 'HLG original' if hlg else 'SDR original'}", flush=True)

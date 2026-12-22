@@ -56,18 +56,19 @@ def cajas_dovi(src):
 def rpus(src, t0, t1):
     """[(pts en s, NAL RPU)] del original entre t0 y t1, ordenados por tiempo de presentación."""
     txt = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-read_intervals', f'{max(0, t0 - 1):.3f}%{t1 + 1:.3f}',
-                          '-show_packets', '-show_data', '-of', 'json', src], capture_output=True, text=True, check=True).stdout
+                          '-show_entries', 'packet=pts_time,pos,size', '-of', 'json', src], capture_output=True, text=True, check=True).stdout
     out = []
-    for p in json.loads(txt)['packets']:
-        hx = ''.join(l.split(':', 1)[1][:40].replace(' ', '') for l in p['data'].strip().split('\n'))
-        b = bytes.fromhex(hx)
-        i = 0
-        while i + 4 <= len(b):
-            n = int.from_bytes(b[i:i + 4], 'big')
-            nal = b[i + 4:i + 4 + n]
-            if nal and (nal[0] >> 1) & 0x3f == 62:
-                out.append((float(p['pts_time']), nal))
-            i += 4 + n
+    with open(src, 'rb') as f:  # se saltan los NAL de imagen: solo se lee la longitud de cada uno y el RPU
+        for p in json.loads(txt)['packets']:
+            pos, fin = int(p['pos']), int(p['pos']) + int(p['size'])
+            while pos + 5 <= fin:
+                f.seek(pos)
+                cab = f.read(5)
+                n = int.from_bytes(cab[:4], 'big')
+                if (cab[4] >> 1) & 0x3f == 62:
+                    f.seek(pos + 4)
+                    out.append((float(p['pts_time']), f.read(n)))
+                pos += 4 + n
     out.sort(key=lambda x: x[0])
     return out
 

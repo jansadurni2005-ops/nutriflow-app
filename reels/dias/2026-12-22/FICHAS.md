@@ -1,6 +1,6 @@
 # 1000 m en pista cubierta · 10 clips sin texto (22/12/2026)
 
-Original: IMG_9088 (720p, 60 fps, SDR). Color sin tocar. 1080x1920. Cortes a 120 BPM (uno cada 0,5 s o múltiplos).
+Original: IMG_9088.MOV del Drive (4K, 60 fps, HLG + Dolby Vision). Color sin tocar (planos YUV de 10 bits, sin conversión). 1080x1920. Cortes a 120 BPM (uno cada 0,5 s o múltiplos).
 
 Sonido: ambiente real + efectos sintetizados. Pendiente de Jan: marca oficial y nombre de la prueba.
 
