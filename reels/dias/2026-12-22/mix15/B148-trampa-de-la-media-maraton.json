@@ -1,0 +1,78 @@
+{
+ "id": "B148-trampa-de-la-media-maraton",
+ "orden": 14,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 4.6,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    [
+     1.05,
+     1.08
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 1.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.3,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "La mayor trampa para\nprincipiantes en la media\nmaratón y cómo evitarla.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Empezar a comer cuando\nya vas sin fuerzas.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Primer gel:\nen el minuto 30.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Principiantes 14",
+ "cta": "lee la descripción",
+ "gancho": "La mayor trampa para principiantes en la media maratón y cómo evitarla.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nCuando notas el bajón ya llegas tarde: el gel necesita tiempo para hacer efecto.\n\nTu plan para la media:\n• Desayuno 3 horas antes, ya probado.\n• Primer gel sobre el minuto 30, cuando aún vas bien.\n• Después, uno cada 20-30 minutos, siempre con agua.\n• Objetivo: 30-60 g de hidratos por hora.\n• Ensáyalo antes en 2 o 3 tiradas largas.\n\nSigue el reloj, no la sensación.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

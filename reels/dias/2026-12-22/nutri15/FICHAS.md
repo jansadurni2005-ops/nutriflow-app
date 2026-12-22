@@ -1,6 +1,6 @@
 # B121-B135 · 15 reels de nutrición con la carrera de fondo (22/12/2026)
 
-Original 4K60 Dolby Vision, color sin tocar. En orden de publicación: 01, 03, 05 y 07 son de temporada, antes del 31 de diciembre.
+**DESCARTADO por Jan (22/12): sustituido por `../mix15` (B136-B150).** Original 4K60 Dolby Vision, color sin tocar. En orden de publicación: 01, 03, 05 y 07 son de temporada, antes del 31 de diciembre.
 
 ## 01. B122-navidad-no-arruina-tu-temporada · 9 s
 

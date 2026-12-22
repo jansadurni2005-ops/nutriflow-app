@@ -1,0 +1,172 @@
+{
+ "id": "B147-recuperar-mas-simple",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 2.2,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    [
+     1.2,
+     1.24
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 0,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 0,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 1.2,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 18.4,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 3.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Deja de complicar la\nrecuperación. Aquí tienes\nuna forma más simple.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "lista": [
+    "Hidratos",
+    "Proteína",
+    "Agua y sal",
+    "Dormir 7-9 horas"
+   ],
+   "vis": 1,
+   "tam": 58,
+   "n": 3
+  },
+  {
+   "lista": [
+    "Hidratos",
+    "Proteína",
+    "Agua y sal",
+    "Dormir 7-9 horas"
+   ],
+   "vis": 2,
+   "tam": 58,
+   "n": 2,
+   "sigue": 1
+  },
+  {
+   "lista": [
+    "Hidratos",
+    "Proteína",
+    "Agua y sal",
+    "Dormir 7-9 horas"
+   ],
+   "vis": 3,
+   "tam": 58,
+   "n": 3,
+   "sigue": 1
+  },
+  {
+   "lista": [
+    "Hidratos",
+    "Proteína",
+    "Agua y sal",
+    "Dormir 7-9 horas"
+   ],
+   "vis": 4,
+   "tam": 58,
+   "n": 3,
+   "sigue": 1
+  },
+  {
+   "lista": [
+    "Hidratos",
+    "Proteína",
+    "Agua y sal",
+    "Dormir 7-9 horas"
+   ],
+   "vis": 4,
+   "tam": 58,
+   "n": 6,
+   "sigue": 1,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Consejos 12",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Deja de complicar la recuperación. Aquí tienes una forma más simple.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nDespués de entrenar solo tienes que hacer cuatro cosas:\n1. Hidratos: arroz, pan, pasta o fruta. Rellenan el depósito.\n2. Proteína: 20-40 g. Un yogur griego con fruta, huevos o pollo ya suman.\n3. Agua y sal: sobre todo si has sudado mucho. Un caldo sirve.\n4. Dormir de 7 a 9 horas: es donde de verdad te reparas.\n\n¿Vuelves a entrenar en menos de 8 horas? Come hidratos cuanto antes. Si no, con tus comidas normales llegas bien.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

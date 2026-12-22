@@ -1,0 +1,98 @@
+{
+ "id": "B144-la-verdad-de-la-creatina",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 0,
+   "n": 7,
+   "v": 0.68,
+   "fijo": [
+    [
+     1.2,
+     1.24
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+   "clip": "c057",
+   "a": 2.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1.25,
+     1.28
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 0.6,
+   "n": 5,
+   "v": 0.9,
+   "fijo": [
+    [
+     1.12,
+     1.15
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.8,
+   "n": 6,
+   "v": 0.72,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre la creatina.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "No es solo para\nel gimnasio.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "También te ayuda\nen series y cuestas.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "3-5 g al día,\ntodos los días.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 3",
+ "cta": "lee la descripción",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre la creatina.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nNo es solo para el gimnasio. A un corredor también le sirve:\n• Ayuda en esfuerzos cortos y repetidos: series, cuestas, cambios de ritmo y trabajo de fuerza.\n• 3-5 g al día, todos los días, a la hora que quieras.\n• No hace falta fase de carga.\n• Al principio puedes retener algo de agua en el músculo: es normal.\n\nElige monohidrato. No sustituye ni a los hidratos ni al descanso.\n\nSi tienes problemas de riñón, habla antes con tu médico.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

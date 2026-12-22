@@ -24,14 +24,20 @@ const html = `<style>${fuente('Inter', 'inter-latin-700-normal.woff2', 700)}${fu
 .caja #c{margin-top:14px}
 .l{display:flex;align-items:center;gap:24px;text-align:left;margin:13px 0;line-height:1.1}.l s{flex:none;text-decoration:none;width:1.16em;height:1.16em;border-radius:50%;background:#E3202B;color:#fff;font-size:.86em;display:flex;align-items:center;justify-content:center;letter-spacing:0;text-shadow:none}
 .l.no{opacity:1}.l.no span{visibility:hidden}.l.no s{background:rgba(255,255,255,.92);color:#111}.l.no svg{display:none}.caja .l span{background:#fff;padding:.05em .3em .09em;border-radius:.22em}
+/* claro (Jan 22/12: «quiero que sea fácil de leer», sin cajas blancas): un solo tipo de letra, un solo tamaño, contorno fino y sombra que despega el texto del fondo */
+.claro #q{filter:drop-shadow(0 0 5px rgba(0,0,0,.7)) drop-shadow(0 0 16px rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(0,0,0,.45))}
+.claro #m{font-weight:700;letter-spacing:-.018em;line-height:1.26;-webkit-text-stroke:10px rgba(0,0,0,.8);paint-order:stroke fill;text-shadow:none}
+.claro #m div{text-align:left}.claro #m div.no{visibility:hidden}
+.claro #c{font-weight:700;font-size:46px;margin-top:30px;letter-spacing:-.012em;-webkit-text-stroke:9px rgba(0,0,0,.8);paint-order:stroke fill;text-shadow:none}
 </style><div id=b><div id=q style="position:relative"><div id=p></div><div id=m></div><div id=c></div></div></div>
 <script>const rico=(t)=>t.replace(/\\*([^*]+)\\*/g,'<i>$1</i>');const esc=(k)=>[.86,.95,1.03,1.01,1][Math.min(k??4,4)];
 window.pinta=(e)=>{const g=(i)=>document.getElementById(i),m=g('m');document.body.className=e.estilo||'';
  g('p').innerHTML=e.pill?'<span>'+e.pill+(e.vuelta?'<u>'+[1,2,3,4,5].map(n=>'<b class="'+(n<=e.vuelta?'s':'')+'"></b>').join('')+'</u>':'')+'</span>':'';
  g('c').innerHTML=e.cta?rico(e.cta):'';g('c').style.transform='scale('+esc(e.kc)+')';
- if(e.lista)m.innerHTML=e.lista.map((x,i)=>'<div class="l'+(i<e.vis?'':' no')+'" style="transform:scale('+(i==e.vis-1?esc(e.k):1)+')"><s>'+(e.check?'<svg width=".62em" height=".62em" viewBox="0 0 20 20"><path d="M3 11l5 5L17 4" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>':i+1)+'</s><span>'+rico(x)+'</span></div>').join('');
+ if(e.lista&&e.estilo=='claro')m.innerHTML=e.lista.map((x,i)=>'<div class="'+(i<e.vis?'':'no')+'">'+(i+1)+'. '+x+'</div>').join('');
+ else if(e.lista)m.innerHTML=e.lista.map((x,i)=>'<div class="l'+(i<e.vis?'':' no')+'" style="transform:scale('+(i==e.vis-1?esc(e.k):1)+')"><s>'+(e.check?'<svg width=".62em" height=".62em" viewBox="0 0 20 20"><path d="M3 11l5 5L17 4" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>':i+1)+'</s><span>'+rico(x)+'</span></div>').join('');
  else m.innerHTML=e.estilo=='caja'?'<span class=f>'+rico(e.t)+'</span>':rico(e.t);
- m.style.transform=e.lista?'':'scale('+esc(e.k)+')';let s=e.tam;m.style.fontSize=s+'px';while(m.offsetWidth>788&&s>30){s--;m.style.fontSize=s+'px'}
+ m.style.transform=e.lista||e.estilo=='claro'?'':'scale('+esc(e.k)+')';if(e.estilo=='claro')g('c').style.transform='';let s=e.tam;m.style.fontSize=s+'px';while(m.offsetWidth>788&&s>30){s--;m.style.fontSize=s+'px'}
  const b=g('b');b.style.top=(e.y-m.offsetHeight/2)+'px';return s}</script>`;
 fs.mkdirSync(dir, {recursive: true});
 const nav = await chromium.launch(); const tam = [];

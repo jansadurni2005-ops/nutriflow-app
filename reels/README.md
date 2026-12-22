@@ -37,7 +37,7 @@ Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `m
 Solo se promete lo que está de verdad en El Protocolo. Si Jan añade un módulo, se suma en `DENTRO`.
 
 ## Dos líneas de contenido (Jan, 22/12)
-- **Volumen**: B31-B120 (texto en pantalla, sin voz).
+- **Volumen**: B31-B120 y B136-B150 (texto en pantalla, sin voz).
 - **Hablados**: `dias/<fecha>/voz5` (R12+). Gancho en forma de pregunta, la respuesta no llega hasta la mitad o el final, y CTA con un recurso concreto. Jan manda la voz en off y yo pongo vídeo, subtítulos y ritmo.
 
 ## Campos extra del guion (audio que manda Jan)
@@ -104,7 +104,13 @@ BÁSICOS en HDR: el guion es directamente el plan; cada plano sale del original 
 Vídeo de una prueba grabado desde la grada → clips con zoom que sigue a Jan, desde el original 4K HLG + Dolby Vision (color sin tocar). Reloj de 1 pulso = 0,5 s (120 BPM).
 `python3 editor/scripts/render_carrera.py <salida> plan.json ...` · planes de ejemplo: `dias/2026-12-22/carrera1000` (sin texto y con datos) y `dias/2026-12-22/nutri20` y `nutri15` (con texto de nutrición).
 **El texto es siempre de nutrición**: la carrera es solo la imagen (Jan, 22/12).
-- **Con texto (`"textos"`)**: tarjetas seguidas `{"n": pulsos, "t": "texto con *palabra clave*", "vuelta": 1-5, "pill", "cta", "lista", "vis", "check", "tam", "y"}`; `{crono}` = tiempo de carrera en directo. `estilo_texto`: `""` (letra limpia) o `"caja"` (caja blanca).
+- **Con texto (`"textos"`)**: tarjetas seguidas `{"n": pulsos, "t": "texto con *palabra clave*", "vuelta": 1-5, "pill", "cta", "lista", "vis", "check", "tam", "y"}`; `{crono}` = tiempo de carrera en directo. `estilo_texto`: `"claro"` (el bueno desde el 22/12: una letra, un tamaño, sin cajas). ~~`"caja"`~~ → Jan la rechazó, no usar.
 - **Encuadre con texto**: `cab` = altura (px) a la que se queda la cabeza y `alto` = altura del cuerpo. Regla: texto centrado en y=670 y cabeza en y≈935 → nunca se tapan.
 - **Seguir la cabeza**: `seguir_cabeza.py` (anclas a mano + tracker) → `track_cabeza.json`.
 - **Antes de renderizar, siempre**: `python3 editor/scripts/previa_carrera.py <salida> <video_ligero> plan.json ...` → hoja por reel y medición de zona segura y distancia a la cabeza en todos los fotogramas.
+
+### Mezclas de varios clips (`dias/2026-12-22/mix15`, formato por defecto para volumen)
+Mismo motor: cada tramo lleva su `src` (original del Drive) y `fijo: [[zoom0, zoom1], x, y]`. Conserva HDR y Dolby Vision de cada clip; no se mezclan clips HDR y SDR. `mudo: true` = sin sonido (la canción la pone Jan). Los clips a 30 fps van siempre a `v: 1` (cámara lenta solo con los de 60).
+1. `RAW=<originales> python3 dias/2026-12-22/mix15/guiones.py` → planes + `FICHAS.md`. Comprueba que el gancho es la plantilla literal y que da tiempo a leer.
+2. `python3 editor/scripts/previa_mezcla.py <salida> <clips_ligeros> plan.json ...` → tira por reel; avisa de márgenes, letra encogida y contraste menor de 3:1.
+3. `python3 editor/scripts/render_carrera.py <salida> plan.json ...`

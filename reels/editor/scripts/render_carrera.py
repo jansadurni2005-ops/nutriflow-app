@@ -14,6 +14,8 @@ Encuadre por cabeza: "cab" (altura en px a la que queda la coronilla de Jan) y "
 (seguir_cabeza.py) o "xyh": [[t, x, coronilla, altura], ...] a mano. Así el texto nunca lo tapa.
 "textos" (opcional): tarjetas seguidas [{"n": pulsos, "t": "texto con *cursiva*", "pill", "vuelta", "cta", "lista", "vis", "check", "sigue"}, ...]
 con "estilo" y "y" comunes en el plan (textos_reel.mjs). {crono} en el texto = tiempo de carrera en ese instante.
+MEZCLA de vídeos: cada tramo puede llevar su "src" (todos HLG o todos SDR) y un encuadre "fijo": [zoom, x, y] o [[zoom0, zoom1], x, y], con x/y = 0-1
+(qué lado se conserva: y 0 = se ve la parte de arriba, así la cabeza baja y deja sitio al texto). "mudo": true en el plan = sin sonido (la música la pone Jan).
 track.json: lista de tramos [[t, x, y], ...] con la posición del atleta (tracker automático)."""
 import functools, json, math, os, shutil, subprocess, sys, tempfile, wave
 import numpy as np
@@ -27,6 +29,7 @@ os.makedirs(out_dir, exist_ok=True)
 FPS, W, H, PULSO, SR = 30, 1080, 1920, 15, 48000
 
 
+@functools.lru_cache(None)
 def probe(src):
     o = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,color_transfer:stream_side_data=rotation',
                         '-of', 'json', src], capture_output=True, text=True, check=True).stdout
@@ -94,6 +97,10 @@ def encuadre_cabeza(sg, ts, sw, sh, rng, rid):
 def encuadres(sg, tr, sw, sh, rng, rid):
     """Instante del original y recorte (x0, y0, ancho, alto) de cada fotograma de salida del tramo."""
     ts, fin = tiempos(sg); n = len(ts)
+    if 'fijo' in sg:
+        z, fx_, fy = sg['fijo']; z0, z1 = z if isinstance(z, list) else (z, z)
+        ch = [sh / (z0 + (z1 - z0) * i / max(1, n - 1)) for i in range(n)]
+        return ts, fin, [((sw - h * sw / sh) * fx_, (sh - h) * fy, h * sw / sh, h) for h in ch]
     if 'cab' in sg: return ts, fin, encuadre_cabeza(sg, ts, sw, sh, rng, rid)
     if sg.get('xy', 'track') == 'track':
         cand = [c for c in tr if c[0][0] - 0.3 <= sg['a'] <= c[-1][0] + 0.3]
@@ -152,11 +159,19 @@ def capa_textos(plan, origen, tmp):
     return [os.path.join(dd, f'{k:04d}.png') for k in ind]
 
 
-def capa_yuv(png, hlg):
-    """sRGB con alfa -> Y, U, V del vídeo en 10 bits (blanco a 300 nits en HLG: a 203 quedaba gris junto a las líneas de la pista) y su alfa a escala 1 y 1/2."""
+def blanco_para(y, al):
+    """Nits del blanco del texto en HLG: siempre por encima de lo que tiene detrás (un cielo de atardecer llega a 450 y dejaba gris un blanco de 300)."""
+    m = np.asarray(al) > 0.3; f = y[:al.shape[0]][m]
+    if not f.size: return 300
+    e = (math.exp(((float(np.percentile(f, 85)) - 64) / 876 - 0.55991073) / 0.17883277) + 0.28466892) / 12
+    return int(min(max(300, 1200 * e ** 1.2), 600) / 25) * 25
+
+
+def capa_yuv(png, hlg, nits=300):
+    """sRGB con alfa -> Y, U, V del vídeo en 10 bits (blanco a 300 nits o más en HLG: a 203 quedaba gris junto a las líneas de la pista) y su alfa a escala 1 y 1/2."""
     q = np.asarray(Image.open(png).convert('RGBA'), np.float32) / 255; c, al = q[..., :3], q[..., 3]
     if hlg:
-        c = np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4) @ np.array([[.6274, .0691, .0164], [.3293, .9195, .0880], [.0433, .0114, .8956]], np.float32) * 0.3
+        c = np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4) @ np.array([[.6274, .0691, .0164], [.3293, .9195, .0880], [.0433, .0114, .8956]], np.float32) * (nits / 1000)
         lum = np.maximum(c @ np.array([.2627, .6780, .0593], np.float32), 1e-6); e = c * lum[..., None] ** (-1 / 6)
         c = np.where(e <= 1 / 12, np.sqrt(3 * np.maximum(e, 0)), 0.17883277 * np.log(np.maximum(12 * e - 0.28466892, 1e-6)) + 0.55991073); kr, kb = .2627, .0593
     else: kr, kb = .2126, .0722
@@ -183,18 +198,20 @@ def video(plan, sw, sh, hlg, ruta):
     capas = None
     todos = [t for sg in plan['segs'] for t in tiempos(sg)[0]]
     if plan.get('textos'):
-        lt = capa_textos(plan, todos, os.path.dirname(ruta)); memo = functools.lru_cache(4)(lambda f: capa_yuv(f, hlg)); capas = map(memo, lt)
+        lt = capa_textos(plan, todos, os.path.dirname(ruta)); memo = functools.lru_cache(4)(lambda f, nits: capa_yuv(f, hlg, nits)); capas = iter(lt)
     elif plan.get('datos'):
         dd = capa_datos(plan, todos, os.path.dirname(ruta))
         capas = (capa_yuv(os.path.join(dd, f), hlg) for f in sorted(os.listdir(dd)))
     rng = np.random.default_rng(7); origen = []
     for sg in plan['segs']:
-        ts, fin, cajas = encuadres(sg, tr, sw, sh, rng, plan['id']); n = len(ts); a = max(0, sg['a'] - 0.02); origen += ts
+        src = sg.get('src', plan['src']); sw, sh, h2 = probe(src)
+        if h2 != hlg: raise SystemExit(f"{plan['id']}: no se pueden mezclar clips HDR y SDR sin tocar el color ({src})")
+        ts, fin, cajas = encuadres(sg, tr, sw, sh, rng, plan['id']); n = len(ts); a = max(0, sg['a'] - 0.02); origen += [(src, t) for t in ts]
         hiper = (fin - ts[0]) / n * FPS >= 6; red = 2 if hiper and sw >= 2160 else 1; fd = 30 if hiper else 60
         # solo se saca de ffmpeg la zona que se va a ver (4K entero sería carísimo)
         X = int(min(c[0] for c in cajas)) // 4 * 4; Y = int(min(c[1] for c in cajas)) // 4 * 4
         w = min(sw - X, (math.ceil(max(c[0] + c[2] for c in cajas)) - X + 7) // 4 * 4); h = min(sh - Y, (math.ceil(max(c[1] + c[3] for c in cajas)) - Y + 7) // 4 * 4)
-        dec = subprocess.Popen(['ffmpeg', '-v', 'error', *(['-skip_frame', 'noref'] if hiper else []), '-ss', f'{a:.3f}', '-i', plan['src'], '-t', f'{fin - a + 0.3:.3f}',
+        dec = subprocess.Popen(['ffmpeg', '-v', 'error', *(['-skip_frame', 'noref'] if hiper else []), '-ss', f'{a:.3f}', '-i', src, '-t', f'{fin - a + 0.3:.3f}',
                                 '-map', '0:v:0', '-vf', f'fps={fd},crop={w}:{h}:{X}:{Y}' + (f',scale={w // red}:{h // red}:flags=area' if red > 1 else '') + ',format=yuv420p10le',
                                 '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         w //= red; h //= red; tam = w * h * 3; k = -1; cola = []
@@ -208,7 +225,7 @@ def video(plan, sw, sh, hlg, ruta):
             while k < tope:
                 b = dec.stdout.read(tam)
                 if len(b) < tam: break
-                k += 1; cola.append((k, b)); cola = cola[-40:]
+                k += 1; cola.append((k, b)); cola = cola[-(40 if hiper else 4):]
             if not cola: raise SystemExit(f"{plan['id']}: no se pudo leer el original en {t:.2f}")
             sel = [q for q in cola if want <= q[0] <= tope] if hiper else []
             if len(sel) > 8: sel = [sel[int(j)] for j in np.linspace(0, len(sel) - 1, 8)]
@@ -217,12 +234,16 @@ def video(plan, sw, sh, hlg, ruta):
             wi, wo = sg.get('wi', 0), sg.get('wo', 0); f = d = 0
             if i < wi: f, d = (1 - i / wi) ** 2, -1
             elif i >= n - wo: f, d = ((i - (n - wo) + 1) / wo) ** 2, 1
-            cap = next(capas) if capas else (None,) * 3
-            for pl, e, cp in zip(fr, (1, 2, 2), cap):
+            cap = next(capas) if capas else (None,) * 3; ruta_png = cap if isinstance(cap, str) else None
+            if ruta_png: cap = memo(ruta_png, nits) if i else (True,) * 3
+            for j, (pl, e, cp) in enumerate(zip(fr, (1, 2, 2), cap)):
                 r = red * e; caja = [(x0 - X) / r, (y0 - Y) / r, (x0 - X + cw) / r, (y0 - Y + ch) / r]
                 caja[2] = min(caja[2], pl.shape[1]); caja[3] = min(caja[3], pl.shape[0])
                 im = np.asarray(Image.fromarray(np.ascontiguousarray(pl, np.float32)).resize((W // e, H // e), Image.LANCZOS, box=caja))
                 if f > 0.01: im = barrido(im, 620 * f / e, d * 330 * f / e)
+                if ruta_png and not i and not j:  # al empezar el plano se mide lo que hay detrás del texto
+                    nits = sg.get('blanco') or (blanco_para(im, memo(ruta_png, 300)[0][1]) if hlg else 300); cap = memo(ruta_png, nits)
+                if ruta_png: cp = cap[j]
                 if cp: im = np.array(im); q = im[:cp[0].shape[0]]; q += (cp[0] - q) * cp[1]
                 enc.stdin.write(np.rint(im).clip(4, 1019).astype('<u2').tobytes())
         dec.stdout.close(); dec.terminate(); dec.wait()
@@ -287,13 +308,15 @@ def audio(plan, ruta):
 
 
 for pp in plans:
-    plan = json.load(open(pp)); sw, sh, hlg = probe(plan['src']); tmp = tempfile.mkdtemp(dir=out_dir)
+    plan = json.load(open(pp)); sw, sh, hlg = probe(plan['segs'][0].get('src', plan['src'])); tmp = tempfile.mkdtemp(dir=out_dir)
     v, a, out = os.path.join(tmp, 'v.hevc' if hlg else 'v.mp4'), os.path.join(tmp, 'a.m4a'), os.path.join(out_dir, plan['id'] + '.mp4')
-    origen = video(plan, sw, sh, hlg, v); audio(plan, a); cajas = dolby.cajas_dovi(plan['src']) if hlg else None
+    origen = video(plan, sw, sh, hlg, v); mudo = plan.get('mudo'); fuentes = {f for f, _ in origen}
+    if not mudo: audio(plan, a)
+    cajas = dolby.cajas_dovi(plan['segs'][0].get('src', plan['src'])) if hlg and all(map(dolby.cajas_dovi, fuentes)) else None
     if cajas:  # Dolby Vision del iPhone: el RPU de cada fotograma del original
-        fu = dolby.Fuente(plan['src'], min(origen), max(origen)); dv = os.path.join(tmp, 'dv.hevc')
-        dolby.inyectar(v, dv, [fu.en(t) for t in origen]); os.remove(v); v = dv
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *(['-f', 'hevc', '-r', str(FPS)] if hlg else []), '-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-c', 'copy',
+        fu = {f: dolby.Fuente(f, min(t for g, t in origen if g == f), max(t for g, t in origen if g == f)) for f in fuentes}; dv = os.path.join(tmp, 'dv.hevc')
+        dolby.inyectar(v, dv, [fu[f].en(t) for f, t in origen]); os.remove(v); v = dv
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *(['-f', 'hevc', '-r', str(FPS)] if hlg else []), '-i', v, *([] if mudo else ['-i', a]), '-map', '0:v', *([] if mudo else ['-map', '1:a']), '-c', 'copy',
                     *(['-tag:v', 'hvc1', '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv'] if hlg
                       else ['-movflags', '+faststart']), out], check=True)
     if cajas: dolby.anadir_cajas(out, cajas)

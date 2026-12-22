@@ -1,0 +1,98 @@
+{
+ "id": "B140-nuevo-en-los-10k",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 1.7,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+   "clip": "c092",
+   "a": 5.9,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 13.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 2.4,
+   "n": 6,
+   "v": 0.75,
+   "fijo": [
+    [
+     1.2,
+     1.24
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en los 10K,\nnecesitas escuchar esto.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "No estrenes nada\nel día de la carrera.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Ni desayuno, ni gel,\nni bebida.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Todo se prueba antes,\nentrenando.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 2",
+ "cta": "lee la descripción",
+ "gancho": "Si eres nuevo en los 10K, necesitas escuchar esto.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\nLo nuevo es la forma más rápida de acabar en el baño a mitad de carrera.\n\nTu semana antes de un 10K:\n• Repite el desayuno que ya usas antes de tus entrenos fuertes.\n• El día antes: hidratos en todas las comidas, menos fibra y menos grasa.\n• El día de la carrera: desayuna 3 horas antes.\n• ¿Gel? Si tardas menos de una hora, no lo necesitas. Si tardas más, pruébalo antes en un entreno.\n• Agua, a sorbos y sin pasarte.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

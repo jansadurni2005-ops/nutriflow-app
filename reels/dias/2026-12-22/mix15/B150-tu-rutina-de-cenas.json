@@ -1,0 +1,98 @@
+{
+ "id": "B150-tu-rutina-de-cenas",
+ "orden": 13,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 23.0,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
+   "clip": "c074",
+   "a": 0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+   "clip": "c057",
+   "a": 5.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1.25,
+     1.28
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 2.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cómo arreglar tu rutina de\ncenas de una vez por todas.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Hidratos, si mañana\nentrenas fuerte.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Proteína, siempre.\nEntre 25 y 40 g.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Y a dormir\nentre 7 y 9 horas.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Principiantes 11",
+ "cta": "lee la descripción",
+ "gancho": "Cómo arreglar tu rutina de cenas de una vez por todas.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nLa cena repara lo de hoy y prepara lo de mañana.\n\nMonta el plato así:\n• Proteína siempre: huevos, pescado, pollo, tofu o legumbre con arroz.\n• Hidratos según mañana: más arroz, pasta o patata si toca series o tirada larga. Menos si descansas.\n• Verdura y algo de aceite de oliva.\n• En semanas de mucha carga, un yogur griego o queso fresco antes de dormir.\n\nY no dejes toda la proteína para la noche: repártela en 3 o 4 comidas.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

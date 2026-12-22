@@ -1,0 +1,141 @@
+{
+ "id": "B149-3-errores-maraton",
+ "orden": 15,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 11.8,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 10.2,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    [
+     1.15,
+     1.18
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0.6,
+   "n": 4,
+   "v": 0.8,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 3.0,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    [
+     1.1,
+     1.13
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 21.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "3 errores que hicieron que\ntu maratón fuera más difícil\nde lo necesario.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "lista": [
+    "Empezar a comer tarde",
+    "Estrenar un gel",
+    "Beber solo agua"
+   ],
+   "vis": 1,
+   "tam": 58,
+   "n": 4
+  },
+  {
+   "lista": [
+    "Empezar a comer tarde",
+    "Estrenar un gel",
+    "Beber solo agua"
+   ],
+   "vis": 2,
+   "tam": 58,
+   "n": 4,
+   "sigue": 1
+  },
+  {
+   "lista": [
+    "Empezar a comer tarde",
+    "Estrenar un gel",
+    "Beber solo agua"
+   ],
+   "vis": 3,
+   "tam": 58,
+   "n": 4,
+   "sigue": 1
+  },
+  {
+   "lista": [
+    "Empezar a comer tarde",
+    "Estrenar un gel",
+    "Beber solo agua"
+   ],
+   "vis": 3,
+   "tam": 58,
+   "n": 6,
+   "sigue": 1,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Consejos 17",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "3 errores que hicieron que tu maratón fuera más difícil de lo necesario.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\n¿Cuál hiciste tú? Dímelo en comentarios.\n\n1. Empezar a comer tarde: el primer gel va sobre el km 5-7, no cuando ya notas el muro.\n2. Estrenar un gel: marca, sabor y cantidad se ensayan en las tiradas largas.\n3. Beber solo agua: en más de 3 horas también necesitas sodio.\n\nPara la próxima: calcula unos 60 g de hidratos por hora, escribe tu plan km a km y llévalo contigo el día de la carrera.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

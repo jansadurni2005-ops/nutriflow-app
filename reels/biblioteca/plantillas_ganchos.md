@@ -8,6 +8,8 @@ Formato visual que va con ellos: Jan EN MOVIMIENTO (mejor caminando hacia atrás
 
 Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 
+> **Regla (Jan, 22/12): usar la frase ENTERA de la plantilla, palabra por palabra. Solo se cambia el hueco `___`.** Acortarla o reescribirla cuenta como inventarse el gancho.
+
 ## 1. Hooks instantáneos (captar atención en los primeros 2 segundos)
 1. Todos me dijeron que esto no iba a funcionar… hasta que funcionó.
 2. Si eres nuevo en ___, necesitas escuchar esto.
@@ -214,3 +216,18 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B133 | Instantáneos 16 | El suplemento más infravalorado no se compra: |
 | B134 | Consejos 10 | Si te lesionas cada dos por tres, mira tu plato: |
 | B135 | Instantáneos 15 | En invierno no tienes sed. Y ese es el problema. |
+| B136 | Principiantes 7 (literal) | El error que todo principiante comete en la San Silvestre. |
+| B137 | Instantáneos 6 (literal) | Probablemente estás tomando los geles mal (y ni siquiera te das cuenta). |
+| B138 | Principiantes 8 (literal) | Cómo mantenerte constante con el entreno en Navidad sin agotarte. |
+| B139 | Instantáneos 10 (literal) | Por qué tu desayuno antes de correr no está funcionando (y cómo arreglarlo). |
+| B140 | Instantáneos 2 (literal) | Si eres nuevo en los 10K, necesitas escuchar esto. |
+| B141 | Consejos 10 (literal) | Si siempre se te olvida beber agua, prueba esto. |
+| B142 | Instantáneos 17 (literal) | El mito sobre beber agua que mantiene a la mayoría estancada. |
+| B143 | Instantáneos 18 (literal) | Si estás haciendo tus series en ayunas, haz esto en su lugar. |
+| B144 | Instantáneos 3 (literal) | Esta es la verdad que nadie te cuenta sobre la creatina. |
+| B145 | Instantáneos 8 (literal) | Ojalá alguien me hubiera dicho esto antes de empezar a competir. |
+| B146 | Instantáneos 14 (literal) | Todo el mundo complica demasiado los suplementos. Este es el verdadero secreto. |
+| B147 | Consejos 12 (literal) | Deja de complicar la recuperación. Aquí tienes una forma más simple. |
+| B148 | Principiantes 14 (literal) | La mayor trampa para principiantes en la media maratón y cómo evitarla. |
+| B149 | Consejos 17 (literal) | 3 errores que hicieron que tu maratón fuera más difícil de lo necesario. |
+| B150 | Principiantes 11 (literal) | Cómo arreglar tu rutina de cenas de una vez por todas. |

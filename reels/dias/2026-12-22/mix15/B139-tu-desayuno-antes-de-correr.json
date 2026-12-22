@@ -1,0 +1,98 @@
+{
+ "id": "B139-tu-desayuno-antes-de-correr",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 0,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 1.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "clip": "c102",
+   "a": 5.8,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1.35,
+     1.38
+    ],
+    0,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 17.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Por qué tu desayuno\nantes de correr no está\nfuncionando\n(y cómo arreglarlo).",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Lleva demasiada\nfibra y grasa.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Prueba pan con\nmiel y plátano.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Y desayuna\n3 horas antes.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 10",
+ "cta": "lee la descripción",
+ "gancho": "Por qué tu desayuno antes de correr no está funcionando (y cómo arreglarlo).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nSi sales pesado o con flato, mira qué hay en ese desayuno. La fibra y la grasa tardan más en digerirse.\n\nCómo arreglarlo:\n• 3-4 horas antes: pan, arroz o avena cocida si ya la toleras, con algo de proteína.\n• 30-60 minutos antes: un plátano, pan con miel o un par de dátiles.\n• Cuanto menos tiempo tengas, más pequeño y más fácil de digerir.\n• El café, el de siempre y con tiempo.\n\nPruébalo en un entreno, nunca el día de la carrera.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

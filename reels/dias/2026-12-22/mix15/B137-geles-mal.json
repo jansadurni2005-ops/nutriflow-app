@@ -1,0 +1,93 @@
+{
+ "id": "B137-geles-mal",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0,
+   "n": 5,
+   "v": 0.95,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 2.4,
+   "n": 4,
+   "v": 0.8,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 1.0,
+   "n": 6,
+   "v": 0.8,
+   "fijo": [
+    [
+     1.12,
+     1.15
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.3,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\ntomando los geles mal\n(y ni siquiera te das cuenta).",
+   "tam": 58,
+   "n": 9
+  },
+  {
+   "t": "Con isotónica, no.\nEs mucho azúcar de golpe.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Con agua, sí.\nUnos sorbos en cada gel.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Instantáneos 6",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Probablemente estás tomando los geles mal (y ni siquiera te das cuenta).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nGel e isotónica a la vez es mucho azúcar junto en el estómago. A muchos corredores les acaba sentando mal.\n\nMejor así:\n• Cada gel, con unos sorbos de agua.\n• La isotónica, en otro momento.\n• Primer gel sobre el minuto 30. Después, uno cada 20-30 minutos.\n• Todo ensayado antes en tus tiradas largas.\n\n¿Tu gel dice en el envase que no necesita agua? Entonces sigue el envase.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

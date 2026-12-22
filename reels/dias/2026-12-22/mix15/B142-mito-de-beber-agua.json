@@ -1,0 +1,78 @@
+{
+ "id": "B142-mito-de-beber-agua",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+   "clip": "c026",
+   "a": 0,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1.05,
+     1.1
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U0Fx4bw6VkqY8VTfpWIXodg07xdx0C3D__IMG_8621.MOV",
+   "clip": "c055",
+   "a": 1.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1.15,
+     1.2
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 9.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1.15,
+     1.18
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "El mito sobre beber agua\nque mantiene a la mayoría\nestancada.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "«Cuanta más, mejor».\nFalso.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "En tiradas largas,\nañade también sales.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 17",
+ "cta": "lee la descripción",
+ "gancho": "El mito sobre beber agua que mantiene a la mayoría estancada.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nBeber de más también te frena: el agua sola, en muchas horas, diluye el sodio de tu cuerpo. Y eso puede ser peligroso.\n\nQué hacer:\n• Menos de una hora: agua, si tienes sed.\n• Más de 90 minutos o con calor: bebida con sales, entre 300 y 700 mg de sodio por litro.\n• A sorbos pequeños y seguidos, no medio litro de golpe.\n• ¿Tu camiseta acaba con manchas blancas? Sudas mucha sal: puede que necesites más.\n\nSi tienes la tensión alta o problemas de riñón, consúltalo antes.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}
