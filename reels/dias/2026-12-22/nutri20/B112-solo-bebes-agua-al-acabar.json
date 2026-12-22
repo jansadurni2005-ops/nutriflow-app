@@ -1,0 +1,100 @@
+{
+ "id": "B112-solo-bebes-agua-al-acabar",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 129.2,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    580,
+    620
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 96.4,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 65.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Si acabas de entrenar\ny solo bebes agua,\nhaz *esto* en su lugar:"
+  },
+  {
+   "tam": 90,
+   "n": 3,
+   "t": "Hidratos para\n*rellenar*."
+  },
+  {
+   "tam": 90,
+   "n": 3,
+   "t": "Proteína para\n*reparar*."
+  },
+  {
+   "tam": 90,
+   "n": 3,
+   "t": "Agua y sal para\n*reponer*."
+  },
+  {
+   "tam": 90,
+   "n": 5,
+   "t": "En *la misma*\ncomida.",
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 18",
+ "cta": "lee la descripción",
+ "gancho": "Si acabas de entrenar y solo bebes agua, haz esto en su lugar:",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nDespués de un entreno fuerte, el agua sola se queda corta:\n• Hidratos: arroz, pan, patata o fruta.\n• Proteína: huevo, yogur, pollo, pescado o tofu.\n• Agua y algo de sal, sobre todo si has sudado mucho.\n\nFácil y rápido: bocadillo de tortilla y fruta. O yogur con plátano y cereales.\n\nSi vuelves a entrenar ese día o al siguiente, no lo dejes para tarde.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

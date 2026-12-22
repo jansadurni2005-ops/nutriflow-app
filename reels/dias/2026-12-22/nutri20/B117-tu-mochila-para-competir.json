@@ -1,0 +1,235 @@
+{
+ "id": "B117-tu-mochila-para-competir",
+ "orden": 13,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 0.5,
+   "n": 5,
+   "v": 0.6,
+   "cab": 950,
+   "alto": [
+    520,
+    600
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "punch": 0.1
+  },
+  {
+   "a": 30.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 65.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 96.5,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.4,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "La checklist de tu\n*mochila* para\ncompetir:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Agua",
+    "Hidratos fáciles",
+    "Algo salado",
+    "Comida para después"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "MOCHILA",
+   "check": 1,
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Agua",
+    "Hidratos fáciles",
+    "Algo salado",
+    "Comida para después"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "MOCHILA",
+   "check": 1,
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Agua",
+    "Hidratos fáciles",
+    "Algo salado",
+    "Comida para después"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "MOCHILA",
+   "check": 1,
+   "vis": 3
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Agua",
+    "Hidratos fáciles",
+    "Algo salado",
+    "Comida para después"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "MOCHILA",
+   "check": 1,
+   "vis": 4
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Agua",
+    "Hidratos fáciles",
+    "Algo salado",
+    "Comida para después"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "MOCHILA",
+   "check": 1,
+   "vis": 4,
+   "cta": "guárdalo y lee la descripción",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Consejos 5",
+ "cta": "guárdalo y lee la descripción",
+ "gancho": "La checklist de tu mochila para competir:",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nPrepárala la noche antes:\n✅ Agua: una botella para ir bebiendo a sorbos.\n✅ Hidratos fáciles: plátano, pan con miel, dátiles o tortitas de arroz.\n✅ Algo salado: pretzels o galletitas, si sudas mucho o hace calor.\n✅ Comida para después: bocadillo de pavo o tortilla y un yogur.\n\nAsí no dependes del bar ni de lo que encuentres allí.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

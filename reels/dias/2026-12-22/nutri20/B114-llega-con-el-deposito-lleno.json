@@ -1,0 +1,126 @@
+{
+ "id": "B114-llega-con-el-deposito-lleno",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    620,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 29.8,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 92.4,
+   "n": 3,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 640,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 125.4,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 158.8,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "3 pasos para salir\ncon el depósito\n*lleno*:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos el día antes",
+    "Desayuno conocido",
+    "Agua a sorbos"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 PASOS",
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos el día antes",
+    "Desayuno conocido",
+    "Agua a sorbos"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 PASOS",
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos el día antes",
+    "Desayuno conocido",
+    "Agua a sorbos"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 PASOS",
+   "vis": 3
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Hidratos el día antes",
+    "Desayuno conocido",
+    "Agua a sorbos"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 PASOS",
+   "vis": 3,
+   "cta": "guárdalo y lee la descripción",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Principiantes 3",
+ "cta": "guárdalo y lee la descripción",
+ "gancho": "3 pasos para salir con el depósito lleno:",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. El día antes: hidratos en todas las comidas, no solo en la cena.\n2. El desayuno: el mismo que en tus entrenos fuertes, con tiempo para digerir.\n3. Agua: a sorbos desde que te levantas.\n\nY nada nuevo ese día. Si quieres cambiar algo, pruébalo antes en un entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

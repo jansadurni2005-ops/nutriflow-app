@@ -1,0 +1,76 @@
+{
+ "id": "B106-pequeno-cambio-merienda",
+ "orden": 16,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 640,
+ "segs": [
+  {
+   "a": 95.6,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 129.3,
+   "n": 3,
+   "v": 0.85,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 31.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 3,
+   "t": "Este pequeño cambio\nen tu *merienda*\ntransforma tus series."
+  },
+  {
+   "tam": 77,
+   "n": 12,
+   "t": "Este pequeño cambio\nen tu *merienda*\ntransforma tus series.",
+   "sigue": 1,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 5",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Este pequeño cambio en tu merienda transforma tus series.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi entrenas por la tarde, la merienda es parte del entreno.\n\nEl cambio: pasar de un café a algo con hidratos, con tiempo para digerirlo.\n• Pan con miel o mermelada.\n• Plátano y yogur.\n• Arroz con leche.\n\nPruébalo en tu próximo día de series y compara cómo acabas la última.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

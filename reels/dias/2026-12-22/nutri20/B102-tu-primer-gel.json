@@ -1,0 +1,71 @@
+{
+ "id": "B102-tu-primer-gel",
+ "orden": 11,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 640,
+ "segs": [
+  {
+   "a": 64.3,
+   "n": 4,
+   "v": 0.85,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 30.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 125.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 95.4,
+   "n": 4,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 3,
+   "t": "Ojalá alguien te\nhubiera dicho esto\nantes de tu primer *gel*:"
+  },
+  {
+   "tam": 77,
+   "n": 11,
+   "t": "Ojalá alguien te\nhubiera dicho esto\nantes de tu primer *gel*:",
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 8",
+ "cta": "lee la descripción",
+ "gancho": "Ojalá alguien te hubiera dicho esto antes de tu primer gel:",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nAntes de tu primer gel:\n• Pruébalo en un entreno, nunca en carrera.\n• Tómalo con agua, salvo que el envase diga lo contrario.\n• No esperes a estar vacío: tarda un rato en hacer efecto.\n• Si te sienta mal, prueba otra marca o menos cantidad.\n\nEl gel no arregla un mal desayuno. Lo completa.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

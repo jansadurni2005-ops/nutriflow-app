@@ -96,7 +96,8 @@ BÁSICOS en HDR: el guion es directamente el plan; cada plano sale del original 
 
 ## Carrera / competición (`render_carrera.py`, desde 2026-12-22)
 Vídeo de una prueba grabado desde la grada → clips con zoom que sigue a Jan, desde el original 4K HLG + Dolby Vision (color sin tocar). Reloj de 1 pulso = 0,5 s (120 BPM).
-`python3 editor/scripts/render_carrera.py <salida> plan.json ...` · planes de ejemplo: `dias/2026-12-22/carrera1000` (sin texto y con datos) y `dias/2026-12-22/carrera20` (con texto).
+`python3 editor/scripts/render_carrera.py <salida> plan.json ...` · planes de ejemplo: `dias/2026-12-22/carrera1000` (sin texto y con datos) y `dias/2026-12-22/nutri20` (con texto de nutrición).
+**El texto es siempre de nutrición**: la carrera es solo la imagen (Jan, 22/12).
 - **Con texto (`"textos"`)**: tarjetas seguidas `{"n": pulsos, "t": "texto con *palabra clave*", "vuelta": 1-5, "pill", "cta", "lista", "vis", "check", "tam", "y"}`; `{crono}` = tiempo de carrera en directo. `estilo_texto`: `""` (letra limpia) o `"caja"` (caja blanca).
 - **Encuadre con texto**: `cab` = altura (px) a la que se queda la cabeza y `alto` = altura del cuerpo. Regla: texto centrado en y=670 y cabeza en y≈935 → nunca se tapan.
 - **Seguir la cabeza**: `seguir_cabeza.py` (anclas a mano + tracker) → `track_cabeza.json`.
