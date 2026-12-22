@@ -143,6 +143,7 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-22 | C8-llegada-camara-lenta | (sin texto) | — | COMPETICIÓN · sin texto · color original · llegada en cámara lenta; corto, para historias | — | | | | | | | |
 | 2026-12-22 | C9-la-diferencia | (sin texto) | — | COMPETICIÓN · sin texto · color original · Jan ya ha parado y los demás siguen entrando | — | | | | | | | |
 | 2026-12-22 | C10-carrera-entera-acelerada | (sin texto) | — | COMPETICIÓN · sin texto · color original · la carrera entera acelerada, con un paso de Jan en cada vuelta | — | | | | | | | |
+| 2026-12-22 | C5-datos-en-directo | (datos: 1,00 km · 2:41 /km · 2m 41s) | — | COMPETICIÓN + DATOS · estilo app de running, contador y recorrido sincronizados, tarjeta final en la meta · color original | PROTOCOLO | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.
@@ -170,3 +171,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   Comparar por formato (media de los 4) contra los BÁSICOS B31-B80: visitas, % que pasa de 3 s, guardados, compartidos y comentarios PROTOCOLO. El ganador pasa a ser el formato por defecto.
 - 2026-12-22 · Jan manda la carrera de 1000 m que ganó y pide edit general + fragmentos. Feedback: «no pongas texto, solo dame clips» y «amplíalo, anímalo, que se vea dopamínico y que mole». C1-C10 = formato COMPETICIÓN: zoom que sigue a Jan, rampas de velocidad, golpes de zoom, barridos e hiperlapse, cortes a 120 BPM. Para edits de competición: sin texto por defecto.
 - 2026-12-22 · Jan: «Madre mía la calidad, quiero que se vea súper bien» (C1-C10). Causa: al adjuntar en el chat, el iPhone recomprime el vídeo a ~30 MB (IMG_9088 llegó en 720p a 1,1 Mbps). Para edits con zoom, pedir SIEMPRE el original por Drive. Con el original del Drive (4K60 Dolby Vision) se rehicieron los 10: el zoom x2 sale a 1080x1920 nativos.
+- 2026-12-22 · Jan pide el C5 «estilo Strava» (tiempo, km y recorrido). Formato nuevo: COMPETICIÓN + DATOS (`"datos"` en el plan de render_carrera.py). Dato confirmado: 1000 m en 2:41.29, prueba del heptatlón (marcador de la pista). Comparar con el C5 sin datos.

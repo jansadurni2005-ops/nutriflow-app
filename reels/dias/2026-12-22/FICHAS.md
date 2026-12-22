@@ -14,3 +14,22 @@ Sonido: ambiente real + efectos sintetizados. Pendiente de Jan: marca oficial y 
 - **C8-llegada-camara-lenta** · 7 s · llegada en cámara lenta; corto, para historias
 - **C9-la-diferencia** · 10 s · Jan ya ha parado y los demás siguen entrando
 - **C10-carrera-entera-acelerada** · 16 s · la carrera entera acelerada, con un paso de Jan en cada vuelta
+
+- **C5-datos-en-directo** · 22,5 s · el ataque con distancia, ritmo, tiempo y recorrido corriendo en directo (estilo app de running) y tarjeta final en la meta.
+  - Tiempo: 2:41.29, leído del marcador de la pista en el propio vídeo («1000m Heptatló»). Ritmo: 2:41/km.
+  - Distancia: exacta en cada paso por meta (medido en el vídeo); entre pasos, interpolada. Recorrido: esquema de la pista de 200 m x 5 vueltas, no es GPS.
+  - Sin logo de Strava: es una recreación, no una actividad suya.
+  - Descripción:
+
+    Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇
+
+    1000 m en 2:41. Y es la última prueba del heptatlón: llegas con las piernas ya cargadas.
+
+    Ese último esfuerzo no se prepara en la salida, se prepara entre prueba y prueba:
+    ✅ Carbohidratos fáciles de digerir en los descansos
+    ✅ Beber a sorbos, sin esperar a tener sed
+    ✅ Nada nuevo el día de competir: todo probado antes en los entrenos
+
+    👇 Solo escribe PROTOCOLO y te lo mando por DM.
+
+    #1000m #atletismo #nutriciondeportiva

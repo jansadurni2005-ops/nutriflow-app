@@ -8,8 +8,10 @@ Tramo: {"a": inicio en el original (s), "n": duración en pulsos, "v": velocidad
         "z": zoom o [z0, z1], "xy": "track" | [[t, x, y], ...] (px del original girado), "ax"/"ay": dónde queda el atleta (0-1),
         "punch": golpe de zoom al entrar, "pulse": latido de zoom en cada pulso, "shake": sacudida al entrar (px),
         "wi"/"wo": barrido de entrada/salida (fotogramas), "aud": "amb" | "sub" (amortiguado + latido), "hit": impacto al entrar}
+"datos" (opcional): {"t0": instante del disparo, "pasos": [instante de cada paso por meta], "vuelta_m": 200} pinta distancia, ritmo, tiempo y
+recorrido sincronizados con el instante real de cada fotograma (datos_carrera.mjs); en el último paso sale la tarjeta final.
 track.json: lista de tramos [[t, x, y], ...] con la posición del atleta (tracker automático)."""
-import json, math, os, subprocess, sys, tempfile, wave
+import json, math, os, shutil, subprocess, sys, tempfile, wave
 import numpy as np
 from PIL import Image
 
@@ -86,6 +88,40 @@ def encuadres(sg, tr, sw, sh, rng, rid):
     return ts, fin, cajas
 
 
+ALTO_DATOS = 1360
+
+
+def capa_datos(plan, origen, tmp):
+    """PNG con los datos de cada fotograma. Distancia: exacta en cada paso por meta e interpolada (monótona) entre pasos."""
+    d = plan['datos']; t = np.array([d['t0'], *d['pasos']], float); m = np.arange(len(t)) * d['vuelta_m']; h = np.diff(t); v = np.diff(m) / h
+    s = np.array([v[0] * 0.9, *(2 * v[1:] * v[:-1] / (v[1:] + v[:-1])), v[-1]])  # pendientes de Hermite monótonas
+    fotos = []; kf = next((i for i, x in enumerate(origen) if x >= t[-1] - 1e-6), len(origen))
+    for i, x in enumerate(origen):
+        x = min(max(x, t[0] + 0.01), t[-1]); j = min(int(np.searchsorted(t, x, 'right')) - 1, len(h) - 1); q = (x - t[j]) / h[j]
+        dist = (m[j] * (1 + 2 * q) * (1 - q) ** 2 + h[j] * s[j] * q * (1 - q) ** 2 + m[j + 1] * q * q * (3 - 2 * q) + h[j] * s[j + 1] * q * q * (q - 1))
+        fin = i >= kf; seg = d['tiempo'] if fin else x - t[0]; dist = m[-1] if fin else min(dist, m[-1] - 0.5); r = int(seg / (dist / 1000))
+        fotos.append(dict(km=f'{int(dist / 10 + 1e-9) / 100:.2f} km'.replace('.', ','), ritmo=f'{r // 60}:{r % 60:02d} /km', tiempo=f'{int(seg) // 60}m {int(seg) % 60:02d}s',
+                          u=round(float(dist) / d['vuelta_m'], 4), fin=1 if fin else 0, g=round(math.exp(-(i - kf) / 3), 4) if fin else 0))
+    ruta = os.path.join(tmp, 'estados.json'); json.dump({'alto': ALTO_DATOS, 'fotos': fotos}, open(ruta, 'w'))
+    dd = os.path.join(tmp, 'datos'); subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos_carrera.mjs'), ruta, dd], check=True)
+    return dd
+
+
+def capa_yuv(png, hlg):
+    """sRGB con alfa -> Y, U, V del vídeo en 10 bits (blanco a 300 nits en HLG: a 203 quedaba gris junto a las líneas de la pista) y su alfa a escala 1 y 1/2."""
+    q = np.asarray(Image.open(png).convert('RGBA'), np.float32) / 255; c, al = q[..., :3], q[..., 3]
+    if hlg:
+        c = np.where(c <= 0.04045, c / 12.92, ((c + 0.055) / 1.055) ** 2.4) @ np.array([[.6274, .0691, .0164], [.3293, .9195, .0880], [.0433, .0114, .8956]], np.float32) * 0.3
+        lum = np.maximum(c @ np.array([.2627, .6780, .0593], np.float32), 1e-6); e = c * lum[..., None] ** (-1 / 6)
+        c = np.where(e <= 1 / 12, np.sqrt(3 * np.maximum(e, 0)), 0.17883277 * np.log(np.maximum(12 * e - 0.28466892, 1e-6)) + 0.55991073); kr, kb = .2627, .0593
+    else: kr, kb = .2126, .0722
+    y = kr * c[..., 0] + (1 - kr - kb) * c[..., 1] + kb * c[..., 2]
+    med = lambda a: a.reshape(a.shape[0] // 2, 2, a.shape[1] // 2, 2).mean((1, 3))
+    a2 = med(al); peso = np.maximum(a2, 1e-6)
+    u, v = (med((c[..., k] - y) / d * al) / peso for k, d in ((2, 2 * (1 - kb)), (0, 2 * (1 - kr))))
+    return (64 + 876 * y, al), (512 + 896 * u, a2), (512 + 896 * v, a2)
+
+
 def video(plan, sw, sh, hlg, ruta):
     """Recorta y escala los planos Y, U y V del original en 10 bits: nunca se convierte a RGB ni a otro espacio de color.
     Devuelve el instante del original de cada fotograma (para copiar su Dolby Vision)."""
@@ -99,6 +135,10 @@ def video(plan, sw, sh, hlg, ruta):
         cod = ['-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-maxrate', vbv + 'k', '-bufsize', vbv + 'k', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
                '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-f', 'mp4']
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p10le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *cod, ruta], stdin=subprocess.PIPE)
+    capas = None
+    if plan.get('datos'):
+        todos = [t for sg in plan['segs'] for t in tiempos(sg)[0]]; dd = capa_datos(plan, todos, os.path.dirname(ruta))
+        capas = (capa_yuv(os.path.join(dd, f), hlg) for f in sorted(os.listdir(dd)))
     rng = np.random.default_rng(7); origen = []
     for sg in plan['segs']:
         ts, fin, cajas = encuadres(sg, tr, sw, sh, rng, plan['id']); n = len(ts); a = max(0, sg['a'] - 0.02); origen += ts
@@ -129,11 +169,13 @@ def video(plan, sw, sh, hlg, ruta):
             wi, wo = sg.get('wi', 0), sg.get('wo', 0); f = d = 0
             if i < wi: f, d = (1 - i / wi) ** 2, -1
             elif i >= n - wo: f, d = ((i - (n - wo) + 1) / wo) ** 2, 1
-            for pl, e in zip(fr, (1, 2, 2)):
+            cap = next(capas) if capas else (None,) * 3
+            for pl, e, cp in zip(fr, (1, 2, 2), cap):
                 r = red * e; caja = [(x0 - X) / r, (y0 - Y) / r, (x0 - X + cw) / r, (y0 - Y + ch) / r]
                 caja[2] = min(caja[2], pl.shape[1]); caja[3] = min(caja[3], pl.shape[0])
                 im = np.asarray(Image.fromarray(np.ascontiguousarray(pl, np.float32)).resize((W // e, H // e), Image.LANCZOS, box=caja))
                 if f > 0.01: im = barrido(im, 620 * f / e, d * 330 * f / e)
+                if cp: im = np.array(im); q = im[:cp[0].shape[0]]; q += (cp[0] - q) * cp[1]
                 enc.stdin.write(np.rint(im).clip(4, 1019).astype('<u2').tobytes())
         dec.stdout.close(); dec.terminate(); dec.wait()
     enc.stdin.close()
@@ -207,6 +249,5 @@ for pp in plans:
                     *(['-tag:v', 'hvc1', '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv'] if hlg
                       else ['-movflags', '+faststart']), out], check=True)
     if cajas: dolby.anadir_cajas(out, cajas)
-    for f in os.listdir(tmp): os.remove(os.path.join(tmp, f))
-    os.rmdir(tmp)
+    shutil.rmtree(tmp)
     print(f"{plan['id']}: {len(origen) / FPS:.1f} s · {os.path.getsize(out) / 1e6:.1f} MB · {'HDR original + Dolby Vision' if cajas else 'HLG original' if hlg else 'SDR original'}", flush=True)
