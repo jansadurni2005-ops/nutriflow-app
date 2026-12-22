@@ -1,0 +1,175 @@
+{
+ "id": "E17-sales-demasiado-rapido",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 2.5,
+   "n": 6,
+   "v": 0.65,
+   "cab": 950,
+   "alto": [
+    540,
+    600
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "punch": 0.12,
+   "hit": 1
+  },
+  {
+   "a": 30.0,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 126.3,
+   "n": 6,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    580,
+    640
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 129.6,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "n": 6,
+   "tam": 86,
+   "t": "Probablemente sales\n*demasiado rápido*\n(y ni te enteras)."
+  },
+  {
+   "n": 5,
+   "tam": 100,
+   "t": "En la vuelta 1\ntodos van bien.",
+   "pill": "VUELTA 1",
+   "vuelta": 1
+  },
+  {
+   "n": 6,
+   "tam": 92,
+   "t": "La factura llega\nen la *4*.",
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 4,
+   "tam": 92,
+   "t": "La factura llega\nen la *4*.",
+   "cta": "comenta PROTOCOLO",
+   "sigue": 1,
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 17,
+ "plantilla": "Instantáneos 6",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nAl salir te sientes fresco y el cuerpo te engaña.\n\nPara no pagarlo después:\n• Decide tu ritmo antes de salir, no en la línea.\n• Los primeros metros, un punto por debajo de lo que te pide el cuerpo.\n• Guarda para la segunda mitad.\n\nY llega con las reservas llenas: el ritmo se aguanta con energía.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

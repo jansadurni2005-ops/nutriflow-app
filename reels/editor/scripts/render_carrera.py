@@ -10,8 +10,12 @@ Tramo: {"a": inicio en el original (s), "n": duración en pulsos, "v": velocidad
         "wi"/"wo": barrido de entrada/salida (fotogramas), "aud": "amb" | "sub" (amortiguado + latido), "hit": impacto al entrar}
 "datos" (opcional): {"t0": instante del disparo, "pasos": [instante de cada paso por meta], "vuelta_m": 200} pinta distancia, ritmo, tiempo y
 recorrido sincronizados con el instante real de cada fotograma (datos_carrera.mjs); en el último paso sale la tarjeta final.
+Encuadre por cabeza: "cab" (altura en px a la que queda la coronilla de Jan) y "alto" (px que mide su cuerpo, o [a, b]); usa plan["cabeza"]
+(seguir_cabeza.py) o "xyh": [[t, x, coronilla, altura], ...] a mano. Así el texto nunca lo tapa.
+"textos" (opcional): tarjetas seguidas [{"n": pulsos, "t": "texto con *cursiva*", "pill", "vuelta", "cta", "lista", "vis", "check", "sigue"}, ...]
+con "estilo" y "y" comunes en el plan (textos_reel.mjs). {crono} en el texto = tiempo de carrera en ese instante.
 track.json: lista de tramos [[t, x, y], ...] con la posición del atleta (tracker automático)."""
-import json, math, os, shutil, subprocess, sys, tempfile, wave
+import functools, json, math, os, shutil, subprocess, sys, tempfile, wave
 import numpy as np
 from PIL import Image
 
@@ -66,9 +70,31 @@ def barrido(a, largo, desp):
     return (cs[:, np.clip(x + L // 2, 0, 3 * w - 1)] - cs[:, np.clip(x + L // 2 - L, 0, 3 * w - 1)]) / L
 
 
+CABEZA = {}
+
+
+def encuadre_cabeza(sg, ts, sw, sh, rng, rid):
+    """Zoom automático para que el cuerpo mida "alto" px y la coronilla quede fija en y = "cab"."""
+    if 'xyh' in sg: c = sg['xyh']; s1, s2 = 0.3, 0.5
+    else:
+        c = next((c for c in CABEZA['tr'] if c[0][0] - 0.05 <= ts[0] and ts[-1] <= c[-1][0] + 0.15), None); s1, s2 = 0.1, 0.6
+        if c is None: raise SystemExit(f'{rid}: sin cabeza entre {ts[0]:.2f} y {ts[-1]:.2f}')
+    pos = camino([[q[0], q[1], q[2]] for q in c], s1); alt = camino([[q[0], q[3], 0] for q in c], s2)
+    al = sg.get('alto', 620); a0, a1 = al if isinstance(al, list) else (al, al); n = len(ts); fase = rng.uniform(0, 6.28, 4); r = []
+    for i, t in enumerate(ts):
+        u = i / max(1, n - 1); a = a0 + (a1 - a0) * u * u * (3 - 2 * u); z = min(max(a / (alt(t)[0] * W / 720), 1), sg.get('zmax', 2.35))
+        z *= 1 + sg.get('punch', 0) * math.exp(-i / 3.5); cw, ch = sw / z, sh / z; x, y = pos(t)
+        x0 = x * sw / 720 - cw * sg.get('ax', 0.5); y0 = y * sh / 1280 - ch * sg['cab'] / H
+        if sg.get('shake'):
+            e = sg['shake'] * math.exp(-i / 5) * cw / W; x0 += e * math.sin(i * 2.3 + fase[0]); y0 += e * math.sin(i * 2.9 + fase[1])
+        r.append((min(max(x0, 0), sw - cw), min(max(y0, 0), sh - ch), cw, ch))
+    return r
+
+
 def encuadres(sg, tr, sw, sh, rng, rid):
     """Instante del original y recorte (x0, y0, ancho, alto) de cada fotograma de salida del tramo."""
     ts, fin = tiempos(sg); n = len(ts)
+    if 'cab' in sg: return ts, fin, encuadre_cabeza(sg, ts, sw, sh, rng, rid)
     if sg.get('xy', 'track') == 'track':
         cand = [c for c in tr if c[0][0] - 0.3 <= sg['a'] <= c[-1][0] + 0.3]
         if not cand: raise SystemExit(f"{rid}: sin seguimiento en {sg['a']}")
@@ -107,6 +133,25 @@ def capa_datos(plan, origen, tmp):
     return dd
 
 
+def capa_textos(plan, origen, tmp):
+    """Un PNG por estado distinto (tarjeta, entrada, crono); devuelve la ruta que toca en cada fotograma."""
+    est, clave, ind, i = [], {}, [], 0; d = plan.get('datos', {})
+    for j, c in enumerate(plan['textos']):
+        ant = plan['textos'][j - 1] if j else {}
+        for q in range(c['n'] * PULSO):
+            e = {k: v for k, v in c.items() if k not in ('n', 'sigue')}; e.update(estilo=plan.get('estilo_texto', ''), y=c.get('y', plan.get('y', 670)))
+            e.setdefault('tam', 76 if e['estilo'] == 'caja' else 84); e['k'] = 4 if c.get('sigue') or not j else min(q, 4)
+            if c.get('cta'): e['kc'] = 4 if ant.get('cta') == c['cta'] else min(q, 4)
+            if '{crono}' in c.get('t', ''):
+                x = origen[i]; x = d['tiempo'] if x >= d['pasos'][-1] - 1e-6 else x - d['t0']; e['t'] = c['t'].replace('{crono}', f'{int(x) // 60}m {int(x) % 60:02d}s')
+            k = json.dumps(e, sort_keys=True); clave.setdefault(k, len(est)); ind.append(clave[k]); i += 1
+            if clave[k] == len(est): est.append(e)
+    if i != len(origen): raise SystemExit(f"{plan['id']}: los textos duran {i / PULSO:g} pulsos y los planos {len(origen) / PULSO:g}")
+    ruta = os.path.join(tmp, 'textos.json'); json.dump({'alto': ALTO_DATOS, 'estados': est}, open(ruta, 'w')); dd = os.path.join(tmp, 'textos')
+    subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'textos_reel.mjs'), ruta, dd], check=True)
+    return [os.path.join(dd, f'{k:04d}.png') for k in ind]
+
+
 def capa_yuv(png, hlg):
     """sRGB con alfa -> Y, U, V del vídeo en 10 bits (blanco a 300 nits en HLG: a 203 quedaba gris junto a las líneas de la pista) y su alfa a escala 1 y 1/2."""
     q = np.asarray(Image.open(png).convert('RGBA'), np.float32) / 255; c, al = q[..., :3], q[..., 3]
@@ -125,10 +170,10 @@ def capa_yuv(png, hlg):
 def video(plan, sw, sh, hlg, ruta):
     """Recorta y escala los planos Y, U y V del original en 10 bits: nunca se convierte a RGB ni a otro espacio de color.
     Devuelve el instante del original de cada fotograma (para copiar su Dolby Vision)."""
-    tr = json.load(open(plan['track'])); dur = sum(q['n'] for q in plan['segs']) * PULSO / FPS
+    tr = json.load(open(plan['track'])) if plan.get('track') else []; CABEZA['tr'] = json.load(open(plan['cabeza'])) if plan.get('cabeza') else []; dur = sum(q['n'] for q in plan['segs']) * PULSO / FPS
     mbps = min(18, float(os.environ.get('MAX_MB', 29)) * 8 / dur * 0.93 - 0.2); vbv = f'{int(mbps * 1000)}'; crf = os.environ.get('CRF', '17')
     if hlg:
-        cod = ['-c:v', 'libx265', '-preset', 'medium', '-crf', crf, '-pix_fmt', 'yuv420p10le', '-profile:v', 'main10', '-x265-params',
+        cod = ['-c:v', 'libx265', '-preset', os.environ.get('PRESET', 'medium'), '-crf', crf, '-pix_fmt', 'yuv420p10le', '-profile:v', 'main10', '-x265-params',
                f'colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error:aud=1:bframes=0:vbv-maxrate={vbv}:vbv-bufsize={vbv}',
                '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv', '-f', 'hevc']
     else:
@@ -136,8 +181,11 @@ def video(plan, sw, sh, hlg, ruta):
                '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-f', 'mp4']
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p10le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *cod, ruta], stdin=subprocess.PIPE)
     capas = None
-    if plan.get('datos'):
-        todos = [t for sg in plan['segs'] for t in tiempos(sg)[0]]; dd = capa_datos(plan, todos, os.path.dirname(ruta))
+    todos = [t for sg in plan['segs'] for t in tiempos(sg)[0]]
+    if plan.get('textos'):
+        lt = capa_textos(plan, todos, os.path.dirname(ruta)); memo = functools.lru_cache(4)(lambda f: capa_yuv(f, hlg)); capas = map(memo, lt)
+    elif plan.get('datos'):
+        dd = capa_datos(plan, todos, os.path.dirname(ruta))
         capas = (capa_yuv(os.path.join(dd, f), hlg) for f in sorted(os.listdir(dd)))
     rng = np.random.default_rng(7); origen = []
     for sg in plan['segs']:

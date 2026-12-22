@@ -179,3 +179,23 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B98 | Instantáneos 3 | Esta es la verdad que nadie te cuenta sobre la recuperación. |
 | B99 | Instantáneos 15 | Lo que está arruinando tus tiradas largas en silencio. |
 | B100 | Instantáneos 17 | El mito sobre comer antes de correr que mantiene a la mayoría estancada. |
+| E01 | Instantáneos 7 | Iba segundo. Hasta que hice esto. |
+| E02 | Instantáneos 14 | Todo el mundo complica un 1000. Son 5 órdenes: |
+| E03 | Narrativa 3 | Creías que un 1000 era correr a tope. Es ajedrez. |
+| E04 | Narrativa 20 | La mentira que te dices cuando quieres rendirte: |
+| E05 | Narrativa 15 | Nadie habla de lo solo que vas cuando vas primero. |
+| E06 | Instantáneos 19 | Nadie me dijo que el 1000 del heptatlón era así de difícil. |
+| E07 | Instantáneos 3 | La verdad que nadie te cuenta sobre ganar un 1000: |
+| E08 | Instantáneos 17 | El mito del sprint final que te hace perder carreras. |
+| E09 | Instantáneos 8 | Ojalá alguien me hubiera dicho esto antes de competir: |
+| E10 | Narrativa 9 | La lección más dura de competir (no es lo que crees): |
+| E11 | Principiantes 3 | Los 3 pasos con los que gané este 1000: |
+| E12 | Consejos 17 | 3 errores que hacen que un 1000 duela más de la cuenta: |
+| E13 | Consejos 5 | La checklist antes de competir: |
+| E14 | Principiantes 7 | El error de todo principiante el día de su carrera: |
+| E15 | Instantáneos 10 | Por qué te hundes al final (y cómo arreglarlo): |
+| E16 | Instantáneos 18 | Si acabas las series muerto, haz esto en su lugar: |
+| E17 | Instantáneos 6 | Probablemente sales demasiado rápido (y ni te enteras). |
+| E18 | Instantáneos 2 (adaptado: reto) | Si corres, intenta adivinar mi tiempo: |
+| E19 | Narrativa 14 | Así se ve de verdad ganar un 1000. Mira al de rojo. |
+| E20 | Instantáneos 16 | Este tip infravalorado cambia tus últimos metros. |

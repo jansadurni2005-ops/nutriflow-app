@@ -93,3 +93,11 @@ Subtítulos `capStyle: "ig"` (minúscula, letra limpia, sombra suave, palabras d
 BÁSICOS en HDR: el guion es directamente el plan; cada plano sale del original (`RAW_DIR` = carpeta de originales del Drive, o `raw` con la ruta de un clip/foto propio). `zoom` + `x`/`y` (0-1) recolocan el encuadre para dejar sitio limpio al texto. En `textos`: `dx` (desplaza el bloque en horizontal) y `halo: true` (sombra fuerte para hojas/cielo). Texto negro (`color: "#111111"`, `shadow: false`) sobre fondos claros.
 `RAW_DIR=... python3 editor/scripts/render_hdr.py $PUBLIC <salida> dias/<fecha>/guiones/B11-x.json ...`
 **Gancho (pedido de Jan, 2026-12-18):** pregunta + contexto en el primer golpe y la respuesta corta en el segundo golpe (~4 s), para que se queden hasta el final; «lee la descripción» desde ~5 s.
+
+## Carrera / competición (`render_carrera.py`, desde 2026-12-22)
+Vídeo de una prueba grabado desde la grada → clips con zoom que sigue a Jan, desde el original 4K HLG + Dolby Vision (color sin tocar). Reloj de 1 pulso = 0,5 s (120 BPM).
+`python3 editor/scripts/render_carrera.py <salida> plan.json ...` · planes de ejemplo: `dias/2026-12-22/carrera1000` (sin texto y con datos) y `dias/2026-12-22/carrera20` (con texto).
+- **Con texto (`"textos"`)**: tarjetas seguidas `{"n": pulsos, "t": "texto con *palabra clave*", "vuelta": 1-5, "pill", "cta", "lista", "vis", "check", "tam", "y"}`; `{crono}` = tiempo de carrera en directo. `estilo_texto`: `""` (letra limpia) o `"caja"` (caja blanca).
+- **Encuadre con texto**: `cab` = altura (px) a la que se queda la cabeza y `alto` = altura del cuerpo. Regla: texto centrado en y=670 y cabeza en y≈935 → nunca se tapan.
+- **Seguir la cabeza**: `seguir_cabeza.py` (anclas a mano + tracker) → `track_cabeza.json`.
+- **Antes de renderizar, siempre**: `python3 editor/scripts/previa_carrera.py <salida> <video_ligero> plan.json ...` → hoja por reel y medición de zona segura y distancia a la cabeza en todos los fotogramas.

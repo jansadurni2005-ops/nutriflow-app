@@ -1,0 +1,205 @@
+{
+ "id": "E10-la-leccion-mas-dura",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 66.0,
+   "n": 2,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 185.1,
+   "n": 4,
+   "v": 0.6,
+   "cab": 950,
+   "alto": 560,
+   "ax": 0.5,
+   "xyh": [
+    [
+     185.0,
+     520,
+     672,
+     190
+    ],
+    [
+     186.4,
+     530,
+     678,
+     218
+    ],
+    [
+     187.0,
+     530,
+     678,
+     218
+    ]
+   ],
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 64.6,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.0,
+   "n": 5,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    580,
+    640
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 0.4,
+   "n": 6,
+   "v": 0.65,
+   "cab": 950,
+   "alto": [
+    520,
+    600
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "aud": "sub",
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "n": 6,
+   "tam": 77,
+   "t": "La lección más *dura*\nde competir (no es\nlo que crees):"
+  },
+  {
+   "n": 3,
+   "tam": 95,
+   "t": "No es perder.",
+   "pill": "VUELTA 2",
+   "vuelta": 2
+  },
+  {
+   "n": 5,
+   "tam": 90,
+   "t": "Es llegar aquí\n*vacío*.",
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 6,
+   "tam": 90,
+   "t": "Y eso se decide\n*antes de salir*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 20,
+ "plantilla": "Narrativa 9",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nPuedes entrenar meses y quedarte sin gasolina a mitad de carrera.\n\nLo que pasa en la vuelta 4 se prepara antes:\n• El día anterior, no te saltes los hidratos.\n• La última comida, probada y con tiempo.\n• Llega hidratado a la línea.\n\nEntrenar es la mitad. La otra mitad es llegar con energía para demostrarlo.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}
