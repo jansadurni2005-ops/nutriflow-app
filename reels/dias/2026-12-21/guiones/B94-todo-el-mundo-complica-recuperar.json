@@ -1,7 +1,7 @@
 {
  "id": "B94-todo-el-mundo-complica-recuperar",
  "formato": "basico",
- "test_formato": "D · texto grande abajo",
+ "test_formato": "D · texto grande arriba",
  "hdr": true,
  "duration": 5.07,
  "shots": [
@@ -20,13 +20,13 @@
  ],
  "textos": [
   {
-   "text": "Todo el mundo complica\nla recuperación.\nEste es el *secreto*.",
+   "text": "Todo el mundo\ncomplica la recuperación.\nEste es el *secreto*.",
    "at": 0,
    "until": 5.07,
    "font": "sans",
    "size": 62,
-   "weight": 700,
-   "y": 1120,
+   "weight": 800,
+   "y": 393,
    "maxWidth": 840,
    "halo": "fuerte"
   },
@@ -37,14 +37,14 @@
    "font": "sans",
    "size": 46,
    "weight": 700,
-   "y": 1310,
+   "y": 543,
    "maxWidth": 840,
    "halo": "fuerte"
   }
  ],
  "gancho": "Todo el mundo complica demasiado la recuperación. Este es el verdadero secreto.",
  "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 14",
- "estilo": "c070 (pista de noche, viene de lejos corriendo, a 0,75) · texto grande en el tercio inferior",
+ "estilo": "c070 (pista de noche, viene de lejos corriendo, a 0,75) · texto grande arriba",
  "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl secreto: hacer lo básico cada vez.\n\n• Recarga al terminar: hidrato + proteína.\n• Agua, y sales si has sudado mucho.\n• Comida completa después.\n• Dormir.\n\nAntes de cualquier aparato o suplemento, esto.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
 }

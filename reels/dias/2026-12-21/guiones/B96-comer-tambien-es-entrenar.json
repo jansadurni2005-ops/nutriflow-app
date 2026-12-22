@@ -1,7 +1,7 @@
 {
  "id": "B96-comer-tambien-es-entrenar",
  "formato": "basico",
- "test_formato": "D · texto grande abajo",
+ "test_formato": "D · texto grande arriba",
  "hdr": true,
  "duration": 5.71,
  "shots": [
@@ -20,13 +20,13 @@
  ],
  "textos": [
   {
-   "text": "Este cambio de mentalidad\nlo cambió todo:\ncomer también es *entrenar*.",
+   "text": "Este cambio de\nmentalidad lo cambió\ntodo: comer también\nes *entrenar*.",
    "at": 0,
    "until": 5.71,
    "font": "sans",
-   "size": 56,
-   "weight": 700,
-   "y": 1120,
+   "size": 66,
+   "weight": 800,
+   "y": 438,
    "maxWidth": 840,
    "halo": "fuerte"
   },
@@ -37,14 +37,14 @@
    "font": "sans",
    "size": 46,
    "weight": 700,
-   "y": 1310,
+   "y": 633,
    "maxWidth": 840,
    "halo": "fuerte"
   }
  ],
  "gancho": "Este cambio de mentalidad lo cambió todo: comer también es entrenar.",
  "tipo_gancho": "plantilla de referencia (Jan): Narrativa 13",
- "estilo": "c026 (pista de noche, corriendo en la curva, cámara lenta 0,7) · texto grande en el tercio inferior",
+ "estilo": "c026 (pista de noche, corriendo en la curva, cámara lenta 0,7) · texto grande arriba",
  "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEntrenar es el estímulo. Comer y descansar es lo que te permite asimilarlo.\n\n• Planifica la comida igual que planificas las sesiones.\n• Más hidrato de carbono los días duros.\n• Recarga siempre al terminar.\n\nLas marcas se construyen en la pista y en la mesa.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
 }

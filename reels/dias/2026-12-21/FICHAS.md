@@ -582,7 +582,7 @@ Simple, repetible y sin pesar nada.
 ## B50-mi-flujo-dia-de-competicion · BÁSICO
 
 **Frase:** Mi flujo exacto para el día de competición (puedes copiarlo).  
-**Prueba:** plantilla de referencia (Jan): Principiantes 5 · c089 (estadio de día, corriendo por la pista)
+**Prueba:** plantilla de referencia (Jan): Principiantes 5 · c089 (estadio de día, corriendo por la pista) · texto negro sobre el cielo
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1569,7 +1569,7 @@ El trabajo está hecho. No lo tires en la mesa.
 ## B85-3-herramientas-a-diario · BÁSICO
 
 **Frase:** 3 herramientas que uso a diario para comer bien entrenando.  
-**Prueba:** plantilla de referencia (Jan): Consejos 4 · c111 (bosque: se aleja corriendo y se hace pequeño) · lista abajo sobre el camino
+**Prueba:** plantilla de referencia (Jan): Consejos 4 · c111 (bosque: se aleja corriendo y se hace pequeño) · gancho en caja blanca (el bosque no deja leer otra cosa), lista abajo sobre el camino
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1595,7 +1595,7 @@ No hace falta nada caro. Hace falta tenerlo preparado.
 ## B86-primer-sistema-de-recuperacion · BÁSICO
 
 **Frase:** Cómo construir tu primer sistema de recuperación.  
-**Prueba:** plantilla de referencia (Jan): Principiantes 16 · c108 (pista de noche, se aleja caminando, a 0,75) · lista abajo sobre la pista
+**Prueba:** plantilla de referencia (Jan): Principiantes 16 · c108 (pista de noche, se aleja caminando, a 0,75) · lista justo debajo del gancho, sobre el cielo oscuro
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1621,7 +1621,7 @@ Es un sistema porque se repite igual después de cada entreno, no solo cuando te
 ## B87-sistema-constante-con-la-comida · BÁSICO
 
 **Frase:** Mi sistema paso a paso para mantenerme constante con la comida.  
-**Prueba:** plantilla de referencia (Jan): Consejos 8 · c089 (estadio de día, corriendo por la pista, a 0,75) · lista abajo sobre la pista
+**Prueba:** plantilla de referencia (Jan): Consejos 8 · c089 (estadio de día, corriendo por la pista, a 0,75) · gancho en negro sobre el cielo, lista abajo sobre la pista
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1756,7 +1756,7 @@ Cuando esto sea automático, ya afinamos el resto.
 ## B92-herramienta-infravalorada · BÁSICO
 
 **Frase:** Mi herramienta favorita infravalorada para rendir más: la comida de después.  
-**Prueba:** plantilla de referencia (Jan): Consejos 11 · montaje: c037 halterofilia → c057 sentadilla → c080 salto al cajón → c028 plato · fondos variados (sombra fuerte)
+**Prueba:** plantilla de referencia (Jan): Consejos 11 · montaje: c037 halterofilia → c057 sentadilla → c080 salto al cajón → c028 plato
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1785,7 +1785,7 @@ Es lo que convierte el entreno de hoy en rendimiento mañana.
 ## B93-estas-comiendo-poco · BÁSICO
 
 **Frase:** Probablemente estás comiendo poco (y ni te das cuenta).  
-**Prueba:** plantilla de referencia (Jan): Instantáneos 6 · c111 (bosque: corriendo a lo lejos) · texto grande en el tercio inferior
+**Prueba:** plantilla de referencia (Jan): Instantáneos 6 · c024 (pista de noche, viene de lejos por la recta, cámara lenta 0,7) · texto grande arriba sobre el cielo oscuro
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1804,7 +1804,7 @@ Si entrenas más, come acorde. Empieza por el hidrato de carbono en los días du
 
 👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-#trailrunning #running #nutriciondeportiva
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1813,7 +1813,7 @@ Si entrenas más, come acorde. Empieza por el hidrato de carbono en los días du
 ## B94-todo-el-mundo-complica-recuperar · BÁSICO
 
 **Frase:** Todo el mundo complica demasiado la recuperación. Este es el verdadero secreto.  
-**Prueba:** plantilla de referencia (Jan): Instantáneos 14 · c070 (pista de noche, viene de lejos corriendo, a 0,75) · texto grande en el tercio inferior
+**Prueba:** plantilla de referencia (Jan): Instantáneos 14 · c070 (pista de noche, viene de lejos corriendo, a 0,75) · texto grande arriba
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1842,7 +1842,7 @@ Antes de cualquier aparato o suplemento, esto.
 ## B95-pequeno-cambio-tiradas-largas · BÁSICO
 
 **Frase:** Este pequeño cambio transforma tus tiradas largas.  
-**Prueba:** plantilla de referencia (Jan): Instantáneos 5 · c083 (bosque: se aleja corriendo) · texto grande en el tercio inferior
+**Prueba:** plantilla de referencia (Jan): Instantáneos 5 · c065 (noche, camiseta roja, travelling, a 0,75) · texto grande arriba sobre el cielo oscuro
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 
@@ -1860,7 +1860,7 @@ El cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar e
 
 👇 Solo escribe PROTOCOLO y te lo mando por DM.
 
-#trailrunning #running #nutriciondeportiva
+#running #corredores #nutriciondeportiva
 ```
 
 
@@ -1869,7 +1869,7 @@ El cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar e
 ## B96-comer-tambien-es-entrenar · BÁSICO
 
 **Frase:** Este cambio de mentalidad lo cambió todo: comer también es entrenar.  
-**Prueba:** plantilla de referencia (Jan): Narrativa 13 · c026 (pista de noche, corriendo en la curva, cámara lenta 0,7) · texto grande en el tercio inferior
+**Prueba:** plantilla de referencia (Jan): Narrativa 13 · c026 (pista de noche, corriendo en la curva, cámara lenta 0,7) · texto grande arriba
 
 **Música:** Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.
 

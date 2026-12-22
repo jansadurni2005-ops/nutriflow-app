@@ -28,7 +28,8 @@
    "weight": 700,
    "y": 380,
    "maxWidth": 840,
-   "halo": "fuerte"
+   "color": "#111111",
+   "shadow": false
   },
   {
    "text": "1. Marco los días duros",
@@ -77,7 +78,7 @@
  ],
  "gancho": "Mi sistema paso a paso para mantenerme constante con la comida.",
  "tipo_gancho": "plantilla de referencia (Jan): Consejos 8",
- "estilo": "c089 (estadio de día, corriendo por la pista, a 0,75) · lista abajo sobre la pista",
+ "estilo": "c089 (estadio de día, corriendo por la pista, a 0,75) · gancho en negro sobre el cielo, lista abajo sobre la pista",
  "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Miro la semana y marco los días de entreno duro: esos días, más hidrato de carbono.\n2. Cocino bases de hidrato y proteína para varios días.\n3. Antes de salir a entrenar, dejo la recarga preparada.\n\nSi depende de la motivación, falla. Si depende del sistema, se cumple.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
 }

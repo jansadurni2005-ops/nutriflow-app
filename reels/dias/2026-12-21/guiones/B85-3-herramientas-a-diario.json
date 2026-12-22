@@ -26,9 +26,12 @@
    "font": "sans",
    "size": 56,
    "weight": 700,
-   "y": 360,
+   "y": 385,
    "maxWidth": 840,
-   "halo": "fuerte"
+   "caja": "#ffffff",
+   "color": "#111111",
+   "shadow": false,
+   "lineHeight": 1.42
   },
   {
    "text": "1. Botella de agua",
@@ -77,7 +80,7 @@
  ],
  "gancho": "3 herramientas que uso a diario para comer bien entrenando.",
  "tipo_gancho": "plantilla de referencia (Jan): Consejos 4",
- "estilo": "c111 (bosque: se aleja corriendo y se hace pequeño) · lista abajo sobre el camino",
+ "estilo": "c111 (bosque: se aleja corriendo y se hace pequeño) · gancho en caja blanca (el bosque no deja leer otra cosa), lista abajo sobre el camino",
  "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Botella de agua: si la tienes delante, bebes.\n2. Tápers con comida ya hecha: no improvisas cuando llegas con hambre.\n3. Fruta en la mochila: recarga rápida al terminar o extra antes de entrenar.\n\nNo hace falta nada caro. Hace falta tenerlo preparado.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#trailrunning #running #nutriciondeportiva"
 }

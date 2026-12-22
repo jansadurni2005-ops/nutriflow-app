@@ -72,6 +72,7 @@ export type Texto = {
   tracking?: number;
   maxWidth?: number;
   halo?: boolean | 'fuerte'; // sombra más fuerte para fondos claros y con mucho detalle (hojas, cielo); 'fuerte' = aún más (bosque)
+  caja?: string; // fondo tipo Instagram «clásico con fondo»: color de la caja detrás de cada línea (texto oscuro encima)
   dx?: number; // desplazamiento horizontal del bloque (px), para esquivar zonas claras
 };
 

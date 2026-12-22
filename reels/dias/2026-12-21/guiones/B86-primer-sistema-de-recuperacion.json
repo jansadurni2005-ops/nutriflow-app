@@ -37,7 +37,7 @@
    "font": "sans",
    "size": 48,
    "weight": 700,
-   "y": 1050,
+   "y": 600,
    "maxWidth": 840,
    "halo": "fuerte"
   },
@@ -48,7 +48,7 @@
    "font": "sans",
    "size": 48,
    "weight": 700,
-   "y": 1132,
+   "y": 682,
    "maxWidth": 840,
    "halo": "fuerte"
   },
@@ -59,7 +59,7 @@
    "font": "sans",
    "size": 48,
    "weight": 700,
-   "y": 1214,
+   "y": 764,
    "maxWidth": 840,
    "halo": "fuerte"
   },
@@ -70,14 +70,14 @@
    "font": "sans",
    "size": 40,
    "weight": 700,
-   "y": 1306,
+   "y": 856,
    "maxWidth": 840,
    "halo": "fuerte"
   }
  ],
  "gancho": "Cómo construir tu primer sistema de recuperación.",
  "tipo_gancho": "plantilla de referencia (Jan): Principiantes 16",
- "estilo": "c108 (pista de noche, se aleja caminando, a 0,75) · lista abajo sobre la pista",
+ "estilo": "c108 (pista de noche, se aleja caminando, a 0,75) · lista justo debajo del gancho, sobre el cielo oscuro",
  "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
  "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n1. Al terminar: hidrato de carbono + proteína + agua.\n2. En la siguiente comida: plato completo (hidrato, proteína, verdura).\n3. Por la noche: horas de sueño suficientes y con horario regular.\n\nEs un sistema porque se repite igual después de cada entreno, no solo cuando te acuerdas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
 }
