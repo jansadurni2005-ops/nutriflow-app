@@ -133,6 +133,16 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2026-12-21 | B98-verdad-sobre-recuperacion | Esta es la verdad que nadie te cuenta sobre la recuperación. | La verdad: no recuperas descansando, rec | TEST FORMATO E · bucle corto (boomerang que empalma) · color original · plantilla Instantáneos 3 · bucle c047 (noche, camiseta roja, lateral) | — | | | | | | | |
 | 2026-12-21 | B99-tiradas-largas-en-silencio | Lo que está arruinando tus tiradas largas en silencio. | • Salir sin haber comido. | TEST FORMATO E · bucle corto (boomerang que empalma) · color original · plantilla Instantáneos 15 · bucle c116 (noche, camiseta roja, travelling) | — | | | | | | | |
 | 2026-12-21 | B100-mito-comer-antes-de-correr | El mito sobre comer antes de correr que mantiene a la mayoría estancada. | El mito: «si comes antes de correr, te s | TEST FORMATO E · bucle corto (boomerang que empalma) · color original · plantilla Instantáneos 17 · bucle c019 (atardecer, travelling lateral) · texto negro sobre el cielo | — | | | | | | | |
+| 2026-12-22 | C1-edit-general | (sin texto) | — | COMPETICIÓN · sin texto · color original · edit general: 5 vueltas, rampas de velocidad, hiperlapse entre vueltas, llegada en cámara lenta | — | | | | | | | |
+| 2026-12-22 | C2-edit-rapido-15s | (sin texto) | — | COMPETICIÓN · sin texto · color original · edit corto: un corte cada medio segundo | — | | | | | | | |
+| 2026-12-22 | C3-cinco-vueltas-mismo-punto | (sin texto) | — | COMPETICIÓN · sin texto · color original · el mismo punto de la pista en las 5 vueltas; cada vez hay menos gente alrededor | — | | | | | | | |
+| 2026-12-22 | C4-la-salida | (sin texto) | — | COMPETICIÓN · sin texto · color original · cámara lenta en la línea, disparo y primera vuelta | — | | | | | | | |
+| 2026-12-22 | C5-el-ataque | (sin texto) | — | COMPETICIÓN · sin texto · color original · vuelta 3: el cambio de ritmo y el hueco que se abre | — | | | | | | | |
+| 2026-12-22 | C6-solo-delante | (sin texto) | — | COMPETICIÓN · sin texto · color original · vuelta 4: abre desde lejos y acaba pegado a Jan | — | | | | | | | |
+| 2026-12-22 | C7-ultima-vuelta | (sin texto) | — | COMPETICIÓN · sin texto · color original · última vuelta completa y llegada | — | | | | | | | |
+| 2026-12-22 | C8-llegada-camara-lenta | (sin texto) | — | COMPETICIÓN · sin texto · color original · llegada en cámara lenta; corto, para historias | — | | | | | | | |
+| 2026-12-22 | C9-la-diferencia | (sin texto) | — | COMPETICIÓN · sin texto · color original · Jan ya ha parado y los demás siguen entrando | — | | | | | | | |
+| 2026-12-22 | C10-carrera-entera-acelerada | (sin texto) | — | COMPETICIÓN · sin texto · color original · la carrera entera acelerada, con un paso de Jan en cada vuelta | — | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.
@@ -158,3 +168,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - D (B93-B96) texto GRANDE arriba (~64-70 px frente a 52-58) sobre clips de noche (prueba de tamaño). El texto abajo se descartó porque tapaba a Jan.
   - E (B97-B100) bucle corto de 4 s que empalma (busca re-visualizaciones).
   Comparar por formato (media de los 4) contra los BÁSICOS B31-B80: visitas, % que pasa de 3 s, guardados, compartidos y comentarios PROTOCOLO. El ganador pasa a ser el formato por defecto.
+- 2026-12-22 · Jan manda la carrera de 1000 m que ganó y pide edit general + fragmentos. Feedback: «no pongas texto, solo dame clips» y «amplíalo, anímalo, que se vea dopamínico y que mole». C1-C10 = formato COMPETICIÓN: zoom que sigue a Jan, rampas de velocidad, golpes de zoom, barridos e hiperlapse, cortes a 120 BPM. Para edits de competición: sin texto por defecto.
