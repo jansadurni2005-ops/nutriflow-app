@@ -199,3 +199,18 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B118 | Narrativa 9 | La lección más dura sobre rendir (no es entrenar más): |
 | B119 | Narrativa 15 | Nadie habla de lo difícil que es desayunar con nervios: |
 | B120 | Consejos 10 | Si siempre te vacías al final, revisa lo que comes antes. |
+| B121 | Principiantes 7 | El error que todos cometen antes de la San Silvestre: |
+| B122 | Instantáneos 15 | Los polvorones no arruinan tu temporada. Esto sí: |
+| B123 | Instantáneos 17 | El mito del gel en una carrera de 10 km: |
+| B124 | Instantáneos 2 | Si tu camiseta acaba con manchas blancas, necesitas ver esto: |
+| B125 | Narrativa 15 | Nadie habla de lo difícil que es correr buscando un baño: |
+| B126 | Instantáneos 10 | Por qué tu amigo mejora y tú no, con el mismo entreno: |
+| B127 | Instantáneos 14 | Todo el mundo complica los suplementos. Quédate con estos 5: |
+| B128 | Instantáneos 3 | La verdad que nadie te cuenta de la creatina para correr: |
+| B129 | Instantáneos 6 | Probablemente tomas mal los geles (y ni te enteras): |
+| B130 | Instantáneos 18 | Si no te entran los geles, toma esto en su lugar: |
+| B131 | Pregunta directa (juego) | Falta una hora para correr. ¿Qué comes? |
+| B132 | Instantáneos 3 | Tu plato de pasta te ayuda o te hunde. Depende de esto: |
+| B133 | Instantáneos 16 | El suplemento más infravalorado no se compra: |
+| B134 | Consejos 10 | Si te lesionas cada dos por tres, mira tu plato: |
+| B135 | Instantáneos 15 | En invierno no tienes sed. Y ese es el problema. |

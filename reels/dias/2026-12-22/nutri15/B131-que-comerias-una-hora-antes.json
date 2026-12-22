@@ -1,0 +1,125 @@
+{
+ "id": "B131-que-comerias-una-hora-antes",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 29.4,
+   "n": 4,
+   "v": 0.85,
+   "cab": 935,
+   "alto": [
+    560,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 92.2,
+   "n": 4,
+   "v": 0.55,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 126.8,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.6,
+   "n": 3,
+   "v": 0.85,
+   "cab": 935,
+   "alto": [
+    640,
+    700
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 101.0,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 4,
+   "t": "Falta una *hora*\npara correr.\n¿Qué comes?"
+  },
+  {
+   "n": 7,
+   "lista": [
+    "Yogur con avena",
+    "Un plátano",
+    "Tostada y aguacate"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "ELIGE UNO",
+   "vis": 3
+  },
+  {
+   "tam": 106,
+   "n": 3,
+   "t": "El *plátano*."
+  },
+  {
+   "tam": 100,
+   "n": 4,
+   "t": "Poca grasa\ny poca fibra."
+  },
+  {
+   "tam": 100,
+   "n": 5,
+   "t": "Los otros, con\nmás *tiempo*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "JUEGO",
+ "plantilla": "Pregunta directa (juego)",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Falta una hora para correr. ¿Qué comes?",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\n¿Has acertado? Dime en comentarios cuál habías elegido.\n\nA una hora de correr quieres energía que salga rápido del estómago:\n• Sí: plátano, pan con miel, un par de dátiles o tortitas de arroz.\n• Mejor otro rato: avena con yogur o aguacate. Son buenos, pero llevan más fibra o más grasa y tardan más en digerirse.\n\nSi tienes 3 horas por delante, entonces sí: comida completa.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

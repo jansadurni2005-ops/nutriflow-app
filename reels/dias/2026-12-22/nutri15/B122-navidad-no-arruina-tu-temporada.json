@@ -1,0 +1,103 @@
+{
+ "id": "B122-navidad-no-arruina-tu-temporada",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 91.4,
+   "n": 5,
+   "v": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.3,
+     0.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "cab": 935,
+   "alto": [
+    600,
+    680
+   ],
+   "ax": 0.46,
+   "wi": 4,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 126.2,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 151.6,
+   "n": 4,
+   "v": 0.65,
+   "cab": 935,
+   "alto": [
+    430,
+    460
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 158.2,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    640,
+    700
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "Los polvorones no\narruinan tu temporada.\n*Esto* sí:"
+  },
+  {
+   "tam": 92,
+   "n": 4,
+   "t": "Saltarte comidas\npara *compensar*."
+  },
+  {
+   "tam": 92,
+   "n": 4,
+   "t": "Llegas sin energía\nal entreno."
+  },
+  {
+   "tam": 100,
+   "n": 5,
+   "t": "Disfruta, come\ny *entrena*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 15",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Los polvorones no arruinan tu temporada. Esto sí:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nUnos días de comidas grandes no borran meses de entreno. Lo que sí te frena es pasarte el día siguiente sin comer y salir a hacer series.\n\nEstos días:\n• Después de una cena grande, desayuna igual.\n• Pon el entreno fuerte el día después de una buena comida: llegas con el depósito lleno.\n• Agua entre brindis y brindis.\n• Vuelve a lo normal en la siguiente comida, sin castigos.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

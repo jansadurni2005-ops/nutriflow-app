@@ -1,0 +1,89 @@
+{
+ "id": "B133-el-suplemento-que-no-se-compra",
+ "orden": 15,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 127.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    600,
+    680
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 153.75,
+   "n": 3,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    430,
+    460
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 97.0,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 6,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "El suplemento más\n*infravalorado*\nno se compra:"
+  },
+  {
+   "tam": 128,
+   "n": 3,
+   "t": "Se *duerme*."
+  },
+  {
+   "tam": 88,
+   "n": 4,
+   "t": "Entre 7 y 9 horas."
+  },
+  {
+   "tam": 100,
+   "n": 6,
+   "t": "Y cena algo\ncon *proteína*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 16",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "El suplemento más infravalorado no se compra:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nTu músculo se repara mientras duermes. Ningún batido arregla una semana durmiendo cinco horas.\n\nPara que la noche te cunda:\n• Cena con proteína: huevo, pescado, pollo o tofu.\n• Añade hidratos si has entrenado fuerte.\n• En semanas de mucha carga, un yogur o queso fresco antes de dormir.\n• El café, lejos de la noche.\n• De 7 a 9 horas, y a horas parecidas.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

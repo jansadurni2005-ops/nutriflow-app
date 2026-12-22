@@ -1,0 +1,87 @@
+{
+ "id": "B129-el-gel-con-isotonica",
+ "orden": 14,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 94.2,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    600,
+    680
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 65.6,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    640,
+    700
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 151.6,
+   "n": 4,
+   "v": 0.65,
+   "cab": 935,
+   "alto": [
+    430,
+    460
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 130.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "Probablemente tomas\n*mal* los geles\n(y ni te enteras):"
+  },
+  {
+   "tam": 100,
+   "n": 3,
+   "t": "¿Con isotónica?\n*Error*."
+  },
+  {
+   "tam": 92,
+   "n": 4,
+   "t": "Demasiado azúcar\nde golpe."
+  },
+  {
+   "tam": 106,
+   "n": 5,
+   "t": "El gel, con *agua*.",
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 6",
+ "cta": "lee la descripción",
+ "gancho": "Probablemente tomas mal los geles (y ni te enteras):",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nGel e isotónica a la vez es mucho azúcar junto en el estómago. A muchos corredores les acaba sentando mal.\n\nMejor así:\n• Cada gel, con unos sorbos de agua.\n• La isotónica, en otro momento.\n• Primer gel sobre el minuto 30. Después, uno cada 20-30 minutos.\n• Todo ensayado antes en tus tiradas largas.\n\n¿Tu gel dice en el envase que no necesita agua? Entonces sigue el envase.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}
