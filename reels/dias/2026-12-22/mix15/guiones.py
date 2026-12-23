@@ -88,7 +88,7 @@ reel(144, 'la-verdad-de-la-creatina', 'Instantáneos 3', 'suplementos', D, [
  'No es solo para el gimnasio. A un corredor también le sirve:\n• Ayuda en esfuerzos cortos y repetidos: series, cuestas, cambios de ritmo y trabajo de fuerza.\n• 3-5 g al día, todos los días, a la hora que quieras.\n• No hace falta fase de carga.\n• Al principio puedes retener algo de agua en el músculo: es normal.\n\nElige monohidrato. No sustituye ni a los hidratos ni al descanso.\n\nSi tienes problemas de riñón, habla antes con tu médico.')
 
 reel(145, 'antes-de-empezar-a-competir', 'Instantáneos 8', 'geles', P, [
-    ('Ojalá alguien me hubiera\ndicho esto antes de\nempezar a competir.', [K(129.4, 8, .55)]),
+    ('Ojalá alguien me hubiera\ndicho esto antes de\nempezar a competir.', [C('c022', 8.7, 8, .62, (1.1, 1.15))]),
     ('El estómago también\nse entrena.', [C('c047', 0, 5, .9)]),
     ('Practica tus geles en\nlas tiradas largas.', [C('c083', 9.4, 6, 1, (1.15, 1.18))])],
  'Puedes llegar con las piernas perfectas y que te pare la barriga. Tolerar hidratos corriendo se aprende, igual que el ritmo.\n\nCómo entrenarlo:\n• Una vez por semana, en la tirada larga, toma lo mismo que tomarás en carrera.\n• Empieza con 30 g de hidratos por hora y sube poco a poco hasta 60 g.\n• Misma marca, mismo sabor y con agua.\n• Apunta qué te sienta bien y qué no.\n\nEl día de la carrera, cero sorpresas.')

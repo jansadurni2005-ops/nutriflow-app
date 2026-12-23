@@ -1,14 +1,14 @@
 {
  "id": "B149-3-errores-maraton",
  "orden": 15,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
    "clip": "c108",
    "a": 11.8,
    "n": 8,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
    "clip": "c083",
    "a": 10.2,
    "n": 4,
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
    "clip": "c047",
    "a": 0.6,
    "n": 4,
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
    "clip": "c019",
    "a": 3.0,
    "n": 4,
@@ -68,7 +68,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
    "clip": "c017",
    "a": 21.4,
    "n": 6,

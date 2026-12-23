@@ -1,14 +1,14 @@
 {
  "id": "B141-si-se-te-olvida-beber",
  "orden": 11,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
    "clip": "c058",
    "a": 5.0,
    "n": 7,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
    "clip": "c058",
    "a": 8.5,
    "n": 7,

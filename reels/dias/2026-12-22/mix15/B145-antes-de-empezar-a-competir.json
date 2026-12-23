@@ -1,24 +1,29 @@
 {
  "id": "B145-antes-de-empezar-a-competir",
  "orden": 6,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
-   "clip": "carrera",
-   "a": 129.4,
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+   "clip": "c022",
+   "a": 8.7,
    "n": 8,
-   "v": 0.55,
-   "cab": 900,
-   "alto": 600,
-   "ax": 0.5
+   "v": 0.62,
+   "fijo": [
+    [
+     1.1,
+     1.15
+    ],
+    0.5,
+    0
+   ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
    "clip": "c047",
    "a": 0,
    "n": 5,
@@ -33,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
    "clip": "c083",
    "a": 9.4,
    "n": 6,

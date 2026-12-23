@@ -1,14 +1,14 @@
 {
  "id": "B143-series-en-ayunas",
  "orden": 9,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
    "clip": "c049",
    "a": 4.6,
    "n": 8,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
    "clip": "c102",
    "a": 6.6,
    "n": 6,
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
    "clip": "c111",
    "a": 17.3,
    "n": 6,

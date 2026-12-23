@@ -1,14 +1,14 @@
 {
  "id": "B136-san-silvestre",
  "orden": 2,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
    "clip": "c024",
    "a": 2.35,
    "n": 8,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
    "clip": "c074",
    "a": 0,
    "n": 7,
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
    "clip": "c017",
    "a": 21.2,
    "n": 7,

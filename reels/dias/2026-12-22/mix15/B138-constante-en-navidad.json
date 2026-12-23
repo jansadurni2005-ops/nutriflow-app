@@ -1,14 +1,14 @@
 {
  "id": "B138-constante-en-navidad",
  "orden": 1,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
    "clip": "c108",
    "a": 2.2,
    "n": 7,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
    "clip": "c112",
    "a": 0,
    "n": 5,
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
    "clip": "c102",
    "a": 9.6,
    "n": 5,
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
    "clip": "c019",
    "a": 3.0,
    "n": 6,

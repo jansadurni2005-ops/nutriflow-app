@@ -261,7 +261,7 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 - 2026-12-22 · Jan rechaza B121-B135: «no me gusta este formato [caja blanca]… quiero que sea fácil de leer… es muy grande o no se ve del todo bien… los hooks te los estás inventando… que te cojas siempre las referencias de allí [capturas rojas]… no hace falta que sean todos de la pista». Sustituidos por B136-B150. **Reglas nuevas:**
   - **Nunca más caja blanca** detrás del texto (ni píldoras). Un solo tipo de letra, un solo tamaño (58 px), blanco con contorno negro fino, siempre en el mismo sitio (y=470) y nunca encima de Jan.
   - **Gancho = plantilla LITERAL**, palabra por palabra; solo se rellena el hueco. `mix15/guiones.py` lo comprueba solo.
-  - **Variar el sitio**: cada reel mezcla 2-4 clips (noche, atardecer, bosque, gimnasio, comida). La carrera, solo de vez en cuando.
+  - **Variar el sitio**: cada reel mezcla 2-4 clips (noche, atardecer, bosque, gimnasio, comida). La carrera (fondo con mucha gente) se lee peor: solo de vez en cuando.
   - Tiempo de lectura: gancho 3,5-4,5 s; cada tarjeta, al menos palabras/3,6 + 0,3 s.
   - Causa técnica de «no se ve del todo bien»: en HDR un cielo de atardecer llega a ~450 nits y el blanco del texto iba fijo a 300 (se veía gris). Ahora `render_carrera.py` mide el fondo de cada plano y sube el blanco del texto hasta 600.
   - Medir B136-B150 a las 48-72 h contra B101-B120 (carrera): visitas, retención a 3 s y comentarios PROTOCOLO.

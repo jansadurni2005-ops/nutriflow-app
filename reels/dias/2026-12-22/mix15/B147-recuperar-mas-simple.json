@@ -1,14 +1,14 @@
 {
  "id": "B147-recuperar-mas-simple",
  "orden": 10,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "claro",
  "y": 470,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
    "clip": "c010",
    "a": 2.2,
    "n": 8,
@@ -23,7 +23,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
    "clip": "c112",
    "a": 0,
    "n": 3,
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
    "clip": "c008",
    "a": 0,
    "n": 2,
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
    "clip": "c101",
    "a": 1.2,
    "n": 3,
@@ -68,7 +68,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
    "clip": "c017",
    "a": 18.4,
    "n": 3,
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
    "clip": "c108",
    "a": 3.2,
    "n": 6,
