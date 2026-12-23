@@ -102,7 +102,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center;z-index:20}
 .sheet{width:100%;max-width:440px;background:var(--bg);border-radius:26px 26px 0 0;padding:20px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));border-top:1px solid var(--stroke);max-height:90%;overflow:auto}
 label.f{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--fg2)}
-input,select{background:var(--card2);border:1px solid var(--stroke);border-radius:12px;padding:12px;color:var(--fg);font:inherit;font-size:16px;width:100%;min-width:0}
+input,select,textarea{background:var(--card2);border:1px solid var(--stroke);border-radius:12px;padding:12px;color:var(--fg);font:inherit;font-size:16px;width:100%;min-width:0}
 input[type=range]{padding:0;accent-color:var(--accent);border:0;background:none}
 input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent)}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--card);border-radius:12px;padding:3px}
@@ -193,7 +193,7 @@ body:before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
 .tabs{background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5)}
 .sheet{background:rgba(18,18,18,.82);-webkit-backdrop-filter:blur(30px) saturate(1.4);backdrop-filter:blur(30px) saturate(1.4)}
 .modal{background:rgba(0,0,0,.45)}
-input,select{background:rgba(255,255,255,.06);border-color:var(--gline)}
+input,select,textarea{background:rgba(255,255,255,.06);border-color:var(--gline)}
 .h1{font-family:var(--body);font-weight:600;letter-spacing:-.025em}
 .weekstrip button{background:rgba(255,255,255,.05)}
 .mini button{background:rgba(25,25,25,.7)}
@@ -653,6 +653,7 @@ function home(){
   <div class="dmore">
    ${leftoversCard()}
    ${weekFocusLine()?`<div class="card">${weekFocusLine()}</div>`:''}
+   ${pinnedCard()}
    ${tasksCard(homeTaskDay&&homeTaskDay!==k?homeTaskDay:k,true)}
    <div class="card stack"><div class="between"><span class="over">Efectividad</span><span class="chip ${r.conf==='Datos completos'?'ok':r.sc==null?'':'warn'}">${r.conf}</span></div>
    <button data-act="breakdown" aria-label="Ver cómo se calcula">${ring(r.sc,200,9,scoreColor(r.sc),r.conf==='Estimada',`<div style="font-size:58px;font-weight:600;letter-spacing:-.04em;line-height:.9">${r.sc==null?'—':Math.round(r.sc*100)}</div><div class="over" style="color:var(--fg3);margin-top:6px">${r.sc==null?'sin datos':'% · ver detalle'}</div>`)}</button>
@@ -897,6 +898,7 @@ function schedule(){
   ${ov?`<div class="card between" style="padding:12px 14px;border-color:rgba(255,176,32,.4)"><span style="color:var(--warn);font-size:13px;font-weight:600">⚠ ${ov} bloques coinciden en el tiempo</span><button class="chip warn" data-act="fixov">Colocar seguidos</button></div>`:''}
   <div class="between muted" style="font-size:12px"><span>${day.blocks.length} bloques · ${dur(work)} de trabajo</span><button style="color:var(--accent);font-weight:600" data-act="copynext">Copiar a mañana →</button></div>
   ${body}
+  ${pinnedCard()}
   ${tasksCard(k)}`;
 }
 function focusView(){
@@ -1045,6 +1047,7 @@ function overlayView(){
     ${t?`<button class="btn2 bad" data-act="tdel">${t.tplId?'Quitar solo de este día':'Eliminar'}</button>${t.tplId?'<button class="btn2 bad" data-act="tstop">Dejar de repetirla</button>':''}`:''}`}
   if(o.type==='morning')body=morningSheet();
   if(o.type==='inbox')body=inboxSheet();
+  if(o.type==='pin')body=pinSheet(o.id);
   if(o.type==='pickblock')body=pickBlockSheet(o.id);
   if(o.type==='weekly')body=weeklySheet(o.k);
   if(o.type==='cloud')body=`<span class="over acc">☁️ Entra en FOCUS OS</span><p class="muted">Tu Gmail y un PIN de 4 cifras. Lo pones una vez en cada dispositivo y ya no te lo vuelve a pedir.</p>
@@ -1317,6 +1320,14 @@ document.addEventListener('click',e=>{
     case 'inbox':overlay={type:'inbox'};break;
     case 'ib-add':{const i=$('#ib-new'),v=i.value.trim();if(!v){i.focus();return}addToInbox(v);overlay={type:'inbox'};render();setTimeout(()=>$('#ib-new')?.focus(),50);return}
     case 'ib-to':inboxToDay(d.id,d.k);overlay={type:'inbox'};break;
+    case 'pn-add':{const i=$('#pn-new'),v=i.value.trim();if(!v){i.focus();return}S.pins=S.pins||[];S.pins.push({id:uid(),title:v,note:'',done:false,created:Date.now()});save();vibrate(10);render();setTimeout(()=>$('#pn-new')?.focus(),50);return}
+    case 'pn-check':{const p=(S.pins||[]).find(x=>x.id===d.id);if(p){p.done=!p.done;p.doneAt=p.done?Date.now():null;save();vibrate(12);if(p.done)toast(`✓ «${p.title}» tachado`)}break}
+    case 'pn-touch':{const p=(S.pins||[]).find(x=>x.id===d.id);if(p){const again=p.touched&&daysAgo(p.touched)===0;if(again)p.touched=p.prevTouched||null;else{p.prevTouched=p.touched||null;p.touched=Date.now()}save();vibrate(10);if(!again)toast(`↻ Seguimiento de «${p.title}» apuntado hoy`)}break}
+    case 'pn-edit':overlay={type:'pin',id:d.id};break;
+    case 'pn-toggle':pinShowDone=!pinShowDone;break;
+    case 'pn-save':{const p=(S.pins||[]).find(x=>x.id===d.id),t=$('#pn-t').value.trim();if(p){if(!t){$('#pn-t').focus();return}p.title=t;p.note=$('#pn-n').value.trim();save();toast('Guardado')}overlay=null;break}
+    case 'pn-today':{const p=(S.pins||[]).find(x=>x.id===d.id);if(p){const k=dayKey(Date.now());const dd=ensureDay(k);dd.tasks=dd.tasks||[];dd.tasks.push({id:uid(),tplId:null,title:p.title,time:'',done:false,doneAt:null,blockId:matchBlock(k,p.title)});sortTasks(dd);save();toast('Añadida a las tareas de hoy (sigue anclada)')}overlay=null;break}
+    case 'pn-del':S.pins=(S.pins||[]).filter(x=>x.id!==d.id);save();toast('Nota eliminada');overlay=null;break;
     case 'ib-del':S.inbox=S.inbox.filter(x=>x.id!==d.id);save();overlay={type:'inbox'};break;
     case 'ib-date':{const it=S.inbox.find(x=>x.id===d.id);overlay={type:'task',id:null,k:addDays(dayKey(Date.now()),1),title:it?.title||'',fromInbox:d.id};break}
     case 'ib-block':overlay={type:'pickblock',id:d.id};break;
@@ -1380,7 +1391,7 @@ document.addEventListener('input',e=>{
   const t=e.target;
   if(t.dataset.w||t.dataset.g){if(t.dataset.w)S.weights[t.dataset.w]=+t.value;else S.goals[t.dataset.g]=+t.value;save();const y=window.scrollY,id=t.id;render();window.scrollTo(0,y);document.getElementById(id)?.focus()}
 });
-document.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='t-new'){e.preventDefault();$('[data-act=tadd]').click()}if(e.target.id==='ai-in'){e.preventDefault();aiSend(e.target.value);return}if(e.target.id==='ib-new'){e.preventDefault();$('[data-act=ib-add]').click()}if(e.target.id==='cl-p'){e.preventDefault();$('[data-act=cl-in]').click()}if(e.target.id==='cl-pin'||e.target.id==='cl-pin2'){e.preventDefault();($('[data-act=pin-in]')||$('[data-act=pin-create]')).click()}if(e.target.id==='sp-2'){e.preventDefault();$('[data-act=sp-save]').click()}});
+document.addEventListener('keydown',e=>{if(e.key!=='Enter')return;if(e.target.id==='t-new'){e.preventDefault();$('[data-act=tadd]').click()}if(e.target.id==='ai-in'){e.preventDefault();aiSend(e.target.value);return}if(e.target.id==='pn-new'){e.preventDefault();$('[data-act=pn-add]').click()}if(e.target.id==='ib-new'){e.preventDefault();$('[data-act=ib-add]').click()}if(e.target.id==='cl-p'){e.preventDefault();$('[data-act=cl-in]').click()}if(e.target.id==='cl-pin'||e.target.id==='cl-pin2'){e.preventDefault();($('[data-act=pin-in]')||$('[data-act=pin-create]')).click()}if(e.target.id==='sp-2'){e.preventDefault();$('[data-act=sp-save]').click()}});
 document.addEventListener('change',e=>{if(e.target.id==='bk-file'&&e.target.files[0]){readBackup(e.target.files[0]);e.target.value='';return}if(e.target.id==='ana-d'&&e.target.value){anaDay=e.target.value;render()}
   if(e.target.id==='al-s'){S.alarm.sound=e.target.value;save();unlockAudio();chime()}
   if(e.target.id==='al-v'){S.alarm.volume=+e.target.value;save();const y=window.scrollY;render();window.scrollTo(0,y);chime()}});
@@ -1747,7 +1758,7 @@ function normalizeState(x){
   if(!x.weightsV2){if(x.weights.c===40&&x.weights.a===25&&x.weights.t===25&&x.weights.p===10)x.weights={c:20,a:25,t:45,p:10};x.weightsV2=true}
   x.goals=Object.assign({weekHours:35,target:90,deepBlocks:4,maxDistraction:30},x.goals||{});
   x.alarm=Object.assign({enabled:true,onEnd:true,onStart:true,sound:'pulse',volume:90},x.alarm||{});
-  x.inbox=x.inbox||[];x.plans=x.plans||{};x.weekly=x.weekly||{};x.taskTpl=x.taskTpl||[];
+  x.inbox=x.inbox||[];x.pins=x.pins||[];x.plans=x.plans||{};x.weekly=x.weekly||{};x.taskTpl=x.taskTpl||[];
   for(const k in x.days)for(const b of (x.days[k]&&x.days[k].blocks)||[])if(b.auto){b.auto=false;b.status='pending';b.worked=0}
   // Si dos dispositivos generaron el mismo bloque/tarea automática del mismo día, quedarse con uno (siempre el mismo en ambos).
   const rank={completed:4,inprogress:3,missed:2,pending:1};
@@ -1828,6 +1839,37 @@ function inboxSheet(){
   ${S.inbox.length?S.inbox.map(i=>`<div class="stack" style="gap:6px;padding:8px 0;border-bottom:1px solid var(--stroke)"><div style="font-size:15px;font-weight:600">${esc(i.title)}</div>
    <div class="row" style="gap:6px;flex-wrap:wrap"><button class="chip acc" data-act="ib-to" data-id="${i.id}" data-k="${today}">Hoy</button><button class="chip" data-act="ib-to" data-id="${i.id}" data-k="${addDays(today,1)}">Mañana</button><button class="chip" data-act="ib-date" data-id="${i.id}">📅 Otro día</button><button class="chip" data-act="ib-block" data-id="${i.id}">▦ A un bloque</button><button class="chip" data-act="ib-del" data-id="${i.id}" aria-label="Eliminar">✕</button></div></div>`).join('')
   :'<p class="muted">La bandeja está vacía. 👌</p>'}`;
+}
+/* ═════════ ANCLADO: notas y seguimientos que no caducan ═════════
+   No dependen del día: siguen ahí hasta que los taches. Ideal para seguir leads.
+   «Seguido hoy» apunta cuándo hablaste por última vez; si pasan 3+ días se marca en naranja. */
+let pinShowDone=false;
+function daysAgo(ts){if(!ts)return null;return Math.round((keyToDate(dayKey(Date.now()))-keyToDate(dayKey(ts)))/864e5)}
+function agoTxt(d){return d===0?'hoy':d===1?'ayer':`hace ${d} días`}
+function pinnedCard(){
+  const all=S.pins||[],open=all.filter(p=>!p.done),today=dayKey(Date.now());
+  const doneToday=all.filter(p=>p.done&&dayKey(p.doneAt||0)===today),older=all.filter(p=>p.done&&dayKey(p.doneAt||0)!==today);
+  const row=p=>{const last=p.touched||p.created,d=daysAgo(last),stale=!p.done&&d>=3;
+    return `<div class="row" style="gap:10px;padding:5px 0">
+    <button data-act="pn-check" data-id="${p.id}" aria-label="${p.done?'Desmarcar':'Tachar'} ${esc(p.title)}" style="width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;${p.done?'background:rgba(53,208,127,.18);border:1px solid rgba(53,208,127,.55);color:var(--ok)':'background:rgba(255,255,255,.04);border:1.5px solid rgba(255,255,255,.28)'}">${p.done?'✓':''}</button>
+    <button data-act="pn-edit" data-id="${p.id}" style="flex:1;min-width:0;text-align:left"><div style="font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${p.done?'color:var(--fg3);text-decoration:line-through':''}">${esc(p.title)}</div>
+     <div style="font-size:11.5px;color:${stale?'var(--warn)':'var(--fg3)'};white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.done?'Hecho '+agoTxt(daysAgo(p.doneAt)):(p.touched?'Último seguimiento '+agoTxt(d):'Anclado '+agoTxt(d))+(stale?' · toca seguir':'')}${p.note?' · '+esc(p.note.split('\n')[0]):''}</div></button>
+    ${p.done?'':`<button class="chip ${p.touched&&d===0?'ok':''}" data-act="pn-touch" data-id="${p.id}" aria-label="Marcar seguimiento hecho hoy" title="He hablado/seguido hoy" style="flex:none">${p.touched&&d===0?'✓ Hoy':'↻ Seguido'}</button>`}</div>`};
+  return `<div class="card stack" id="pins"><div class="between"><span class="over">📌 Anclado</span><span class="num" style="font-size:19px">${open.length}</span></div>
+  <p class="muted" style="font-size:12px;margin-top:-4px">Notas y seguimientos que no desaparecen hasta que los taches.</p>
+  ${open.length||doneToday.length?`<div class="stack" style="gap:2px">${open.map(row).join('')}${doneToday.map(row).join('')}</div>`:'<p class="muted">Nada anclado. Apunta aquí leads a seguir o cosas que no quieras perder de vista.</p>'}
+  <div class="row"><input id="pn-new" placeholder="Anclar nota o lead…" aria-label="Nueva nota anclada" enterkeyhint="done"><button class="round acc" data-act="pn-add" aria-label="Anclar" style="width:46px;height:46px">+</button></div>
+  ${older.length?`<button style="color:var(--fg2);font-size:12.5px;font-weight:600;text-align:left" data-act="pn-toggle">${pinShowDone?'Ocultar':'Ver'} hechas (${older.length})</button>${pinShowDone?`<div class="stack" style="gap:2px">${older.sort((a,b)=>(b.doneAt||0)-(a.doneAt||0)).map(row).join('')}</div>`:''}`:''}</div>`;
+}
+function pinSheet(id){
+  const p=(S.pins||[]).find(x=>x.id===id);if(!p)return '<p class="muted">Esta nota ya no existe.</p>';
+  return `<span class="over acc">📌 Nota anclada</span>
+  <label class="f" for="pn-t">Título<input id="pn-t" value="${esc(p.title)}"></label>
+  <label class="f" for="pn-n">Notas (opcional)<textarea id="pn-n" rows="4" style="resize:vertical" placeholder="p. ej. le interesa el plan de 3 meses, volver a escribir el lunes">${esc(p.note||'')}</textarea></label>
+  <p class="muted" style="font-size:12.5px">Anclado ${agoTxt(daysAgo(p.created))}${p.touched?` · último seguimiento ${agoTxt(daysAgo(p.touched))}`:''}</p>
+  <button class="btn" data-act="pn-save" data-id="${p.id}">Guardar</button>
+  <button class="btn2" data-act="pn-today" data-id="${p.id}">➕ Añadir también a las tareas de hoy</button>
+  <button class="btn2 bad" data-act="pn-del" data-id="${p.id}">Eliminar</button>`;
 }
 function addToInbox(title){if(!title)return;S.inbox.unshift({id:uid(),title,created:Date.now()});save();vibrate(10)}
 function inboxToDay(id,k,blockId){
