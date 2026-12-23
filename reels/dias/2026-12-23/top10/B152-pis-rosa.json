@@ -42,17 +42,17 @@
   {
    "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
    "clip": "c024",
-   "a": 4.2,
+   "a": 3.85,
    "n": 4,
-   "v": 0.6,
+   "v": 0.55,
    "punch": 0.05,
    "fijo": [
     [
-     1.12,
-     1.176
+     1.15,
+     1.208
     ],
     0.5,
-    0.155
+    0.101
    ]
   },
   {

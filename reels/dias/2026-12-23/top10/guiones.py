@@ -37,7 +37,7 @@ reel(151, 'escupe-la-isotonica', 'Instantáneos 18', 'horario', P, 750, [
 
 reel(152, 'pis-rosa', 'Instantáneos 3', 'suplementos', D, 750, [
     ('Esta es la verdad\nque nadie te cuenta sobre\nhacer pis rosa.', [S('c045', .2, 4, 1.58, (.42, 600), 950, v=.6), S('c065', 6.9, 4, 1.85, (.55, 500), 940, v=.9)]),
-    ('No es sangre.\nEs remolacha.', [S('c024', 4.2, 4, 1.12, (.5, 880), v=.6)]),
+    ('No es sangre.\nEs remolacha.', [S('c024', 3.85, 4, 1.15, (.5, 860), 960, v=.55)]),
     ('Su zumo puede ayudarte\na aguantar más.', [S('c045', 3.8, 5, 1.68, (.44, 575), 950, v=.65)]),
     ('Tómalo 2-3 horas antes\nde correr.', [S('c070', 2.9, 6, 1.22, (.55, 820), 1000)])],
  'Si has tomado remolacha y tu pis sale rosa, tranquilidad: es su color natural. Le pasa a más de 1 de cada 10 personas y es inofensivo.\n\n¿Y por qué la toman los corredores? Por sus nitratos: ayudan a gastar menos oxígeno al mismo ritmo. Se nota más en corredores populares que en la élite.\n\nCómo usarla:\n• En zumo, 2-3 horas antes de correr.\n• Ese día, sin enjuague bucal antibacteriano: frena su efecto.\n• Pruébala antes en un entreno: a algunas personas les suelta el estómago.\n\n⚠️ ¿Pis rosa o rojo sin haber comido remolacha, o que dura más de 2 días? Ve al médico.')
@@ -72,7 +72,7 @@ reel(156, 'bocadillo-de-jamon', 'Instantáneos 14', 'proteina', D, 750, [
 
 reel(157, 'solo-una-cerveza', 'Principiantes 19', 'agua', P, 1200, [
     ('Cómo recuperarte cuando\nfallas en lo de\n«solo una cerveza».', [S('c118', 1.3, 3, 1.42, (.5, 1350), 1085, mas=.02), S('c118', 2.8, 4, 1.62, (.56, 1355), 1080, mas=.02)]),
-    ('Si te pasas, tu músculo\nse repara un 24 % menos.', [S('c101', 1.2, 3, 1.4, (.52, 1415), 1075), S('c026', 0, 2, 1.5, (.46, 1180), 1040), S('c070', .4, 2, 1.7, (.53, 1180), 1040)]),
+    ('Si te pasas, tu músculo\nse repara un 24 % menos.', [S('c101', 1.2, 3, 1.56, (.52, 1415), 1060), S('c026', 0, 2, 1.5, (.46, 1180), 1040), S('c070', .4, 2, 1.7, (.53, 1180), 1040)]),
     ('Antes de dormir: agua\ny algo de comer.', [S('c108', 11.8, 5, 1.5, (.5, 1310), 1060)]),
     ('Y mañana, trote suave.\nNada de series.', [S('c024', 2.2, 6, 1.5, (.43, 1285), 1060, v=.65)])],
  'Estos días va a pasar 😅 Una caña con la comida no te arruina el entreno. El problema es cuando la «solo una» son seis.\n\nEn un estudio, beber mucho después de entrenar bajó un 24 % la reparación del músculo. Y eso tomando también proteína.\n\nPlan de rescate:\n• Antes de dormir: agua y algo con hidratos y proteína. Un bocadillo vale.\n• Por la mañana: agua, desayuno de verdad y algo de sal, como un caldo.\n• Ese día, trote suave o descanso. Las series, cuando hayas dormido bien.\n\nY la próxima vez: primero come y bebe agua. Después, brinda.\n\nSi bebes, no conduzcas. Mándaselo a quien siempre dice «solo una» 🍻')
@@ -81,7 +81,7 @@ reel(158, 'tomando-el-hierro-mal', 'Instantáneos 6', 'suplementos', D, 720, [
     ('Probablemente estás\ntomando el hierro mal\n(y ni siquiera te das cuenta).', [S('c045', 3.8, 4, 1.68, (.44, 575), 950, v=.65), S('c047', 4.3, 4, 1.3, (.5, 720), 920, v=.8)]),
     ('Con café, no.\nFrena su absorción.', [S('c091', 1.6, 5, 1.75, (.62, 510), 900)]),
     ('Con zumo de naranja, sí.\nSe absorbe 4 veces más.', [S('c070', 3.3, 3, 1.2, (.55, 820), 960), S('c065', 6.2, 4, 1.85, (.52, 500), 930, v=.9)]),
-    ('Y solo si te lo pide\nuna analítica.', [S('c024', 4.0, 6, 1.12, (.5, 890), 960, v=.45)])],
+    ('Y solo si te lo pide\nuna analítica.', [S('c024', 3.55, 6, 1.12, (.5, 890), 960, v=.45)])],
  'El hierro bajo es frecuente en corredores, sobre todo en mujeres. Y muchos toman la pastilla con el café del desayuno: justo lo que frena su absorción.\n\nEn un estudio con mujeres con déficit de hierro, tomarlo por la mañana con zumo de naranja lo multiplicó por 4 frente a tomarlo con café.\n\nCómo tomarlo:\n• Por la mañana, con zumo de naranja o un kiwi.\n• Café y té, al menos 1 hora después.\n• Lejos de los lácteos.\n• Si te sienta mal, dilo: hay otras formas de tomarlo.\n\n⚠️ No lo tomes por tu cuenta. Primero analítica (con ferritina) y que tu médico decida: de más también hace daño.')
 
 reel(159, 'hambre-despues-de-correr', 'Instantáneos 10', 'horario', P, 750, [
