@@ -1,18 +1,18 @@
 {
  "id": "B166-entrenar-mas-comer-mas",
  "orden": 16,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "rojo",
- "y": 1140,
+ "y": 520,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
-   "clip": "c045",
-   "a": 0.3,
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 12.0,
    "n": 8,
-   "v": 0.85,
+   "v": 1,
    "fijo": [
     1,
     0.5,
@@ -37,7 +37,7 @@
    "t": "entrenar más\n=\ncomer más",
    "tam": 70,
    "n": 8,
-   "y": 1140,
+   "y": 520,
    "estilo": "rojo"
   },
   {

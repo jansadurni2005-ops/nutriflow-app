@@ -45,8 +45,8 @@ reel(165, 'quitar-hidratos-quitar-velocidad', TUYO, 'Tu reel «limitar el azúca
     T('quitar hidratos\n=\nquitar velocidad', [S('c079', .3, 9)]), FIN([S('c015', .3, 5)], 1270)],
  'Los hidratos son la gasolina de ir rápido. Si los quitas, el ritmo cae, las piernas pesan y recuperas peor.\n\nCuántos comer al día, según lo que entrenas:\n• Descanso o suave: 3-5 g por kilo.\n• 1 hora de entreno: 5-7 g por kilo.\n• 1-3 horas duras: 6-10 g por kilo.\n\nEjemplo: 65 kilos y tirada larga, unos 520 g en todo el día.\n\nNo es comer sin mirar. Es comer lo que gastas.')
 
-reel(166, 'entrenar-mas-comer-mas', TUYO, 'Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas', 'proteina', 'rojo', 1140, [
-    T('entrenar más\n=\ncomer más', [S('c045', .3, 8, .85)]), FIN([S('c112', .2, 5)], 1290)],
+reel(166, 'entrenar-mas-comer-mas', TUYO, 'Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas', 'proteina', 'rojo', 520, [
+    T('entrenar más\n=\ncomer más', [S('c037', 12.0, 8)]), FIN([S('c112', .2, 5)], 1290)],
  'Subir kilómetros y seguir comiendo igual es la forma más rápida de estancarte.\n\nSeñales de que comes poco:\n• Cansancio que no se va.\n• Duermes peor.\n• Te resfrías cada dos por tres.\n• Molestias que no se curan.\n• Entrenas más y corres igual.\n\nQué subir primero:\n1. Hidratos en la comida de antes y en la de después de entrenar.\n2. Una merienda los días fuertes.\n3. Proteína en cada comida, 25-40 g.')
 
 reel(167, 'deja-de-hacer-esto', TUYO, 'Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas', 'horario', 'claro', 1040, [
