@@ -13,7 +13,7 @@ recorrido sincronizados con el instante real de cada fotograma (datos_carrera.mj
 Encuadre por cabeza: "cab" (altura en px a la que queda la coronilla de Jan) y "alto" (px que mide su cuerpo, o [a, b]); usa plan["cabeza"]
 (seguir_cabeza.py) o "xyh": [[t, x, coronilla, altura], ...] a mano. Así el texto nunca lo tapa.
 "textos" (opcional): tarjetas seguidas [{"n": pulsos, "t": "texto con *cursiva*", "pill", "vuelta", "cta", "lista", "vis", "check", "sigue"}, ...]
-con "estilo" y "y" comunes en el plan (textos_reel.mjs). {crono} en el texto = tiempo de carrera en ese instante.
+con "estilo_texto" y "y" comunes en el plan, o "estilo" e "y" propios de una tarjeta (textos_reel.mjs). {crono} en el texto = tiempo de carrera en ese instante.
 MEZCLA de vídeos: cada tramo puede llevar su "src" (todos HLG o todos SDR) y un encuadre "fijo": [zoom, x, y] o [[zoom0, zoom1], x, y], con x/y = 0-1
 (qué lado se conserva: y 0 = se ve la parte de arriba, así la cabeza baja y deja sitio al texto); admite "punch" (golpe de zoom al cortar). "mudo": true en el plan = sin sonido (la música la pone Jan).
 track.json: lista de tramos [[t, x, y], ...] con la posición del atleta (tracker automático)."""
@@ -146,7 +146,7 @@ def capa_textos(plan, origen, tmp):
     for j, c in enumerate(plan['textos']):
         ant = plan['textos'][j - 1] if j else {}
         for q in range(c['n'] * PULSO):
-            e = {k: v for k, v in c.items() if k not in ('n', 'sigue')}; e.update(estilo=plan.get('estilo_texto', ''), y=c.get('y', plan.get('y', 670)))
+            e = {k: v for k, v in c.items() if k not in ('n', 'sigue')}; e.update(estilo=c.get('estilo', plan.get('estilo_texto', '')), y=c.get('y', plan.get('y', 670)))
             e.setdefault('tam', 76 if e['estilo'] == 'caja' else 84); e['k'] = 4 if c.get('sigue') or not j else min(q, 4)
             if c.get('cta'): e['kc'] = 4 if ant.get('cta') == c['cta'] else min(q, 4)
             if '{crono}' in c.get('t', ''):

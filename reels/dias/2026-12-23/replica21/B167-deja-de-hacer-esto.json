@@ -1,0 +1,56 @@
+{
+ "id": "B167-deja-de-hacer-esto",
+ "orden": 20,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1040,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 0.5,
+   "n": 9,
+   "v": 0.9,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 2.7,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Deja de hacer esto\ncon la comida\ny correrás mejor",
+   "tam": 60,
+   "n": 9,
+   "y": 1040,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Deja de hacer esto con la comida y correrás mejor",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nComes a las dos. Entrenas a las ocho. Y entre medias, nada.\n\nSon 6 horas sin comer. Por eso las series se te hacen eternas.\n\nMeriéndate el entreno, 1-2 horas antes:\n• Tostadas con miel o mermelada.\n• Plátano y un yogur.\n• Pan con dátiles.\n• Tortitas de arroz con lo que quieras.\n\n¿Solo te quedan 30 minutos? Un plátano o un par de dátiles.\n\nPruébalo una semana y compara cómo acabas la última serie.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

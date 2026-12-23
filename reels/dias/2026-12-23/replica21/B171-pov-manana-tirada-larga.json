@@ -1,0 +1,56 @@
+{
+ "id": "B171-pov-manana-tirada-larga",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+   "clip": "c092",
+   "a": 1.1,
+   "n": 12,
+   "v": 1.25,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 19.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "POV: mañana toca\ntirada larga",
+   "tam": 60,
+   "n": 12,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«POV: runners when it's time to carb load for a weekend long run» · 148 mil visitas (los POV son de lo que más se mueve en running)",
+ "gancho": "POV: mañana toca tirada larga",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nCargar hidratos no es reventar en la cena. Es sumar un poco en cada comida del día antes.\n\nCómo hacerlo:\n• Hidratos en todas las comidas: arroz, pasta, patata, pan.\n• Entre horas, tortitas de arroz con miel, mermelada o dátiles: suman mucho y llenan poco.\n• Menos fibra y menos grasa que un día normal.\n• Bebe a sorbos durante el día.\n• Cena normal, no doble.\n\nMándaselo a quien corre contigo mañana.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

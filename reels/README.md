@@ -110,9 +110,9 @@ Vídeo de una prueba grabado desde la grada → clips con zoom que sigue a Jan, 
 - **Antes de renderizar, siempre**: `python3 editor/scripts/previa_carrera.py <salida> <video_ligero> plan.json ...` → hoja por reel y medición de zona segura y distancia a la cabeza en todos los fotogramas.
 
 ### Mezclas de varios clips (`dias/2026-12-22/mix15`, formato por defecto para volumen)
-Mismo motor: cada tramo lleva su `src` (original del Drive) y `fijo: [[zoom0, zoom1], x, y]`. Conserva HDR y Dolby Vision de cada clip; no se mezclan clips HDR y SDR. `mudo: true` = sin sonido (la canción la pone Jan). Los clips a 30 fps van siempre a `v: 1` (cámara lenta solo con los de 60).
+Mismo motor: cada tramo lleva su `src` (original del Drive) y `fijo: [1, .5, .5]` (plano entero). Conserva HDR y Dolby Vision de cada clip; no se mezclan clips HDR y SDR. `mudo: true` = sin sonido (la canción la pone Jan). Los clips a 30 fps van siempre a `v: 1` (cámara lenta solo con los de 60).
 
-**Encuadre y texto (regla del 23/12):** el texto va pegado a la acción. `S(clip, inicio, pulsos, zoom, (x, y), en)` de `dias/2026-12-23/top10/guiones.py` coloca la coronilla (o los pies) de Jan a la altura `en` de la pantalla: texto a y=750 con la cabeza a 950, o texto a y=1200 con los pies a 1060. `"punch": 0.05` = golpe de zoom al cortar.
+**Encuadre y texto (regla del 23/12, tarde; Jan: «salen cortados todos»):** PLANO ENTERO siempre, zoom 1.0, sin golpes de zoom ni acercamientos. La altura del texto (`y`) se adapta al clip: en medio, sobre el torso o en el cielo, nunca sobre la cara. Punto de partida para lotes nuevos: `dias/2026-12-23/replica21/guiones.py`, donde cada reel lleva en `ref` el reel con éxito del que sale. Letras de los reels de Jan: `estilo_texto` (reel) o `estilo` (tarjeta) = `serif` («Qué comer antes de correr»), `rojo` («limitar el azúcar»), `errores` («5 ERRORES») o `claro`.
 1. `RAW=<originales> python3 dias/2026-12-22/mix15/guiones.py` → planes + `FICHAS.md`. Comprueba que el gancho es la plantilla literal y que da tiempo a leer.
 2. `python3 editor/scripts/previa_mezcla.py <salida> <clips_ligeros> plan.json ...` → tira por reel; avisa de márgenes, letra encogida y contraste menor de 3:1.
 3. `python3 editor/scripts/render_carrera.py <salida> plan.json ...`

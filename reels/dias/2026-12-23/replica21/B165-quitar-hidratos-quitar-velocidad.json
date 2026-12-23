@@ -1,0 +1,56 @@
+{
+ "id": "B165-quitar-hidratos-quitar-velocidad",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 1210,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+   "clip": "c079",
+   "a": 0.3,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/166DWyBs6Io671EFSIYCSvKM_0IbYpky8__IMG_8240.MOV",
+   "clip": "c015",
+   "a": 0.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "quitar hidratos\n=\nquitar velocidad",
+   "tam": 70,
+   "n": 9,
+   "y": 1210,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1270,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "quitar hidratos = quitar velocidad",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nLos hidratos son la gasolina de ir rápido. Si los quitas, el ritmo cae, las piernas pesan y recuperas peor.\n\nCuántos comer al día, según lo que entrenas:\n• Descanso o suave: 3-5 g por kilo.\n• 1 hora de entreno: 5-7 g por kilo.\n• 1-3 horas duras: 6-10 g por kilo.\n\nEjemplo: 65 kilos y tirada larga, unos 520 g en todo el día.\n\nNo es comer sin mirar. Es comer lo que gastas.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

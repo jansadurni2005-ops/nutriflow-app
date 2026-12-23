@@ -1,0 +1,56 @@
+{
+ "id": "B162-que-desayunar-antes-de-una-tirada-larga",
+ "orden": 14,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 1060,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.2,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 10.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué desayunar antes\nde una tirada larga\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 1060,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué desayunar antes de una tirada larga (y qué evitar)",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\n✅ Si tienes 3 horas:\n• Pan blanco con miel o mermelada, o arroz con plátano.\n• Algo de proteína: yogur, pavo o un huevo.\n• Café, si ya lo tomas siempre.\n\n✅ Si solo tienes 1 hora:\n• Un plátano o una tostada con miel. Y ya.\n\n❌ Qué evitar:\n• Salir solo con un café.\n• Bacon, queso curado o medio aguacate: la grasa tarda en salir del estómago.\n• Integral y mucha fibra.\n• Estrenar algo ese día.\n\nY si pasas de la hora, come también mientras corres.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

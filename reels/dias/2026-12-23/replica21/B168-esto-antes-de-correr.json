@@ -1,0 +1,56 @@
+{
+ "id": "B168-esto-antes-de-correr",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+   "clip": "c048",
+   "a": 1.9,
+   "n": 11,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 4.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esto antes de correr",
+   "tam": 76,
+   "n": 11,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«This before the gym» (miel cayendo sobre tortitas de arroz) · 1,3 M de visitas con 2.075 seguidores",
+ "gancho": "Esto antes de correr",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nTortitas de arroz + dátiles + miel.\n\nPor qué funciona: casi todo son hidratos, lleva muy poca grasa y se come en dos minutos.\n\nCómo lo haces:\n• 2-3 tortitas de arroz.\n• 1 dátil sin hueso en cada una.\n• Un chorro de miel por encima.\n\nCuándo: 30-60 minutos antes de entrenar.\n\nSi vas muy justo de tiempo, come la mitad. Y pruébalo primero en un entreno, no el día de la carrera.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

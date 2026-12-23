@@ -1,0 +1,95 @@
+{
+ "id": "B180-tomando-la-isotonica-mal",
+ "orden": 18,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 415,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 2.6,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 3.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+   "clip": "c026",
+   "a": 0.5,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 3.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\ntomando la isotónica mal\n(y ni siquiera te das cuenta).",
+   "tam": 60,
+   "n": 7,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "Rodaje corto y suave:\ncon agua te sobra.",
+   "tam": 60,
+   "n": 5,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "Más de una hora,\no mucho calor: ahí sí.",
+   "tam": 60,
+   "n": 6,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "A sorbos,\nno de un trago.",
+   "tam": 60,
+   "n": 6,
+   "y": 415,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Probablemente estás tomando la isotónica mal (y ni siquiera te das cuenta).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nLa isotónica no es agua con sabor: es comida para mientras corres. Lleva azúcar y sales.\n\nCuándo sí:\n• Más de 60-90 minutos.\n• Mucho calor o mucho sudor.\n• Dos entrenos el mismo día.\n\nCuándo no hace falta:\n• Rodajes suaves de menos de una hora.\n• En el sofá, viendo una carrera.\n\nCómo tomarla:\n• 400-800 ml por hora, a sorbos.\n• Que lleve 300-700 mg de sodio por litro.\n• Con el gel, mejor agua: juntos es mucho azúcar de golpe.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

@@ -1,4 +1,6 @@
-# Plantillas de ganchos (referencia OBLIGATORIA desde 2026-12-18)
+# Plantillas de ganchos (apoyo; desde 2026-12-23 manda replicar lo que ya funcionó)
+
+> **Jan, 23/12: «Mira vídeos que ya hayan funcionado en Instagram y replica lo que funciona».** Primero, variaciones de SUS reels con más visitas; después, virales del nicho llevados a nutrición (ganchos y visitas en `dias/2026-12-23/replica21/FICHAS.md`); después, los nuestros que le gustan. Estas plantillas, cuando encajen con algo de eso.
 
 Jan: «Utiliza siempre los hooks… esta referencia de las 4 fotos. Deben de tener esa estructura sí o sí a partir de ahora todos».
 Todos los ganchos nuevos salen de una de estas estructuras (rellenando ___ con el nicho: correr, entrenar, marcas, series, recuperación, comer para rendir).

@@ -47,14 +47,14 @@ def uno(pp):
         n = len(ts); M += [(i + 2, g), (i + n // 2, g), (i + n - 2, g)]; i += n
     tmp = tempfile.mkdtemp(dir=out); lt = rc.capa_textos(p, T, tmp); tam = json.load(open(os.path.join(tmp, 'textos', 'tam.json'))); av, ims, peor = [], [], 99
     for f in set(lt):
-        a = np.asarray(Image.open(f).convert('RGBA')); b = (a[..., 3] > 250) & (a[..., :3].min(-1) > 200); ys, xs = np.where(b.any(1))[0], np.where(b.any(0))[0]
+        a = np.asarray(Image.open(f).convert('RGBA')); b = (a[..., 3] > 250) & (a[..., :3].max(-1) > 200); ys, xs = np.where(b.any(1))[0], np.where(b.any(0))[0]
         if ys[0] < 250 or ys[-1] > 1350 or xs[0] < 130 or xs[-1] > 950: av.append(f'FUERA DE ZONA x {xs[0]}-{xs[-1]} y {ys[0]}-{ys[-1]}')
     if min(tam) < max(tam): av.append(f'LETRA {min(tam)}-{max(tam)}')
     for m, g in M:
         clip, x, y, w, h = C[m]; b = foto(clip, T[m])
         if b is None: av.append(f'SIN IMAGEN {clip} {T[m]:.2f}'); continue
         im = b.resize((1080, 1920), Image.BICUBIC, box=(x * 720, y * 1280, (x + w) * 720, (y + h) * 1280)).convert('RGBA'); t = Image.open(lt[m]).convert('RGBA'); im.alpha_composite(t)
-        a = np.asarray(t); letra = Image.fromarray(((a[..., 3] > 250) & (a[..., :3].min(-1) > 200)).astype(np.uint8) * 255)
+        a = np.asarray(t); letra = Image.fromarray(((a[..., 3] > 250) & (a[..., :3].min(-1) > 200)).astype(np.uint8) * 255)  # la roja lleva contorno blanco (ese es el que contrasta) o va sobre el blanco de «errores»
         q = contraste(im, letra); peor = min(peor, q)
         if q < 3: av.append(f'CONTRASTE {q:.1f} en {clip} {T[m]:.1f}')
         ims.append(im.convert('RGB').resize((216, 384), Image.LANCZOS))

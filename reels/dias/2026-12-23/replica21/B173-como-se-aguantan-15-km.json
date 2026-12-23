@@ -1,0 +1,76 @@
+{
+ "id": "B173-como-se-aguantan-15-km",
+ "orden": 12,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1180,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 1.9,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lsXF68WHRtoyf8ABjojoNmymj5BTILzs__IMG_8243.MOV",
+   "clip": "c093",
+   "a": 0,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+   "clip": "c079",
+   "a": 3.7,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿Cómo se aguantan\n15 km sin parar?",
+   "tam": 60,
+   "n": 6,
+   "y": 1180,
+   "estilo": "claro"
+  },
+  {
+   "t": "Comiendo antes\nde tener hambre.",
+   "tam": 60,
+   "n": 3,
+   "y": 1180,
+   "estilo": "claro"
+  },
+  {
+   "t": "Comiendo antes\nde tener hambre.",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«How do you run 10 miles without stopping?» (y enseña lo que come) · 4,2 M de visitas con 26.000 seguidores",
+ "gancho": "¿Cómo se aguantan 15 km sin parar?",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\n15 km son más de una hora para casi todo el mundo. Y a partir de ahí, el depósito cuenta.\n\nQué hacer:\n• Primer bocado sobre el minuto 30, aunque no tengas hambre.\n• Después, algo cada 20-30 minutos.\n• Objetivo: 30-60 g de hidratos por hora.\n\nQué son 30 g:\n• 1 gel (mira la etiqueta).\n• 1 plátano grande y 2 dátiles.\n• 40 g de gominolas.\n\nSiempre con unos sorbos de agua. Cuando notas el bajón, ya llegas tarde.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}
