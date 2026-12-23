@@ -3,10 +3,11 @@ Reglas de esta tanda:
 - PLANO ENTERO: zoom 1.0 siempre. Ni recortes, ni golpes de zoom, ni acercamientos.
 - Nada inventado: cada reel sale de uno que ya funcionó (REF): los 4 suyos con más visitas, reels virales de running/nutrición y los 3 de B136-B150 que le gustan.
 - Como los suyos: un plano natural, una frase corta y «lee la descripción» en un segundo plano. 6-10 s.
-Datos: «El Protocolo» y FUENTES. Uso: RAW=<dir originales> python3 guiones.py"""
+Descripciones: las de editor/scripts/lecciones.py; el último texto de cada reel(...) es solo el primer borrador.
+Datos: «El Protocolo» y FUENTES (lecciones.py). Uso: RAW=<dir originales> python3 guiones.py"""
 import glob, json, os, re, sys
 AQ = os.path.dirname(os.path.abspath(__file__)); RE = os.path.join(AQ, '..', '..', '..'); sys.path.insert(0, os.path.join(RE, 'editor', 'scripts'))
-from descripcion import descripcion
+from lecciones import clase, fuente
 RAW = os.environ['RAW']; CAT = {c['id']: c for c in json.load(open(os.path.join(RE, 'biblioteca', 'catalogo.json')))['clips']}
 LEE, COM = 'lee la descripción', 'comenta PROTOCOLO'
 TAM = {'serif': 72, 'rojo': 70, 'errores': 68, 'claro': 60}
@@ -130,7 +131,7 @@ if __name__ == '__main__':
             if c['cta']: e['cta'] = c['cta']
             tx.append(e); sg += c['segs']; w = len(norm(c['t']))
             if e['n'] / 2 < w / 3.6 + .25: malos.append((rid, c['t'].replace('\n', ' '), e['n'] / 2, round(w / 3.6 + .3, 2)))
-        gancho = tx[0]['t'].replace('\n', ' '); caption = descripcion(r['tema'], r['cap']); d = sum(q['n'] for q in sg) / 2; pos = ORDEN.index(r['n']) + 1
+        gancho = tx[0]['t'].replace('\n', ' '); caption = clase(rid.split('-')[0]); r['fuente'] = fuente(rid); d = sum(q['n'] for q in sg) / 2; pos = ORDEN.index(r['n']) + 1
         if not 5 <= d <= 12.5: malos.append((rid, 'duración', d))
         print(f"{pos:02d} {rid} {d:g} s · {len(sg)} planos")
         json.dump({'id': rid, 'orden': pos, 'src': sg[0]['src'], 'cabeza': os.path.join(RE, 'dias/2026-12-22/carrera1000/track_cabeza.json'), 'mudo': True, 'estilo_texto': r['estilo'], 'y': r['y'], 'segs': sg, 'textos': tx,

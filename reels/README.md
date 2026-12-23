@@ -28,7 +28,10 @@ python3 scripts/fichas.py ../dias/<fecha>
 ```
 Requisitos: Node 18+, FFmpeg con zscale, `pip install openai-whisper` (modelo `medium`).
 
-## Descripción (caption) — dice QUÉ se llevan (Jan, 22/12)
+## Descripción (caption) — una mini clase (Jan, 23/12)
+«Quiero que dentro de cada descripción aprendan el máximo, que vean que soy muy bueno haciendo lo que hago.» Los reels nuevos usan `editor/scripts/lecciones.py`: se añade una entrada a `LECCIONES` (1ª línea que enseña, clase, fuentes) y `clase(id)` monta el texto y comprueba el límite de 2.200 caracteres. Estructura y reglas en registro.md (23/12).
+
+### Versión anterior: dice QUÉ se llevan (Jan, 22/12; solo la usan los lotes antiguos)
 «No pongas "te mando mi guía", porque no sabe qué hay. Especifica los apartados… que sea irresistible comentar.» La genera `editor/scripts/descripcion.py`:
 1. **Línea 1 = CTA con el recurso concreto del tema del reel**: `Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇` (es lo único que se ve sin pulsar «más»).
 2. **El valor** del reel, sin rollo y sin datos inventados.

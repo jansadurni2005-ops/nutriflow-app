@@ -68,28 +68,36 @@ Escribe PROTOCOLO y te lo mando por DM 📩
 **Plantilla de las capturas:** Instantáneos 2 · «Si eres nuevo en ___, necesitas escuchar esto.» · CTA «lee la descripción»
 
 ```
-Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇
+Para un 10K no hace falta cargar hidratos. Hace falta no fastidiarla las últimas 24 horas.
 
-Lo nuevo es la forma más rápida de acabar en el baño a mitad de carrera.
+👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.
 
-Tu semana antes de un 10K:
-• Repite el desayuno que ya usas antes de tus entrenos fuertes.
-• El día antes: hidratos en todas las comidas, menos fibra y menos grasa.
-• El día de la carrera: desayuna 3 horas antes.
-• ¿Gel? Si tardas menos de una hora, no lo necesitas. Si tardas más, pruébalo antes en un entreno.
-• Agua, a sorbos y sin pasarte.
+🧠 Por qué
+Tu depósito da para 90-120 minutos a ritmo alto. Un 10K cabe dentro. Lo que lo estropea son los nervios, la intensidad y un estómago con algo que no conoce.
 
-Y dentro también tienes:
-🏁 Geles km a km para maratón de 3h, 3h30 y 4h
-🍚 Cuántos hidratos comer según lo que entrenas ese día
-💧 El test para saber cuánto sudas y cuánto beber
-⏰ Qué comer antes, durante y después según tu horario
-💪 Cuánta proteína necesitas y cómo repartirla
-☕ 5 suplementos que sí funcionan, con dosis y momento
+📅 Tu plan
+• La semana: come como siempre.
+• El día antes: hidratos en todas las comidas, menos fibra y menos grasa. Cena conocida.
+• 3 horas antes: desayuno probado, 1-2 g de hidratos por kilo. Ejemplo: 2 tostadas grandes con miel y un plátano, unos 80 g.
+• 45-60 minutos antes: café, solo si ya lo tomas entrenando.
+• En la salida: último pis y a sorbos. Beberte medio litro ahí solo te hará parar.
 
-Escribe PROTOCOLO y te lo mando por DM 📩
+🏁 Durante
+• Menos de una hora: nada. Ni gel ni isotónica.
+• Más de una hora: un gel hacia el minuto 30, con agua, si ya lo has probado.
 
-#running #corredores #nutriciondeportiva
+🥪 Después: hidratos y 20-40 g de proteína en las 2 horas siguientes.
+
+🎭 El ensayo general
+Unos 10 días antes, en tu entreno más fuerte: misma hora, mismo desayuno, mismas zapatillas, mismo café. Si todo va bien, copia y pega el día D.
+
+💡 El detalle: lo que regalan en la feria del corredor se prueba el lunes. Nunca la víspera.
+
+Guárdatelo para la semana de tu carrera.
+
+📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.
+
+#running #corredores #nutriciondeportiva #10k
 ```
 
 ## 04. B137-geles-mal · 10.5 s
@@ -98,26 +106,39 @@ Escribe PROTOCOLO y te lo mando por DM 📩
 **Plantilla de las capturas:** Instantáneos 6 · «Probablemente estás haciendo ___ mal (y ni siquiera te das cuenta).» · CTA «comenta PROTOCOLO»
 
 ```
-Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇
+Un gel con medio litro de isotónica: más de 50 g de azúcar de golpe. Ahí empiezan los problemas.
 
-Gel e isotónica a la vez es mucho azúcar junto en el estómago. A muchos corredores les acaba sentando mal.
+👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).
 
-Mejor así:
-• Cada gel, con unos sorbos de agua.
-• La isotónica, en otro momento.
-• Primer gel sobre el minuto 30. Después, uno cada 20-30 minutos.
-• Todo ensayado antes en tus tiradas largas.
+🧠 Por qué sienta mal
+Tu intestino absorbe unos 60 g de glucosa por hora. Lo que no entra se queda dentro y atrae agua: hinchazón, náuseas o baño.
 
-¿Tu gel dice en el envase que no necesita agua? Entonces sigue el envase.
+🔢 Cuántos hidratos por hora
+• Menos de 60 minutos: 0. Con agua vale.
+• De 1 hora a 2 y media: 30-60 g.
+• Más: hasta 90 g, con geles que mezclen glucosa y fructosa (2:1). Usan vías distintas y cabe más.
 
-Y dentro también tienes:
-🍚 Cuántos hidratos comer según lo que entrenas ese día
-💧 El test para saber cuánto sudas y cuánto beber
-⏰ Qué comer antes, durante y después según tu horario
-💪 Cuánta proteína necesitas y cómo repartirla
-☕ 5 suplementos que sí funcionan, con dosis y momento
+⏱ Tu reloj
+• Primer gel: minuto 30.
+• Después: uno cada 20-30 minutos.
+• Con alarma. Si esperas a tener hambre, vas tarde.
 
-Escribe PROTOCOLO y te lo mando por DM 📩
+💧 Con cada gel, unos sorbos de agua: 150-250 ml. La isotónica, en otro momento.
+
+🔍 Lo que hay que mirar en la etiqueta
+1. Gramos de hidratos, no los del sobre.
+2. Si lleva cafeína.
+3. Si pone que no necesita agua. Entonces, sigue el envase.
+
+💡 ¿Te falta o te sobra?
+• Bajón, piernas vacías, mal humor: te falta.
+• Eructos, hinchazón, náuseas: te sobra gel o te falta agua.
+
+🏋️ Y se entrena: practicar dos semanas redujo las molestias casi a la mitad en los estudios. Dos o tres tiradas largas con TU gel antes de la carrera.
+
+📚 Jeukendrup, 2014 · Martinez y col., 2023
+
+📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.
 
 #running #corredores #nutriciondeportiva
 ```
@@ -218,26 +239,34 @@ Escribe PROTOCOLO y te lo mando por DM 📩
 **Plantilla de las capturas:** Instantáneos 3 · «Esta es la verdad que nadie te cuenta sobre ___.» · CTA «lee la descripción»
 
 ```
-Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇
+La creatina no te da más kilómetros. Te da más chispa cuando toca cambiar de ritmo.
 
-No es solo para el gimnasio. A un corredor también le sirve:
-• Ayuda en esfuerzos cortos y repetidos: series, cuestas, cambios de ritmo y trabajo de fuerza.
-• 3-5 g al día, todos los días, a la hora que quieras.
-• No hace falta fase de carga.
-• Al principio puedes retener algo de agua en el músculo: es normal.
+👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.
 
-Elige monohidrato. No sustituye ni a los hidratos ni al descanso.
+🧠 Qué hace
+En esfuerzos de pocos segundos, el músculo tira de una reserva rapidísima: la fosfocreatina. Con más creatina, esa reserva es mayor y se rellena mejor entre series.
 
-Si tienes problemas de riñón, habla antes con tu médico.
+🔎 Qué dicen los estudios, sin adornos
+• Series, cuestas, fuerza y sprint final: ayuda.
+• Rodaje largo a ritmo estable: no hay una mejora clara.
 
-Y dentro también tienes:
-🏁 Geles km a km para maratón de 3h, 3h30 y 4h
-🍚 Cuántos hidratos comer según lo que entrenas ese día
-💧 El test para saber cuánto sudas y cuánto beber
-⏰ Qué comer antes, durante y después según tu horario
-💪 Cuánta proteína necesitas y cómo repartirla
+🔢 Cómo tomarla
+• 3-5 g al día, todos los días. También los de descanso.
+• La hora da igual. Con agua, yogur o lo que quieras.
+• Sin fase de carga: con 3 g al día llenas el músculo en unas 4 semanas. Con carga llegas antes, al mismo sitio.
+• Monohidrato, el de siempre. Las versiones caras no han demostrado ser mejores.
 
-Escribe PROTOCOLO y te lo mando por DM 📩
+⚖️ Lo que nadie te avisa
+• Al principio puedes pesar un poco más: es agua. No la empieces a dos semanas de tu carrera. Mejor lejos de competir.
+• Si comes poca carne y pescado, seguramente la notes más.
+• En la analítica puede subir la creatinina sin que pase nada. Dile a tu médico que la tomas.
+• Si la dejas, en un mes vuelves al punto de partida.
+
+En personas sanas, a dosis normales, no hay pruebas de que dañe el riñón. Si tienes un problema renal, pregunta antes.
+
+📚 Hultman, 1996 · Antonio, 2021 · Forbes, 2023
+
+📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.
 
 #running #corredores #nutriciondeportiva
 ```

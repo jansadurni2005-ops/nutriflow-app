@@ -6,6 +6,7 @@ Datos: solo los de «El Protocolo». Uso: RAW=<dir originales> python3 guiones.p
 import glob, json, os, re, sys
 AQ = os.path.dirname(os.path.abspath(__file__)); RE = os.path.join(AQ, '..', '..', '..'); sys.path.insert(0, os.path.join(RE, 'editor', 'scripts'))
 from descripcion import descripcion
+from lecciones import LECCIONES, clase
 RAW = os.environ['RAW']; CAT = {c['id']: c for c in json.load(open(os.path.join(RE, 'biblioteca', 'catalogo.json')))['clips']}
 D, P = 'lee la descripción', 'comenta PROTOCOLO'
 TAM, Y = 58, 470
@@ -147,7 +148,7 @@ if __name__ == '__main__':
             if 'lista' in e and e['vis'] > 1: e['sigue'] = 1
             if i == len(tarj) - 1: e['cta'] = cta
             tx.append(e); sg += s
-        gancho = tx[0]['t'].replace('\n', ' '); caption = descripcion(tema, cap); d = sum(q['n'] for q in sg) / 2
+        gancho = tx[0]['t'].replace('\n', ' '); caption = clase(rid) if rid.split('-')[0] in LECCIONES else descripcion(tema, cap); d = sum(q['n'] for q in sg) / 2
         print(f"{pos:02d} {rid} {d:g} s · {pl}: {PLANT[pl]} -> cambia: {' '.join(coincide(gancho, PLANT[pl])) or 'nada'}")
         for e in tx:  # tiempo de lectura: 3 palabras por segundo + 0,5 s
             w = len(norm(e.get('t', '')))

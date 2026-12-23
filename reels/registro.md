@@ -313,3 +313,9 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Sus letras ya están en el motor: `estilo` = `serif`, `rojo`, `errores` o `claro`, por reel o por tarjeta.
   - Su perfil de Instagram pide iniciar sesión: solo se conocen 4 reels con números. **Pedirle captura de la cuadrícula de Reels con las visitas** para saber cuáles replicar.
   - Medir a las 48-72 h por grupo: variaciones de los suyos (7), virales del nicho (10), variaciones de los que le gustan (4).
+- 2026-12-23 · Jan sobre las descripciones: «mejora mucho las descripciones… quiero que dentro de cada descripción aprendan el máximo, que vean que soy muy bueno haciendo lo que hago». Reescritas las 24 (B161-B181, B137, B140, B144); los vídeos no cambian. **Regla nueva: la descripción es una mini clase** (`editor/scripts/lecciones.py`):
+  - 1ª línea (≤ 125 caracteres, lo único que se ve antes de «… más»): un dato que ya enseña algo, no el CTA.
+  - El CTA, dos veces y en una línea: tras la 1ª y al final. Fuera la lista larga «Y dentro también tienes».
+  - En medio: el porqué en palabras sencillas, números con ejemplo de 65 kg y comida real, qué hacer paso a paso, «💡 el detalle que casi nadie cuenta», cuándo NO hace falta, una pregunta o un «guárdalo» y el estudio citado si lo hay.
+  - Todo dato sale de El Protocolo o de `FUENTES`; si no se confirma, fuera. Máximo 2.200 caracteres (estas: 1.400-1.650).
+  - Medir guardados, compartidos y comentarios «PROTOCOLO» contra las descripciones antiguas.
