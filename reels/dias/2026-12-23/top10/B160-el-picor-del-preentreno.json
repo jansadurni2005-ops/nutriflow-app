@@ -1,0 +1,151 @@
+{
+ "id": "B160-el-picor-del-preentreno",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 5.0,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.25,
+     1.312
+    ],
+    0.6,
+    0.013
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+   "clip": "c090",
+   "a": 6.4,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.65,
+     1.732
+    ],
+    0.627,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 9.6,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.3,
+     1.365
+    ],
+    0.717,
+    0.077
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+   "clip": "c057",
+   "a": 1.5,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.05,
+     1.103
+    ],
+    0.5,
+    0.276
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+   "clip": "c090",
+   "a": 15.5,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.65,
+     1.732
+    ],
+    0.627,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 9.0,
+   "n": 2,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.15,
+     1.208
+    ],
+    0.883,
+    0.016
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 1.5,
+   "n": 4,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.8,
+     1.89
+    ],
+    0.185,
+    0.007
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "El mito sobre el picor\ndel preentreno que mantiene\na la mayoría estancada.",
+   "tam": 57,
+   "n": 8
+  },
+  {
+   "t": "«Si pica, funciona».\nFalso.",
+   "tam": 57,
+   "n": 4
+  },
+  {
+   "t": "El picor es la beta-alanina.\nTarda semanas en funcionar.",
+   "tam": 57,
+   "n": 7
+  },
+  {
+   "t": "Lo que notas hoy\nes la cafeína.",
+   "tam": 57,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 17",
+ "cta": "lee la descripción",
+ "gancho": "El mito sobre el picor del preentreno que mantiene a la mayoría estancada.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nEse hormigueo en la cara y en las manos no es energía: es la beta-alanina. Es inofensivo, pero no significa que el preentreno esté funcionando.\n\nCómo va de verdad:\n• La beta-alanina se acumula en el músculo. Hay que tomarla cada día, de 2 a 4 semanas como mínimo.\n• Una dosis suelta antes de entrenar solo pica.\n• Sirve para esfuerzos duros de 1 a 4 minutos: series cortas, 400, 800.\n• ¿Te molesta el picor? Repártela en tomas pequeñas (1,6 g).\n• Lo que sí notas hoy es la cafeína: 3 mg por kilo, 45-60 minutos antes.\n\nSi eres sensible a la cafeína, tomas medicación o estás embarazada, consúltalo antes.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Beta-alanina: posición de la ISSN 2015, PMC4501114. Cafeína: ISSN 2021, PMC7777221."
+}

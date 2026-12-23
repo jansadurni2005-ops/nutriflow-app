@@ -1,0 +1,119 @@
+{
+ "id": "B159-hambre-despues-de-correr",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 8.9,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.15,
+     1.208
+    ],
+    0.883,
+    0.016
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 2.3,
+   "n": 5,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.27,
+     1.334
+    ],
+    0.782,
+    0.005
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 2.8,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.6,
+     1.68
+    ],
+    0.447,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168hY5VH8oBlByh7-bgQDimzLrX_M4inf__IMG_8245.MOV",
+   "clip": "c016",
+   "a": 0.9,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.55,
+     1.628
+    ],
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 0.2,
+   "n": 6,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.42,
+     1.491
+    ],
+    0.432,
+    0.024
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Por qué tu hambre después de\ncorrer no está funcionando\n(y cómo arreglarlo).",
+   "tam": 55,
+   "n": 8
+  },
+  {
+   "t": "Correr fuerte te la quita\nun buen rato.",
+   "tam": 55,
+   "n": 5
+  },
+  {
+   "t": "Y por la noche\narrasas la nevera.",
+   "tam": 55,
+   "n": 5
+  },
+  {
+   "t": "Come algo al llegar,\naunque no tengas hambre.",
+   "tam": 55,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Instantáneos 10",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Por qué tu hambre después de correr no está funcionando (y cómo arreglarlo).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\n¿Llegas de entrenar sin hambre y a las 11 de la noche te comes media nevera? No es falta de voluntad.\n\nUn entreno intenso baja durante un rato la hormona que te da hambre. Si haces caso a eso, pasas horas sin reponer y el hambre vuelve toda de golpe.\n\nCómo arreglarlo:\n• Al llegar, algo fácil: yogur con fruta, leche con cacao o tortitas con mermelada.\n• Si no te entra nada sólido, bébetelo.\n• En 1-2 horas, comida completa: hidratos, proteína y verdura.\n• Y no llegues al entreno ya vacío.\n\nRecuperas mejor y cenas con calma.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Grelina acilada baja tras correr fuerte: PubMed 17347386 y 27999089."
+}

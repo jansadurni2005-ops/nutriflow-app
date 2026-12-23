@@ -15,7 +15,7 @@ Encuadre por cabeza: "cab" (altura en px a la que queda la coronilla de Jan) y "
 "textos" (opcional): tarjetas seguidas [{"n": pulsos, "t": "texto con *cursiva*", "pill", "vuelta", "cta", "lista", "vis", "check", "sigue"}, ...]
 con "estilo" y "y" comunes en el plan (textos_reel.mjs). {crono} en el texto = tiempo de carrera en ese instante.
 MEZCLA de vídeos: cada tramo puede llevar su "src" (todos HLG o todos SDR) y un encuadre "fijo": [zoom, x, y] o [[zoom0, zoom1], x, y], con x/y = 0-1
-(qué lado se conserva: y 0 = se ve la parte de arriba, así la cabeza baja y deja sitio al texto). "mudo": true en el plan = sin sonido (la música la pone Jan).
+(qué lado se conserva: y 0 = se ve la parte de arriba, así la cabeza baja y deja sitio al texto); admite "punch" (golpe de zoom al cortar). "mudo": true en el plan = sin sonido (la música la pone Jan).
 track.json: lista de tramos [[t, x, y], ...] con la posición del atleta (tracker automático)."""
 import functools, json, math, os, shutil, subprocess, sys, tempfile, wave
 import numpy as np
@@ -98,9 +98,9 @@ def encuadres(sg, tr, sw, sh, rng, rid):
     """Instante del original y recorte (x0, y0, ancho, alto) de cada fotograma de salida del tramo."""
     ts, fin = tiempos(sg); n = len(ts)
     if 'fijo' in sg:
-        z, fx_, fy = sg['fijo']; z0, z1 = z if isinstance(z, list) else (z, z)
-        ch = [sh / (z0 + (z1 - z0) * i / max(1, n - 1)) for i in range(n)]
-        return ts, fin, [((sw - h * sw / sh) * fx_, (sh - h) * fy, h * sw / sh, h) for h in ch]
+        z, fx_, fy = sg['fijo']; z0, z1 = z if isinstance(z, list) else (z, z); alt = min(sh, sw * H / W)  # un original 3:4 se recorta a 9:16, no se deforma
+        ch = [alt / ((z0 + (z1 - z0) * i / max(1, n - 1)) * (1 + sg.get('punch', 0) * math.exp(-i / 3.5))) for i in range(n)]
+        return ts, fin, [((sw - h * W / H) * fx_, (sh - h) * fy, h * W / H, h) for h in ch]
     if 'cab' in sg: return ts, fin, encuadre_cabeza(sg, ts, sw, sh, rng, rid)
     if sg.get('xy', 'track') == 'track':
         cand = [c for c in tr if c[0][0] - 0.3 <= sg['a'] <= c[-1][0] + 0.3]

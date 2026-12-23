@@ -9,6 +9,8 @@ Formato visual que va con ellos: Jan EN MOVIMIENTO (mejor caminando hacia atrás
 Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 
 > **Regla (Jan, 22/12): usar la frase ENTERA de la plantilla, palabra por palabra. Solo se cambia el hueco `___`.** Acortarla o reescribirla cuenta como inventarse el gancho.
+>
+> **El hueco, CONCRETO y raro (Jan, 23/12: «hooks muy básicos, muy genéricos»).** Le gustan «los geles», «los 10K», «la creatina»; no le gustan «beber agua», «la recuperación», «tu rutina de cenas». Y la 2ª tarjeta, un giro de 2-6 palabras que nadie espera.
 
 ## 1. Hooks instantáneos (captar atención en los primeros 2 segundos)
 1. Todos me dijeron que esto no iba a funcionar… hasta que funcionó.
@@ -231,3 +233,13 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B148 | Principiantes 14 (literal) | La mayor trampa para principiantes en la media maratón y cómo evitarla. |
 | B149 | Consejos 17 (literal) | 3 errores que hicieron que tu maratón fuera más difícil de lo necesario. |
 | B150 | Principiantes 11 (literal) | Cómo arreglar tu rutina de cenas de una vez por todas. |
+| B151 | Instantáneos 18 | Si estás bebiendo isotónica en los 10K, haz esto en su lugar. → «Escúpela.» |
+| B157 | Principiantes 19 | Cómo recuperarte cuando fallas en lo de «solo una cerveza». → «Si te pasas, tu músculo se repara un 24 % menos.» |
+| B152 | Instantáneos 3 | Esta es la verdad que nadie te cuenta sobre hacer pis rosa. → «No es sangre. Es remolacha.» |
+| B154 | Narrativa 15 | Nadie habla de lo solitario que a veces puede sentirse buscar un baño en el km 8. → «No es mala suerte. Es lo que cenaste.» |
+| B153 | Consejos 7 | Cómo reducir a la mitad tu gasto en geles sin perder calidad. → «Gominolas.» |
+| B158 | Instantáneos 6 | Probablemente estás tomando el hierro mal (y ni siquiera te das cuenta). → «Con café, no. Frena su absorción.» |
+| B156 | Instantáneos 14 | Todo el mundo complica demasiado los batidos. Este es el verdadero secreto. → «Un bocadillo de jamón.» |
+| B155 | Instantáneos 18 | Si estás comiendo plátanos para los calambres, haz esto en su lugar. → «Agua de pepinillos.» |
+| B160 | Instantáneos 17 | El mito sobre el picor del preentreno que mantiene a la mayoría estancada. → ««Si pica, funciona». Falso.» |
+| B159 | Instantáneos 10 | Por qué tu hambre después de correr no está funcionando (y cómo arreglarlo). → «Correr fuerte te la quita un buen rato.» |

@@ -20,7 +20,7 @@ def lum(a):
 def contraste(im, letra):
     """Peor contraste del blanco con el aro de 2-9 px que rodea a las letras, por trozos: que ninguna palabra se pierda."""
     ng = lambda k: np.asarray(letra.filter(ImageFilter.BoxBlur(k)).point(lambda v: 255 if v else 0)) > 0
-    y0, y1 = 200, 900; letra = letra.crop((0, y0, 1080, y1)); aro = ng(9) & ~ng(2); L = lum(np.asarray(im)[y0:y1]); q = [99]
+    y0, y1 = 200, 1360; letra = letra.crop((0, y0, 1080, y1)); aro = ng(9) & ~ng(2); L = lum(np.asarray(im)[y0:y1]); q = [99]
     for yy in range(0, y1 - y0, 60):
         for xx in range(130, 950, 82):
             s = aro[yy:yy + 60, xx:xx + 82]

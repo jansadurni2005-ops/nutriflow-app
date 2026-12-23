@@ -1,0 +1,135 @@
+{
+ "id": "B151-escupe-la-isotonica",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 6.0,
+   "n": 5,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    1.0,
+    0.026
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 5.8,
+   "n": 3,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.75,
+     1.838
+    ],
+    0.08,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 9.0,
+   "n": 3,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    1.0,
+    0.042
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 14.2,
+   "n": 4,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.95,
+     2.047
+    ],
+    0.131,
+    0.003
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 7.6,
+   "n": 3,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.85,
+     1.943
+    ],
+    0.195,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 10.0,
+   "n": 6,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.8,
+     1.89
+    ],
+    1.0,
+    0.001
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si estás bebiendo isotónica\nen los 10K, haz esto\nen su lugar.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Escúpela.",
+   "tam": 58,
+   "n": 3
+  },
+  {
+   "t": "Tu boca nota el azúcar\ny tu cerebro aprieta más.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "10 segundos en la boca\ny fuera.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Instantáneos 18",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Si estás bebiendo isotónica en los 10K, haz esto en su lugar.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nSuena raro, pero está estudiado: enjuagarte la boca con una bebida con azúcar puede ayudarte a rendir un poco más en esfuerzos de 30 a 75 minutos, como un 10K. Sin tragar nada.\n\nCómo hacerlo:\n• Un sorbo de isotónica, 10 segundos en la boca y escupe.\n• Repite en cada avituallamiento.\n• Va genial si el estómago te da guerra cuando corres rápido.\n• La mejora es pequeña: no sustituye a un buen desayuno.\n\n¿Corres más de 75-90 minutos? Entonces trágatela: ahí sí necesitas esos hidratos.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Metaanálisis de enjuagues con hidratos (2022), PMC9325805: efecto pequeño, 10 s, esfuerzos de 30-75 min."
+}

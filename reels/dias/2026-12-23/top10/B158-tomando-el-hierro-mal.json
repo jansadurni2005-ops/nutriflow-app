@@ -1,0 +1,135 @@
+{
+ "id": "B158-tomando-el-hierro-mal",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 720,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+   "clip": "c045",
+   "a": 3.8,
+   "n": 4,
+   "v": 0.65,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.68,
+     1.764
+    ],
+    0.352,
+    0.012
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 4.3,
+   "n": 4,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.3,
+     1.365
+    ],
+    0.5,
+    0.028
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+   "clip": "c091",
+   "a": 1.6,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.75,
+     1.838
+    ],
+    0.78,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 3.3,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.2,
+     1.26
+    ],
+    0.8,
+    0.063
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 6.2,
+   "n": 4,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.85,
+     1.943
+    ],
+    0.544,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 4.0,
+   "n": 6,
+   "v": 0.45,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.12,
+     1.176
+    ],
+    0.5,
+    0.16
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\ntomando el hierro mal\n(y ni siquiera te das cuenta).",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Con café, no.\nFrena su absorción.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Con zumo de naranja, sí.\nSe absorbe 4 veces más.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Y solo si te lo pide\nuna analítica.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 6",
+ "cta": "lee la descripción",
+ "gancho": "Probablemente estás tomando el hierro mal (y ni siquiera te das cuenta).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nEl hierro bajo es frecuente en corredores, sobre todo en mujeres. Y muchos toman la pastilla con el café del desayuno: justo lo que frena su absorción.\n\nEn un estudio con mujeres con déficit de hierro, tomarlo por la mañana con zumo de naranja lo multiplicó por 4 frente a tomarlo con café.\n\nCómo tomarlo:\n• Por la mañana, con zumo de naranja o un kiwi.\n• Café y té, al menos 1 hora después.\n• Lejos de los lácteos.\n• Si te sienta mal, dilo: hay otras formas de tomarlo.\n\n⚠️ No lo tomes por tu cuenta. Primero analítica (con ferritina) y que tu médico decida: de más también hace daño.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Hierro, zumo de naranja y café en mujeres con déficit: PubMed 37357807 (unas 4 veces más)."
+}

@@ -111,6 +111,8 @@ Vídeo de una prueba grabado desde la grada → clips con zoom que sigue a Jan, 
 
 ### Mezclas de varios clips (`dias/2026-12-22/mix15`, formato por defecto para volumen)
 Mismo motor: cada tramo lleva su `src` (original del Drive) y `fijo: [[zoom0, zoom1], x, y]`. Conserva HDR y Dolby Vision de cada clip; no se mezclan clips HDR y SDR. `mudo: true` = sin sonido (la canción la pone Jan). Los clips a 30 fps van siempre a `v: 1` (cámara lenta solo con los de 60).
+
+**Encuadre y texto (regla del 23/12):** el texto va pegado a la acción. `S(clip, inicio, pulsos, zoom, (x, y), en)` de `dias/2026-12-23/top10/guiones.py` coloca la coronilla (o los pies) de Jan a la altura `en` de la pantalla: texto a y=750 con la cabeza a 950, o texto a y=1200 con los pies a 1060. `"punch": 0.05` = golpe de zoom al cortar.
 1. `RAW=<originales> python3 dias/2026-12-22/mix15/guiones.py` → planes + `FICHAS.md`. Comprueba que el gancho es la plantilla literal y que da tiempo a leer.
 2. `python3 editor/scripts/previa_mezcla.py <salida> <clips_ligeros> plan.json ...` → tira por reel; avisa de márgenes, letra encogida y contraste menor de 3:1.
 3. `python3 editor/scripts/render_carrera.py <salida> plan.json ...`

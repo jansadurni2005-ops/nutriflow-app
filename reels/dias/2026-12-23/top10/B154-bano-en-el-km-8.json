@@ -1,0 +1,119 @@
+{
+ "id": "B154-bano-en-el-km-8",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1190,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 3.0,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 9.8,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.7,
+     1.785
+    ],
+    1.0,
+    0.781
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
+   "clip": "c074",
+   "a": 0,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.6,
+     1.68
+    ],
+    0.367,
+    0.365
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 8.6,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.8,
+     1.89
+    ],
+    0.0,
+    0.917
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.2,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.45,
+     1.522
+    ],
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Nadie habla de lo solitario\nque a veces puede sentirse\nbuscar un baño en el km 8.",
+   "tam": 58,
+   "n": 10
+  },
+  {
+   "t": "No es mala suerte.\nEs lo que cenaste.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "La noche antes, sin fritos\nni legumbres.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Y poca fibra.",
+   "tam": 58,
+   "n": 5,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Narrativa 15",
+ "cta": "lee la descripción",
+ "gancho": "Nadie habla de lo solitario que a veces puede sentirse buscar un baño en el km 8.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nA muchísimos corredores les pasa alguna vez. Y casi siempre se decide antes de salir de casa.\n\nLas 24 horas antes:\n• Fuera fritos y salsas pesadas.\n• Fuera legumbres, coles y mucha ensalada.\n• Lácteos, solo si sabes que te sientan bien.\n• Arroz, pasta o patata, con pollo, pescado o huevo.\n\nEl día de la carrera:\n• Desayuna 3 horas antes, lo de siempre.\n• Café con tiempo: también mueve el intestino.\n• Ningún gel ni bebida que no hayas probado.\n\nEtiqueta a quien siempre pregunta dónde está el baño 😅\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Molestias digestivas en corredores: PMC7288429, PMC6332635."
+}

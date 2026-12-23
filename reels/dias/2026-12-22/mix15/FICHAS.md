@@ -1,5 +1,7 @@
 # B136-B150 · 15 reels de nutrición, mezcla de clips (22/12/2026)
 
+> **23/12:** Jan se queda solo con B140, B137 y B144. El resto, sustituidos por B151-B160 (`dias/2026-12-23/top10`).
+
 Sustituyen a B121-B135. Color original (Dolby Vision; B141 es SDR porque su clip lo es). Sin sonido: añadir canción. Los 3 primeros, antes del 31 de diciembre.
 
 ## 01. B138-constante-en-navidad · 11.5 s
