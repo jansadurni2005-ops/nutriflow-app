@@ -1,0 +1,104 @@
+{
+ "id": "B189-5-desayunos-para-correr-mas-rapido",
+ "orden": 16,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 400,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "clip": "c102",
+   "a": 33.2,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+   "clip": "c046",
+   "a": 0.9,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+   "clip": "c060",
+   "a": 0.3,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+   "clip": "c095",
+   "a": 7.2,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 3.4,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 0.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "5 desayunos\npara correr\nmás rápido",
+   "tam": 76,
+   "n": 10,
+   "y": 400,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta · y «Homemade protein bars» · 11,5 M con 6.675 seguidores",
+ "gancho": "5 desayunos para correr más rápido",
+ "caption": "El mejor desayuno para correr lo elige el reloj: cuánto falta para que salgas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n1️⃣ Pan, plátano y miel → 1 hora antes\nUnos 72 g de hidratos y casi nada de grasa. El más rápido de todos.\n\n2️⃣ Pan con dátiles → 1 hora y media o 2 antes\nDos rebanadas y 4 dátiles son unos 100 g. Para tiradas largas.\n\n3️⃣ Açaí con frutos rojos, plátano y chocolate → 3 horas antes\nRico, pero con más fibra y algo de grasa. Necesita tiempo.\n\n4️⃣ Huevos con pan, arándanos y plátano → después de correr\n3 huevos son unos 18 g de proteína. Es el de recuperar, no el de salir.\n\n5️⃣ Tortitas de arroz con dátiles → 2-3 horas antes\n5 y 5 son unos 125 g. El de los días de muchos kilómetros.\n\n🔢 Tu cantidad\n• 3-4 horas antes: 1-3 g de hidratos por kilo. Con 65 kilos, de 65 a 195 g.\n• 1 hora antes: alrededor de 1 g por kilo.\n• 30 minutos: un plátano y ya.\n\n🧠 La regla que lo resume\nCuanto más cerca de salir, menos grasa, menos fibra y menos cantidad.\n\n💡 El detalle: no busques el desayuno perfecto. Elige dos que te sienten bien, uno para «voy con prisa» y otro para «tengo tiempo», y repítelos. El día de la carrera eliges el que ya conoces.\n\n¿Cuál es el tuyo? Dime el número.\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento."
+}

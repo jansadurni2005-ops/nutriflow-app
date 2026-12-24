@@ -1,0 +1,95 @@
+{
+ "id": "B178-nuevo-en-la-media-maraton",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0.3,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 12.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.9,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 2.9,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en la media\nmaratón, necesitas\nescuchar esto.",
+   "tam": 60,
+   "n": 7,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "No la corras\nsolo con agua.",
+   "tam": 60,
+   "n": 5,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Empieza a comer\nen el minuto 30.",
+   "tam": 60,
+   "n": 5,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y ensáyalo antes\nen tus tiradas.",
+   "tam": 60,
+   "n": 6,
+   "y": 470,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta)",
+ "gancho": "Si eres nuevo en la media maratón, necesitas escuchar esto.",
+ "caption": "Si tardas más de hora y media en tu media maratón, el desayuno solo se te queda corto.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧠 La cuenta\nTu depósito da para 90-120 minutos a ritmo alto. En dos horas de carrera, el final te pilla en la reserva. Ahí es donde se pierden los minutos.\n\n📅 2-3 días antes: hidratos en todas las comidas y menos fibra.\n\n🌅 3 horas antes: el desayuno de siempre. Ejemplo: 120 g de pan blanco, 2 cucharadas de miel y un plátano. Unos 120 g de hidratos.\n\n🏁 En carrera, según tu tiempo\n• 1h30: gel en el minuto 30 y en el 55. Salen 33 g por hora.\n• 2 horas: gel en el 30, 55 y 80. Salen 38 g por hora.\n• Más de 2 horas: suma otro sobre el 105.\nCon geles de 25 g. El objetivo es quedarse entre 30 y 60 g por hora. En los últimos 15 minutos ya casi no da tiempo a que haga efecto.\n\n💧 Cada gel, con unos sorbos de agua. Con isotónica a la vez es demasiado azúcar.\n\n💡 Lo que separa a quien llega bien\nEntrenar el estómago. Practicar dos semanas con hidratos corriendo redujo las molestias casi a la mitad en los estudios. Así que 2-3 tiradas largas con el mismo gel, a los mismos minutos.\n\nPon una alarma en el reloj. Comer por sensaciones es comer tarde.\n\n📚 Martinez y col., Sports Medicine, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #mediamaraton",
+ "fuente": "El Protocolo · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios)."
+}

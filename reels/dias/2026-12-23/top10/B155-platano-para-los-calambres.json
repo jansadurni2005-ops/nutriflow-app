@@ -1,0 +1,135 @@
+{
+ "id": "B155-platano-para-los-calambres",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 700,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+   "clip": "c071",
+   "a": 7.2,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.42,
+     1.491
+    ],
+    0.263,
+    0.009
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 3.0,
+   "n": 4,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.3,
+     1.365
+    ],
+    0.587,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 4.5,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    0.98,
+    0.016
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 4.0,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.6,
+     1.68
+    ],
+    0.393,
+    0.01
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 4.4,
+   "n": 4,
+   "v": 0.8,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.65,
+     1.732
+    ],
+    0.373,
+    0.008
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 23.6,
+   "n": 6,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.12,
+     1.176
+    ],
+    0.5,
+    0.095
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si estás comiendo plátanos\npara los calambres,\nhaz esto en su lugar.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Agua de pepinillos.",
+   "tam": 58,
+   "n": 3
+  },
+  {
+   "t": "En un estudio cortó el\ncalambre antes que el agua.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Y estira el músculo\nhasta que pase.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Instantáneos 18",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Si estás comiendo plátanos para los calambres, haz esto en su lugar.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nEl plátano es buenísimo para darte energía. Pero su potasio casi no cambia el de tu sangre en la hora siguiente: no te va a quitar un calambre.\n\nQué hacer si te da uno:\n1. Para y estira ese músculo, suave, hasta que afloje. Es lo que mejor funciona.\n2. Un trago de agua de pepinillos (unos 70 ml). En un estudio de laboratorio lo cortó unos 49 segundos antes que el agua. Se cree que es un reflejo de la boca, no las sales. Ojo: otro estudio no vio diferencia.\n3. Vuelve más suave.\n\nPara que no vuelva: casi siempre aparece con la fatiga. Entrena el ritmo de carrera y toma hidratos durante las tiradas largas.\n\n¿Te pasa mucho, también en reposo? Consúltalo. Y si tienes la tensión alta, cuidado con la sal del pepinillo.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Plátano y potasio: Miller 2012, PMC3499889. Pepinillos: Miller 2010, PubMed 19997012 (85 s frente a 134 s). Tratamiento: Miller 2022, PMC8775277 (estirar, grado A)."
+}

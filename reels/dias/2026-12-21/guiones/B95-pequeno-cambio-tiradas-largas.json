@@ -1,0 +1,50 @@
+{
+ "id": "B95-pequeno-cambio-tiradas-largas",
+ "formato": "basico",
+ "test_formato": "D · texto grande arriba",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c065.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 5.0,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este pequeño cambio\ntransforma tus\ntiradas *largas*.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 70,
+   "weight": 800,
+   "y": 407,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 571,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Este pequeño cambio transforma tus tiradas largas.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 5",
+ "estilo": "c065 (noche, camiseta roja, travelling, a 0,75) · texto grande arriba sobre el cielo oscuro",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nEl cambio: empezar a tomar hidrato de carbono durante la tirada antes de notar el bajón.\n\n• Lleva geles, bebida deportiva o dátiles.\n• Toma pequeñas cantidades de forma regular.\n• Añade agua y sales si hace calor.\n• Practícalo en cada tirada larga para que tu estómago se acostumbre.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

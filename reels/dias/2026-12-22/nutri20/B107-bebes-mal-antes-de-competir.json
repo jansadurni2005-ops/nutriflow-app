@@ -1,0 +1,146 @@
+{
+ "id": "B107-bebes-mal-antes-de-competir",
+ "orden": 19,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 640,
+ "segs": [
+  {
+   "a": 2.4,
+   "n": 5,
+   "v": 0.65,
+   "cab": 950,
+   "alto": [
+    540,
+    600
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "punch": 0.12,
+   "hit": 1
+  },
+  {
+   "a": 64.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 97.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 125.6,
+   "n": 4,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 3,
+   "t": "Probablemente bebes\n*mal* antes de competir\n(y ni te enteras)."
+  },
+  {
+   "tam": 86,
+   "n": 12,
+   "t": "Probablemente bebes\n*mal* antes de competir\n(y ni te enteras).",
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 6",
+ "cta": "lee la descripción",
+ "gancho": "Probablemente bebes mal antes de competir (y ni te enteras).",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nLo típico: no beber en toda la mañana y acabarse la botella justo antes de salir.\n\nMejor así:\n• Empieza al levantarte, a sorbos.\n• Bebe también con el desayuno.\n• Orina amarillo claro: vas bien.\n• Si hace calor o sudas mucho, suma algo de sal.\n\nBeber de más tampoco ayuda: barriga llena y visita al baño.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

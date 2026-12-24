@@ -1,0 +1,75 @@
+{
+ "id": "B198-pov-el-preentreno-mas-limpio",
+ "orden": 37,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+   "clip": "c046",
+   "a": 0.1,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+   "clip": "c043",
+   "a": 8.8,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 3.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "POV: te tomas el preentreno\nmás limpio que existe",
+   "tam": 60,
+   "n": 6,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Pan, dátiles\ny un café.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«POV: you take the cleanest pre-workout there is» · 3,9 M de visitas con 8.200 seguidores",
+ "gancho": "POV: te tomas el preentreno más limpio que existe",
+ "caption": "Lo que más notas de un preentreno es la cafeína. Un café también la lleva, y con pan y dátiles sumas gasolina.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🔎 Qué hace cada cosa\n• Café: unos 100 mg de cafeína. Hace que el mismo ritmo te cueste menos.\n• Pan (60 g): 30 g de hidratos.\n• 2 dátiles: unos 36 g más, de los rápidos.\nTotal: unos 66 g. Con 65 kilos, justo 1 g por kilo.\n\n⏱ El orden importa\n• 60-75 minutos antes: pan y dátiles.\n• 45-60 minutos antes: el café, que tarda en hacer efecto.\n• 10 minutos antes: un sorbo de agua y a calentar.\n\n🔢 ¿Cuánta cafeína?\nEn los estudios funciona con 3-6 mg por kilo. Con 65 kilos, 195-390 mg. Pero empieza por poco: hay a quien un café le basta y con dos va temblando. Más de 400 mg al día, no.\n\n❌ Cuándo no\n• Por la tarde-noche. Tomada seis horas antes de acostarte todavía empeora el sueño, y dormir te hace más rápido que cualquier café.\n• Si te acelera el corazón o el intestino en los entrenos.\n\n🧪 Si aun así usas uno de bote\nBusca la dosis exacta de cada cosa en la etiqueta y el sello Informed Sport. Si pone «mezcla patentada» sin cantidades, déjalo en la tienda.\n\n💡 El detalle: el café sin comida te despierta, pero no te llena el depósito. Sensación de energía y energía no son lo mismo.\n\n¿Café antes de entrenar: sí o no?\n\n📚 Guest y col., JISSN, 2021\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #cafeina #preentreno",
+ "fuente": "El Protocolo · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora."
+}

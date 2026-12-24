@@ -1,0 +1,119 @@
+{
+ "id": "B152-pis-rosa",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+   "clip": "c045",
+   "a": 0.2,
+   "n": 4,
+   "v": 0.6,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.58,
+     1.659
+    ],
+    0.282,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 6.9,
+   "n": 4,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.85,
+     1.943
+    ],
+    0.609,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 3.85,
+   "n": 4,
+   "v": 0.55,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.15,
+     1.208
+    ],
+    0.5,
+    0.101
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+   "clip": "c045",
+   "a": 3.8,
+   "n": 5,
+   "v": 0.65,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.68,
+     1.764
+    ],
+    0.352,
+    0.012
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 2.9,
+   "n": 6,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.22,
+     1.281
+    ],
+    0.777,
+    0.001
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad\nque nadie te cuenta sobre\nhacer pis rosa.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "No es sangre.\nEs remolacha.",
+   "tam": 58,
+   "n": 4
+  },
+  {
+   "t": "Su zumo puede ayudarte\na aguantar más.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Tómalo 2-3 horas antes\nde correr.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 3",
+ "cta": "lee la descripción",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre hacer pis rosa.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nSi has tomado remolacha y tu pis sale rosa, tranquilidad: es su color natural. Le pasa a más de 1 de cada 10 personas y es inofensivo.\n\n¿Y por qué la toman los corredores? Por sus nitratos: ayudan a gastar menos oxígeno al mismo ritmo. Se nota más en corredores populares que en la élite.\n\nCómo usarla:\n• En zumo, 2-3 horas antes de correr.\n• Ese día, sin enjuague bucal antibacteriano: frena su efecto.\n• Pruébala antes en un entreno: a algunas personas les suelta el estómago.\n\n⚠️ ¿Pis rosa o rojo sin haber comido remolacha, o que dura más de 2 días? Ve al médico.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Beeturia: StatPearls NBK537012 (10-14 %). Nitratos: revisión PMC7551808 (más efecto en menos entrenados)."
+}

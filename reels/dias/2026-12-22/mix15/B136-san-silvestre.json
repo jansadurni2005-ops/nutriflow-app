@@ -1,0 +1,78 @@
+{
+ "id": "B136-san-silvestre",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.35,
+   "n": 8,
+   "v": 0.68,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
+   "clip": "c074",
+   "a": 0,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 21.2,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "El error que todo\nprincipiante comete en\nla San Silvestre.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Comer mucho y salir\na correr a las 2 horas.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Come 3 o 4 horas antes.\nEl turrón, después.",
+   "tam": 58,
+   "n": 7,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Principiantes 7",
+ "cta": "lee la descripción",
+ "gancho": "El error que todo principiante comete en la San Silvestre.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nMuchas San Silvestres son por la tarde, justo después de una comida larga. Ahí se tuerce todo.\n\nCómo organizar el 31:\n• Desayuno: normal, con hidratos.\n• Comida: 3-4 horas antes de la salida. Arroz o pasta, algo de proteína, poca grasa y poca fibra.\n• Una hora antes: un plátano, si tienes hambre.\n• Cena, turrón y brindis: después, a disfrutar.\n\n¿La tuya es por la mañana? Desayuna 3 horas antes, algo que ya hayas probado.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

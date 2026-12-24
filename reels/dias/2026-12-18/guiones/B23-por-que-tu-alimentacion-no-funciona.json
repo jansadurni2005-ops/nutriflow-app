@@ -1,0 +1,62 @@
+{
+ "id": "B23-por-que-tu-alimentacion-no-funciona",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.5,
+ "shots": [
+  {
+   "src": "lib/c089.mp4",
+   "from": 0,
+   "dur": 2.75,
+   "clipStart": 9.3,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c089.mp4",
+   "from": 2.75,
+   "dur": 2.75,
+   "clipStart": 9.3,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Por qué tu alimentación\nno funciona\n(y cómo *arreglarlo*).",
+   "at": 0,
+   "until": 5.5,
+   "font": "sans",
+   "size": 62,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.5,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 600,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Por qué tu alimentación no funciona (y cómo arreglarlo).",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "boomerang c089 (estadio de día) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nPor qué no funciona:\n• Comes igual un día de descanso que un día de series.\n• Llegas a los entrenos sin haber comido lo suficiente.\n• Al terminar no recargas.\n\nCómo arreglarlo:\n• Ajusta el plato a la carga del día: más hidrato de carbono los días duros.\n• Antes de entrenar, algo fácil de digerir.\n• Después: hidrato + proteína + agua.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

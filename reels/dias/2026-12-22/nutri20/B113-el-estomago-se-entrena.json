@@ -1,0 +1,92 @@
+{
+ "id": "B113-el-estomago-se-entrena",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 60.0,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 640,
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 65.2,
+   "n": 2,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 94.4,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 126.8,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 6,
+   "v": 0.52,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "Nadie te dijo que\nel *estómago*\ntambién se entrena:"
+  },
+  {
+   "tam": 92,
+   "n": 4,
+   "t": "Come entrenando lo\nmismo que en carrera."
+  },
+  {
+   "tam": 100,
+   "n": 4,
+   "t": "Empieza con\n*poca cantidad*."
+  },
+  {
+   "tam": 92,
+   "n": 6,
+   "t": "Y llega a competir\n*sin sorpresas*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 19",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Nadie te dijo que el estómago también se entrena:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nSi los geles o el desayuno te sientan mal en carrera, quizá es que nunca los has entrenado.\n\nCómo hacerlo:\n• Usa en los entrenos lo mismo que tomarás el día de la carrera.\n• Empieza con poco y sube semana a semana.\n• Pruébalo a ritmo fuerte, no solo rodando suave.\n• Apunta qué te sienta bien y qué no.\n\nEl estómago se adapta, igual que las piernas.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

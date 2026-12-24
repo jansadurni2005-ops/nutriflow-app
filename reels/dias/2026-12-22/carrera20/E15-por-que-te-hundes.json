@@ -1,0 +1,185 @@
+{
+ "id": "E15-por-que-te-hundes",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 125.0,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 127.3,
+   "n": 4,
+   "v": 0.65,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 0.5,
+   "n": 6,
+   "v": 0.6,
+   "cab": 950,
+   "alto": [
+    520,
+    600
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "aud": "sub",
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.4,
+   "n": 2,
+   "v": 1,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.8,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 86,
+   "t": "Por qué *te hundes*\nal final (y cómo\narreglarlo):"
+  },
+  {
+   "n": 4,
+   "tam": 100,
+   "t": "A veces no son\nlas piernas.",
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 6,
+   "tam": 92,
+   "t": "Es lo que *no* comiste\nantes de salir."
+  },
+  {
+   "n": 7,
+   "tam": 100,
+   "t": "Come para la\n*última vuelta*.",
+   "cta": "comenta PROTOCOLO",
+   "pill": "VUELTA 5",
+   "vuelta": 5
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 9,
+ "plantilla": "Instantáneos 10",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi siempre te hundes al final, revisa dos cosas:\n\n1. El ritmo de salida. Si la primera parte es la más rápida, el final lo pagas.\n2. Lo que comes antes. En esfuerzos intensos tiras sobre todo de hidratos: si llegas con poco, se nota al final.\n\nPrueba esto: última comida con hidratos y con tiempo para digerir. Primero en un entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

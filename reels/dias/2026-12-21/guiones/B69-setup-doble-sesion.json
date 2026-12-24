@@ -1,0 +1,51 @@
+{
+ "id": "B69-setup-doble-sesion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c037.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 23.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *setup* que uso\npara entrenar dos\nveces al día.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 356,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 501,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "El setup que uso para entrenar dos veces al día.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 13",
+ "estilo": "c037 (halterofilia, sudadera roja) · texto negro sobre el techo blanco",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\n• Bolsa con la recarga de después de la primera sesión: algo con hidrato y algo con proteína.\n• Botella de agua que relleno durante el día.\n• Comida completa entre sesiones.\n• Snack fácil de digerir para antes de la segunda.\n\nTodo preparado la noche antes. Así no dependo de lo que encuentre.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,95 @@
+{
+ "id": "B206-cosas-raras-que-comen-los-runners",
+ "orden": 31,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+   "clip": "c052",
+   "a": 2.6,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1xVbViLz6D3updt9Vom-xJYBDktuzj9DJ__IMG_5090.MOV",
+   "clip": "c119",
+   "a": 0.2,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 5.4,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+   "clip": "c048",
+   "a": 8.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cosas raras que comemos\nlos runners (y funcionan):",
+   "tam": 60,
+   "n": 6,
+   "y": 480,
+   "estilo": "claro"
+  },
+  {
+   "t": "Nubes de azúcar.",
+   "tam": 60,
+   "n": 4,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "Pan con dátiles.",
+   "tam": 60,
+   "n": 3,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "Miel a cucharadas.",
+   "tam": 60,
+   "n": 5,
+   "y": 1225,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«5 disgusting things I did during my IRONMAN» · 16 M de visitas con 13.000 seguidores",
+ "gancho": "Cosas raras que comemos los runners (y funcionan):",
+ "caption": "Un corredor comiendo nubes en el km 20 no se ha vuelto loco. Está haciendo justo lo que toca.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧠 La lógica\nEn casa buscas fibra, proteína y grasa buena. Corriendo, durante un rato, buscas lo contrario: hidratos fáciles que salgan rápido del estómago. Por eso funcionan cosas que en una mesa parecen de cumpleaños.\n\n🍬 Cuánto es una ración (unos 30 g de hidratos)\n• Nubes de azúcar: 35-40 g\n• Miel: 2 cucharadas\n• Dátiles: 1 y medio de los grandes\n• Gominolas: 40 g\n• Pan blanco: 60 g\n\n⏱ Cómo usarlo\n• Menos de una hora: agua. No hace falta nada de esto.\n• De 60 a 150 minutos: una ración cada 30-60 minutos.\n• Más de dos horas y media: hasta 90 g por hora, mezclando glucosa y fructosa y con el estómago entrenado.\nSiempre con agua.\n\n✅ Para acertar\n• Algo que mastiques bien a tu ritmo. En suave, casi todo. En rápido, gel o bebida.\n• Porciones ya cortadas, en una bolsita.\n• Dos sabores. En la hora tres lo dulce cansa mucho.\n\n❌ Raro que NO funciona\nFrutos secos a puñados, media tableta de chocolate o barritas de proteína en plena tirada. Mucha grasa o proteína, poca gasolina.\n\n💡 El detalle: lo que decide no es si parece sano. Es cuánto hidrato lleva, cuánta grasa y cuánta fibra. Con esas tres cosas eliges tú.\n\n¿Qué es lo más raro que has comido corriendo? Quiero leerlo 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #comidarunner",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Nubes ~80 g y cereal de arroz con chocolate ~75-86 g de hidratos por 100 g (etiquetas). · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

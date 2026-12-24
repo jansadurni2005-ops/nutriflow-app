@@ -1,0 +1,49 @@
+{
+ "id": "B37-tip-infravalorado-recuperacion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c010.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 2.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este tip infravalorado\nmejora tu recuperación\ndesde esta *noche*.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 354,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 494,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Este tip infravalorado mejora tu recuperación desde esta noche.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 16",
+ "estilo": "c010 (pista de noche, secándose con la toalla)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEl tip: cuida la cena de los días de entreno.\n\n• Incluye hidrato de carbono para reponer lo gastado.\n• Añade proteína para recuperar.\n• Evita cenas muy copiosas o muy grasas justo antes de dormir.\n• Prioriza dormir: el descanso también es entrenamiento.\n\nRecuperar bien hoy es rendir mejor mañana.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

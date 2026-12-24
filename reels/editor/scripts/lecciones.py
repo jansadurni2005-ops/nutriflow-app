@@ -1,0 +1,2040 @@
+"""Descripciones que ENSEÑAN (Jan, 23/12: «que dentro de cada descripción aprendan el máximo, que vean que soy muy bueno haciendo lo que hago»).
+Cada una es una mini clase: una 1ª línea que ya enseña algo, el porqué, los números con un ejemplo de 65 kg, cómo hacerlo y el detalle que casi nadie cuenta.
+PROTOCOLO sale dos veces y en corto (tras la 1ª línea y al final). Límite de Instagram: 2.200 caracteres.
+LECCIONES[id] = (tema de descripcion.DENTRO, 1ª línea, clase, referencias que se ven, hashtags extra, comprobación interna)
+Datos: El Protocolo (Jan) y los estudios de FUENTES. Raciones para sumar: pan 60 g = 30 g de hidratos (Protocolo); plátano 25; dátil medjool 18; tortita de arroz 7; cucharada de miel 17; 100 g de arroz crudo 78; 100 g de pasta cruda 73; huevo 6 g de proteína; huevo frito 6,8 g de grasa.
+  python3 lecciones.py   -> reescribe las descripciones de los planes de LECCIONES y comprueba la longitud"""
+import glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from descripcion import DENTRO, TAGS
+
+CORTO = {'geles': 'los geles km a km para maratón', 'hidratos': 'cuántos hidratos comer cada día', 'agua': 'el test para saber cuánto sudas', 'horario': 'qué comer según tu horario',
+         'proteina': 'cuánta proteína necesitas', 'suplementos': 'los 5 suplementos que sí funcionan'}
+
+FUENTES = {
+    'carga': 'Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock).',
+    'burke': 'Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo.',
+    'estomago': 'de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.',
+    'intestino': 'Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).',
+    'dosis': 'Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.',
+    'rebote': 'Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento.',
+    'higado': 'PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja.',
+    'cafeina': 'Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora.',
+    'creatina': 'Hultman 1996, J Appl Physiol: 3 g/día, +20 % en 28 días, igual que con carga; vuelve al punto de partida ~30 días después de dejarla. Antonio 2021, JISSN (PMC7871530): agua los primeros días, creatinina, riñón sano. Forbes 2023, JISSN (PMC10132248): cambios de ritmo y sprint final. Otras formas no superan al monohidrato: PMC8912867. Vegetarianos responden más: pubmed 14600563, 12432177. Resistencia pura sin mejora clara: pubmed 36877404.',
+    'calambres': 'Garrison 2020, Cochrane CD009402: ningún ensayo de magnesio en calambres por ejercicio. Nelson y Churilla 2016 (pubmed 27159592): fatiga neuromuscular; estirar es lo que mejor corta uno. Magnesio: EFSA 2015 (350/300 mg). Alimentos: USDA (garbanzos 48 mg/100 g, pan integral 23 mg/rebanada). Suplemento: SCF/BfR, diarrea como efecto límite por encima de 250 mg/día.',
+    'gasto': 'Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio.',
+    'reds': 'Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento.',
+    'plato': 'Athlete\'s Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM).',
+    'agua': 'Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal.',
+    'previo': 'Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today\'s Dietitian).',
+    'cafe': 'Killer 2014, PLoS One (PMC3886980): 50 hombres que ya tomaban café; en cantidad moderada hidrata parecido al agua.',
+    'muro': 'Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32.',
+    'reparto': 'Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo.',
+    'sudor': 'Baker 2016, J Sports Sci (pubmed 26070030): 506 deportistas, media 35,9 mmol/l de sodio en sudor (~825 mg/l), de 18,2 a 70,8 (~420-1.630 mg/l).',
+    'comida': 'Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici.',
+    'ayunas': 'Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto.',
+    'nitrato': 'Shannon 2022, consenso de expertos, Sports Med (PMC9474378): 8-16 mmol, última dosis 2-4 h antes; menos efecto en muy entrenados. Enjuague: Govoni 2008 (pubmed 18793740). 1 mmol = 62 mg.',
+    'bicarbonato': 'Grgic 2021, posición ISSN (PMC8427947): 0,2-0,3 g/kg, 60-180 min antes, esfuerzos de 30 s a 12 min; molestias digestivas, menos a ~180 min y con comida rica en hidratos. El bicarbonato es un 27 % sodio.',
+    'sales': 'Sodio durante el ejercicio: revisión sistemática de la Univ. de Monash (un solo estudio con mejora) y Veniamakis 2022 (PMC8955583).',
+    'datil': 'Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).',
+    'nubes': 'Nubes ~80 g y cereal de arroz con chocolate ~75-86 g de hidratos por 100 g (etiquetas).',
+    'turron': 'Turrón de Jijona/Alicante: ~46 % hidratos, 29-31 % grasa, 13 % proteína (Distribución y Consumo, MAPA 2006).'}
+
+LECCIONES = {
+'B168': ('horario', '2 tortitas de arroz, 2 dátiles y 1 cucharada de miel: unos 65 g de hidratos en dos minutos.', """🧠 Por qué funciona
+• Casi todo son hidratos, lo que más gastas cuando aprietas.
+• Lleva muy poca grasa y poca fibra, que son las que retrasan la digestión.
+• La miel y el dátil mezclan glucosa y fructosa. Entran por vías distintas del intestino, así que se absorben mejor juntas.
+
+⏱ Cuánto, según el tiempo que te quede
+• 1 hora: la ración entera. Con 65 kilos es 1 g de hidratos por kilo.
+• 30 minutos: la mitad.
+• 10 minutos: un dátil o la cucharada de miel, con un sorbo de agua.
+• 3 horas: se queda corto. Haz una comida completa.
+
+🏃 Cuándo la necesitas
+• Series, tirada larga o más de una hora: sí.
+• Rodaje suave de 40 minutos y ya has comido hace poco: te la puedes ahorrar.
+
+💡 El detalle que casi nadie cuenta
+A algunas personas, el azúcar media hora antes les da flojera en los primeros minutos. Es un bajón de azúcar pasajero y casi nunca afecta al rendimiento. Si te pasa, tómala justo antes de salir o calentando.
+
+Pruébala primero en un entreno, nunca el día de la carrera.
+
+📚 Jeukendrup y Killer, 2010""", '', ('rebote', 'dosis')),
+
+'B163': ('horario', 'Ninguna de estas 5 comidas es mala. Justo antes de correr, todas te frenan.', """1️⃣ Fritos y embutido graso. La grasa es lo que más tarda en salir del estómago.
+2️⃣ Legumbres. Su fibra fermenta y da gases, justo cuando más se te mueve el intestino.
+3️⃣ Ensalada grande. Mucho volumen, mucha fibra y casi nada de energía.
+4️⃣ Queso curado, nata y salsas. Con poca cantidad ya es mucha grasa.
+5️⃣ Picante. Puede dar ardor, y corriendo se nota el doble.
+
+🧠 Qué pasa dentro
+Al correr, la sangre se va a las piernas y al intestino le llega menos. Lo que está a medio digerir se queda ahí, botando contigo. Entre el 30 y el 50 % de los deportistas de resistencia tiene molestias de este tipo.
+
+🔁 Cámbialas por
+• Frito → a la plancha o al horno.
+• Legumbre → arroz, pasta o patata.
+• Ensalada → un poco de verdura cocida.
+• Queso curado → pavo o huevo cocido.
+• Salsa de nata → tomate.
+
+⏱ ¿Y cuándo sí? Después de entrenar, o el día que descansas. Las legumbres y la verdura te hacen falta: solo cambia la hora.
+
+💡 Encuentra TU culpable
+Una semana, tres notas en el móvil: qué comiste, cuántas horas antes y cómo fue el estómago (del 1 al 5). Suele ser uno o dos alimentos, no diez.
+
+¿Cuál te la ha jugado a ti?
+
+📚 de Oliveira y col., Sports Medicine, 2014""", '', ('estomago',)),
+
+'B169': ('hidratos', 'Tu depósito de hidratos da para unos 90-120 minutos a ritmo alto. Si sales a medias, mucho menos.', """🧠 Por qué te hundes
+De grasa tienes reservas para horas, pero da energía despacio. Para ir rápido mandan los hidratos, y se guardan en dos sitios:
+• En el músculo: mueven las piernas.
+• En el hígado: mantienen el azúcar en sangre, que es lo que alimenta la cabeza.
+Por eso en una pájara fallan las piernas y también las ganas.
+
+✅ Cómo salir con el depósito lleno
+• 3-4 horas antes: 1-3 g de hidratos por kilo. Con 65 kilos, 100 g de arroz (en crudo) y un plátano ya son unos 100 g.
+• 30-60 minutos antes: un plátano o una tostada con miel.
+• Si pasas de la hora: 30-60 g de hidratos por hora, desde el minuto 30.
+• Al acabar: hidratos y proteína.
+
+🆘 Si ya te ha dado
+1. Baja el ritmo.
+2. Toma 30 g de hidratos rápidos: un gel o medio litro de isotónica.
+3. Dale 10-15 minutos.
+Te levanta para llegar a casa, pero no rellena el depósito. Por eso se come antes.
+
+💡 El detalle: los hidratos no se guardan para siempre. Lo que comiste el domingo ya no está el miércoles si has entrenado en medio. Se rellena cada día, según lo que gastas.
+
+Etiqueta a quien sale siempre sin comer 😅""", '', ()),
+
+'B161': ('previa', 'La cena de antes de la carrera cuenta menos que lo que comes los dos días de antes.', """🧠 Por qué
+El músculo se llena en un día entero, no en una cena. Un plato gigante a las diez de la noche solo te da mala noche.
+• Media o maratón: 2-3 días subiendo hidratos, hasta 8-10 g por kilo al día. Con 65 kilos, 520-650 g.
+• 10K o menos: come normal. Tu depósito ya te llega de sobra.
+
+🍽 La cena, con medidas
+• Arroz o pasta: 100 g en crudo.
+• Pollo o pescado blanco: 120-150 g. O 2 huevos.
+• Verdura: poca y cocida.
+• Pan blanco y un plátano.
+• Pronto, para acostarte con el estómago tranquilo.
+
+❌ Hoy no
+• Fritos, nata y quesos curados: digestión lenta.
+• Legumbres, integral y ensalada grande: gases mañana.
+• Picante y alcohol: peor sueño y peor estómago.
+• Lo que no hayas cenado nunca antes de entrenar. El japonés nuevo, otro día.
+
+💡 Dos cosas que asustan y son buena señal
+• Pesas algo más: cada gramo de hidrato se guarda con 3-4 g de agua. Es depósito lleno.
+• Te notas lleno. Se pasa. Para que sea menos, reparte en 4-5 comidas en vez de 2 enormes.
+
+Haz un ensayo: cena esto antes de tu próxima tirada larga y apunta cómo te sienta.
+
+📚 Bussau y col., 2002""", '', ('carga',)),
+
+'B170': ('proteina', 'Esa «suerte» son seis cosas que se hacen los días que nadie mira.', """1️⃣ Desayunar con proteína: 25-30 g. Es la comida en la que casi todo el mundo se queda corto. Ejemplo: 2 huevos, pavo y un yogur.
+
+2️⃣ Hidratos y proteína en el mismo plato. Unos rellenan el depósito, la otra repara el músculo.
+
+3️⃣ Fuerza, 2 días por semana, aunque lo tuyo sea correr. Es lo que aguanta tus piernas cuando subes kilómetros.
+
+4️⃣ Merendar 1-2 horas antes de las series. Llegar con seis horas sin comer es regalar el entreno.
+
+5️⃣ Comer al acabar: hidratos y 20-40 g de proteína. Sin correr al vestuario: tienes margen de 1-2 horas.
+
+6️⃣ Dormir 7-9 horas. El entreno rompe, el sueño arregla. No hay batido que lo cambie.
+
+🧮 Tu número de proteína
+Tu peso × 1,6-1,8 g. Con 65 kilos: 105-117 g al día, en 4 tomas de unos 30 g.
+Mejor así que casi todo de golpe en la cena.
+
+💡 Cómo empezar sin agobiarte
+No cambies las seis a la vez. Elige la más fácil para ti y repítela dos semanas. Cuando salga sola, suma la siguiente. En tres meses las tienes todas.
+
+¿Cuál te falta a ti? Dime el número.""", '', ()),
+
+'B165': ('hidratos', 'Mismo entreno, menos hidratos: en un estudio con marchistas de élite, los que los quitaron no mejoraron nada.', """🔎 El estudio
+Tres semanas de entreno duro. Los que comían muchos hidratos mejoraron un 6,6 % en 10 km. Los que casi los eliminaron, nada.
+
+🧠 Por qué
+Sin hidratos quemas más grasa, sí. Pero la grasa pide más oxígeno para ir al mismo ritmo. O sea: el mismo esfuerzo te lleva más despacio.
+
+🔢 Cuántos necesitas al día
+• Descanso o suave: 3-5 g por kilo.
+• 1 hora de entreno: 5-7 g por kilo.
+• 1-3 horas duras: 6-10 g por kilo.
+
+🍽 Qué son 520 g (65 kilos, día de tirada larga)
+• Desayuno: 120 g de pan, 2 cucharadas de miel y un plátano → 120 g
+• En la tirada: 2 geles → 50 g
+• Comida: 120 g de arroz en crudo, pan y fruta → 140 g
+• Merienda: 4 tortitas de arroz con mermelada y un plátano → 80 g
+• Cena: 120 g de pasta en crudo, pan y fruta → 130 g
+
+Parece mucho porque casi nadie lo cuenta. Prueba a sumarlo un día: lo normal es quedarse corto.
+
+💡 El detalle: el error contrario también existe. Ese mismo corredor, en descanso, necesita unos 260 g. La mitad. Se come según lo que toca ese día.
+
+📚 Burke y col., Journal of Physiology, 2017""", '', ('burke',)),
+
+'B176': ('previa', 'La fibra es buenísima casi todo el año. Los dos días antes de una carrera, no.', """🧠 Qué hace la fibra
+No la digieres: llega entera al intestino, retiene agua, da volumen y fermenta. Un martes cualquiera, perfecto. Corriendo fuerte, con menos sangre en el intestino y botando 160 veces por minuto, acaba en gases o buscando un baño.
+
+🔁 Cambia esto 24-48 horas antes
+• Pan integral → pan blanco
+• Arroz y pasta integrales → blancos
+• Ensalada → calabacín o zanahoria cocidos, sin piel
+• Manzana con piel → plátano maduro
+• Legumbres → patata o arroz
+• Granola → cereales de maíz
+
+✅ Un día entero de ejemplo
+• Desayuno: pan blanco con miel, plátano y yogur.
+• Comida: arroz con pollo y zanahoria cocida.
+• Merienda: tortitas de arroz con mermelada.
+• Cena: pasta con tomate y pescado blanco.
+
+💡 Tres detalles de profesional
+• No la quites toda la semana: tu intestino la necesita para funcionar bien.
+• ¿Te cuesta ir al baño? Baja la fibra solo el último día y bebe bien.
+• Ensáyalo antes de una tirada larga. Cada intestino es un mundo.
+
+Y al cruzar la meta, toda la ensalada que quieras 🥗
+
+¿A quién le ha pasado lo del baño en plena carrera? 😅
+
+📚 de Oliveira y col., Sports Medicine, 2014""", '', ('estomago',)),
+
+'B172': ('horario', 'Cuánto esperar para correr depende de cuatro cosas: grasa, fibra, cantidad y ritmo.', """⏱ Guárdate la tabla
+• 3-4 horas: plato completo. 1-3 g de hidratos por kilo, algo de proteína y poca grasa. Ejemplo: 100 g de arroz (en crudo) con pollo.
+• 1-2 horas: 2 tostadas con miel, o yogur con plátano.
+• 30-60 minutos: 2 tortitas de arroz con miel, un plátano o 2 dátiles.
+• 5-10 minutos: un gel o una cucharada de miel, con agua.
+
+🧠 Qué alarga la espera
+1. Grasa: es lo que más retrasa el estómago.
+2. Fibra: integral, legumbre, verdura cruda.
+3. Cantidad: medio plato sale antes que uno entero.
+4. Sólido: lo líquido sale antes. ¿No te entra nada? Bébetelo.
+
+🏃 Y el ritmo manda
+Para un rodaje suave puedes esperar menos. Para series necesitas más margen: cuanto más fuerte corres, menos sangre le llega al estómago.
+
+💡 Encuentra tu tiempo en 3 semanas
+• Semana 1: come lo de siempre y espera lo que dice la tabla.
+• Semana 2: recorta 20-30 minutos, solo en rodajes suaves.
+• Semana 3: si va bien, recorta otra vez. Si repite o pesa, vuelve atrás.
+Ese es tu número. Apúntalo: el día de la carrera se usa ese, no el de tu amigo.
+
+¿Cuánto esperas tú?""", '', ('estomago',)),
+
+'B178': ('geles', 'Si tardas más de hora y media en tu media maratón, el desayuno solo se te queda corto.', """🧠 La cuenta
+Tu depósito da para 90-120 minutos a ritmo alto. En dos horas de carrera, el final te pilla en la reserva. Ahí es donde se pierden los minutos.
+
+📅 2-3 días antes: hidratos en todas las comidas y menos fibra.
+
+🌅 3 horas antes: el desayuno de siempre. Ejemplo: 120 g de pan blanco, 2 cucharadas de miel y un plátano. Unos 120 g de hidratos.
+
+🏁 En carrera, según tu tiempo
+• 1h30: gel en el minuto 30 y en el 55. Salen 33 g por hora.
+• 2 horas: gel en el 30, 55 y 80. Salen 38 g por hora.
+• Más de 2 horas: suma otro sobre el 105.
+Con geles de 25 g. El objetivo es quedarse entre 30 y 60 g por hora. En los últimos 15 minutos ya casi no da tiempo a que haga efecto.
+
+💧 Cada gel, con unos sorbos de agua. Con isotónica a la vez es demasiado azúcar.
+
+💡 Lo que separa a quien llega bien
+Entrenar el estómago. Practicar dos semanas con hidratos corriendo redujo las molestias casi a la mitad en los estudios. Así que 2-3 tiradas largas con el mismo gel, a los mismos minutos.
+
+Pon una alarma en el reloj. Comer por sensaciones es comer tarde.
+
+📚 Martinez y col., Sports Medicine, 2023""", '#mediamaraton', ('intestino',)),
+
+'B171': ('hidratos', 'Cargar hidratos no va de una cena gigante. Son sumas pequeñas durante todo el día.', """🔢 Cuánto
+El día antes de una tirada larga, 6-8 g de hidratos por kilo. Con 65 kilos: 390-520 g.
+
+➕ Sumas fáciles (gramos de hidratos)
+• 2 tortitas de arroz: 15
+• 1 cucharada de miel: 17
+• 1 vaso de zumo: 20
+• 1 plátano: 25
+• 2 rebanadas de pan (60 g): 30
+• 2 dátiles grandes: 35
+Una de cada, repartidas en el día, son unos 140 g extra sin tocar tus platos.
+
+🧠 Por qué repartir gana
+• Mucho volumen de golpe te deja pesado y durmiendo mal.
+• En 4-5 tomas pequeñas entra más sin darte cuenta.
+• La tortita de arroz es la reina de esto: hidratos sin apenas fibra ni grasa. Llena poco y suma.
+
+✅ Las otras tres reglas del día
+• Menos fibra y menos grasa que un día normal.
+• Bebe a sorbos, no dos litros por la noche.
+• Cena conocida, normal y pronto.
+
+💡 Dos detalles
+• Si mañana la báscula sube, es agua: cada gramo de hidrato se guarda con 3-4. Vas a usarla.
+• ¿Tirada de una hora suave? No hace falta nada de esto. Come normal.
+
+Mándaselo a quien corre contigo mañana 🏃""", '', ('carga',)),
+
+'B164': ('geles', 'Si te hundes al final, muchas veces el fallo estuvo horas antes. Revisa estos 5.', """1️⃣ Cenar poco
+→ Que el arroz, la pasta o la patata sean medio plato.
+
+2️⃣ Salir con un café y ya
+Mientras duermes, el hígado gasta cerca del 40 % de sus reservas.
+→ 3 horas antes, desayuno. Con 1 hora, un plátano o una tostada con miel.
+
+3️⃣ Tomar el primer gel cuando ya tienes hambre
+→ Minuto 30, y luego uno cada 20-30. Con alarma.
+
+4️⃣ Solo agua en más de hora y media
+→ 30-60 g de hidratos por hora y algo de sodio (300-700 mg por litro).
+
+5️⃣ Comer lo mismo todos los días
+→ Descanso: 3-5 g de hidratos por kilo. Tirada larga: 6-10 g. Con 65 kilos puedes pasar de 260 a 520 g. El doble.
+
+🧮 Ejemplo: tirada de 2 horas
+3 geles de 25 g y 250 ml de isotónica: 90 g, unos 45 g por hora. Justo en el centro.
+
+💡 ¿Cuál es el tuyo? Mira CUÁNDO te hundes
+• Antes de la hora: suele ser cena, desayuno o salir demasiado rápido.
+• Pasada la hora y media: suele ser que no comes corriendo.
+• Casi todas las semanas, a cualquier hora: comes poco para lo que entrenas.
+
+Dime tu número 👇""", '', ('higado',)),
+
+'B173': ('geles', '15 km a 5:30 son 1 hora y 22 minutos. Se aguantan comiendo antes de necesitarlo.', """🧮 El plan para esos 15 km
+• Minuto 30: 25-30 g de hidratos.
+• Minuto 55: otros 25-30 g.
+Son unos 40 g por hora, dentro de lo recomendado (30-60 g por hora si pasas de 60 minutos).
+
+🧠 Por qué antes de tener hambre
+Lo que comes tarda un rato en llegar de la boca al músculo. Cuando notas el bajón, ese bocado llega tarde: ya estás corriendo en reserva.
+
+🍬 Qué son 30 g de hidratos
+• 1 gel (mira la etiqueta: suelen llevar 20-30 g).
+• 40 g de gominolas.
+• 1 plátano grande y 2 dátiles.
+• Medio litro de isotónica.
+• 60 g de pan.
+
+✅ Cómo hacerlo sin que te siente mal
+• A bocados pequeños, en 3-4 minutos.
+• Con sorbos de agua, no con isotónica a la vez.
+• Aprovecha una bajada o un tramo fácil.
+• Empieza con la mitad y sube cada semana.
+
+💡 El detalle: el estómago se entrena, igual que las piernas. Lo que hoy te pesa, en unas semanas de práctica te entra solo.
+
+¿Vas suave y tardas menos de una hora? Con agua te basta.
+
+¿Qué llevas tú en el bolsillo? 👇""", '', ('dosis', 'intestino')),
+
+'B179': ('suplementos', 'La cafeína no llena el depósito: te tapa el cansancio. Y muchos la toman cuando ya no sirve.', """🧠 Cómo funciona
+Al correr se acumula adenosina, que le dice al cerebro «estás cansado». La cafeína se sienta en su sitio y ese aviso no llega. El mismo ritmo te parece más fácil.
+
+🔢 Cuánta
+• 3-6 mg por kilo. Con 65 kilos, empieza por unos 200 mg.
+• Más no es mejor: con 9 mg por kilo suben los efectos malos y no rindes más.
+• Tope: 400 mg sumando todo el día. Un café, unos 100 mg (varía mucho). En el gel, mira la etiqueta.
+
+⏱ Cuándo
+• 10K y media: 45-60 minutos antes de salir.
+• Maratón: antes de salir, o en los geles del km 15 y 25. El del km 35 hace su pico cuando ya has cruzado la meta.
+
+💡 Lo que casi nadie te dice
+• Los hidratos siguen bajando aunque no lo notes. Cafeína sin comer es ir en reserva con la luz tapada.
+• No a todos les hace lo mismo: en parte es genética. Si te da taquicardia o te manda al baño, no es para ti.
+• Tomada 6 horas antes de dormir todavía empeora el sueño. Si entrenas a las ocho, piénsatelo.
+
+Pruébala en 2-3 entrenos fuertes antes de una carrera. Embarazo o problemas de corazón: pregunta antes a tu médico.
+
+📚 Guest y col., JISSN, 2021 · Drake y col., 2013""", '', ('cafeina',)),
+
+'B162': ('horario', 'Mientras duermes, tu hígado gasta cerca del 40 % de sus reservas. El desayuno va de eso.', """✅ Si tienes 3 horas
+1-3 g de hidratos por kilo. Con 65 kilos, por ejemplo:
+• 120 g de pan blanco, 2 cucharadas de miel y un plátano: unos 120 g.
+• Algo de proteína: yogur, pavo o un huevo.
+
+✅ Si tienes 1 hora
+• Un plátano, o una tostada con miel. Y ya.
+
+✅ Si tienes 15 minutos
+• Medio plátano o un gel, y empieza a comer antes: hacia el minuto 20-30.
+
+❌ Qué evitar
+• Salir solo con un café: te despierta, pero no te da energía.
+• Bacon, queso curado o medio aguacate: la grasa se queda horas en el estómago.
+• Integral, avena en cantidad y fruta con piel: fibra que se nota en el km 12.
+• Estrenar algo ese día.
+
+☕ El café, bien usado
+Si lo tomas siempre, adelante. A mucha gente le activa el intestino: tómalo con tiempo de pasar por el baño ANTES de salir.
+
+🥤 ¿No te entra nada recién levantado?
+Bébetelo: un zumo con una cucharada de miel, o isotónica. Lo líquido sale antes del estómago.
+
+💡 El detalle que más vale
+Cada tirada larga es un ensayo. Desayuna lo mismo y a la misma hora que el día de tu carrera, 3 o 4 veces. Ese día no habrá nada que decidir.
+
+📚 El 40 %: revisión en Nutrients, 2020""", '', ('higado',)),
+
+'B174': ('proteina', 'Correr gasta cerca de 1 kcal por kilo y kilómetro: 10 km con 65 kilos son unas 650. Normal que tengas hambre.', """🧠 Por qué llega de golpe y tarde
+Tras un entreno fuerte, la hormona del hambre (grelina) baja un poco durante un rato. Acabas y no te apetece nada. Horas después vuelve todo junto, y suele pillarte delante de la nevera.
+
+✅ Cómo adelantarte
+• En las 2 horas de después: hidratos y 20-40 g de proteína, aunque no tengas hambre. Un bocadillo de tortilla de 3 huevos ya son unos 25 g.
+• ¿No te entra sólido? Yogur con plátano y miel, o un batido.
+• Proteína en cada comida, 25-40 g: repara y sacia.
+• Merienda los días de series y de tirada, 1-2 horas antes.
+• Los días duros, más hidratos que los suaves. Si comes igual todos los días, el hambre se acumula.
+
+🚨 Cuándo el hambre avisa de algo más
+Hambre a todas horas, más cansancio, más resfriados y peor sueño: comes poco para lo que entrenas. Más fuerza de voluntad no lo arregla. Más comida sí.
+
+💡 El detalle: el hambre del día SIGUIENTE a la tirada larga también es normal. Sigues reponiendo. Ese día no es para compensar comiendo menos, es parte del entreno.
+
+Etiqueta a quien siempre tiene hambre 😅""", '', ('gasto', 'reds')),
+
+'B166': ('proteina', 'De 30 a 50 km por semana gastas unas 1.300 kcal más. Si comes igual, ese hueco sale de ti.', """🧮 La cuenta (65 kilos)
+20 km más × 65 kilos = 1.300 kcal a la semana. Son unas 190 al día: un plátano y un yogur. Parece nada, pero semana tras semana se nota.
+
+🧠 De dónde recorta tu cuerpo
+Si el hueco se alarga, de lo que no es urgente: recuperación, defensas, hormonas y huesos. Sigues entrenando, pero ya no mejoras.
+
+🚨 Señales de que comes poco
+• Cansancio que no se va con un día libre.
+• Duermes peor.
+• Te resfrías cada dos por tres.
+• Molestias que no se curan.
+• Se te va la regla o te baja la libido.
+• Entrenas más y corres igual.
+
+✅ Qué subir, en este orden
+1. Hidratos antes y después de entrenar. Es donde antes se nota.
+2. Una merienda los días fuertes.
+3. Proteína: 1,6-1,8 g por kilo al día, en tomas de 25-40 g.
+
+💡 El detalle que cambia el diagnóstico
+Mucha gente cree que está sobreentrenada. El Comité Olímpico recomienda descartar primero que no estés comiendo poco: los síntomas son casi los mismos.
+
+Si has perdido la regla o encadenas lesiones de hueso, ve al médico. Eso no se arregla con un batido.
+
+¿Cuántas de esas señales tienes tú?
+
+📚 Consenso del COI sobre RED-S, 2023""", '', ('gasto', 'reds')),
+
+'B177': ('horario', '3 huevos fritos llevan unos 20 g de grasa. Gran desayuno, mal compañero para salir en media hora.', """🧠 Qué pasa
+La grasa le dice al estómago que vaya despacio. Sales a correr, la sangre se va a las piernas y ese plato se queda a medias. Lo notas como peso, ardor o náuseas.
+
+🔁 El mismo desayuno, según la hora
+• 3-4 horas antes: entero. Huevos, tostadas, arándanos y plátano.
+• 2 horas antes: 1 huevo cocido, tostadas y plátano.
+• 1 hora antes: tostada con miel y medio plátano. Sin huevos.
+• 30 minutos antes: solo el plátano, o 2 dátiles.
+• Al volver: entero otra vez. Los 3 huevos dan unos 19 g de proteína para reparar, y el pan y la fruta recargan.
+
+✅ Regla para cualquier plato
+Antes de correr, hazte tres preguntas:
+1. ¿Lleva mucha grasa?
+2. ¿Lleva mucha fibra?
+3. ¿Es mucha cantidad?
+Tres noes: tienes vía libre. Con cada sí, dale más tiempo.
+
+Haz la prueba con lo que sueles tomar tú. El aguacate, la crema de cacahuete y la granola sorprenden a mucha gente: sanísimos, y lentos.
+
+💡 El detalle: hacerlos cocidos ayuda menos de lo que crees. Cada yema ya lleva unos 5 g de grasa. Lo que cambia todo es cuántos comes y a qué hora.
+
+¿Qué desayunas tú antes de correr? 👇""", '', ('estomago',)),
+
+'B180': ('agua', 'La isotónica es comida líquida: medio litro lleva unos 30 g de hidratos y sal. Úsala cuando toque eso.', """✅ Cuándo sí
+• Más de 60-90 minutos.
+• Mucho calor o mucho sudor.
+• Dos entrenos el mismo día.
+
+❌ Cuándo te sobra
+• Rodaje suave de menos de una hora: agua.
+• Junto con el gel: demasiado azúcar de golpe. El gel, con agua.
+
+🔢 Cuánto
+• Fresco o suave: 400-500 ml por hora.
+• Calor o fuerte: 600-800 ml por hora.
+• A sorbos cada 10-15 minutos, no medio bidón de un trago.
+• Que lleve 300-700 mg de sodio por litro. Está en la etiqueta.
+
+🧂 ¿Cercos blancos en la camiseta? Sudas salado: puedes necesitar 1.000 mg por litro o más.
+
+🏠 La casera
+1 litro de agua, 60 g de azúcar, 1,5 g de sal y zumo de limón. Salen 30 g de hidratos por medio litro y unos 600 mg de sodio.
+
+💡 Mide cuánto sudas (1 hora)
+Pésate sin ropa antes y después. Kilos perdidos + litros bebidos = lo que sudas por hora. Pierdes 0,8 kg y bebiste 0,5 litros: sudas 1,3 litros.
+
+⚠️ Y al revés: si acabas pesando MÁS que al salir, has bebido de más. Diluye el sodio de la sangre, y eso sí es peligroso.
+
+📚 Consenso internacional de hiponatremia, 2015""", '', ('agua',)),
+
+'B175': ('hidratos', 'No te faltan recetas. Te falta un plato que cambie según lo que entrenas ese día.', """🍽 Tu plato, por partes
+• Día suave o descanso: ½ verdura, ¼ hidrato, ¼ proteína.
+• Día normal (1 hora): más o menos un tercio de cada.
+• Día fuerte o tirada: ½ hidrato, ¼ proteína, ¼ verdura.
+Es la misma idea que usan con deportistas olímpicos en Estados Unidos. Sin pesar nada.
+
+📋 Un día fuerte, listo para copiar
+🌅 Yogur con fruta, avena y crema de cacahuete.
+🍽 Ñoquis, arroz o pasta, con pollo y ensalada.
+🥖 Tostadas con aceite y dátiles, 1-2 horas antes de entrenar.
+🌙 Patata o arroz, pescado o huevos, y verdura.
+
+🛒 La compra que te quita de pensar
+Elige cada semana:
+• 3 hidratos: arroz, pasta, patata.
+• 3 proteínas: huevos, pollo, pescado (o tofu y legumbre).
+• 3 verduras: las que te gusten.
+Son 27 platos distintos con 9 cosas en la nevera.
+
+💡 Tres detalles que marcan la diferencia
+• Cambia el hidrato, no la proteína: esa va igual todos los días, 25-40 g por comida.
+• Cocina arroz y patata para dos días. Cuando llegas con hambre, gana lo que ya está hecho.
+• La ensalada enorme, lejos del entreno.
+
+¿Qué comida del día te cuesta más? 👇
+
+📚 Athlete's Plate, Universidad de Colorado""", '', ('plato',)),
+
+'B167': ('horario', 'Comes a las dos, entrenas a las ocho y en medio nada. Puede que tus series no salgan por eso.', """🧠 Qué pasa en esas 6 horas
+Lo que comiste ya está digerido y guardado. Llegas sin energía reciente, te cuesta entrar en ritmo y la última serie se te hace eterna. La gente lo llama «hoy no tenía el día».
+
+🥪 La merienda que lo arregla
+1-2 horas antes, 30-60 g de hidratos y poca grasa:
+• 2 tostadas con miel: unos 45 g.
+• Yogur, plátano y una cucharada de miel: unos 45 g.
+• Bocadillo pequeño de pavo: unos 40 g.
+• Plátano y 2 tortitas de arroz con mermelada: unos 50 g.
+
+⏱ ¿Solo te quedan 30 minutos? Un plátano o 2 dátiles.
+
+🎒 ¿Sales directo del trabajo? Deja en la mochila cosas que no necesitan nevera: plátano, dátiles, tortitas de arroz, una barrita.
+
+🧪 Compruébalo tú
+Dos semanas, la misma sesión de series: una sin merienda y otra con ella. Compara la ÚLTIMA serie con la primera. Si se acercan más, ya sabes qué era.
+
+🌙 ¿Y la cena, si acabas a las nueve y media?
+Hidratos y proteína, sin miedo a la hora. Lo que cuenta es el total del día, y mañana entrenas con lo que cenes hoy.
+
+💡 El detalle: esto va para series y tiradas. Si es un rodaje suave de 40 minutos, no hace falta.
+
+¿A qué hora entrenas tú?""", '', ()),
+
+'B181': ('suplementos', '¿Magnesio para los calambres de correr? No hay ni un ensayo clínico que demuestre que funciona.', """🔎 Qué se sabe
+Una revisión Cochrane de 2020 buscó ensayos de magnesio en calambres por ejercicio. No encontró ni uno.
+
+🧠 Entonces, ¿por qué te dan?
+La explicación con más apoyo es la fatiga: el músculo se cansa y el nervio se queda «encendido». Por eso salen al final y a ritmos que no entrenas.
+
+✅ Qué hacer
+• Cuando te da: para y estira ese músculo hasta que afloje. Es lo que mejor lo corta.
+• En carrera: no salgas más rápido de lo que has entrenado.
+• En casa: fuerza de gemelo e isquios, 2 días por semana.
+• Antes: hidratos suficientes. Vacío te fatigas antes.
+
+🔢 Cuánto magnesio necesitas
+Unos 350 mg al día si eres hombre y 300 si eres mujer. Con comida:
+• 30 g de pipas de calabaza: unos 150 mg.
+• 30 g de almendras: unos 80 mg.
+• Un plato de garbanzos (170 g cocidos): unos 80 mg.
+• 2 rebanadas de pan integral: unos 45 mg.
+Ya son 355. Sin bote.
+
+💡 ¿Cuándo sí tiene sentido?
+Si te falta de verdad, y eso lo dice un profesional viendo tu dieta y tu caso. Dato útil: en suplemento, si te pasas de dosis, puede dar diarrea. Mala idea antes de correr.
+
+Si te lo ha pautado tu médico, sigue con él.
+
+📚 Garrison y col., Cochrane, 2020 · Nelson y Churilla, 2016""", '', ('calambres',)),
+
+'B137': ('geles', 'Un gel con medio litro de isotónica: más de 50 g de azúcar de golpe. Ahí empiezan los problemas.', """🧠 Por qué sienta mal
+Tu intestino absorbe unos 60 g de glucosa por hora. Lo que no entra se queda dentro y atrae agua: hinchazón, náuseas o baño.
+
+🔢 Cuántos hidratos por hora
+• Menos de 60 minutos: 0. Con agua vale.
+• De 1 hora a 2 y media: 30-60 g.
+• Más: hasta 90 g, con geles que mezclen glucosa y fructosa (2:1). Usan vías distintas y cabe más.
+
+⏱ Tu reloj
+• Primer gel: minuto 30.
+• Después: uno cada 20-30 minutos.
+• Con alarma. Si esperas a tener hambre, vas tarde.
+
+💧 Con cada gel, unos sorbos de agua: 150-250 ml. La isotónica, en otro momento.
+
+🔍 Lo que hay que mirar en la etiqueta
+1. Gramos de hidratos, no los del sobre.
+2. Si lleva cafeína.
+3. Si pone que no necesita agua. Entonces, sigue el envase.
+
+💡 ¿Te falta o te sobra?
+• Bajón, piernas vacías, mal humor: te falta.
+• Eructos, hinchazón, náuseas: te sobra gel o te falta agua.
+
+🏋️ Y se entrena: practicar dos semanas redujo las molestias casi a la mitad en los estudios. Dos o tres tiradas largas con TU gel antes de la carrera.
+
+📚 Jeukendrup, 2014 · Martinez y col., 2023""", '', ('dosis', 'intestino')),
+
+'B140': ('previa', 'Para un 10K no hace falta cargar hidratos. Hace falta no fastidiarla las últimas 24 horas.', """🧠 Por qué
+Tu depósito da para 90-120 minutos a ritmo alto. Un 10K cabe dentro. Lo que lo estropea son los nervios, la intensidad y un estómago con algo que no conoce.
+
+📅 Tu plan
+• La semana: come como siempre.
+• El día antes: hidratos en todas las comidas, menos fibra y menos grasa. Cena conocida.
+• 3 horas antes: desayuno probado, 1-2 g de hidratos por kilo. Ejemplo: 2 tostadas grandes con miel y un plátano, unos 80 g.
+• 45-60 minutos antes: café, solo si ya lo tomas entrenando.
+• En la salida: último pis y a sorbos. Beberte medio litro ahí solo te hará parar.
+
+🏁 Durante
+• Menos de una hora: nada. Ni gel ni isotónica.
+• Más de una hora: un gel hacia el minuto 30, con agua, si ya lo has probado.
+
+🥪 Después: hidratos y 20-40 g de proteína en las 2 horas siguientes.
+
+🎭 El ensayo general
+Unos 10 días antes, en tu entreno más fuerte: misma hora, mismo desayuno, mismas zapatillas, mismo café. Si todo va bien, copia y pega el día D.
+
+💡 El detalle: lo que regalan en la feria del corredor se prueba el lunes. Nunca la víspera.
+
+Guárdatelo para la semana de tu carrera.""", '#10k', ('carga', 'estomago')),
+
+'B144': ('suplementos', 'La creatina no te da más kilómetros. Te da más chispa cuando toca cambiar de ritmo.', """🧠 Qué hace
+En esfuerzos de pocos segundos, el músculo tira de una reserva rapidísima: la fosfocreatina. Con más creatina, esa reserva es mayor y se rellena mejor entre series.
+
+🔎 Qué dicen los estudios, sin adornos
+• Series, cuestas, fuerza y sprint final: ayuda.
+• Rodaje largo a ritmo estable: no hay una mejora clara.
+
+🔢 Cómo tomarla
+• 3-5 g al día, todos los días. También los de descanso.
+• La hora da igual. Con agua, yogur o lo que quieras.
+• Sin fase de carga: con 3 g al día llenas el músculo en unas 4 semanas. Con carga llegas antes, al mismo sitio.
+• Monohidrato, el de siempre. Las versiones caras no han demostrado ser mejores.
+
+⚖️ Lo que nadie te avisa
+• Al principio puedes pesar un poco más: es agua. No la empieces a dos semanas de tu carrera. Mejor lejos de competir.
+• Si comes poca carne y pescado, seguramente la notes más.
+• En la analítica puede subir la creatinina sin que pase nada. Dile a tu médico que la tomas.
+• Si la dejas, en un mes vuelves al punto de partida.
+
+En personas sanas, a dosis normales, no hay pruebas de que dañe el riñón. Si tienes un problema renal, pregunta antes.
+
+📚 Hultman, 1996 · Antonio, 2021 · Forbes, 2023""", '', ('creatina',)),
+
+'B182': ('horario', 'En 10 km no te quedas sin depósito. Te hunde el menú de las tres, o llegar con seis horas sin comer.', """⏱ El 31, hora a hora (si corres por la tarde)
+• Desayuno: normal. Pan con miel, fruta y lo de siempre.
+• 3-4 horas antes: arroz o pasta (100 g en crudo), 120 g de pollo o pescado blanco, pan y un plátano. Son unos 130 g de hidratos.
+• 1 hora antes: 2 tortitas de arroz con miel, o medio plátano.
+• Café, si lo tomas siempre: 45-60 minutos antes.
+• Durante: agua si tienes sed. Para menos de una hora no necesitas geles.
+
+❌ Lo que mejor dejas para la cena
+• Marisco con salsas, fritos y embutido: la grasa sale muy despacio del estómago.
+• Turrón justo antes: casi un tercio es grasa.
+• Legumbres y ensalada grande: gases con el dorsal puesto.
+• El vino del mediodía.
+
+🧠 Por qué
+Tu depósito de hidratos da para unos 90-120 minutos a ritmo alto. Un 10K no lo vacía. No hace falta cargar: hace falta salir con el estómago tranquilo.
+
+💡 El detalle que casi nadie cuenta
+La cena de Nochevieja es tu recuperación. Proteína del plato principal, pan o patata, y agua entre copa y copa. Y las uvas también son hidratos 🍇
+
+¿Corres este año? Dime ciudad y hora de salida.""", '#sansilvestre #10k', ('estomago',)),
+
+'B183': ('proteina', '¿Vuelves a entrenar en menos de 8 horas? Come ya. ¿Es mañana? Tienes más margen del que te han contado.', """🧠 Qué necesita tu cuerpo al parar
+1️⃣ Hidratos, para rellenar el depósito.
+2️⃣ Proteína, para reparar: 20-40 g en las dos horas siguientes.
+3️⃣ Líquido: 1,25-1,5 litros por cada kilo que hayas perdido sudando.
+4️⃣ Dormir. Sin eso, lo demás se queda a medias.
+
+🍽 Tres platos que lo cumplen
+• 100 g de arroz en crudo, 120 g de pollo y fruta.
+• 2 tostadas grandes, 4 huevos y un plátano.
+• Bocadillo de atún y un vaso de leche con cacao, si no tienes hambre.
+
+⏱ Si doblas sesión el mismo día
+1-1,2 g de hidratos por kilo cada hora, las primeras horas. Con 65 kilos: 65-78 g por hora. Un plátano, pan con miel y una isotónica te lo solucionan.
+
+❌ Qué evitar
+• Solo un batido de proteína: repara, pero no rellena.
+• Solo una ensalada: ni repara ni rellena.
+• No comer hasta la noche porque «no me entra nada». Bebe la comida: leche, yogur líquido, zumo.
+• La cerveza como única bebida.
+
+💡 El detalle: cuanto más duro fue el entreno, menos hambre tendrás justo al acabar. Pasa mucho. No esperes a que llegue: ponte la comida delante.
+
+📚 Schubert, 2014 (hambre después del ejercicio)""", '#recuperacion', ('gasto',)),
+
+'B184': ('horario', 'Una serie fuerte tira sobre todo de hidratos. Si llegas vacío, la cuarta ya no sale como la primera.', """⏱ Qué comer según el tiempo que te quede
+• 3 horas: comida completa. Arroz o pasta, pollo o pescado, poca verdura.
+• 1-2 horas: pan con miel y un plátano. Unos 70 g de hidratos.
+• 30 minutos: un plátano, o dos dátiles.
+• 10 minutos: un sorbo de isotónica o una cucharada de miel.
+
+❌ Qué evitar
+• Legumbres, ensalada grande o pan muy integral en la comida de ese día: la fibra se queda ahí, fermentando.
+• Frutos secos a puñados, aguacate o queso curado en la merienda: mucha grasa.
+• La barrita de proteína como merienda. Suele llevar pocos hidratos, y hoy tocan hidratos.
+• Llegar con seis horas sin comer.
+
+🧠 ¿Por qué en las series molesta más que en un rodaje?
+Cuanto más aprietas, menos sangre le llega al intestino. Lo que en un trote no notas, en un 400 sale disparado.
+
+☕ El extra: cafeína 45-60 minutos antes. Un café son unos 100 mg. Si entrenas a las ocho de la tarde, piénsatelo: te puede costar el sueño.
+
+💡 El detalle
+¿Náuseas en las series? Antes de culpar a la forma, mira la hora de tu última comida fuerte. Pásala a 3 horas antes y deja solo algo ligero cerca. Pruébalo dos semanas.
+
+📚 de Oliveira, Sports Medicine, 2014""", '#series #atletismo', ('estomago', 'cafeina')),
+
+'B185': ('horario', 'A las 6:30 nadie digiere un desayuno de hotel. Y tampoco te hace falta.', """🧠 Qué ha pasado mientras dormías
+El hígado ha gastado cerca del 40 % de sus reservas. El músculo no: sigue tan lleno como lo dejaste anoche. Por eso tu desayuno empieza en la cena.
+
+✅ Según lo que toque a las 7
+• Rodaje suave de menos de una hora: agua y a correr. Si te apetece, medio plátano.
+• Series o ritmo: 20-30 minutos antes, un plátano o una tostada con miel. Entre 25 y 45 g de hidratos.
+• Tirada de más de hora y media: lo mismo y, desde el minuto 30, 30-60 g de hidratos por hora.
+
+❌ Qué evitar a esa hora
+• Huevos, aguacate o tostada con mucho aceite: sanísimos, pero lentos.
+• Cereales integrales y fruta con piel: fibra que se despierta en el km 3.
+• Estrenar algo que no hayas probado.
+
+🍽 La noche de antes
+80-100 g de arroz o pasta en crudo y 120 g de pollo o pescado. Es el truco que hace que madrugar funcione.
+
+🍳 Al volver
+Ahora sí, el desayuno bueno: pan, huevos y fruta, con 25-30 g de proteína.
+
+💡 El detalle: ¿no te entra nada sólido? Bébetelo. Medio vaso de zumo o de isotónica cuenta igual que la tostada.
+
+¿Eres de las 7 de la mañana o de las 9 de la noche?""", '#madrugar', ('higado', 'dosis')),
+
+'B186': ('agua', 'Beber un litro justo antes de salir no te hidrata mejor. Solo te hace parar en el primer árbol.', """🔢 Cuánto y cuándo
+• 2-4 horas antes: 5-10 ml por kilo. Con 65 kilos, entre 325 y 650 ml.
+• Última media hora: solo sorbos, si tienes sed.
+Así te da tiempo a absorberla y a pasar por el baño.
+
+✅ Qué beber
+• Agua, casi siempre.
+• Isotónica, si hace mucho calor o vas a pasar de hora y media.
+• Café, si ya lo tomas. En un estudio con 50 bebedores habituales hidrató igual que el agua. Lo de que deshidrata, a esas dosis, no se sostiene.
+
+❌ Qué evitar
+• Un litro de golpe al salir de casa.
+• Gel e isotónica a la vez: mucho azúcar junto.
+• Una bebida energética que no hayas probado entrenando.
+• Alcohol la noche de antes.
+
+🚽 Cómo saber si vas bien
+Mira el color del pis unas horas antes. Pajizo claro: perfecto. Color zumo de manzana: bebe algo más. Transparente como el agua: puedes parar.
+
+💡 El detalle que casi nadie cuenta
+Beber de más también es un problema. Demasiada agua diluye el sodio de la sangre, y eso sí es peligroso. Más no es mejor.
+
+Haz la prueba en tu próxima tirada: medio litro dos horas antes y luego, sorbos.
+
+📚 Academy of Nutrition, Dietitians of Canada y ACSM, 2016 · Killer, 2014""", '#hidratacion', ('previo', 'cafe', 'agua')),
+
+'B187': ('hidratos', 'Entrenar más y comer igual también cuenta como comer poco. Tu cuerpo avisa antes de romperse.', """1️⃣ Vas a peor entrenando lo mismo. Ritmos que salían solos ahora cuestan.
+
+2️⃣ Te lesionas una y otra vez. Sobre todo si es hueso: una fractura por estrés no es mala suerte.
+
+3️⃣ Te pones malo cada dos por tres. Y cada resfriado dura más.
+
+4️⃣ Duermes mal, estás irritable y piensas en comida todo el día.
+
+5️⃣ Se te va la regla, o te desaparece el deseo. No es «normal porque entreno mucho». Es motivo de consulta.
+
+🧠 Qué está pasando
+Cuando no llega energía para todo, el cuerpo recorta: hormonas, huesos, defensas, recuperación. Y sigues entrenando con las sobras.
+
+🔢 Hazte la cuenta
+Correr gasta cerca de 1 kcal por kilo y kilómetro. Con 65 kilos y 40 km por semana, unas 370 kcal más cada día. Eso es una merienda de verdad: pan con miel, un plátano y un vaso de leche.
+
+✅ Por dónde empezar esta semana
+• Desayuna siempre, también el día de descanso.
+• Merienda antes de entrenar.
+• Hidratos en la comida y en la cena.
+• No dejes pasar toda la tarde sin comer después de una tirada.
+
+💡 El detalle: antes de culpar al sobreentrenamiento, hay que descartar esto. Se confunden muchísimo.
+
+¿Te reconoces en dos o más? Habla con tu médico y con un dietista-nutricionista.
+
+📚 Consenso del Comité Olímpico Internacional, 2023""", '#reds', ('reds', 'gasto')),
+
+'B188': ('geles', 'La maratón no te espera en el km 30. La preparas dos días antes y con el primer gel.', """1️⃣ Una cena gigante en vez de dos días.
+El músculo se llena en 24-48 horas, no en un plato. Dos o tres días a 8-10 g de hidratos por kilo. Con 65 kilos, 520-650 g al día.
+
+2️⃣ Estrenar algo.
+El gel de la feria, el desayuno del hotel, la isotónica de la organización. Si no lo has probado en una tirada, hoy no existe.
+
+3️⃣ Tomar el primer gel cuando ya vas mal.
+Tarda en hacer efecto. El primero, entre el km 5 y el 7. Después, uno cada 5 km.
+
+4️⃣ Gel con isotónica.
+Demasiado azúcar junto. El gel, con agua: 150-250 ml en cada avituallamiento.
+
+5️⃣ Llevar los geles justos.
+A 60 g por hora, son unos 7. Lleva uno de más: alguno se cae siempre.
+
+🧠 Por qué importa tanto
+Tu depósito da para 90-120 minutos a ritmo alto. Una maratón dura el doble o más. Un modelo publicado en 2010 calculó que más de 2 de cada 5 corredores se quedan casi sin hidratos.
+
+✅ Tu lista para la semana de antes
+• Plan de geles escrito en la mano o en el dorsal.
+• Desayuno decidido: 3 horas antes, el de tus tiradas.
+• Menos fibra y menos grasa las últimas 48 horas.
+
+💡 El detalle: ensaya el plan entero en tres tiradas largas. A la tercera ya no tienes que pensar.
+
+📚 Rapoport, 2010 · Bussau, 2002""", '#maraton', ('muro', 'carga', 'dosis')),
+
+'B189': ('horario', 'El mejor desayuno para correr lo elige el reloj: cuánto falta para que salgas.', """1️⃣ Pan, plátano y miel → 1 hora antes
+Unos 72 g de hidratos y casi nada de grasa. El más rápido de todos.
+
+2️⃣ Pan con dátiles → 1 hora y media o 2 antes
+Dos rebanadas y 4 dátiles son unos 100 g. Para tiradas largas.
+
+3️⃣ Açaí con frutos rojos, plátano y chocolate → 3 horas antes
+Rico, pero con más fibra y algo de grasa. Necesita tiempo.
+
+4️⃣ Huevos con pan, arándanos y plátano → después de correr
+3 huevos son unos 18 g de proteína. Es el de recuperar, no el de salir.
+
+5️⃣ Tortitas de arroz con dátiles → 2-3 horas antes
+5 y 5 son unos 125 g. El de los días de muchos kilómetros.
+
+🔢 Tu cantidad
+• 3-4 horas antes: 1-3 g de hidratos por kilo. Con 65 kilos, de 65 a 195 g.
+• 1 hora antes: alrededor de 1 g por kilo.
+• 30 minutos: un plátano y ya.
+
+🧠 La regla que lo resume
+Cuanto más cerca de salir, menos grasa, menos fibra y menos cantidad.
+
+💡 El detalle: no busques el desayuno perfecto. Elige dos que te sienten bien, uno para «voy con prisa» y otro para «tengo tiempo», y repítelos. El día de la carrera eliges el que ya conoces.
+
+¿Cuál es el tuyo? Dime el número.""", '#desayuno', ('estomago', 'rebote')),
+
+'B190': ('horario', 'La merienda no es un capricho: es lo último que comes antes de entrenar.', """1️⃣ 2 tortitas de arroz y 2 dátiles: unos 50 g de hidratos. Ideal 1 hora antes.
+
+2️⃣ Una tostada grande con 2 dátiles: unos 65 g. Mejor 90 minutos antes.
+
+3️⃣ Bol de fruta con chocolate: 2 horas antes o más. Tiene fibra y algo de grasa.
+
+4️⃣ Bocadillo de plátano y miel: unos 72 g. Para series o tirada larga.
+
+5️⃣ 3 tortitas con una cucharada de miel: unos 38 g. Cuando solo tienes media hora.
+
+🔢 ¿Cuánto te toca a ti?
+Una hora antes, alrededor de 1 g de hidratos por kilo. Con 65 kilos, 65 g. ¿Rodaje suave y corto? Con la mitad te sobra.
+
+❌ Parecen meriendas de deportista, pero aquí no
+• Un puñado grande de frutos secos: mucha grasa, pocos hidratos.
+• Solo un batido de proteína: hoy no toca reparar, toca gasolina.
+• Un café a secas: te despierta, no te alimenta.
+
+🎒 Para que pase de verdad
+Déjala preparada por la mañana. Tortitas, dátiles y plátano aguantan todo el día en la mochila, sin nevera.
+
+💡 El detalle que casi nadie cuenta
+A algunas personas les da un pequeño bajón de azúcar si comen dulce 30-60 minutos antes. Casi nunca empeora el rendimiento. Si te pasa, tómalo justo antes de calentar.
+
+Guárdatelo para el próximo día de series 📌
+
+📚 Jeukendrup y Killer, 2010""", '#merienda', ('rebote',)),
+
+'B191': ('hidratos', 'Lo que cenas esta noche ya es parte del entreno de mañana por la mañana.', """🧠 Por qué
+Durante la noche, el hígado gasta cerca del 40 % de sus reservas. El músculo, no. Lo que le metas en la cena sigue ahí cuando suena el despertador.
+Si mañana corres temprano, el desayuno llega tarde. La cena, no.
+
+🍽 El plato, con medidas
+• 80-100 g de arroz, pasta o cuscús en crudo.
+• 120 g de pollo, 130 g de pescado o 3-4 huevos.
+• Verdura cocida. Un puñado, no una montaña.
+• Pan y fruta si vienes de entrenar.
+
+🔁 Cámbialo según lo que toque mañana
+• Series o tirada larga: el plato entero y pan.
+• Rodaje suave: con 60 g de arroz vas bien.
+• Descanso: más verdura y menos hidratos. Proteína, la misma.
+
+❌ Tres cenas que se notan en la pista
+• Ensalada y a dormir: mañana sales a medio llenar.
+• Pizza y fritos a las once: digestión pesada y peor noche.
+• Nada, porque «he llegado tarde»: la peor de las tres.
+
+🌙 El extra de quien entrena fuerte
+30-40 g de proteína antes de dormir (requesón, yogur, leche) ayudan a reparar durante la noche.
+
+💡 El detalle: no hace falta que sea caliente ni bonito. Arroz de bolsa, lata de atún y tomate son cuatro minutos y cumplen con todo.
+
+¿Qué cenas hoy? Te digo si le falta algo 👇
+
+📚 Revisión sobre glucógeno del hígado y ejercicio, 2020""", '#cena', ('higado',)),
+
+'B192': ('hidratos', 'El plato de un día de descanso y el de un día de 20 km no pueden ser el mismo plato.', """🔢 Hidratos al día (con 65 kilos)
+• Descanso o suave: 3-5 g por kilo → 195-325 g
+• 1 hora de entreno: 5-7 g por kilo → 325-455 g
+• 1-3 horas duras: 6-10 g por kilo → 390-650 g
+
+🍚 Traducido a arroz (en crudo, por comida)
+• Descanso: 60 g.
+• 1 hora: 90 g.
+• Tirada larga: 120 g, y además pan.
+Lo demás del plato casi no cambia: tu proteína y tu verdura. Solo se mueve el arroz.
+
+🧠 Por qué
+Al subir kilómetros gastas más hidratos cada día. Si no los repones, mañana empiezas con el depósito a medias. Pasado, un poco menos. Tres semanas después dices que estás «plano».
+
+✅ Cómo subir sin acabar harto de arroz
+• Añade una comida más en vez de platos enormes.
+• Alterna: pasta, patata, pan, cuscús, ñoquis.
+• Bebe una parte: zumo o leche con cacao.
+• En tiradas de más de hora y media, come durante. Eso también suma.
+
+💡 El detalle que casi nadie cuenta
+El día clave no es solo el de la tirada. Es también el de antes, que es cuando llenas, y la comida de después, que es cuando repones. Tres comidas alrededor de cada entreno largo y lo tienes hecho.
+
+¿Cuántos kilómetros haces por semana? Te leo 👇""", '#arroz', ('burke', 'plato')),
+
+'B193': ('hidratos', '60 g de pan llevan los mismos hidratos que un gel. Y al gel no le tienes miedo.', """🔎 Las cuentas
+• 60 g de pan: unos 30 g de hidratos.
+• 1 gel: entre 25 y 30.
+• 1 barra entera de 250 g: unos 125.
+
+Con 65 kilos y una hora de entreno, necesitas entre 325 y 455 g al día. Ni con una barra entera llegas a la mitad.
+
+🧠 Qué pasa cuando lo quitas
+No quitas «pan». Quitas la forma más fácil de llegar a tus hidratos. Y como a casi nadie le da por doblar el arroz, el depósito baja. Y lo notas en el ritmo.
+
+📊 En un estudio con marchistas de élite, tras tres semanas de entreno duro, los que comían muchos hidratos mejoraron un 6,6 % en 10 km. Los que casi los quitaron, nada.
+
+✅ Qué pan y cuándo
+• Antes de correr: blanco. Menos fibra, digestión más rápida.
+• El resto del día: integral o de masa madre, el que más te guste.
+• Dos días antes de una carrera larga: blanco otra vez.
+• Al acabar: el que haya, con huevos, atún o pavo.
+
+❌ Lo que sí te frena
+Miedo a cenar pan, tostadas de «solo una y finita» y llegar a las series con una ensalada.
+
+💡 El detalle: haz la prueba. Dos semanas con pan en tres comidas y apunta tus ritmos. No me creas a mí, mira tu reloj.
+
+📚 Burke, Journal of Physiology, 2017""", '#pan', ('burke',)),
+
+'B194': ('horario', 'La última serie no sale por orgullo. Sale por lo que merendaste a media tarde.', """🧠 Qué pasa dentro
+A ritmo de series tiras sobre todo de hidratos. Las primeras salen con lo que haya. Las últimas dependen de cuánto habías guardado. Por eso el entreno se te cae siempre en el mismo sitio.
+
+⏱ Tu merienda, según la hora
+• Entrenas a las 18:00 → merienda a las 16:30
+• A las 19:30 → a las 18:00
+• A las 21:00 → a las 19:30 y cena al volver
+
+🔢 Cuánto
+• 1-2 horas antes: alrededor de 1 g de hidratos por kilo. Con 65 kilos: un bocadillo pequeño con miel y un plátano.
+• ¿Solo media hora? Un plátano o dos dátiles.
+
+🎒 Aguantan en la mochila
+Plátano, dátiles, tortitas de arroz, pan con mermelada. Sin nevera y sin excusas.
+
+❌ Los clásicos que no cuentan
+• «Me tomé un café.»
+• «Comí bien al mediodía.» Hace seis horas.
+• «Un puñado de almendras.» Grasa y poca gasolina.
+
+📝 Hazlo medible
+Mismo entreno, dos semanas. Una sin merendar y otra merendando. Apunta el tiempo de la primera y de la última serie. Si la diferencia entre las dos se hace pequeña, ya sabes de qué era.
+
+💡 El detalle: si llegas con hambre, llegas tarde. Pon una alarma. Suena ridículo y es lo que mejor funciona.
+
+¿A qué hora entrenas tú? 👇""", '#series #merienda', ('dosis', 'rebote')),
+
+'B195': ('hidratos', 'Una cucharada de miel son unos 17 g de hidratos: más de medio gel, en el armario de tu cocina.', """🧠 Por qué le tienes miedo
+Porque te han repetido que el azúcar es malo. Y en el sofá, a todas horas, no es la mejor idea. Pero corriendo la historia cambia: tu músculo la gasta casi según entra.
+
+Además, la miel mezcla glucosa y fructosa. Cada una entra por una puerta distinta del intestino, así que juntas se absorben mejor.
+
+⏱ Cuándo te hace correr mejor
+• 1 hora antes: dos rebanadas de pan con una cucharada. Unos 47 g de hidratos.
+• Justo antes de salir: una cucharada y un sorbo de agua.
+• Durante, en tiradas de más de hora y media: en el bidón.
+• Al acabar: con leche, yogur o pan.
+
+🏠 Tu isotónica en 1 minuto
+500 ml de agua, 2 cucharadas de miel, una pizca de sal y limón. Unos 34 g de hidratos, parecido a un gel. Agítala bien y pruébala antes en un rodaje.
+
+❌ Cuándo no
+• Rodaje suave de 40 minutos y recién comido: no te hace falta.
+• A cucharadas toda la tarde sin moverte.
+• Si tienes diabetes, consulta antes con tu médico.
+
+💡 El detalle: el problema de la mayoría de corredores que entrenan fuerte no es un poco de miel antes de las series. Es llegar a las series sin nada.
+
+¿Miel, mermelada o dátiles? 👇
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#miel', ('dosis',)),
+
+'B196': ('geles', 'Dos ingredientes, una olla y sin horno: cada barrita lleva casi los hidratos de un gel.', """📝 Receta (10 barritas)
+• 200 g de nubes de azúcar
+• 130 g de cereales de arroz con chocolate
+• 1 cucharadita de mantequilla o aceite, para que no se pegue
+
+👨‍🍳 Cómo se hace
+1️⃣ Funde las nubes a fuego bajo, sin parar de remover.
+2️⃣ Fuera del fuego, echa los cereales y mezcla rápido.
+3️⃣ Aplasta todo en un molde con papel de horno.
+4️⃣ Una hora de reposo, corta 10 trozos y envuélvelos uno a uno.
+
+🔢 Qué lleva cada una
+Unos 26 g de hidratos, casi sin grasa ni fibra. Calculado con unos 80 g de hidratos por cada 100 g de nubes y de cereales: mira tu etiqueta.
+
+⏱ Cómo usarlas
+• Tiradas de más de hora y media: una cada 30-40 minutos, con agua.
+• Muerde trozos pequeños y mastica bien. Mejor a ritmo cómodo que en series.
+• Primera vez: en un entreno, nunca en carrera.
+
+🧠 ¿Y por qué no una de avena y frutos secos?
+Es más completa para merendar. Pero corriendo, la grasa y la fibra se quedan en el estómago. Aquí buscas justo lo contrario: simple y rápido.
+
+💡 El detalle: con mucho calor se ablandan y se pegan. En verano, mejor dátiles o gominolas.
+
+Guárdate la receta para la próxima tirada larga 📌
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#receta #barritascaseras', ('dosis', 'nubes', 'estomago')),
+
+'B197': ('horario', 'Pan, plátano y miel: unos 72 g de hidratos, casi nada de grasa y listo en tres minutos.', """🧠 Qué pone cada uno
+• Pan (60 g): 30 g de hidratos. La base.
+• Plátano: 25 g. Blando, fácil y no necesita nevera.
+• Miel (1 cucharada): 17 g. Lo más rápido de los tres.
+
+Es la misma idea que hay detrás de un buen gel: mezclar glucosa y fructosa para que el intestino absorba más sin protestar. Aquí, con comida.
+
+⏱ Cuánto y cuándo
+• 1 hora - hora y media antes: el bocadillo entero. Con 65 kilos es algo más de 1 g por kilo.
+• 30-45 minutos: medio.
+• 3 horas antes: entero y añade algo de proteína, como pavo o un yogur.
+
+🏃 Para qué días
+Series, ritmo, competición y tiradas largas. Para un rodaje suave de 40 minutos, con el plátano vas de sobra.
+
+🔧 Tres ajustes que cambian mucho
+• Pan blanco si lo tomas cerca de salir. Integral, si es para otro momento.
+• Plátano maduro, con puntitos: se digiere mejor.
+• Sin crema de cacahuete antes de correr. Está buenísima, pero es casi la mitad grasa.
+
+💡 El detalle: en tirada de más de dos horas, esto es el principio, no el plan entero. A partir del minuto 30, 30-60 g de hidratos por hora.
+
+¿Con qué lo haces tú? 👇
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#desayunorunner', ('dosis', 'estomago')),
+
+'B198': ('suplementos', 'Lo que más notas de un preentreno es la cafeína. Un café también la lleva, y con pan y dátiles sumas gasolina.', """🔎 Qué hace cada cosa
+• Café: unos 100 mg de cafeína. Hace que el mismo ritmo te cueste menos.
+• Pan (60 g): 30 g de hidratos.
+• 2 dátiles: unos 36 g más, de los rápidos.
+Total: unos 66 g. Con 65 kilos, justo 1 g por kilo.
+
+⏱ El orden importa
+• 60-75 minutos antes: pan y dátiles.
+• 45-60 minutos antes: el café, que tarda en hacer efecto.
+• 10 minutos antes: un sorbo de agua y a calentar.
+
+🔢 ¿Cuánta cafeína?
+En los estudios funciona con 3-6 mg por kilo. Con 65 kilos, 195-390 mg. Pero empieza por poco: hay a quien un café le basta y con dos va temblando. Más de 400 mg al día, no.
+
+❌ Cuándo no
+• Por la tarde-noche. Tomada seis horas antes de acostarte todavía empeora el sueño, y dormir te hace más rápido que cualquier café.
+• Si te acelera el corazón o el intestino en los entrenos.
+
+🧪 Si aun así usas uno de bote
+Busca la dosis exacta de cada cosa en la etiqueta y el sello Informed Sport. Si pone «mezcla patentada» sin cantidades, déjalo en la tienda.
+
+💡 El detalle: el café sin comida te despierta, pero no te llena el depósito. Sensación de energía y energía no son lo mismo.
+
+¿Café antes de entrenar: sí o no?
+
+📚 Guest y col., JISSN, 2021""", '#cafeina #preentreno', ('cafeina',)),
+
+'B199': ('horario', 'Una onza de chocolate no te hunde un entreno. Media tableta veinte minutos antes, puede que sí.', """🧠 Por qué depende del reloj
+El chocolate negro lleva hidratos, sí, pero también mucha grasa: alrededor del 40 %. Y la grasa es lo que más tarda en salir del estómago. No es malo. Es lento.
+
+⏱ Tu semáforo
+🟢 3 horas antes: dentro de un bol con fruta y pan, sin problema.
+🟡 1 hora antes: una onza y que lo demás sean hidratos fáciles, como plátano o pan.
+🔴 Menos de 30 minutos: mejor un dátil o una cucharada de miel.
+🟢 Después: cuando quieras. Leche con cacao y un bocadillo es una recuperación muy digna.
+
+🔢 Para que te hagas una idea
+• 1 onza (10 g): unos 4 g de grasa. Nada.
+• Media tableta (50 g): más de 20 g. Como tres huevos fritos.
+
+❌ El error típico
+Merendar solo chocolate antes de las series porque «da energía». Te da un poco de azúcar y bastante grasa. Para lo que viene, faltan hidratos.
+
+✅ El cambio fácil
+Pan con plátano y una onza rallada por encima. Mismo capricho y muchos más hidratos.
+
+💡 El detalle: cuanto más fuerte vayas a entrenar, más tiempo necesita. Lo que en un rodaje ni notas, en un 10K te sube por la garganta.
+
+¿Eres de negro, con leche o blanco? Sin juzgar 😅
+
+📚 de Oliveira, Sports Medicine, 2014""", '#chocolate', ('estomago',)),
+
+'B200': ('proteina', 'Una tostada con dátiles lleva unos 5 g de proteína. Te faltan otros 20 para que cuente.', """🧠 Que no se me malinterprete
+Pan con dátiles es de lo mejor que puedes comer ANTES de correr. Pero si es tu desayuno entero, el músculo se queda esperando hasta la hora de comer.
+
+🔢 Tu número
+• Al día: 1,6-2,2 g por kilo. Con 65 kilos, entre 104 y 143 g.
+• Por comida: 25-40 g, en 3-4 comidas.
+
+🍳 Qué son 25-30 g de verdad
+• 4 huevos
+• 120 g de pollo
+• 130 g de pescado
+• 3 huevos, pan y un vaso de leche
+• 30 g de proteína en polvo
+
+🌱 ¿No comes carne? También se puede. Junta legumbre y cereal a lo largo del día: garbanzos con cuscús, lentejas con arroz, hummus con pan.
+
+✅ El orden que mejor funciona
+1️⃣ Antes de entrenar: hidratos. Pan, dátiles, plátano.
+2️⃣ Después: proteína con más hidratos. Huevos, pan y fruta.
+No es una cosa o la otra. Es cada una a su hora.
+
+📊 Un dato
+En un estudio pequeño, repartir la misma proteína en tres comidas iguales dio cerca de un 25 % más de síntesis muscular que dejarla casi toda para la cena.
+
+💡 El detalle: el desayuno es la comida que casi siempre falla. Arregla solo esa y ya habrás cambiado el día.
+
+¿Cuánta llevaba el tuyo de hoy? Haz la suma 👇
+
+📚 Mamerow, Journal of Nutrition, 2014""", '#proteina', ('reparto',)),
+
+'B201': ('hidratos', '4 tortitas de arroz y 4 dátiles grandes. En un día de tirada larga necesitas unos cinco platos como este.', """🔢 La cuenta
+• 4 tortitas de arroz: 28 g de hidratos
+• 4 dátiles medjool: 72 g
+Total: 100 g. Y cabe en un plato de postre.
+
+🍽 Otras formas de llegar a 100 g
+• 130 g de arroz en crudo
+• 140 g de pasta en crudo
+• 200 g de pan
+• 4 plátanos
+• 6 cucharadas de miel (no hace falta que lo intentes)
+
+📅 ¿Cuántos «platos de 100» te tocan hoy? Con 65 kilos:
+• Descanso: entre 2 y 3
+• 1 hora de entreno: entre 3 y 4 y medio
+• Tirada larga o día muy duro: entre 4 y 6 y medio
+
+🧠 Para qué te sirve saber esto
+Casi nadie se queda corto por no saber que necesita hidratos. Se queda corto porque calcula a ojo, y el ojo ve un plato lleno de verdura y dice «he comido un montón». Volumen no es energía.
+
+✅ El ejercicio de esta semana
+Elige un día. Apunta solo los hidratos, con esta lista. Cinco minutos, una vez. Vas a descubrir en qué comida se te caen: suele ser el desayuno o la merienda.
+
+💡 El detalle: cuando el número es alto, no lo hagas todo con arroz integral y fruta con piel. Acabas lleno de fibra antes que de hidratos. Esos días tiran mejor el pan blanco, la miel y el dátil.
+
+Guárdalo como chuleta 📌""", '#hidratos', ('burke', 'datil')),
+
+'B202': ('agua', 'Tu báscula y el color del pis te dicen más que cualquier regla de «dos litros al día».', """🧪 El test (solo tienes que hacerlo una vez por estación)
+1️⃣ Pésate sin ropa justo antes de correr una hora.
+2️⃣ Apunta cuánto bebes.
+3️⃣ Sécate y pésate otra vez al volver.
+4️⃣ Suma: kilos perdidos + litros bebidos = lo que sudas por hora.
+
+Ejemplo: sales con 70,0 y vuelves con 69,3. Has bebido 0,4 litros. Sudas 1,1 litros por hora.
+
+🔢 Qué haces con ese número
+• No tienes que reponerlo todo mientras corres. Basta con no perder más del 2 % de tu peso. Con 65 kilos, 1,3 kg.
+• Con fresco suelen bastar 400-500 ml por hora. Con calor, 600-800.
+• Al acabar: 1,25-1,5 litros por cada kilo perdido, a lo largo de las horas siguientes.
+
+🚽 El otro chivato
+• Pajizo claro: bien.
+• Zumo de manzana: te falta líquido.
+• Transparente todo el día: seguramente bebes de más.
+Ojo: las vitaminas del grupo B lo tiñen de amarillo fuerte y no significa nada.
+
+⚠️ Si vuelves pesando MÁS que al salir, has bebido demasiado. En pruebas largas puede ser peligroso, porque baja el sodio de la sangre.
+
+💡 El detalle: haz el test un día de frío y otro de calor. Te van a salir números muy distintos. Un mismo plan de agua para todo el año no tiene sentido.
+
+¿Cuánto sudas tú por hora? 👇
+
+📚 Consenso internacional de hiponatremia, 2015""", '#hidratacion', ('agua',)),
+
+'B203': ('horario', 'Una ensalada grande te llena el estómago y deja el depósito casi igual que estaba.', """🧠 Qué ha pasado
+Lechuga, tomate y pepino son agua y fibra. Buenísimos para casi todo, menos para lo que viene esta tarde: ritmo fuerte, que tira de hidratos. Llegas lleno y sin gasolina. La peor combinación.
+
+🆘 Ya te la has comido. ¿Y ahora?
+• Quedan 2 horas: pan con miel y un plátano. Unos 72 g de hidratos.
+• Queda 1 hora: 2 tortitas y 2 dátiles. Unos 50 g.
+• Quedan 15 minutos: un dátil, un sorbo de agua, y cambia las series por un rodaje si no vas.
+
+🥗 La ensalada que SÍ vale para un día de series
+• 80 g de arroz o pasta en crudo como base (no como adorno)
+• 120 g de pollo, atún o 3 huevos
+• Tomate, zanahoria y maíz
+• 1 cucharada de aceite
+• Pan al lado
+Son unos 90 g de hidratos. Y acábala 3-4 horas antes.
+
+❌ Lo que mejor quitas ese día
+Col, garbanzos, pepitas a puñados y queso curado. Fibra y grasa que se quedan contigo hasta la segunda serie.
+
+💡 El detalle: el orden en el plato lo dice todo. Si la verdura ocupa tres cuartas partes, es un plato de día de descanso. En día de series, la mitad del plato son hidratos.
+
+Pásaselo a tu compi de «hoy algo ligerito» 😅
+
+📚 Athlete's Plate, comité olímpico de EE. UU. · de Oliveira, 2014""", '#series #ensalada', ('plato', 'estomago')),
+
+'B204': ('horario', 'Saltarte el desayuno en una tirada de dos horas es salir con el depósito del hígado a medias.', """🧠 Qué pasa mientras duermes
+El hígado mantiene tu azúcar en sangre toda la noche y gasta cerca del 40 % de sus reservas. El músculo sigue lleno. En un rodaje corto no pasa nada. A partir de la hora y pico, ese hueco se nota: piernas huecas, cabeza espesa y un ritmo que no reconoces.
+
+⏱ Qué desayunar según el tiempo que tengas
+• 3 horas: 120 g de pan con miel, un plátano y un yogur.
+• 1 hora - hora y media: 60 g de pan con miel y un plátano.
+• 20 minutos: un plátano, o un vaso de zumo y a la calle.
+
+😩 «Es que a esa hora no me entra nada»
+• Empieza por beberlo: isotónica o zumo.
+• Tres salidas con medio plátano. Las siguientes, uno entero. El estómago también se acostumbra.
+• Si un día no puede ser, adelanta el primer gel al minuto 15-20.
+
+🏃 Y durante
+A partir de la hora y media, el desayuno solo no llega: 30-60 g de hidratos por hora, empezando en el minuto 30.
+
+📊 Una revisión de 46 estudios lo resume: comer antes mejora los esfuerzos largos. En los cortos, casi ni se nota.
+
+💡 El detalle: no estrenes desayuno el día de la tirada más larga del plan. Úsalas para ensayar el de la carrera.
+
+Etiqueta a quien siempre dice «he salido sin nada, ya comeré luego» 👀
+
+📚 Aird, 2018""", '#tiradalarga', ('higado', 'ayunas')),
+
+'B205': ('geles', 'Cuando las piernas se apagan «de repente», el fallo suele tener una hora: el gel que no te tomaste.', """🧠 Qué ha pasado
+Guardas hidratos para unos 90-120 minutos a ritmo alto. Mientras hay, todo va genial. Cuando quedan pocos, el cuerpo tira más de grasa, que da energía más despacio. Tú empujas igual y el reloj dice otra cosa.
+
+🚨 Las señales, por orden
+1️⃣ El mismo ritmo empieza a costar.
+2️⃣ Te pones de mal humor o dejas de hablar.
+3️⃣ Hambre, frío o piernas de corcho.
+4️⃣ Mareo. Aquí se para, no se discute.
+
+🆘 Qué hacer si ya estás ahí
+• Camina un minuto y toma 30-40 g de hidratos rápidos: un gel, 40 g de gominolas o dos dátiles. Con agua.
+• Espera 10-15 minutos a que haga efecto.
+• Vuelve suave. Hoy ya no se recupera el tiempo, se llega.
+• ¿Mareo o confusión que no se van? Pide ayuda.
+
+✅ Para que no vuelva a pasar
+• Desayuna: 1-3 g de hidratos por kilo, 3-4 horas antes.
+• Primera toma en el minuto 30, sin hambre.
+• Después, 30-60 g por hora. Pon una alarma en el reloj.
+• Sal más despacio: si te aceleras los primeros kilómetros, gastas el depósito antes.
+
+💡 El detalle: el hambre llega tarde. Si esperas a tener ganas de comer, ya vas con media hora de retraso.
+
+¿En qué kilómetro te ha pasado a ti? 👇
+
+📚 Rapoport, PLoS Computational Biology, 2010""", '#tiradalarga', ('muro', 'dosis')),
+
+'B206': ('geles', 'Un corredor comiendo nubes en el km 20 no se ha vuelto loco. Está haciendo justo lo que toca.', """🧠 La lógica
+En casa buscas fibra, proteína y grasa buena. Corriendo, durante un rato, buscas lo contrario: hidratos fáciles que salgan rápido del estómago. Por eso funcionan cosas que en una mesa parecen de cumpleaños.
+
+🍬 Cuánto es una ración (unos 30 g de hidratos)
+• Nubes de azúcar: 35-40 g
+• Miel: 2 cucharadas
+• Dátiles: 1 y medio de los grandes
+• Gominolas: 40 g
+• Pan blanco: 60 g
+
+⏱ Cómo usarlo
+• Menos de una hora: agua. No hace falta nada de esto.
+• De 60 a 150 minutos: una ración cada 30-60 minutos.
+• Más de dos horas y media: hasta 90 g por hora, mezclando glucosa y fructosa y con el estómago entrenado.
+Siempre con agua.
+
+✅ Para acertar
+• Algo que mastiques bien a tu ritmo. En suave, casi todo. En rápido, gel o bebida.
+• Porciones ya cortadas, en una bolsita.
+• Dos sabores. En la hora tres lo dulce cansa mucho.
+
+❌ Raro que NO funciona
+Frutos secos a puñados, media tableta de chocolate o barritas de proteína en plena tirada. Mucha grasa o proteína, poca gasolina.
+
+💡 El detalle: lo que decide no es si parece sano. Es cuánto hidrato lleva, cuánta grasa y cuánta fibra. Con esas tres cosas eliges tú.
+
+¿Qué es lo más raro que has comido corriendo? Quiero leerlo 👇
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#comidarunner', ('dosis', 'nubes', 'datil')),
+
+'B207': ('agua', 'Hay deportistas que pierden casi cuatro veces más sal que otros en el mismo litro de sudor.', """📊 El dato
+Midieron el sudor de 506 deportistas. La media era de unos 825 mg de sodio por litro. Pero iba de unos 420 a más de 1.600. Tu compañero y tú podéis hacer el mismo entreno y necesitar cosas muy distintas.
+
+👕 Señales de que sudas salado
+• Cercos blancos en la camiseta, la gorra o los tirantes.
+• La piel te rasca al secarte.
+• El sudor te pica en los ojos.
+• Después de una tirada larga matarías por algo salado.
+
+✅ Qué haces con eso
+• Menos de una hora: agua y comes normal. Ya la repones en la comida.
+• Más de 90 minutos o con calor: bebida con 300-700 mg de sodio por litro.
+• Si sudas muy salado: 1.000 mg por litro o algo más.
+• Al acabar: comida con sal de verdad. Pan con jamón, arroz con huevo, un caldo.
+
+🏷 Mira la etiqueta
+Si pone «sal», divídelo entre 2,5 y tienes el sodio. 1 g de sal son 400 mg de sodio.
+
+⚠️ Lo que NO significa
+• No significa que sudes mal ni que estés deshidratado.
+• No es la causa segura de tus calambres: los estudios apuntan más a la fatiga del músculo.
+• Si tienes la tensión alta, consúltalo antes de añadir sal.
+
+💡 El detalle: con camiseta blanca no se ve. Haz una tirada con una negra y mira la espalda al secarse.
+
+¿Quién más parece un bacalao al acabar? 🐟
+
+📚 Baker, Journal of Sports Sciences, 2016""", '#sudor', ('sudor', 'calambres')),
+
+'B208': ('proteina', 'Acabas tarde, no hay ganas de cocinar y mañana madrugas. Estas tres cenas se hacen en 15 minutos.', """🥉 Huevos con pan y plátano
+3 huevos, 2 rebanadas grandes de pan y un plátano. Más de 25 g de proteína y unos 85 g de hidratos. La de la nevera vacía.
+
+🥈 Ñoquis con pollo y ensalada
+120 g de pollo a la plancha: 25-30 g de proteína. Los ñoquis se cuecen en 2-3 minutos. La ensalada, de acompañante, no de plato principal.
+
+🥇 Ñoquis con carne y setas
+Hidratos, proteína y verdura cocinada en el mismo plato. La que mejor sienta tarde y con el estómago cansado.
+
+🧠 Por qué esta cena cuenta doble
+Repara lo que acabas de entrenar y llena para lo de mañana. Entre que acabas y desayunas pasan diez horas. Es mucho tiempo para dejar al músculo esperando.
+
+🔢 Lo que tiene que llevar
+• Hidratos: el equivalente a 80-100 g de arroz en crudo.
+• Proteína: 25-40 g.
+• Agua: 1,25-1,5 litros por kilo perdido, repartidos.
+
+❌ Lo que te quita sueño
+• Fritos y picante a las once.
+• Alcohol «para relajar».
+• Acostarte con hambre: también te despierta.
+
+😴 ¿Llegas sin hambre?
+Un bol de cereales con leche y un plátano. No es la cena ideal, pero gana a no cenar.
+
+💡 El detalle: deja la cena decidida antes de salir a entrenar. A las diez de la noche no se decide bien nada.
+
+¿Cuál harías hoy? 1, 2 o 3 👇""", '#cenasaludable', ()),
+
+'B209': ('previa', 'Cargar hidratos no es cenar un plato gigante de pasta. Son dos días a unos 520 g si pesas 65 kilos.', """🧠 Qué estás haciendo
+Llenar el músculo hasta arriba para que el depósito dure más. En un estudio lo consiguieron en un solo día, con unos 10 g por kilo y descanso. No hace falta una semana ni vaciarte antes.
+
+🔢 La dosis: 8-10 g por kilo al día, los 2 días de antes
+
+🍽 Un día de unos 520 g
+• Desayuno: 120 g de pan, 2 cucharadas de miel y un plátano → 119 g
+• Media mañana: 4 tortitas y 2 dátiles → 64 g
+• Comida: 130 g de arroz en crudo y 60 g de pan → 131 g
+• Merienda: pan con plátano y miel → 72 g
+• Cena: 120 g de pasta en crudo y 60 g de pan → 118 g
+• Un vaso de zumo con una comida → unos 20 g
+Con algo de pollo, huevo o pescado en comida y cena.
+
+🔁 La parte que casi todos olvidan
+No es comer más de TODO. Suben los hidratos y bajan la grasa y la fibra. Si añades pasta con nata, pizza y ensalada enorme, llegas pesado y medio lleno.
+
+✅ ¿Para quién?
+• Media y maratón: sí.
+• 10 km o menos: no. Tu depósito ya llega.
+
+⚖️ Vas a pesar algo más: cada gramo de hidrato se guarda con 3-4 g de agua. Es normal y te viene bien.
+
+💡 El detalle: reparte en 5-6 tomas. 520 g en dos comidas es una indigestión. En seis, es un día normal con más pan.
+
+Guárdalo para tu próxima carrera 📌
+
+📚 Bussau, 2002""", '#cargadehidratos #maraton', ('carga',)),
+
+'B210': ('geles', '2 dátiles grandes llevan unos 36 g de hidratos. Un gel suele llevar entre 25 y 30.', """⚖️ Dátil contra gel, sin trampas
+
+Gana el dátil en:
+• Precio.
+• Sabor, si los geles te cansan.
+• Ingredientes: uno.
+
+Gana el gel en:
+• Ritmo alto. Masticar a 4:00 el kilómetro no tiene gracia.
+• Fibra: el gel no lleva. Cada dátil, algo más de 1 g y medio.
+• Comodidad: no pegajoso, sin hueso.
+
+⏱ Cuándo usar cada uno
+• Rodaje largo suave, trail o caminata: dátil.
+• Competición o ritmo de carrera: gel.
+• Tirada de más de dos horas: mezcla. Dátil al principio, gel al final.
+
+🔢 Cuánto
+• De 60 a 150 minutos: 30-60 g por hora. Son 2-3 dátiles.
+• Uno cada 20-25 minutos, mejor que tres de golpe.
+• Con agua, siempre.
+
+🎒 Cómo llevarlos
+1️⃣ Quita el hueso en casa.
+2️⃣ Pártelos por la mitad.
+3️⃣ Una pizca de sal si vas a sudar mucho.
+4️⃣ A una bolsita con cierre.
+
+❌ Si el estómago se te revuelve fácil en carrera, no te pases de 3 o 4 en toda la tirada: la fibra suma.
+
+💡 El detalle: que sean medjool y blandos. Los pequeños y secos llevan bastante menos y se te hacen bola.
+
+¿Dátil o gel? 👇
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#datiles #geles', ('dosis', 'datil')),
+
+'B211': ('horario', 'El mismo desayuno puede ser el primero o el último de la lista. Lo decide la hora a la que sales.', """Con 1 hora por delante y un entreno exigente:
+
+4️⃣ Ninguno
+Sales con el hígado a medias después de toda la noche. En un rodaje corto y suave, pasa. En series, no.
+
+3️⃣ Huevos fritos
+3 llevan unos 20 g de grasa. Siguen en el estómago cuando tú ya vas por el segundo kilómetro.
+
+2️⃣ Bol de fruta y chocolate
+Tiene hidratos, pero también fibra y algo de grasa. Si te sienta bien, adelante. En pequeño.
+
+1️⃣ Pan con plátano y miel
+Unos 72 g de hidratos, casi sin grasa y con poca fibra. Justo lo que pide una hora.
+
+🔄 Ahora con 3 horas por delante
+Cambia todo. El bol y los huevos con pan pasan a ser un desayunazo: te da tiempo a digerirlos y aguantas mejor.
+
+🔄 Y después de correr
+Los huevos, los primeros. Con pan y fruta tienes proteína e hidratos en el mismo plato.
+
+🧠 La regla
+Pregúntate cuánto falta. Menos de una hora: solo hidratos fáciles. Dos horas: añade algo. Tres o más: comida completa.
+
+💡 El detalle que casi nadie cuenta
+No hay desayunos malos, hay desayunos a deshora. Antes de borrar un alimento de tu lista, prueba a tomarlo dos horas antes.
+
+¿En qué puesto está el tuyo? 👇
+
+📚 Revisión sobre glucógeno del hígado y ejercicio, 2020 · de Oliveira, 2014""", '#desayuno #ranking', ('higado', 'estomago')),
+
+'B212': ('hidratos', 'Fuerza a la una y series a las ocho se puede. Con un yogur entre medias, no.', """🧠 Dónde está el problema de verdad
+La fuerza también gasta hidratos. Si acabas, comes una ensalada y te plantas en la pista, haces series con lo que sobró. Y le echas la culpa a la sentadilla.
+
+🔢 Con menos de 8 horas entre sesiones
+• 1-1,2 g de hidratos por kilo y hora, las primeras horas. Con 65 kilos: 65-78 g cada hora.
+• 20-40 g de proteína al acabar la primera.
+• Bebe hasta que el pis vuelva a ser clarito.
+
+🕐 Un día real
+• 13:00 fuerza
+• 14:15 comida: 120 g de arroz en crudo, 120 g de pollo y fruta
+• 16:00 tortitas de arroz con miel
+• 18:30 un plátano
+• 20:00 series
+• 21:30 cena: pasta, huevos o pescado, y pan
+
+📋 El orden también ayuda
+• Primero lo que más te importa ese día.
+• Si toca calidad en la pista, que la fuerza no sea a reventar piernas.
+• Cuantas más horas entre una y otra, mejor.
+
+✅ La ventaja que nadie dice
+Juntar lo duro en un día te deja el siguiente para descansar de verdad. Dos sesiones de fuerza por semana son suficientes para un corredor.
+
+💡 El detalle: ese día es de los que más comida pide de toda la semana. Trátalo como una tirada larga, no como un día de gimnasio.
+
+¿Tú los juntas o los separas? 👇""", '#fuerza #entrenamientohibrido', ()),
+
+'B213': ('geles', 'Se calcula que más de 2 de cada 5 corredores de maratón se quedan casi sin hidratos antes de la meta.', """🧠 Qué es exactamente
+Llevas dos depósitos. El de hidratos es pequeño y rápido: 90-120 minutos a ritmo alto. El de grasa es enorme, pero da la energía despacio.
+El muro es el momento en que se acaba el primero y te quedas con el segundo. No es la cabeza ni la falta de ganas. Es gasolina.
+
+📍 Por qué siempre hacia el km 30-32
+Es donde más se cae el ritmo. Con lo que guardas y lo poco que muchos comen por el camino, la reserva da más o menos hasta ahí.
+
+✅ Las 4 cosas que lo alejan
+1️⃣ Salir lleno: 2-3 días a 8-10 g de hidratos por kilo.
+2️⃣ Desayunar 3 horas antes: 1-3 g por kilo.
+3️⃣ Comer desde el principio: unos 60 g por hora. Primer gel entre el km 5 y el 7, y luego uno cada 5 km.
+4️⃣ Salir a tu ritmo. Los primeros 10 km demasiado rápidos gastan hidratos que echarás de menos en el 35.
+
+❌ Lo que no lo quita
+• Un gel en el km 30. Llega tarde.
+• Beber solo agua.
+• «Echarle huevos.»
+
+🔎 ¿Muro o piernas rotas?
+Si comes un gel y a los 15 minutos vuelves un poco, probablemente era depósito. Si no cambia nada, seguramente es músculo: te falta tirada larga y fuerza.
+
+💡 El detalle: no todo el mundo choca. Con plan y ensayo, hay quien pasa el 32 sin enterarse.
+
+¿Lo has conocido ya? ¿En qué kilómetro? 👇
+
+📚 Rapoport, 2010 · Smyth, 2021""", '#maraton #elmuro', ('muro', 'dosis')),
+
+'B214': ('proteina', 'En un estudio, una hamburguesa con patatas recuperó igual que las barritas y las bebidas de deporte.', """🔎 El estudio, sin exagerar
+11 hombres hicieron 90 minutos de ejercicio duro. Un día recuperaron con productos deportivos y otro con comida rápida, con cantidades parecidas de hidratos. El músculo se rellenó igual y rindieron igual en la prueba siguiente.
+No es permiso para vivir de hamburguesas. Es la prueba de que tu cuerpo quiere nutrientes, no marcas.
+
+🍽 Qué tiene que llevar tu plato
+• Hidratos: ñoquis, arroz, pasta, patata o pan. La mitad del plato si has entrenado fuerte.
+• Proteína: 120 g de carne o pollo, 130 g de pescado o 4 huevos. Son 25-30 g.
+• Verdura y algo de aceite.
+• Agua.
+
+🥤 Cuándo sí tiene sentido un batido
+• Sales de entrenar y no comes en más de dos horas.
+• No te entra nada sólido.
+• Entrenas otra vez en unas horas.
+• Te cuesta llegar a tu proteína (1,6-2,2 g por kilo al día).
+
+🔢 La equivalencia
+30 g de proteína en polvo = 120 g de pollo. Ni más ni menos. No tiene nada mágico: es comida cómoda.
+
+❌ El error caro
+Batido de proteína solo, y a dormir. Reparas, pero no rellenas: faltan los hidratos. Añade un plátano y pan, o cena.
+
+💡 El detalle: el batido no recupera mejor. Recupera ANTES si la alternativa es no comer nada en tres horas.
+
+¿Eres de batido o de tupper? 👇
+
+📚 Cramer, IJSNEM, 2015""", '#recuperacion #batido', ('comida',)),
+
+'B215': ('hidratos', '«Comes muchísimo.» No: comes lo que entrenas. Y casi nadie en tu mesa entrena como tú.', """🔢 La cuenta que nadie hace
+Correr gasta cerca de 1 kcal por kilo y kilómetro. Con 65 kilos y 10 km, unas 650 kcal. Solo para quedarte igual tienes que comer eso de más.
+
+🍽 Un día con 1 hora de entreno (65 kilos, unos 385 g de hidratos)
+• Desayuno: 120 g de pan, miel y plátano → 102 g
+• Comida: 110 g de arroz en crudo, pollo y pan → 116 g
+• Merienda: 4 tortitas y 2 dátiles → 64 g
+• Cena: 100 g de pasta en crudo, huevos y pan → 103 g
+Más 105-140 g de proteína repartida, verdura y fruta.
+
+🧠 Por qué no es negociable
+Si sigues comiendo como quien no entrena, al principio no se nota. Luego llegan el cansancio que no se va, las lesiones que se repiten y los ritmos que no salen.
+
+🗣 Respuestas para la mesa de estas fiestas
+• «¿Otra vez arroz?» → Mañana corro 15.
+• «¿Todo eso te vas a comer?» → Y el postre.
+• «Te va a sentar mal.» → Me sienta mal no comérmelo.
+
+📅 Y no todos los días igual
+Descanso: menos hidratos, la misma proteína. Tirada larga: más de todo lo que lleve almidón.
+
+💡 El detalle: el hambre no siempre avisa. Después de un entreno duro muchas veces baja. Por eso hay que saber tu número y no fiarse solo de las ganas.
+
+¿Qué es lo que más te dicen a ti? 👇
+
+📚 Fletcher, 2013 · Schubert, 2014""", '#comidarunner', ('gasto', 'reds')),
+
+'B216': ('proteina', 'Pasar de 2,2 g de proteína por kilo no te hace correr más. Y ocupa el sitio de lo que sí.', """🧠 El problema no es la proteína
+Es muy buena, llena mucho y la necesitas. En personas sanas, comer bastante no daña los riñones. El problema es que tu hambre tiene un límite. Si lo gastas en pollo, ya no cabe el arroz.
+
+🔢 Tus dos números (con 65 kilos)
+• Proteína: 1,6-2,2 g por kilo → 104-143 g al día
+• Hidratos, con una hora de entreno: 5-7 g por kilo → 325-455 g al día
+Unas tres veces más hidratos que proteína. Mira tu plato y dime si se parece.
+
+🚨 Señales de que te has pasado al otro lado
+• Dices de memoria tu proteína, pero no tus hidratos.
+• Merienda de antes de entrenar: un batido.
+• Cena: 250 g de pollo y tres hojas de lechuga.
+• Tus rodajes van bien y tus series cada vez peor.
+
+🔁 Cómo se arregla
+• Deja la proteína en 25-40 g por comida.
+• Lo que quites de ahí, ponlo en arroz, pasta, pan o patata.
+• Antes de entrenar, hidratos. Después, las dos cosas.
+
+📊 Qué pasa sin hidratos
+En marchistas de élite, tres semanas de entreno duro con muy pocos hidratos: ninguna mejora en 10 km. Los que comieron muchos mejoraron un 6,6 %.
+
+💡 El detalle: «alto en proteína» en la etiqueta no lo convierte en comida de corredor. Dale la vuelta y mira también los hidratos.
+
+¿Tú qué cuentas, proteína o hidratos? 👇
+
+📚 Burke, Journal of Physiology, 2017""", '#proteina', ('burke',)),
+
+'B217': ('horario', 'Los ñoquis se hacen en dos minutos. Tardas más en decidir qué pedir a domicilio.', """📝 Para 1 persona con entreno hecho
+• Medio paquete de ñoquis
+• 120-150 g de carne en tiras (ternera, pollo o pavo)
+• Un buen puñado de setas o champiñones
+• 1 cucharada de aceite, sal, pimienta y ajo
+
+👨‍🍳 En 10 minutos
+1️⃣ Agua a hervir.
+2️⃣ Sartén fuerte: carne 3-4 minutos. Aparta.
+3️⃣ En la misma sartén, setas y ajo, 4 minutos.
+4️⃣ Ñoquis al agua. Cuando flotan, están.
+5️⃣ Todo a la sartén un minuto con un poco del agua de cocer. Hace salsa sola.
+
+🧠 Por qué es tan buena después de correr
+• Ñoquis: hidratos fáciles, para rellenar.
+• Carne: 25-30 g de proteína, para reparar. Y si es ternera, también hierro.
+• Setas: sabor y volumen sin caer pesado.
+
+🔁 Ajústala a mañana
+• ¿Tirada larga o series? Paquete casi entero y pan.
+• ¿Descanso? Menos ñoquis y más setas.
+• ¿Sin carne? Garbanzos o tofu, y listo.
+
+❌ Lo que la estropea
+Medio brik de nata y un puñado de queso. Está riquísimo, pero es mucha grasa a las diez de la noche. Guárdalo para el domingo.
+
+💡 El detalle: compra dos paquetes y ten siempre uno en la nevera. La diferencia entre cenar bien o cualquier cosa suele ser lo que hay cuando llegas.
+
+Guárdala para hoy 📌""", '#receta #cena', ()),
+
+'B218': ('horario', 'No cambies tu dieta entera el lunes. Prueba siete días con una sola merienda antes de entrenar.', """🧠 Por qué este y no otro
+Porque se nota esa misma tarde. Casi todos los cambios de alimentación tardan semanas en dar la cara. Este lo ves en la última serie.
+
+✅ El reto, paso a paso
+1️⃣ Mira tus entrenos de esta semana y resta hora y media. Esa es la hora de merendar.
+2️⃣ Pon una alarma en el móvil. Sin alarma no pasa.
+3️⃣ Elige UNA merienda y repítela toda la semana.
+4️⃣ Prepárala la noche antes y métela en la mochila.
+5️⃣ Al acabar, apunta del 1 al 5 cómo han ido las piernas al final.
+
+🍯 Elige una
+• 2 tortitas de arroz con dátiles y miel: unos 65 g de hidratos
+• Pan con plátano y miel: unos 72 g
+• Plátano y un puñado de cereales: si vas con prisa
+
+🔢 Para tu peso
+Alrededor de 1 g de hidratos por kilo si falta una hora. La mitad si falta media.
+
+❌ Cómo se fastidia el reto
+• Cambiar de merienda cada día: no sabrás qué te ha funcionado.
+• Compensarlo cenando menos. No. La cena se queda igual.
+• Juzgarlo por un solo entreno malo.
+
+💡 El detalle: un hábito aguanta si es aburrido y fácil. Nadie falla por no saber qué comer. Falla porque a las seis no tiene nada a mano.
+
+¿Te apuntas? Escribe «7 DÍAS» y dime cuál eliges 👇""", '#habitos #reto', ('rebote',)),
+
+'B219': ('hidratos', 'Tu músculo no lleva reloj: guarda los hidratos de la cena igual que los del mediodía.', """🧠 De dónde sale el mito
+De mirar la hora y no el día entero. Tu cuerpo no tira a la basura lo que comes a partir de las ocho. Si has entrenado por la tarde, a esa hora es justo cuando más lo aprovecha.
+
+✅ Qué hacen esos hidratos por ti
+• Rellenan lo que has gastado hoy.
+• Dejan el depósito listo para mañana.
+• Evitan que te acuestes con hambre, que también quita sueño.
+
+🔢 Cuánto poner esta noche
+• Vienes de series o mañana tienes tirada: 100 g de arroz o pasta en crudo, y pan.
+• Mañana, rodaje suave: 60-80 g.
+• Hoy y mañana descanso: un puñado, y más verdura. Menos, pero no cero.
+Siempre con 25-40 g de proteína.
+
+❌ Lo que SÍ te estropea la noche
+• Fritos y salsas de nata: siguen en el estómago al acostarte.
+• Picante y alcohol: duermes peor.
+• Cenar poco y levantarte a las tres a por galletas.
+
+📉 El que se los quita
+Entrena por la tarde, cena ensalada, corre a la mañana siguiente y dice que «es lento por las mañanas». No es lento. Va vacío.
+
+💡 El detalle: ¿cenas muy tarde? Mejor arroz blanco, ñoquis o patata que legumbre o integral. Mismos hidratos, menos trabajo para el estómago.
+
+Mándaselo a quien te mira raro cuando cenas pasta 😄
+
+📚 Bussau, 2002 (cuánto se puede llenar el músculo en un día)""", '#cena #mitos', ('carga',)),
+
+'B220': ('geles', 'El estómago también se entrena: dos semanas practicando quitaron cerca de la mitad de las molestias.', """🧠 Por qué te sientan mal
+Al correr llega menos sangre al intestino. Le metes de golpe un azúcar concentrado y no sabe qué hacer con él. No es que «no valgas para geles». Es que no lo ha ensayado.
+
+📅 El plan
+Semana 1 → medio gel en el minuto 30 de un rodaje suave, con 150 ml de agua.
+Semana 2 → medio en el 30 y medio en el 50.
+Semana 3 → uno entero en el 30, y otro 40 minutos después.
+Semana 4 → lo mismo, pero en una tirada con ritmo de carrera.
+¿Una semana va mal? Repítela. No pasa nada.
+
+🔢 A dónde quieres llegar
+• De 60 a 150 minutos: 30-60 g de hidratos por hora.
+• Más de dos horas y media: hasta 90, si mezcla glucosa y fructosa.
+
+❌ Los 4 fallos de siempre
+• Tomarlo sin agua.
+• Tomarlo con isotónica.
+• Estrenarlo en carrera.
+• Empezar por uno con cafeína: a algunos les acelera el intestino.
+
+🔁 Si aun así no hay manera
+40 g de gominolas o dos dátiles llevan parecido. Prueba también otra marca: la textura cambia muchísimo de una a otra.
+
+📊 Sin exagerar: ese dato viene de solo 2 estudios. Pero es barato de probar y a mucha gente le funciona.
+
+💡 El detalle: mira qué comiste ANTES. Muchas veces el culpable no es el gel, es la tostada integral con aguacate de hora y media antes.
+
+¿Qué te pasa a ti con los geles? 👇
+
+📚 Martinez, Sports Medicine, 2023""", '#geles', ('intestino', 'dosis')),
+
+'B221': ('horario', 'Ese plato son unos 125 g de hidratos. Para tus 10 km, con la mitad sales servido.', """🧠 Por qué te sobra
+Guardas hidratos para unos 90-120 minutos a ritmo alto. Tus 10 km duran menos. No tienes que «llenar para la carrera»: tienes que salir con energía fresca y el estómago vacío de cosas lentas.
+
+🔢 Para 10 km
+• 2-3 horas antes: desayuno o comida normal, con pan, arroz o pasta.
+• 1 hora antes: 2 tortitas, 2 dátiles y un poco de miel. Unos 60 g.
+• Durante: agua, si hace calor.
+• Después: come con hidratos y 20-40 g de proteína.
+
+📏 ¿Y para otras distancias?
+• 5 km: medio plátano si hace horas que no comes.
+• Media maratón: el plato entero, 2-3 horas antes. Y uno o dos geles si vas a tardar más de hora y media.
+• Maratón: el plato entero 3 horas antes, después de dos días de carga. Y unos 60 g por hora durante.
+
+❌ Lo que se ve en cualquier carrera
+Gente con cinturón de geles, dos bidones y sales para un 10K. Y al lado, gente saliendo a una tirada de dos horas con un café. Los dos lo tienen al revés.
+
+🧪 Haz la prueba
+Dos sábados, mismo circuito. Uno con el plato entero una hora antes y otro con la mitad. Apunta estómago y piernas.
+
+💡 El detalle: comer de más antes de un esfuerzo corto no da más energía. Da más peso en el estómago.
+
+¿Qué comes tú antes de un 10K? 👇""", '#10k', ('dosis', 'datil')),
+
+'B222': ('suplementos', 'La remolacha puede ayudarte a correr un poco mejor. Pero solo si haces bien tres cosas.', """1️⃣ La hora
+Sus nitratos tienen que transformarse en tu cuerpo. Eso tarda 2-3 horas. Si te la bebes en el calentamiento, te hará efecto en la ducha.
+
+2️⃣ La boca
+Las bacterias de tu lengua hacen parte del trabajo. El enjuague antibacteriano las barre, y con ellas buena parte del efecto. Ese día, cepillo y ya.
+
+3️⃣ La dosis
+En los estudios funcionan unos 8-16 mmol de nitrato: entre 500 y 1.000 mg. Un par de rodajas en la ensalada no llegan con seguridad, porque el contenido cambia mucho de una a otra. Por eso se usa zumo concentrado. Busca los mg de nitrato en la etiqueta. Si no los pone, no la compres para esto.
+
+📅 Cómo probarla
+• Antes de un entreno de ritmo, no de la carrera.
+• Una toma, 2-3 horas antes, con tu comida normal.
+• También sirve tomarla varios días seguidos antes de competir.
+
+⚖️ Para quién merece la pena
+La mejora es pequeña. Y cuanto más entrenado estás, menos se nota. Si aún no desayunas bien ni comes en las tiradas largas, empieza por ahí: ganarás mucho más.
+
+⚠️ Para que no te asustes
+• El pis y las heces pueden salir rosas. Es normal.
+• A algunos les revuelve el estómago.
+• Si tomas medicación para la tensión, pregunta antes a tu médico.
+
+💡 El detalle: de los cinco suplementos con pruebas, este es de los últimos que añadiría. Primero comida, luego cafeína y creatina.
+
+¿La has probado?
+
+📚 Consenso de expertos, Sports Medicine, 2022 · Govoni, 2008""", '#remolacha #nitratos', ('nitrato',)),
+
+'B223': ('proteina', 'Misma proteína al día, mejor repartida: cerca de un 25 % más de síntesis muscular en un estudio.', """🔎 Qué hicieron
+Un grupo comió 30 g en cada comida. El otro, 10 en el desayuno, 15 en la comida y 65 en la cena. Mismo total. El primero fabricó más músculo a lo largo del día. Eran solo 8 personas, así que no es la Biblia, pero encaja con lo que se recomienda.
+
+🧠 Por qué
+El músculo aprovecha una cantidad cada vez. Si le das casi toda por la noche, se pasa el día entero esperando.
+
+🔢 Tu reparto con 65 kilos (unos 120 g al día)
+• Desayuno: 3 huevos, pan y un vaso de leche → unos 30 g
+• Comida: 120 g de pollo con arroz → unos 30-35 g
+• Después de entrenar o merienda: atún, pavo o 30 g de proteína en polvo → unos 25 g
+• Cena: 130 g de pescado y pan → unos 30 g
+
+✅ El cambio más fácil
+Arregla el desayuno. Tostada con mermelada y café son unos 5 g. Añade huevos, pavo, queso fresco o leche y ya estás en el grupo bueno.
+
+🌙 ¿Entrenas muy fuerte?
+30-40 g antes de dormir ayudan a reparar por la noche. Requesón, yogur o leche.
+
+❌ Lo que no hace falta
+• Comer proteína cada dos horas.
+• Pasar de 2,2 g por kilo al día.
+• Quitar arroz para meter más pollo. Los hidratos siguen siendo tu gasolina.
+
+💡 El detalle: piensa en enchufes. Tres o cuatro cargas al día, no una sola por la noche.
+
+¿Cuánta llevaba tu desayuno de hoy? 👇
+
+📚 Mamerow, Journal of Nutrition, 2014""", '#proteina', ('reparto',)),
+
+'B224': ('geles', 'Una maratón de 4 horas son unos 7 geles. Si sales con dos en el bolsillo, ya sabes cómo acaba.', """📅 2 días antes
+8-10 g de hidratos por kilo. Con 65 kilos, 520-650 g al día. Arroz, pasta, pan blanco, zumo y miel. Menos fibra y menos grasa.
+
+🌅 Esa mañana
+Desayuno 3 horas antes, el mismo de tus tiradas: pan con miel, plátano y tu café. Entre 1 y 3 g de hidratos por kilo.
+
+🏃 En carrera (4 horas)
+• Minuto 30: primer gel. Todavía te sentirás genial. Ese es el momento.
+• Después, uno cada media hora: 1h, 1h30, 2h, 2h30, 3h y 3h30.
+• Total: 7. Llévate 8.
+• Con agua en cada avituallamiento, 150-250 ml. Nunca con isotónica.
+• Entre 50 y 60 g de hidratos por hora, según tu gel.
+
+🧠 Por qué tan pronto
+Tu depósito da para 90-120 minutos a ritmo alto. No comes para el kilómetro en el que estás, comes para el que viene dentro de media hora.
+
+✅ Tres cosas que haría si fuera tu primera
+1️⃣ Ensayar el plan completo en tres tiradas largas.
+2️⃣ Escribir los minutos de cada gel en la mano.
+3️⃣ Caminar mientras bebes en los avituallamientos. Pierdes segundos y ganas estómago.
+
+❌ Y una que no: nada nuevo ese día. Ni gel, ni desayuno, ni zapatillas.
+
+💡 El detalle: pon la alarma del reloj cada 30 minutos. En el km 28 ya no se piensa bien.
+
+¿Cuál va a ser la tuya? Dime ciudad y fecha 👇
+
+📚 Rapoport, 2010 · Jeukendrup, 2014""", '#primeramaraton', ('muro', 'dosis', 'carga')),
+
+'B225': ('geles', 'En montaña, 10 km pueden ser una hora o pueden ser dos y media. Por eso no se come por kilómetros.', """⏱ Come por reloj
+• Menos de una hora: agua.
+• De 1 a 2 horas y media: 30-60 g de hidratos por hora.
+• Más de dos horas y media: sube poco a poco hacia 90, si ya lo has entrenado.
+Alarma cada 20-30 minutos y una toma pequeña cada vez.
+
+⛰ Cuándo comer en cada terreno
+• Subida andando: el mejor momento. Vas lento y masticas bien.
+• Llano: geles y bebida.
+• Bajada: el estómago bota. Traguito y bocado pequeño, pero no te saltes la toma.
+
+🎒 Qué llevar
+• Dulce: gel, dátiles, gominolas, membrillo.
+• Salado: bocadillitos de pan blanco con pavo, patata cocida con sal.
+Pasadas tres horas de dulce, lo salado salva carreras.
+
+➕ Lleva para una hora más de lo previsto
+Te puedes perder, puede cambiar el tiempo o puedes tardar más. Un gel de sobra casi no pesa. Una pájara a dos horas del coche, muchísimo.
+
+💧 Agua
+400-800 ml por hora según el calor. Mira ANTES dónde hay fuentes. Con 300-700 mg de sodio por litro si pasas de hora y media.
+
+💡 El detalle que casi nadie cuenta
+Practica abrir y tragar con el chaleco puesto y las manos frías. Suena tonto hasta que llevas veinte minutos peleándote con un gel a 1.800 metros.
+
+Nada nuevo el día de la carrera. En casa todo parece fácil.
+
+¿Dulce o salado en el monte? 👇
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#trailrunning', ('dosis',)),
+
+'B226': ('horario', 'Tus primeras series no se ganan a base de sufrir. Se ganan con la merienda y con no salir a muerte.', """⏱ Antes
+• 3 horas antes: comida normal con arroz o pasta. Poca fibra y poca grasa.
+• 1-2 horas antes: plátano y pan. Unos 55 g de hidratos.
+• 15 minutos: un sorbo de agua y a calentar bien.
+
+💧 Durante
+Agua entre series si hace calor. No necesitas geles: entre calentar y acabar suele ser poco más de una hora.
+
+🍽 Después
+En las dos horas siguientes, un plato de verdad: hidratos y 20-40 g de proteína. Ñoquis con pollo, arroz con huevo o bocadillo de atún. No tiene más misterio.
+
+🤢 «Me dan ganas de vomitar»
+Nos ha pasado a casi todos. Suele ser una de tres:
+1️⃣ Comiste hace menos de hora y media algo pesado.
+2️⃣ No comiste nada en seis horas.
+3️⃣ Saliste a hacer la primera como si fuera la última.
+Las dos primeras las arregla la comida. La tercera, el reloj: que la última salga igual que la primera.
+
+🧠 Por qué la comida importa más aquí que en un rodaje
+A ritmo alto tiras sobre todo de hidratos. En un trote suave hay margen para salir justo. En las series no.
+
+❌ No te compres todavía
+Preentreno, beta-alanina ni sales. Primero dos meses merendando y durmiendo 7-9 horas.
+
+💡 El detalle: elige siempre la misma merienda en día de series. Así, si un día sale mal, sabrás que no fue la comida.
+
+¿Cuándo son tus primeras? 👇""", '#series #empezaracorrer', ('estomago',)),
+
+'B227': ('geles', '40 g de gominolas llevan unos 30 g de hidratos. Lo mismo que muchos geles y bastante más baratas.', """🧠 Qué son en realidad
+Azúcar y jarabe de glucosa. Casi sin grasa y sin fibra. En la mesa de la oficina eso es un problema. En el km 15 es exactamente lo que buscas.
+
+✅ Cuándo sí
+• Tiradas de más de hora y media.
+• Entrenos de bici o montaña largos.
+• Entre dos sesiones del mismo día, cuando no te entra comida.
+
+❌ Cuándo no aportan
+• Rodaje de 40 minutos. Agua.
+• Tarde de sofá. Un día no pasa nada, pero no las llames «recuperación».
+• Como merienda diaria: la fruta y el pan te dan lo mismo y algo más.
+
+🔢 Cómo usarlas
+• 60 a 150 minutos: 30-60 g de hidratos por hora. Son 40-80 g de gominolas.
+• Tres o cuatro cada 10-15 minutos, mejor que el puñado entero.
+• Con agua. Pegadas al paladar no hacen nada.
+
+⚖️ Gominola contra gel
+• A ritmo suave: empate.
+• A ritmo de carrera: gel. Masticar y respirar fuerte a la vez no se lleva bien.
+• Con mucho frío se ponen duras. Con calor se funden. Pruébalas antes.
+
+🏷 Mira la etiqueta
+Busca unos 75-80 g de hidratos por 100 g. Y que no sean «sin azúcar»: llevan polialcoholes, y tu intestino se va a enterar en el peor momento.
+
+💡 El detalle: pésalas una vez en casa y cuenta cuántas son 40 g. Ya no tendrás que volver a pesarlas nunca.
+
+¿Cuál es tu favorita? 😄
+
+📚 Jeukendrup, Sports Medicine, 2014""", '#gominolas', ('dosis',)),
+
+'B228': ('horario', '46 estudios comparados: comer antes mejora los esfuerzos largos. En los cortos, casi no cambia nada.', """🧠 Qué pasa en ayunas
+Tu hígado ha gastado cerca del 40 % de sus reservas por la noche. El músculo sigue lleno. Por eso un trote de 40 minutos sale bien y una tirada de dos horas acaba fatal.
+Usas más grasa como combustible ese rato, sí. Pero eso no se ha traducido en correr más rápido.
+
+✅ Cuándo está bien
+• Rodaje suave de menos de una hora.
+• Si te sienta mejor así o vas justo de tiempo.
+• Si anoche cenaste con hidratos.
+
+❌ Cuándo no
+• Series, ritmo o cuestas.
+• Tirada larga.
+• Si doblas sesión ese día.
+• Si vienes de lesión, estás muy cansado o se te ha ido la regla. Ahí sobra cualquier hueco sin comer.
+
+🍌 El punto medio que casi nadie prueba
+Medio plátano o un vaso de zumo. No es un desayuno, no pesa y ya no sales de cero.
+
+🍳 Al volver
+Que no se te haga mediodía. Desayuno completo en la hora siguiente: pan o avena, fruta y 25-30 g de proteína.
+
+📅 Una regla sencilla
+Uno o dos días por semana, los suaves. Los días importantes se desayuna.
+
+💡 El detalle: correr en ayunas no te hace más duro ni mejor corredor. Es una opción de agenda. Si te gusta, bien. Si lo haces por obligación, te lo puedes ahorrar.
+
+¿Team ayunas o team tostada? 👇
+
+📚 Aird, Scandinavian Journal of Medicine & Science in Sports, 2018""", '#ayunas', ('ayunas', 'higado')),
+
+'B229': ('suplementos', 'El bicarbonato de la cocina puede mejorarte un 800. También puede dejarte en el baño a la hora de la salida.', """🧠 Qué hace
+En esfuerzos muy intensos el músculo se vuelve ácido. El bicarbonato ayuda a sacar esa acidez y aguantas un poco más antes de que las piernas se bloqueen.
+
+✅ Dónde funciona
+Esfuerzos a tope de entre 30 segundos y 12 minutos: 400, 800, 1.500, un 3.000 rápido, series cortas o remo.
+
+❌ Dónde no
+Maratón, media, trail o rodajes. Ahí te frena quedarte sin hidratos, no la acidez.
+
+🔢 Cómo se usa en los estudios
+• 0,2-0,3 g por kilo. Con 65 kilos, 13-20 g. Es bastante.
+• Entre 1 y 3 horas antes.
+• Para que siente mejor: unas 3 horas antes, repartido y con una comida rica en hidratos.
+
+🚽 El precio
+Hinchazón, náuseas, vómitos o diarrea. Le pasa a mucha gente. Por eso se prueba en un entreno, cerca de un baño, y empezando por la dosis baja.
+
+⚠️ Mejor que no
+• Si tienes la tensión alta o problemas de riñón: 13 g ya llevan más de 3,5 g de sodio.
+• Si compites en tres días y no lo has probado nunca.
+
+📋 Antes de pensar en esto
+¿Meriendas antes de las series? ¿Duermes 7-9 horas? ¿Usas bien la cafeína? Las tres te dan más y no te mandan corriendo a ningún sitio.
+
+💡 El detalle: si no compites en distancias cortas, ya puedes olvidarte de él. Y eso también es una buena noticia.
+
+¿Lo has probado? Cuenta sin vergüenza 😅
+
+📚 Grgic, posición de la ISSN, 2021""", '#bicarbonato #atletismo', ('bicarbonato',)),
+
+'B230': ('hidratos', 'El turrón no se paga corriendo. Se disfruta, y mañana entrenas con el depósito lleno.', """🎄 Lo que NO tienes que hacer
+• Correr «para gastarlo». Correr es tu deporte, no un castigo.
+• Saltarte el desayuno del día siguiente.
+• Pasar dos días a ensalada.
+Entrenar sin gasolina no arregla nada: solo entrenas peor.
+
+✅ Dale la vuelta
+Una cena de fiesta lleva pan, patata, postre y buena proteína. Es bastante parecido a una carga de hidratos con familia. Aprovéchala.
+
+📅 Así lo haría
+• El día de la cena: rodaje suave por la mañana y merienda. No llegues a la mesa con hambre de lobo.
+• Al día siguiente: tirada larga con el depósito lleno, sin prisa y a la hora que quieras.
+• ¿Has dormido poco? Pásala un día y haz 40 minutos tranquilos.
+• El 31, San Silvestre si te apetece.
+
+🍽 En la mesa
+• Marisco, carne o pescado: tu proteína.
+• Pan, patata o pasta: tus hidratos.
+• 30 g de turrón son unos 14 g de hidratos y 9 de grasa. Un trozo no cambia nada.
+• Agua entre copa y copa. El alcohol te estropea el sueño, y eso sí se nota al correr.
+
+🌅 A la mañana siguiente
+Pan con miel y un plátano, aunque cenaras mucho. Y dale una hora antes de salir.
+
+💡 El detalle: dos semanas de fiestas no estropean un año de entreno. Un enero a base de restricciones, sí puede.
+
+¿Sales a correr estos días? ¿Cuándo? 👇
+
+📚 Composición del turrón: Distribución y Consumo, 2006""", '#navidad #navidadrunner', ('turron',)),
+
+'B231': ('agua', 'Te tomas la cápsula de sales por los calambres. Y lo que mejor corta un calambre es estirar.', """🧠 Qué dicen los estudios
+El calambre del corredor apunta sobre todo a un músculo cansado que se queda enganchado, no a que te falte sal. Estirarlo y bajar el ritmo es lo que más ayuda en el momento. Entrenar el ritmo de carrera y la fuerza, a la larga.
+
+✅ Para qué sí sirven
+• Más de hora y media con calor.
+• Si sudas muy salado: cercos blancos en la ropa.
+• Para retener mejor lo que bebes y que te apetezca beber.
+
+🔢 Cuánto
+• 300-700 mg de sodio por litro de bebida.
+• 1.000 o algo más si sudas muy salado.
+• En un vaso de medio litro, entre 150 y 350 mg.
+
+❌ Cuándo te sobran
+• Rodaje de una hora: agua.
+• Con isotónica que ya lleva sodio.
+• En seco, sin agua: te sentarán fatal.
+
+🏷 Dale la vuelta al bote
+Hay pastillas con mucha vitamina y magnesio y muy poco sodio. Mira los mg de SODIO por pastilla y calcula cuántas necesitas por litro.
+
+⚠️ Lo más importante
+Las sales no te protegen si bebes de más. El sodio de la sangre baja sobre todo por exceso de líquido. Bebe según tu sudor, no «todo lo que puedas».
+
+📊 Y sin exagerar: cuando se ha medido, tomar sodio durante la carrera casi nunca ha mejorado el tiempo.
+
+💡 El detalle: apunta cuándo te dan los calambres. Si es siempre al final y a ritmo de carrera, el bote de sales no es tu solución. El entrenamiento, sí.
+
+¿En qué kilómetro te dan? 👇
+
+📚 Nelson y Churilla, 2016 · Consenso de hiponatremia, 2015""", '#calambres #sales', ('calambres', 'sales', 'agua')),
+}
+
+def clase(rid):
+    """Descripción completa de un reel (rid = 'B161' o 'B161-lo-que-sea')."""
+    tema, gancho, leccion, tags, _ = (lambda t: t if len(t) == 5 else 1 / 0)(LECCIONES[rid.split('-')[0]])
+    resto = [v for k, v in CORTO.items() if k != tema]
+    cap = (f'{gancho}\n\n👉 Comenta PROTOCOLO y te mando GRATIS {DENTRO[tema][0]}.\n\n{leccion.strip()}\n\n'
+           f"📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: {', '.join(resto[:-1])} y {resto[-1]}.\n\n{TAGS}{' ' + tags if tags else ''}")
+    n = len(cap.encode('utf-16-le')) // 2
+    assert n <= 2200, f'{rid}: {n} caracteres (máximo 2.200)'
+    return cap
+
+def fuente(rid): return ' · '.join(['El Protocolo'] + [FUENTES[k] for k in LECCIONES[rid.split('-')[0]][4]])
+
+if __name__ == '__main__':
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dias'); mal = []
+    for rid in LECCIONES:
+        f, = glob.glob(f'{base}/2026-12-2*/*/{rid}-*.json'); d = json.load(open(f)); viejo = d['caption']
+        try: cap = clase(rid)
+        except AssertionError as e: mal.append(str(e)); continue
+        fi = os.path.join(os.path.dirname(f), 'FICHAS.md'); t = open(fi).read(); assert viejo in t, rid
+        open(fi, 'w').write(t.replace(viejo, cap)); d['caption'] = cap; d['fuente'] = fuente(rid); json.dump(d, open(f, 'w'), ensure_ascii=False, indent=1)
+        l1 = cap.split('\n')[0]; print(rid, len(cap.encode('utf-16-le')) // 2, 'caracteres · 1ª línea', len(l1))
+    print('\n'.join(mal) or 'todas caben')

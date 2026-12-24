@@ -1,0 +1,52 @@
+{
+ "id": "B135-en-invierno-no-tienes-sed",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 640,
+ "segs": [
+  {
+   "a": 98.4,
+   "n": 4,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.1
+  },
+  {
+   "a": 99.6,
+   "n": 8,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    640,
+    660
+   ],
+   "ax": 0.46
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 3,
+   "t": "En invierno no\ntienes sed. Y ese\nes el *problema*."
+  },
+  {
+   "tam": 77,
+   "n": 9,
+   "t": "En invierno no\ntienes sed. Y ese\nes el *problema*.",
+   "sigue": 1,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "BUCLE",
+ "plantilla": "Instantáneos 15",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "En invierno no tienes sed. Y ese es el problema.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nCon frío la sed se nota menos, pero debajo de la ropa sigues sudando.\n\nEste invierno:\n• Bebe un vaso antes de salir, aunque no te apetezca.\n• Una infusión o un caldo también cuentan.\n• En tiradas de más de 90 minutos, lleva bebida igual que en verano.\n• Orina amarillo claro: vas bien. Oscura: te falta agua.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

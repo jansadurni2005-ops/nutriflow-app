@@ -1,0 +1,56 @@
+{
+ "id": "B162-que-desayunar-antes-de-una-tirada-larga",
+ "orden": 14,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 1060,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.2,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 10.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué desayunar antes\nde una tirada larga\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 1060,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué desayunar antes de una tirada larga (y qué evitar)",
+ "caption": "Mientras duermes, tu hígado gasta cerca del 40 % de sus reservas. El desayuno va de eso.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n✅ Si tienes 3 horas\n1-3 g de hidratos por kilo. Con 65 kilos, por ejemplo:\n• 120 g de pan blanco, 2 cucharadas de miel y un plátano: unos 120 g.\n• Algo de proteína: yogur, pavo o un huevo.\n\n✅ Si tienes 1 hora\n• Un plátano, o una tostada con miel. Y ya.\n\n✅ Si tienes 15 minutos\n• Medio plátano o un gel, y empieza a comer antes: hacia el minuto 20-30.\n\n❌ Qué evitar\n• Salir solo con un café: te despierta, pero no te da energía.\n• Bacon, queso curado o medio aguacate: la grasa se queda horas en el estómago.\n• Integral, avena en cantidad y fruta con piel: fibra que se nota en el km 12.\n• Estrenar algo ese día.\n\n☕ El café, bien usado\nSi lo tomas siempre, adelante. A mucha gente le activa el intestino: tómalo con tiempo de pasar por el baño ANTES de salir.\n\n🥤 ¿No te entra nada recién levantado?\nBébetelo: un zumo con una cucharada de miel, o isotónica. Lo líquido sale antes del estómago.\n\n💡 El detalle que más vale\nCada tirada larga es un ensayo. Desayuna lo mismo y a la misma hora que el día de tu carrera, 3 o 4 veces. Ese día no habrá nada que decidir.\n\n📚 El 40 %: revisión en Nutrients, 2020\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja."
+}

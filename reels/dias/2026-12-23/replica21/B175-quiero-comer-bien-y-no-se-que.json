@@ -1,0 +1,92 @@
+{
+ "id": "B175-quiero-comer-bien-y-no-se-que",
+ "orden": 19,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+   "clip": "c071",
+   "a": 7.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 0.1,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 3.4,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+   "clip": "c060",
+   "a": 3.5,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 3.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Quiero comer bien\npara correr, pero\nno sé qué comer",
+   "tam": 60,
+   "n": 15,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«I want to eat clean but don't know what to eat» · 1,2 M de visitas con 15.000 seguidores",
+ "gancho": "Quiero comer bien para correr, pero no sé qué comer",
+ "caption": "No te faltan recetas. Te falta un plato que cambie según lo que entrenas ese día.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🍽 Tu plato, por partes\n• Día suave o descanso: ½ verdura, ¼ hidrato, ¼ proteína.\n• Día normal (1 hora): más o menos un tercio de cada.\n• Día fuerte o tirada: ½ hidrato, ¼ proteína, ¼ verdura.\nEs la misma idea que usan con deportistas olímpicos en Estados Unidos. Sin pesar nada.\n\n📋 Un día fuerte, listo para copiar\n🌅 Yogur con fruta, avena y crema de cacahuete.\n🍽 Ñoquis, arroz o pasta, con pollo y ensalada.\n🥖 Tostadas con aceite y dátiles, 1-2 horas antes de entrenar.\n🌙 Patata o arroz, pescado o huevos, y verdura.\n\n🛒 La compra que te quita de pensar\nElige cada semana:\n• 3 hidratos: arroz, pasta, patata.\n• 3 proteínas: huevos, pollo, pescado (o tofu y legumbre).\n• 3 verduras: las que te gusten.\nSon 27 platos distintos con 9 cosas en la nevera.\n\n💡 Tres detalles que marcan la diferencia\n• Cambia el hidrato, no la proteína: esa va igual todos los días, 25-40 g por comida.\n• Cocina arroz y patata para dos días. Cuando llegas con hambre, gana lo que ya está hecho.\n• La ensalada enorme, lejos del entreno.\n\n¿Qué comida del día te cuesta más? 👇\n\n📚 Athlete's Plate, Universidad de Colorado\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM)."
+}

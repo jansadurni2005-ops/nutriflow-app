@@ -1,0 +1,132 @@
+{
+ "id": "B125-correr-buscando-un-bano",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 60.0,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 99.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 129.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 151.6,
+   "n": 3,
+   "v": 0.85,
+   "cab": 935,
+   "alto": [
+    430,
+    460
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Nadie habla de lo\n*difícil* que es correr\nbuscando un baño:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "La fibra de ayer",
+    "Un café de más",
+    "Estrenar un gel"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 CULPABLES",
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "La fibra de ayer",
+    "Un café de más",
+    "Estrenar un gel"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 CULPABLES",
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "La fibra de ayer",
+    "Un café de más",
+    "Estrenar un gel"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 CULPABLES",
+   "vis": 3
+  },
+  {
+   "n": 5,
+   "lista": [
+    "La fibra de ayer",
+    "Un café de más",
+    "Estrenar un gel"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 CULPABLES",
+   "vis": 3,
+   "cta": "mándaselo a quien le pasa",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Narrativa 15",
+ "cta": "mándaselo a quien le pasa",
+ "gancho": "Nadie habla de lo difícil que es correr buscando un baño:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\nLe pasa a mucha gente y casi siempre se puede prevenir:\n1. La fibra de ayer: las 24 horas antes, menos legumbres, integrales y ensaladas grandes.\n2. Un café de más: a muchos les mueve el intestino. Toma el de siempre y con tiempo para ir al baño antes de salir.\n3. Estrenar un gel: lo nuevo se prueba en los entrenos.\n\nSi te pasa casi siempre que corres, coméntalo con tu médico o tu dietista.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

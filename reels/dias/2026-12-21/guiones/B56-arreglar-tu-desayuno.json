@@ -1,0 +1,61 @@
+{
+ "id": "B56-arreglar-tu-desayuno",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.3,
+ "shots": [
+  {
+   "src": "lib/c019.mp4",
+   "from": 0,
+   "dur": 3.3,
+   "clipStart": 3.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c068.mp4",
+   "from": 3.3,
+   "dur": 3.0,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo arreglar tu *desayuno*\nantes de entrenar\nde una vez por todas.",
+   "at": 0,
+   "until": 6.3,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.3,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Cómo arreglar tu desayuno antes de entrenar de una vez por todas.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 11",
+ "estilo": "c019 (atardecer, corriendo) + c068 (tortitas con mermelada y miel)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nSi entrenas por la mañana:\n• Hidrato de carbono fácil de digerir: pan con miel o mermelada, tortitas de arroz, fruta madura.\n• Poca grasa y poca fibra justo antes, para no ir pesado.\n• Si tienes poco tiempo, algo pequeño y muy fácil, como un plátano.\n• Agua, y café si te sienta bien.\n\nPruébalo en entrenos suaves antes de usarlo en los duros.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

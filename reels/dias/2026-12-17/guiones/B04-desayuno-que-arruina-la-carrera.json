@@ -1,0 +1,47 @@
+{
+ "id": "B04-desayuno-que-arruina-la-carrera",
+ "tipo_gancho": "paradoja",
+ "estilo": "sans blanca (Clásica)",
+ "gancho": "El desayuno que te arruina la carrera es el que nunca has probado",
+ "duration": 7.0,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "clip": "c108",
+   "from": 0,
+   "dur": 7.0,
+   "clipStart": 1.0,
+   "rate": 1.0,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El desayuno que\nte arruina la carrera\nes el que nunca has probado",
+   "at": 0,
+   "until": 4.4,
+   "font": "sans",
+   "weight": 700,
+   "size": 58,
+   "y": 640,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 4.4,
+   "until": 7.0,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl día de la carrera tu estómago también compite.\n\n❌ Desayuno nuevo\n❌ Un gel que nunca has probado\n❌ Más café de lo normal\n\n✅ Ensaya tu desayuno de carrera antes de tus tiradas largas\n✅ Prueba los geles entrenando\n✅ Repite lo que ya te funciona\n\nRegla de oro: NADA NUEVO el día de la carrera.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Tensión 'día de carrera' (cinemática o una canción conocida tranquila).",
+ "formato": "basico"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "reels-editor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Editor de reels de Jan Sadurní (Remotion): b-roll + voz + subtítulos palabra a palabra",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "5.3.1",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/bundler": "4.0.548",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

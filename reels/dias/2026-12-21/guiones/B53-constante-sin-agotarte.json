@@ -1,0 +1,49 @@
+{
+ "id": "B53-constante-sin-agotarte",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c065.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 0.5,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo mantenerte\n*constante* entrenando\nsin agotarte.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 352,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 482,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Cómo mantenerte constante entrenando sin agotarte.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 8",
+ "estilo": "c065 (noche, camiseta roja, travelling, a 0,75)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nEl agotamiento muchas veces no viene del entreno, sino de no recuperar de él.\n\n• Come suficiente, sobre todo en las semanas de más carga.\n• No te saltes la recarga después de entrenar.\n• Duerme lo suficiente y con horarios regulares.\n• Respeta los días suaves: también son entrenamiento.\n\nSer constante es poder entrenar bien muchas semanas seguidas.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

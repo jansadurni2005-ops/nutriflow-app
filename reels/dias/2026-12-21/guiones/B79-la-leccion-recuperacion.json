@@ -1,0 +1,62 @@
+{
+ "id": "B79-la-leccion-recuperacion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c081.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "clipStart": 15.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c081.mp4",
+   "from": 3.0,
+   "dur": 3.0,
+   "clipStart": 15.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "La lección que cambió\npor completo mi forma de\nver la *recuperación*.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 345,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 480,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "La lección que cambió por completo mi forma de ver la recuperación.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 19",
+ "estilo": "boomerang c081 (bosque de día: viene caminando hacia cámara y vuelve)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nLa lección: recuperar no es solo descansar.\n\nEs lo que haces cuando terminas de entrenar:\n• Recargar con hidrato de carbono.\n• Comer proteína repartida en el día.\n• Beber y reponer sales si has sudado mucho.\n• Dormir lo suficiente.\n\nSi no recuperas, el siguiente entreno empieza con desventaja.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

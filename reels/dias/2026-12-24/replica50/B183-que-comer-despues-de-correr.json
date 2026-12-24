@@ -1,0 +1,56 @@
+{
+ "id": "B183-que-comer-despues-de-correr",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 0.3,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 0.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué comer después\nde correr\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 450,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer después de correr (y qué evitar)",
+ "caption": "¿Vuelves a entrenar en menos de 8 horas? Come ya. ¿Es mañana? Tienes más margen del que te han contado.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧠 Qué necesita tu cuerpo al parar\n1️⃣ Hidratos, para rellenar el depósito.\n2️⃣ Proteína, para reparar: 20-40 g en las dos horas siguientes.\n3️⃣ Líquido: 1,25-1,5 litros por cada kilo que hayas perdido sudando.\n4️⃣ Dormir. Sin eso, lo demás se queda a medias.\n\n🍽 Tres platos que lo cumplen\n• 100 g de arroz en crudo, 120 g de pollo y fruta.\n• 2 tostadas grandes, 4 huevos y un plátano.\n• Bocadillo de atún y un vaso de leche con cacao, si no tienes hambre.\n\n⏱ Si doblas sesión el mismo día\n1-1,2 g de hidratos por kilo cada hora, las primeras horas. Con 65 kilos: 65-78 g por hora. Un plátano, pan con miel y una isotónica te lo solucionan.\n\n❌ Qué evitar\n• Solo un batido de proteína: repara, pero no rellena.\n• Solo una ensalada: ni repara ni rellena.\n• No comer hasta la noche porque «no me entra nada». Bebe la comida: leche, yogur líquido, zumo.\n• La cerveza como única bebida.\n\n💡 El detalle: cuanto más duro fue el entreno, menos hambre tendrás justo al acabar. Pasa mucho. No esperes a que llegue: ponte la comida delante.\n\n📚 Schubert, 2014 (hambre después del ejercicio)\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio."
+}

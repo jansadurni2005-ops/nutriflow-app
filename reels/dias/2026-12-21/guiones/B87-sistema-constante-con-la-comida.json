@@ -1,0 +1,84 @@
+{
+ "id": "B87-sistema-constante-con-la-comida",
+ "formato": "basico",
+ "test_formato": "B · lista en pantalla",
+ "hdr": true,
+ "duration": 8.0,
+ "shots": [
+  {
+   "src": "lib/c089.mp4",
+   "from": 0,
+   "dur": 8.0,
+   "clipStart": 3.5,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Mi sistema paso a paso\npara mantenerme constante\ncon la *comida*.",
+   "at": 0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "1. Marco los días duros",
+   "at": 2.0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1050,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "2. Cocino bases",
+   "at": 3.5,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1132,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "3. Dejo la recarga lista",
+   "at": 5.0,
+   "until": 8.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 1214,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "más en la descripción",
+   "at": 6.8,
+   "until": 8.0,
+   "font": "sans",
+   "size": 40,
+   "weight": 700,
+   "y": 1306,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Mi sistema paso a paso para mantenerme constante con la comida.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 8",
+ "estilo": "c089 (estadio de día, corriendo por la pista, a 0,75) · gancho en negro sobre el cielo, lista abajo sobre la pista",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\n1. Miro la semana y marco los días de entreno duro: esos días, más hidrato de carbono.\n2. Cocino bases de hidrato y proteína para varios días.\n3. Antes de salir a entrenar, dejo la recarga preparada.\n\nSi depende de la motivación, falla. Si depende del sistema, se cumple.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

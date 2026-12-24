@@ -1,0 +1,84 @@
+{
+ "id": "B124-manchas-blancas-en-la-camiseta",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 125.2,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 32.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 95.0,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 157.9,
+   "n": 6,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    620,
+    680
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "Si tu camiseta acaba\ncon *manchas blancas*,\nnecesitas ver esto:"
+  },
+  {
+   "tam": 100,
+   "n": 3,
+   "t": "Es *sal*.\nLa tuya."
+  },
+  {
+   "tam": 92,
+   "n": 4,
+   "t": "El agua sola se te\nqueda corta."
+  },
+  {
+   "tam": 92,
+   "n": 6,
+   "t": "Añade sales en tus\nentrenos *largos*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 2",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Si tu camiseta acaba con manchas blancas, necesitas ver esto:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nEsos cercos son el sodio que pierdes al sudar. Si te salen casi siempre, seguramente sudas más sal que la mayoría.\n\nQué hacer:\n• En sesiones de más de 90 minutos o con calor, bebida con sales.\n• Busca en la etiqueta entre 300 y 700 mg de sodio por litro. Si acabas con la ropa blanca, puede que necesites más.\n• En entrenos cortos, con agua y tu comida normal basta.\n\nSi tienes la tensión alta o problemas de riñón, consúltalo antes.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

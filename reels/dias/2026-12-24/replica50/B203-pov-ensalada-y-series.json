@@ -1,0 +1,56 @@
+{
+ "id": "B203-pov-ensalada-y-series",
+ "orden": 26,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x2uAOq19cND7-5e9v0Ij9oJPbnoL86Ky__IMG_0885.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 360,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x2uAOq19cND7-5e9v0Ij9oJPbnoL86Ky__IMG_0885.MOV",
+   "clip": "c113",
+   "a": 0.2,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 9.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "POV: has comido ensalada\ny hoy tocan series",
+   "tam": 60,
+   "n": 8,
+   "y": 360,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«POV: you slept for 3 hours and decided to go gym» · 27 M de visitas con 1.461 seguidores",
+ "gancho": "POV: has comido ensalada y hoy tocan series",
+ "caption": "Una ensalada grande te llena el estómago y deja el depósito casi igual que estaba.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué ha pasado\nLechuga, tomate y pepino son agua y fibra. Buenísimos para casi todo, menos para lo que viene esta tarde: ritmo fuerte, que tira de hidratos. Llegas lleno y sin gasolina. La peor combinación.\n\n🆘 Ya te la has comido. ¿Y ahora?\n• Quedan 2 horas: pan con miel y un plátano. Unos 72 g de hidratos.\n• Queda 1 hora: 2 tortitas y 2 dátiles. Unos 50 g.\n• Quedan 15 minutos: un dátil, un sorbo de agua, y cambia las series por un rodaje si no vas.\n\n🥗 La ensalada que SÍ vale para un día de series\n• 80 g de arroz o pasta en crudo como base (no como adorno)\n• 120 g de pollo, atún o 3 huevos\n• Tomate, zanahoria y maíz\n• 1 cucharada de aceite\n• Pan al lado\nSon unos 90 g de hidratos. Y acábala 3-4 horas antes.\n\n❌ Lo que mejor quitas ese día\nCol, garbanzos, pepitas a puñados y queso curado. Fibra y grasa que se quedan contigo hasta la segunda serie.\n\n💡 El detalle: el orden en el plato lo dice todo. Si la verdura ocupa tres cuartas partes, es un plato de día de descanso. En día de series, la mitad del plato son hidratos.\n\nPásaselo a tu compi de «hoy algo ligerito» 😅\n\n📚 Athlete's Plate, comité olímpico de EE. UU. · de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #series #ensalada",
+ "fuente": "El Protocolo · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

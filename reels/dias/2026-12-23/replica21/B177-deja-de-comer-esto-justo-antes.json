@@ -1,0 +1,56 @@
+{
+ "id": "B177-deja-de-comer-esto-justo-antes",
+ "orden": 17,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1270,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+   "clip": "c041",
+   "a": 6.2,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 2.9,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Deja de comer esto\njusto antes de correr",
+   "tam": 60,
+   "n": 9,
+   "y": 1270,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Stop eating this NOW» · 1,8 M de visitas con 11.000 seguidores",
+ "gancho": "Deja de comer esto justo antes de correr",
+ "caption": "3 huevos fritos llevan unos 20 g de grasa. Gran desayuno, mal compañero para salir en media hora.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa\nLa grasa le dice al estómago que vaya despacio. Sales a correr, la sangre se va a las piernas y ese plato se queda a medias. Lo notas como peso, ardor o náuseas.\n\n🔁 El mismo desayuno, según la hora\n• 3-4 horas antes: entero. Huevos, tostadas, arándanos y plátano.\n• 2 horas antes: 1 huevo cocido, tostadas y plátano.\n• 1 hora antes: tostada con miel y medio plátano. Sin huevos.\n• 30 minutos antes: solo el plátano, o 2 dátiles.\n• Al volver: entero otra vez. Los 3 huevos dan unos 19 g de proteína para reparar, y el pan y la fruta recargan.\n\n✅ Regla para cualquier plato\nAntes de correr, hazte tres preguntas:\n1. ¿Lleva mucha grasa?\n2. ¿Lleva mucha fibra?\n3. ¿Es mucha cantidad?\nTres noes: tienes vía libre. Con cada sí, dale más tiempo.\n\nHaz la prueba con lo que sueles tomar tú. El aguacate, la crema de cacahuete y la granola sorprenden a mucha gente: sanísimos, y lentos.\n\n💡 El detalle: hacerlos cocidos ayuda menos de lo que crees. Cada yema ya lleva unos 5 g de grasa. Lo que cambia todo es cuántos comes y a qué hora.\n\n¿Qué desayunas tú antes de correr? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

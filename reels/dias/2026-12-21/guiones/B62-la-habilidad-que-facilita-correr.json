@@ -1,0 +1,64 @@
+{
+ "id": "B62-la-habilidad-que-facilita-correr",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.2,
+ "shots": [
+  {
+   "src": "lib/c049.mp4",
+   "from": 0,
+   "dur": 2.6,
+   "clipStart": 5.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c049.mp4",
+   "from": 2.6,
+   "dur": 2.6,
+   "clipStart": 5.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "La habilidad que hace\nque correr sea\nmucho más *fácil*.",
+   "at": 0,
+   "until": 5.2,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.2,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 530,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "La habilidad que hace que correr sea mucho más fácil.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 18",
+ "estilo": "boomerang c049 (atardecer, corriendo hacia cámara) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nLa habilidad: planificar la comida según el entreno.\n\n• Mira tu semana: ¿qué días son duros?\n• Esos días, más hidrato de carbono y llega comido a la sesión.\n• Los días suaves, platos completos con menos hidrato.\n• Siempre: recarga después y duerme.\n\nNo es comer perfecto, es comer con intención.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

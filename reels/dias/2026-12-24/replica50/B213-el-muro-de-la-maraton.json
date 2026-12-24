@@ -1,0 +1,57 @@
+{
+ "id": "B213-el-muro-de-la-maraton",
+ "orden": 35,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+   "clip": "c061",
+   "a": 10.8,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 0.3,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Mucha gente habla del muro,\npero pocos saben qué es.",
+   "tam": 60,
+   "n": 7,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "Es tu depósito\nde hidratos, vacío.",
+   "tam": 60,
+   "n": 6,
+   "y": 450,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«A lot of people talk about zone two training, but they don't really know what's going on» · 2 M de visitas con 3.000 seguidores",
+ "gancho": "Mucha gente habla del muro, pero pocos saben qué es.",
+ "caption": "Se calcula que más de 2 de cada 5 corredores de maratón se quedan casi sin hidratos antes de la meta.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧠 Qué es exactamente\nLlevas dos depósitos. El de hidratos es pequeño y rápido: 90-120 minutos a ritmo alto. El de grasa es enorme, pero da la energía despacio.\nEl muro es el momento en que se acaba el primero y te quedas con el segundo. No es la cabeza ni la falta de ganas. Es gasolina.\n\n📍 Por qué siempre hacia el km 30-32\nEs donde más se cae el ritmo. Con lo que guardas y lo poco que muchos comen por el camino, la reserva da más o menos hasta ahí.\n\n✅ Las 4 cosas que lo alejan\n1️⃣ Salir lleno: 2-3 días a 8-10 g de hidratos por kilo.\n2️⃣ Desayunar 3 horas antes: 1-3 g por kilo.\n3️⃣ Comer desde el principio: unos 60 g por hora. Primer gel entre el km 5 y el 7, y luego uno cada 5 km.\n4️⃣ Salir a tu ritmo. Los primeros 10 km demasiado rápidos gastan hidratos que echarás de menos en el 35.\n\n❌ Lo que no lo quita\n• Un gel en el km 30. Llega tarde.\n• Beber solo agua.\n• «Echarle huevos.»\n\n🔎 ¿Muro o piernas rotas?\nSi comes un gel y a los 15 minutos vuelves un poco, probablemente era depósito. Si no cambia nada, seguramente es músculo: te falta tirada larga y fuerza.\n\n💡 El detalle: no todo el mundo choca. Con plan y ensayo, hay quien pasa el 32 sin enterarse.\n\n¿Lo has conocido ya? ¿En qué kilómetro? 👇\n\n📚 Rapoport, 2010 · Smyth, 2021\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #elmuro",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

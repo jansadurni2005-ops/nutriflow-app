@@ -1,0 +1,135 @@
+{
+ "id": "B156-bocadillo-de-jamon",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 2.9,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.6,
+     1.68
+    ],
+    0.82,
+    0.009
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 5.2,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.65,
+     1.732
+    ],
+    0.424,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/166DWyBs6Io671EFSIYCSvKM_0IbYpky8__IMG_8240.MOV",
+   "clip": "c015",
+   "a": 0.9,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.22,
+     1.281
+    ],
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 0,
+   "n": 2,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.45,
+     1.522
+    ],
+    0.242,
+    0.008
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 9.6,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.25,
+     1.312
+    ],
+    0.75,
+    0.063
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 22.6,
+   "n": 6,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.18,
+     1.239
+    ],
+    0.631,
+    0.0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Todo el mundo complica\ndemasiado los batidos.\nEste es el verdadero secreto.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Un bocadillo de jamón.",
+   "tam": 58,
+   "n": 4
+  },
+  {
+   "t": "Hidratos, proteína y sal.\nTodo en uno.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Y un buen vaso\nde agua.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 14",
+ "cta": "lee la descripción",
+ "gancho": "Todo el mundo complica demasiado los batidos. Este es el verdadero secreto.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEl batido no tiene nada mágico. Lo que tu cuerpo quiere después de entrenar es esto:\n• Hidratos para rellenar el depósito: 100 g de pan llevan unos 50 g.\n• Proteína para reparar: 60-70 g de jamón serrano llevan unos 20 g.\n• Sal, la que has sudado. El jamón va sobrado.\n• Agua: esa la pones tú.\n\nPara variar: tortilla francesa, atún, pavo, queso fresco o hummus. El jamón, de vez en cuando y sin pasarte si tienes la tensión alta.\n\n¿No tienes cocina cerca? Entonces el batido sí te salva: es cómodo, no mejor.\n\n¿De qué es tu bocadillo? Te leo 👇\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Jamón serrano, 31 g de proteína/100 g: tablas Moreiras (Ministerio de Agricultura). Pan blanco, unos 50 g de hidratos/100 g."
+}

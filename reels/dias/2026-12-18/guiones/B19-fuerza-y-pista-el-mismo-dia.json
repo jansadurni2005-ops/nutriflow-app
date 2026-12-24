@@ -1,0 +1,57 @@
+{
+ "id": "B19-fuerza-y-pista-el-mismo-dia",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/c057.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 0.3,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Fuerza por la mañana\ny pista por la tarde?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 62,
+   "weight": 700,
+   "y": 1250,
+   "maxWidth": 840
+  },
+  {
+   "text": "Lo que comes entre medias\ndecide la *segunda* sesión.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 1220,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 1310,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "¿Fuerza por la mañana y pista por la tarde? Lo que comes entre medias decide la segunda sesión.",
+ "tipo_gancho": "segmentación (doble sesión) + consecuencia",
+ "estilo": "clip biblioteca (sentadilla) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi haces doble sesión, la comida entre medias no es opcional:\n• Hidrato de carbono para recargar.\n• Proteína para empezar a recuperar.\n• Agua.\nSi no recargas, la sesión de la tarde la haces a medio gas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

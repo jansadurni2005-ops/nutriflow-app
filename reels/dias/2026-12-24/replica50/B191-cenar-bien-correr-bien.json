@@ -1,0 +1,56 @@
+{
+ "id": "B191-cenar-bien-correr-bien",
+ "orden": 25,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 0.8,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 4.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "cenar bien hoy\n=\ncorrer bien mañana",
+   "tam": 70,
+   "n": 9,
+   "y": 480,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "cenar bien hoy = correr bien mañana",
+ "caption": "Lo que cenas esta noche ya es parte del entreno de mañana por la mañana.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧠 Por qué\nDurante la noche, el hígado gasta cerca del 40 % de sus reservas. El músculo, no. Lo que le metas en la cena sigue ahí cuando suena el despertador.\nSi mañana corres temprano, el desayuno llega tarde. La cena, no.\n\n🍽 El plato, con medidas\n• 80-100 g de arroz, pasta o cuscús en crudo.\n• 120 g de pollo, 130 g de pescado o 3-4 huevos.\n• Verdura cocida. Un puñado, no una montaña.\n• Pan y fruta si vienes de entrenar.\n\n🔁 Cámbialo según lo que toque mañana\n• Series o tirada larga: el plato entero y pan.\n• Rodaje suave: con 60 g de arroz vas bien.\n• Descanso: más verdura y menos hidratos. Proteína, la misma.\n\n❌ Tres cenas que se notan en la pista\n• Ensalada y a dormir: mañana sales a medio llenar.\n• Pizza y fritos a las once: digestión pesada y peor noche.\n• Nada, porque «he llegado tarde»: la peor de las tres.\n\n🌙 El extra de quien entrena fuerte\n30-40 g de proteína antes de dormir (requesón, yogur, leche) ayudan a reparar durante la noche.\n\n💡 El detalle: no hace falta que sea caliente ni bonito. Arroz de bolsa, lata de atún y tomate son cuatro minutos y cumplen con todo.\n\n¿Qué cenas hoy? Te digo si le falta algo 👇\n\n📚 Revisión sobre glucógeno del hígado y ejercicio, 2020\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cena",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja."
+}

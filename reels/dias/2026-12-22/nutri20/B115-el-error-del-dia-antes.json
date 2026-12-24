@@ -1,0 +1,103 @@
+{
+ "id": "B115-el-error-del-dia-antes",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 125.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 31.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 91.5,
+   "n": 5,
+   "v": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.3,
+     0.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "cab": 935,
+   "alto": [
+    560,
+    640
+   ],
+   "ax": 0.46,
+   "wi": 4,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 5,
+   "t": "El error que todo\ncorredor comete\n*el día antes*:"
+  },
+  {
+   "tam": 92,
+   "n": 5,
+   "t": "Comer *menos* porque\nese día no entrena."
+  },
+  {
+   "tam": 92,
+   "n": 5,
+   "t": "Es el día de *llenar*\nel depósito."
+  },
+  {
+   "tam": 106,
+   "n": 5,
+   "t": "No de vaciarlo.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Principiantes 7",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "El error que todo corredor comete el día antes:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\nEl día antes entrenas poco o nada, y por eso muchos comen menos. Es al revés.\n\nEse día:\n• Hidratos en cada comida: arroz, pasta, pan, patata o fruta.\n• Menos fibra de lo normal si tienes el estómago delicado.\n• Cena pronto y sin experimentos.\n\nNo se trata de atiborrarte. Se trata de no quedarte corto.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

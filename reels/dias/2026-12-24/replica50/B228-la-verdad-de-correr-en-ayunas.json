@@ -1,0 +1,95 @@
+{
+ "id": "B228-la-verdad-de-correr-en-ayunas",
+ "orden": 40,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 8.4,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 9.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 2.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "clip": "c102",
+   "a": 34.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre correr\nen ayunas.",
+   "tam": 60,
+   "n": 8,
+   "y": 1212,
+   "estilo": "claro"
+  },
+  {
+   "t": "No te hace más rápido.",
+   "tam": 60,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "Vale para rodajes\ncortos y suaves.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Para series y tiradas,\ndesayuna.",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre correr en ayunas.",
+ "caption": "46 estudios comparados: comer antes mejora los esfuerzos largos. En los cortos, casi no cambia nada.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa en ayunas\nTu hígado ha gastado cerca del 40 % de sus reservas por la noche. El músculo sigue lleno. Por eso un trote de 40 minutos sale bien y una tirada de dos horas acaba fatal.\nUsas más grasa como combustible ese rato, sí. Pero eso no se ha traducido en correr más rápido.\n\n✅ Cuándo está bien\n• Rodaje suave de menos de una hora.\n• Si te sienta mejor así o vas justo de tiempo.\n• Si anoche cenaste con hidratos.\n\n❌ Cuándo no\n• Series, ritmo o cuestas.\n• Tirada larga.\n• Si doblas sesión ese día.\n• Si vienes de lesión, estás muy cansado o se te ha ido la regla. Ahí sobra cualquier hueco sin comer.\n\n🍌 El punto medio que casi nadie prueba\nMedio plátano o un vaso de zumo. No es un desayuno, no pesa y ya no sales de cero.\n\n🍳 Al volver\nQue no se te haga mediodía. Desayuno completo en la hora siguiente: pan o avena, fruta y 25-30 g de proteína.\n\n📅 Una regla sencilla\nUno o dos días por semana, los suaves. Los días importantes se desayuna.\n\n💡 El detalle: correr en ayunas no te hace más duro ni mejor corredor. Es una opción de agenda. Si te gusta, bien. Si lo haces por obligación, te lo puedes ahorrar.\n\n¿Team ayunas o team tostada? 👇\n\n📚 Aird, Scandinavian Journal of Medicine & Science in Sports, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ayunas",
+ "fuente": "El Protocolo · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja."
+}

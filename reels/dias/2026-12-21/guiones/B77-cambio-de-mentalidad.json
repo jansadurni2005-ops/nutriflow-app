@@ -1,0 +1,49 @@
+{
+ "id": "B77-cambio-de-mentalidad",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 10.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este cambio de mentalidad\nlo cambió todo\nen mis *entrenos*.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Este cambio de mentalidad lo cambió todo en mis entrenos.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 13",
+ "estilo": "c108 (pista de noche, viene caminando hacia cámara)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nEl cambio: comer también es entrenar.\n\nAntes veía la comida como algo aparte. Ahora la planifico igual que las sesiones:\n• Qué como antes para rendir.\n• Qué como después para recuperar.\n• Cuánto como según la carga del día.\n\nEntrenas con las piernas, pero rindes con todo lo demás.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

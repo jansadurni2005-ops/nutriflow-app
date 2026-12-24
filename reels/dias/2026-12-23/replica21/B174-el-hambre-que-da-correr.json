@@ -1,0 +1,56 @@
+{
+ "id": "B174-el-hambre-que-da-correr",
+ "orden": 15,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168hY5VH8oBlByh7-bgQDimzLrX_M4inf__IMG_8245.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168hY5VH8oBlByh7-bgQDimzLrX_M4inf__IMG_8245.MOV",
+   "clip": "c016",
+   "a": 0.4,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ZHloesGtUkMybV2J526VyUbUY94POdnc__IMG_1517.MOV",
+   "clip": "c068",
+   "a": 0.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Nadie te avisa\ndel hambre que da correr",
+   "tam": 60,
+   "n": 9,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«They don't warn you about this» · 3,4 M de visitas",
+ "gancho": "Nadie te avisa del hambre que da correr",
+ "caption": "Correr gasta cerca de 1 kcal por kilo y kilómetro: 10 km con 65 kilos son unas 650. Normal que tengas hambre.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧠 Por qué llega de golpe y tarde\nTras un entreno fuerte, la hormona del hambre (grelina) baja un poco durante un rato. Acabas y no te apetece nada. Horas después vuelve todo junto, y suele pillarte delante de la nevera.\n\n✅ Cómo adelantarte\n• En las 2 horas de después: hidratos y 20-40 g de proteína, aunque no tengas hambre. Un bocadillo de tortilla de 3 huevos ya son unos 25 g.\n• ¿No te entra sólido? Yogur con plátano y miel, o un batido.\n• Proteína en cada comida, 25-40 g: repara y sacia.\n• Merienda los días de series y de tirada, 1-2 horas antes.\n• Los días duros, más hidratos que los suaves. Si comes igual todos los días, el hambre se acumula.\n\n🚨 Cuándo el hambre avisa de algo más\nHambre a todas horas, más cansancio, más resfriados y peor sueño: comes poco para lo que entrenas. Más fuerza de voluntad no lo arregla. Más comida sí.\n\n💡 El detalle: el hambre del día SIGUIENTE a la tirada larga también es normal. Sigues reponiendo. Ese día no es para compensar comiendo menos, es parte del entreno.\n\nEtiqueta a quien siempre tiene hambre 😅\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento."
+}

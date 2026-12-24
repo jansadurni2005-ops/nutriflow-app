@@ -1,0 +1,76 @@
+{
+ "id": "B220-como-empezar-con-los-geles",
+ "orden": 44,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 9.2,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 5.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cómo empezar con los geles\nsi te sientan mal",
+   "tam": 60,
+   "n": 7,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "Medio gel, con agua,\nen un rodaje suave.",
+   "tam": 60,
+   "n": 6,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "A las dos semanas,\nuno entero.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«How to start running when you're out of shape» · 2,3 M de visitas con 4.300 seguidores",
+ "gancho": "Cómo empezar con los geles si te sientan mal",
+ "caption": "El estómago también se entrena: dos semanas practicando quitaron cerca de la mitad de las molestias.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧠 Por qué te sientan mal\nAl correr llega menos sangre al intestino. Le metes de golpe un azúcar concentrado y no sabe qué hacer con él. No es que «no valgas para geles». Es que no lo ha ensayado.\n\n📅 El plan\nSemana 1 → medio gel en el minuto 30 de un rodaje suave, con 150 ml de agua.\nSemana 2 → medio en el 30 y medio en el 50.\nSemana 3 → uno entero en el 30, y otro 40 minutos después.\nSemana 4 → lo mismo, pero en una tirada con ritmo de carrera.\n¿Una semana va mal? Repítela. No pasa nada.\n\n🔢 A dónde quieres llegar\n• De 60 a 150 minutos: 30-60 g de hidratos por hora.\n• Más de dos horas y media: hasta 90, si mezcla glucosa y fructosa.\n\n❌ Los 4 fallos de siempre\n• Tomarlo sin agua.\n• Tomarlo con isotónica.\n• Estrenarlo en carrera.\n• Empezar por uno con cafeína: a algunos les acelera el intestino.\n\n🔁 Si aun así no hay manera\n40 g de gominolas o dos dátiles llevan parecido. Prueba también otra marca: la textura cambia muchísimo de una a otra.\n\n📊 Sin exagerar: ese dato viene de solo 2 estudios. Pero es barato de probar y a mucha gente le funciona.\n\n💡 El detalle: mira qué comiste ANTES. Muchas veces el culpable no es el gel, es la tostada integral con aguacate de hora y media antes.\n\n¿Qué te pasa a ti con los geles? 👇\n\n📚 Martinez, Sports Medicine, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #geles",
+ "fuente": "El Protocolo · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

@@ -1,0 +1,49 @@
+{
+ "id": "B54-5-cosas-antes-de-empezar-atletismo",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.17,
+ "shots": [
+  {
+   "src": "lib/c022.mp4",
+   "from": 0,
+   "dur": 6.167,
+   "clipStart": 10.0,
+   "rate": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Las 5 cosas que me habría\ngustado saber antes\nde empezar *atletismo*.",
+   "at": 0,
+   "until": 6.17,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 1110,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.17,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 1260,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Las 5 cosas que me habría gustado saber antes de empezar atletismo.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 9",
+ "estilo": "c022 (pértiga: carrera y salto, cámara lenta 0,6) · texto abajo para no tapar el salto",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\n1. Comer bien también es entrenar.\n2. El hidrato de carbono no es el enemigo: es el combustible.\n3. La recuperación empieza en cuanto terminas la sesión.\n4. Dormir es parte del plan, no un extra.\n5. Antes de pensar en suplementos, asegura lo básico.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

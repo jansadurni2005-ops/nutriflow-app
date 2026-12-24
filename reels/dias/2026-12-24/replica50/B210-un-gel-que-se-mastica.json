@@ -1,0 +1,76 @@
+{
+ "id": "B210-un-gel-que-se-mastica",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 9.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+   "clip": "c046",
+   "a": 1.0,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+   "clip": "c088",
+   "a": 9.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Alguien inventó un gel\nque se mastica:",
+   "tam": 60,
+   "n": 6,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "El dátil.",
+   "tam": 76,
+   "n": 4,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "2 grandes =\n1 gel y pico",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Bro invented a new burpee» · 7,2 M de visitas con 3.300 seguidores",
+ "gancho": "Alguien inventó un gel que se mastica:",
+ "caption": "2 dátiles grandes llevan unos 36 g de hidratos. Un gel suele llevar entre 25 y 30.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⚖️ Dátil contra gel, sin trampas\n\nGana el dátil en:\n• Precio.\n• Sabor, si los geles te cansan.\n• Ingredientes: uno.\n\nGana el gel en:\n• Ritmo alto. Masticar a 4:00 el kilómetro no tiene gracia.\n• Fibra: el gel no lleva. Cada dátil, algo más de 1 g y medio.\n• Comodidad: no pegajoso, sin hueso.\n\n⏱ Cuándo usar cada uno\n• Rodaje largo suave, trail o caminata: dátil.\n• Competición o ritmo de carrera: gel.\n• Tirada de más de dos horas: mezcla. Dátil al principio, gel al final.\n\n🔢 Cuánto\n• De 60 a 150 minutos: 30-60 g por hora. Son 2-3 dátiles.\n• Uno cada 20-25 minutos, mejor que tres de golpe.\n• Con agua, siempre.\n\n🎒 Cómo llevarlos\n1️⃣ Quita el hueso en casa.\n2️⃣ Pártelos por la mitad.\n3️⃣ Una pizca de sal si vas a sudar mucho.\n4️⃣ A una bolsita con cierre.\n\n❌ Si el estómago se te revuelve fácil en carrera, no te pases de 3 o 4 en toda la tirada: la fibra suma.\n\n💡 El detalle: que sean medjool y blandos. Los pequeños y secos llevan bastante menos y se te hacen bola.\n\n¿Dátil o gel? 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #datiles #geles",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

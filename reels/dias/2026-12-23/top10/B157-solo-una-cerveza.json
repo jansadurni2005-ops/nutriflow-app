@@ -1,0 +1,151 @@
+{
+ "id": "B157-solo-una-cerveza",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1200,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+   "clip": "c118",
+   "a": 1.3,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.42,
+     1.448
+    ],
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+   "clip": "c118",
+   "a": 2.8,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.62,
+     1.652
+    ],
+    0.657,
+    0.937
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+   "clip": "c101",
+   "a": 1.2,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.56,
+     1.638
+    ],
+    0.556,
+    1.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+   "clip": "c026",
+   "a": 0,
+   "n": 2,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    0.38,
+    0.76
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 0.4,
+   "n": 2,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.7,
+     1.785
+    ],
+    0.573,
+    0.719
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 11.8,
+   "n": 5,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    0.5,
+    0.943
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.2,
+   "n": 6,
+   "v": 0.65,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.5,
+     1.575
+    ],
+    0.29,
+    0.904
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cómo recuperarte cuando\nfallas en lo de\n«solo una cerveza».",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Si te pasas, tu músculo\nse repara un 24 % menos.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Antes de dormir: agua\ny algo de comer.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Y mañana, trote suave.\nNada de series.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Principiantes 19",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Cómo recuperarte cuando fallas en lo de «solo una cerveza».",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nEstos días va a pasar 😅 Una caña con la comida no te arruina el entreno. El problema es cuando la «solo una» son seis.\n\nEn un estudio, beber mucho después de entrenar bajó un 24 % la reparación del músculo. Y eso tomando también proteína.\n\nPlan de rescate:\n• Antes de dormir: agua y algo con hidratos y proteína. Un bocadillo vale.\n• Por la mañana: agua, desayuno de verdad y algo de sal, como un caldo.\n• Ese día, trote suave o descanso. Las series, cuando hayas dormido bien.\n\nY la próxima vez: primero come y bebe agua. Después, brinda.\n\nSi bebes, no conduzcas. Mándaselo a quien siempre dice «solo una» 🍻\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Parr 2014, PMC3922864: -24 % de síntesis proteica con alcohol + proteína (dosis alta, 8 hombres). Barnes 2014, PubMed 24748461: 0,5 g/kg afecta poco."
+}

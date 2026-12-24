@@ -1,0 +1,58 @@
+{
+ "id": "B13-entrenas-de-noche-no-duermes",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/u4978.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 7.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "raw": "/tmp/claude-0/s/068651428803/scratchpad/raw/propios/IMG_4978.mp4"
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Entrenas de noche\ny luego no hay quien duerma?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 420,
+   "maxWidth": 840
+  },
+  {
+   "text": "Puede que no sea el entreno.\nMira lo que tomas *antes*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 420,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 560,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "¿Entrenas de noche y luego no hay quien duerma? Puede que no sea el entreno.",
+ "tipo_gancho": "pregunta de problema + giro (no es lo que crees)",
+ "estilo": "clip propio (pista de noche) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi entrenas por la tarde-noche y luego te cuesta dormir, revisa:\n• Café o pre-entreno con cafeína antes de la sesión.\n• Cenar poco o nada después de entrenar.\n• Llegar a la cama sin haber recuperado.\nDormir bien también es entrenar.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "B199-chocolate-antes-de-correr",
+ "orden": 24,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RENojEq13hBgVADYM4HTmDB3QsHZFW1K__IMG_3501.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RENojEq13hBgVADYM4HTmDB3QsHZFW1K__IMG_3501.MOV",
+   "clip": "c050",
+   "a": 1.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+   "clip": "c060",
+   "a": 0.5,
+   "n": 3,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 0.8,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿Chocolate antes\nde correr?",
+   "tam": 60,
+   "n": 7,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Depende de cuánto falte.",
+   "tam": 60,
+   "n": 6,
+   "y": 1225,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«I have eaten Coco Pops before every run for a year» · 2,4 M de visitas",
+ "gancho": "¿Chocolate antes de correr?",
+ "caption": "Una onza de chocolate no te hunde un entreno. Media tableta veinte minutos antes, puede que sí.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Por qué depende del reloj\nEl chocolate negro lleva hidratos, sí, pero también mucha grasa: alrededor del 40 %. Y la grasa es lo que más tarda en salir del estómago. No es malo. Es lento.\n\n⏱ Tu semáforo\n🟢 3 horas antes: dentro de un bol con fruta y pan, sin problema.\n🟡 1 hora antes: una onza y que lo demás sean hidratos fáciles, como plátano o pan.\n🔴 Menos de 30 minutos: mejor un dátil o una cucharada de miel.\n🟢 Después: cuando quieras. Leche con cacao y un bocadillo es una recuperación muy digna.\n\n🔢 Para que te hagas una idea\n• 1 onza (10 g): unos 4 g de grasa. Nada.\n• Media tableta (50 g): más de 20 g. Como tres huevos fritos.\n\n❌ El error típico\nMerendar solo chocolate antes de las series porque «da energía». Te da un poco de azúcar y bastante grasa. Para lo que viene, faltan hidratos.\n\n✅ El cambio fácil\nPan con plátano y una onza rallada por encima. Mismo capricho y muchos más hidratos.\n\n💡 El detalle: cuanto más fuerte vayas a entrenar, más tiempo necesita. Lo que en un rodaje ni notas, en un 10K te sube por la garganta.\n\n¿Eres de negro, con leche o blanco? Sin juzgar 😅\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #chocolate",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

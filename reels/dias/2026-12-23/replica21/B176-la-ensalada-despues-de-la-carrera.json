@@ -1,0 +1,56 @@
+{
+ "id": "B176-la-ensalada-despues-de-la-carrera",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 8.4,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 0.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "No sé quién necesita\nleer esto, pero la ensalada,\ndespués de la carrera",
+   "tam": 60,
+   "n": 8,
+   "y": 480,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«I don't know who needs to hear this but the fiber you eat matters» · 5,7 M de visitas con 4.200 seguidores",
+ "gancho": "No sé quién necesita leer esto, pero la ensalada, después de la carrera",
+ "caption": "La fibra es buenísima casi todo el año. Los dos días antes de una carrera, no.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🧠 Qué hace la fibra\nNo la digieres: llega entera al intestino, retiene agua, da volumen y fermenta. Un martes cualquiera, perfecto. Corriendo fuerte, con menos sangre en el intestino y botando 160 veces por minuto, acaba en gases o buscando un baño.\n\n🔁 Cambia esto 24-48 horas antes\n• Pan integral → pan blanco\n• Arroz y pasta integrales → blancos\n• Ensalada → calabacín o zanahoria cocidos, sin piel\n• Manzana con piel → plátano maduro\n• Legumbres → patata o arroz\n• Granola → cereales de maíz\n\n✅ Un día entero de ejemplo\n• Desayuno: pan blanco con miel, plátano y yogur.\n• Comida: arroz con pollo y zanahoria cocida.\n• Merienda: tortitas de arroz con mermelada.\n• Cena: pasta con tomate y pescado blanco.\n\n💡 Tres detalles de profesional\n• No la quites toda la semana: tu intestino la necesita para funcionar bien.\n• ¿Te cuesta ir al baño? Baja la fibra solo el último día y bebe bien.\n• Ensáyalo antes de una tirada larga. Cada intestino es un mundo.\n\nY al cruzar la meta, toda la ensalada que quieras 🥗\n\n¿A quién le ha pasado lo del baño en plena carrera? 😅\n\n📚 de Oliveira y col., Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

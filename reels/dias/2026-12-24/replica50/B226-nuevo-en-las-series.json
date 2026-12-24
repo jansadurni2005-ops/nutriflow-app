@@ -1,0 +1,95 @@
+{
+ "id": "B226-nuevo-en-las-series",
+ "orden": 45,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 8.6,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 3.4,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "clip": "c102",
+   "a": 5.8,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 3.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en las series,\nnecesitas escuchar esto.",
+   "tam": 60,
+   "n": 7,
+   "y": 1265,
+   "estilo": "claro"
+  },
+  {
+   "t": "No llegues vacío.",
+   "tam": 60,
+   "n": 4,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "1-2 horas antes,\nun plátano y pan.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y al acabar,\ncomida de verdad.",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta)",
+ "gancho": "Si eres nuevo en las series, necesitas escuchar esto.",
+ "caption": "Tus primeras series no se ganan a base de sufrir. Se ganan con la merienda y con no salir a muerte.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ Antes\n• 3 horas antes: comida normal con arroz o pasta. Poca fibra y poca grasa.\n• 1-2 horas antes: plátano y pan. Unos 55 g de hidratos.\n• 15 minutos: un sorbo de agua y a calentar bien.\n\n💧 Durante\nAgua entre series si hace calor. No necesitas geles: entre calentar y acabar suele ser poco más de una hora.\n\n🍽 Después\nEn las dos horas siguientes, un plato de verdad: hidratos y 20-40 g de proteína. Ñoquis con pollo, arroz con huevo o bocadillo de atún. No tiene más misterio.\n\n🤢 «Me dan ganas de vomitar»\nNos ha pasado a casi todos. Suele ser una de tres:\n1️⃣ Comiste hace menos de hora y media algo pesado.\n2️⃣ No comiste nada en seis horas.\n3️⃣ Saliste a hacer la primera como si fuera la última.\nLas dos primeras las arregla la comida. La tercera, el reloj: que la última salga igual que la primera.\n\n🧠 Por qué la comida importa más aquí que en un rodaje\nA ritmo alto tiras sobre todo de hidratos. En un trote suave hay margen para salir justo. En las series no.\n\n❌ No te compres todavía\nPreentreno, beta-alanina ni sales. Primero dos meses merendando y durmiendo 7-9 horas.\n\n💡 El detalle: elige siempre la misma merienda en día de series. Así, si un día sale mal, sabrás que no fue la comida.\n\n¿Cuándo son tus primeras? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #series #empezaracorrer",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

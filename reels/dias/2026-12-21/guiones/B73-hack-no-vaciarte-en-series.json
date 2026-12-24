@@ -1,0 +1,64 @@
+{
+ "id": "B73-hack-no-vaciarte-en-series",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c080.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "clipStart": 15.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c080.mp4",
+   "from": 3.0,
+   "dur": 3.0,
+   "clipStart": 15.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *hack* que me ayuda\na no quedarme vacío\nen las series.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "El hack que me ayuda a no quedarme vacío en las series.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 16",
+ "estilo": "boomerang c080 (gimnasio: salto al cajón y vuelta) · texto negro sobre el techo claro",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nEl hack: pensar la comida del día empezando por la sesión.\n\n• Miro a qué hora entreno.\n• Coloco antes una comida con hidrato de carbono, con margen para digerir.\n• Si queda lejos, añado un extra pequeño y fácil.\n• Y dejo la recarga lista para después.\n\nPrimero la sesión, luego el resto del día.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

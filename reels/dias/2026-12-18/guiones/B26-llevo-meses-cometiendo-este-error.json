@@ -1,0 +1,49 @@
+{
+ "id": "B26-llevo-meses-cometiendo-este-error",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.6,
+ "shots": [
+  {
+   "src": "lib/c070.mp4",
+   "from": 0,
+   "dur": 5.6,
+   "clipStart": 0.6,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Llevo meses cometiendo\neste *error*.\nNo hagas lo mismo.",
+   "at": 0,
+   "until": 5.6,
+   "font": "sans",
+   "size": 62,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.6,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 600,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Llevo meses cometiendo este error. No hagas lo mismo.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c070 (pista de noche, se acerca y arranca a correr) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl error: llegar a las sesiones de calidad con el depósito a medias.\n\nSin hidrato de carbono suficiente en las horas previas, las últimas series se caen y la recuperación se alarga.\n\nQué hacer:\n• Comida con hidrato de carbono en las horas previas a la sesión.\n• Si vas justo de tiempo, algo pequeño y fácil de digerir.\n• Al terminar, recarga: hidrato + proteína.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

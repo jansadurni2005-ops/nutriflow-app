@@ -1,0 +1,85 @@
+{
+ "id": "C6-solo-delante",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "track": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track.json",
+ "segs": [
+  {
+   "a": 122.8,
+   "n": 4,
+   "v": 0.8,
+   "z": [
+    1.3,
+    2.3
+   ],
+   "hit": 0.8
+  },
+  {
+   "a": 124.4,
+   "n": 3,
+   "v": 1,
+   "z": 2.2,
+   "punch": 0.18,
+   "pulse": 0.06
+  },
+  {
+   "a": 125.9,
+   "n": 3,
+   "v": 1,
+   "z": 2.1,
+   "punch": 0.18,
+   "pulse": 0.06,
+   "ax": 0.45
+  },
+  {
+   "a": 127.0,
+   "n": 6,
+   "v": 0.5,
+   "z": [
+    2.0,
+    2.3
+   ],
+   "punch": 0.2,
+   "shake": 18,
+   "hit": 0.9,
+   "ax": 0.42,
+   "aud": "sub"
+  },
+  {
+   "a": 129.0,
+   "n": 4,
+   "v": [
+    [
+     0,
+     0.5
+    ],
+    [
+     0.55,
+     0.5
+    ],
+    [
+     1,
+     2.6
+    ]
+   ],
+   "z": [
+    2.1,
+    1.9
+   ],
+   "punch": 0.15,
+   "ax": 0.4,
+   "hit": 0.7
+  },
+  {
+   "a": 131.2,
+   "n": 4,
+   "v": 1.1,
+   "z": [
+    1.9,
+    1.3
+   ],
+   "wi": 5,
+   "ax": 0.45
+  }
+ ],
+ "estilo": "vuelta 4: abre desde lejos y acaba pegado a Jan"
+}

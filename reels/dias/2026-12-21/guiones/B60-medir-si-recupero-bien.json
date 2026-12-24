@@ -1,0 +1,51 @@
+{
+ "id": "B60-medir-si-recupero-bien",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.23,
+ "shots": [
+  {
+   "src": "lib/c113.mp4",
+   "from": 0,
+   "dur": 5.231,
+   "clipStart": 0.0,
+   "rate": 0.65,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Mi forma simple de\nmedir si estoy\n*recuperando* bien.",
+   "at": 0,
+   "until": 5.23,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 354,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.23,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 489,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Mi forma simple de medir si estoy recuperando bien.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 17",
+ "estilo": "c113 (selfie contrapicado respirando tras correr, a 0,65) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nSin aparatos, cada mañana me pregunto:\n• ¿He dormido bien?\n• ¿Tengo las piernas frescas o pesadas?\n• ¿Tengo ganas de entrenar?\n• ¿Me salen las series como siempre?\n\nSi varias respuestas son «no» durante varios días seguidos, toca revisar comida, descanso y carga.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

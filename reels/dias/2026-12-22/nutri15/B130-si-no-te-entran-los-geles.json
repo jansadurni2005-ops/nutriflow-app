@@ -1,0 +1,156 @@
+{
+ "id": "B130-si-no-te-entran-los-geles",
+ "orden": 11,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 122.8,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    430,
+    540
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 31.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 60.6,
+   "n": 3,
+   "v": 0.85,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 97.4,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 158.8,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.8,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    580,
+    620
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Si no te entran\nlos *geles*, toma\nesto en su lugar:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Plátano + 2 dátiles",
+    "500 ml de isotónica",
+    "60 g de pan blanco",
+    "40 g de gominolas"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "VALE POR UN GEL",
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Plátano + 2 dátiles",
+    "500 ml de isotónica",
+    "60 g de pan blanco",
+    "40 g de gominolas"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "VALE POR UN GEL",
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Plátano + 2 dátiles",
+    "500 ml de isotónica",
+    "60 g de pan blanco",
+    "40 g de gominolas"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "VALE POR UN GEL",
+   "vis": 3
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Plátano + 2 dátiles",
+    "500 ml de isotónica",
+    "60 g de pan blanco",
+    "40 g de gominolas"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "VALE POR UN GEL",
+   "vis": 4
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Plátano + 2 dátiles",
+    "500 ml de isotónica",
+    "60 g de pan blanco",
+    "40 g de gominolas"
+   ],
+   "tam": 56,
+   "y": 632,
+   "pill": "VALE POR UN GEL",
+   "vis": 4,
+   "cta": "guárdalo y comenta PROTOCOLO",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Instantáneos 18",
+ "cta": "guárdalo y comenta PROTOCOLO",
+ "gancho": "Si no te entran los geles, toma esto en su lugar:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nCada opción lleva unos 30 g de hidratos, más o menos como un gel:\n1. Un plátano grande y 2 dátiles.\n2. 500 ml de bebida isotónica.\n3. 60 g de pan blanco, con miel o mermelada si quieres más.\n4. 40 g de gominolas (sin grasa, no de chocolate).\n\nCómo usarlo: a partir de la hora de entreno, en bocados pequeños y con agua. Y pruébalo antes en un rodaje largo, nunca en carrera.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

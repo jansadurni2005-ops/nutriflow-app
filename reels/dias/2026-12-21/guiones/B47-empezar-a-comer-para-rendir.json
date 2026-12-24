@@ -1,0 +1,51 @@
+{
+ "id": "B47-empezar-a-comer-para-rendir",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c049.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 4.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo empezar a comer\npara *rendir*\nsin abrumarte.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 530,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Cómo empezar a comer para rendir sin abrumarte.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 1",
+ "estilo": "c049 (atardecer, corriendo en pista) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nSin contar nada y sin dietas raras. Un paso cada semana:\n\nSemana 1: come algo antes de cada entreno.\nSemana 2: recarga después (hidrato + proteína).\nSemana 3: más hidrato de carbono los días duros, menos los suaves.\nSemana 4: bebe a lo largo del día.\n\nCuando un paso sea automático, pasa al siguiente.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

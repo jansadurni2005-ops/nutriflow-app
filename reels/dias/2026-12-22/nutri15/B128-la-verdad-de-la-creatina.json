@@ -1,0 +1,75 @@
+{
+ "id": "B128-la-verdad-de-la-creatina",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 640,
+ "segs": [
+  {
+   "a": 158.4,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    640,
+    720
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 100.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 61.0,
+   "n": 3,
+   "v": 0.75,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 92.6,
+   "n": 4,
+   "v": 0.65,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 3,
+   "t": "La *verdad* que nadie\nte cuenta de la\ncreatina para correr:"
+  },
+  {
+   "tam": 77,
+   "n": 12,
+   "t": "La *verdad* que nadie\nte cuenta de la\ncreatina para correr:",
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 3",
+ "cta": "lee la descripción",
+ "gancho": "La verdad que nadie te cuenta de la creatina para correr:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nNo es solo para el gimnasio. A un corredor también le sirve:\n• Ayuda en esfuerzos cortos y repetidos: series, cuestas, cambios de ritmo y trabajo de fuerza.\n• 3-5 g al día, todos los días, a la hora que quieras.\n• No hace falta fase de carga.\n• Al principio puedes retener algo de agua en el músculo: es normal.\n\nElige monohidrato. No sustituye ni a los hidratos ni al descanso.\n\nSi tienes problemas de riñón, habla antes con tu médico.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

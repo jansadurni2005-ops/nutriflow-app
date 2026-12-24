@@ -1,0 +1,51 @@
+{
+ "id": "B35-por-que-casi-dejas-las-series",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c098.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Por qué casi dejas\nlas series (y no es\npor falta de *ganas*).",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Por qué casi dejas las series (y no es por falta de ganas).",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 12",
+ "estilo": "c098 (pista de día: series con grupo y salida en sprint) · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nCuando las series se te hacen cuesta arriba, muchas veces no es la cabeza: es que llegas sin energía.\n\nRevisa:\n• ¿Has comido hidrato de carbono en las horas previas?\n• ¿Recargaste bien después del último entreno duro?\n• ¿Estás durmiendo lo suficiente?\n\nCon el depósito lleno, la sesión se afronta de otra manera.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}
