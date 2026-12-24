@@ -1,0 +1,75 @@
+{
+ "id": "B216-el-lado-oscuro-de-la-proteina",
+ "orden": 33,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+   "clip": "c041",
+   "a": 5.6,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+   "clip": "c106",
+   "a": 8.8,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 7.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Nadie habla del lado oscuro\nde comer mucha proteína\nsi corres.",
+   "tam": 60,
+   "n": 9,
+   "y": 1212,
+   "estilo": "claro"
+  },
+  {
+   "t": "Que le quitas el sitio\na los hidratos.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 4,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Nobody talks about the dark side of high protein» · gancho de biblioteca viral de nutrición",
+ "gancho": "Nadie habla del lado oscuro de comer mucha proteína si corres.",
+ "caption": "Pasar de 2,2 g de proteína por kilo no te hace correr más. Y ocupa el sitio de lo que sí.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧠 El problema no es la proteína\nEs muy buena, llena mucho y la necesitas. En personas sanas, comer bastante no daña los riñones. El problema es que tu hambre tiene un límite. Si lo gastas en pollo, ya no cabe el arroz.\n\n🔢 Tus dos números (con 65 kilos)\n• Proteína: 1,6-2,2 g por kilo → 104-143 g al día\n• Hidratos, con una hora de entreno: 5-7 g por kilo → 325-455 g al día\nUnas tres veces más hidratos que proteína. Mira tu plato y dime si se parece.\n\n🚨 Señales de que te has pasado al otro lado\n• Dices de memoria tu proteína, pero no tus hidratos.\n• Merienda de antes de entrenar: un batido.\n• Cena: 250 g de pollo y tres hojas de lechuga.\n• Tus rodajes van bien y tus series cada vez peor.\n\n🔁 Cómo se arregla\n• Deja la proteína en 25-40 g por comida.\n• Lo que quites de ahí, ponlo en arroz, pasta, pan o patata.\n• Antes de entrenar, hidratos. Después, las dos cosas.\n\n📊 Qué pasa sin hidratos\nEn marchistas de élite, tres semanas de entreno duro con muy pocos hidratos: ninguna mejora en 10 km. Los que comieron muchos mejoraron un 6,6 %.\n\n💡 El detalle: «alto en proteína» en la etiqueta no lo convierte en comida de corredor. Dale la vuelta y mira también los hidratos.\n\n¿Tú qué cuentas, proteína o hidratos? 👇\n\n📚 Burke, Journal of Physiology, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #proteina",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo."
+}

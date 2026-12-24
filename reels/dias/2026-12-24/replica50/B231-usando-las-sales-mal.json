@@ -1,0 +1,95 @@
+{
+ "id": "B231-usando-las-sales-mal",
+ "orden": 49,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 9.0,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 10.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 6.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 14.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\nusando las sales mal\n(y ni siquiera te das cuenta).",
+   "tam": 60,
+   "n": 8,
+   "y": 380,
+   "estilo": "claro"
+  },
+  {
+   "t": "No está claro que\nquiten los calambres.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Sirven en tiradas largas\ny con calor.",
+   "tam": 60,
+   "n": 6,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Para una hora,\nagua y ya.",
+   "tam": 60,
+   "n": 5,
+   "y": 340,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Probablemente estás usando las sales mal (y ni siquiera te das cuenta).",
+ "caption": "Te tomas la cápsula de sales por los calambres. Y lo que mejor corta un calambre es estirar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🧠 Qué dicen los estudios\nEl calambre del corredor apunta sobre todo a un músculo cansado que se queda enganchado, no a que te falte sal. Estirarlo y bajar el ritmo es lo que más ayuda en el momento. Entrenar el ritmo de carrera y la fuerza, a la larga.\n\n✅ Para qué sí sirven\n• Más de hora y media con calor.\n• Si sudas muy salado: cercos blancos en la ropa.\n• Para retener mejor lo que bebes y que te apetezca beber.\n\n🔢 Cuánto\n• 300-700 mg de sodio por litro de bebida.\n• 1.000 o algo más si sudas muy salado.\n• En un vaso de medio litro, entre 150 y 350 mg.\n\n❌ Cuándo te sobran\n• Rodaje de una hora: agua.\n• Con isotónica que ya lleva sodio.\n• En seco, sin agua: te sentarán fatal.\n\n🏷 Dale la vuelta al bote\nHay pastillas con mucha vitamina y magnesio y muy poco sodio. Mira los mg de SODIO por pastilla y calcula cuántas necesitas por litro.\n\n⚠️ Lo más importante\nLas sales no te protegen si bebes de más. El sodio de la sangre baja sobre todo por exceso de líquido. Bebe según tu sudor, no «todo lo que puedas».\n\n📊 Y sin exagerar: cuando se ha medido, tomar sodio durante la carrera casi nunca ha mejorado el tiempo.\n\n💡 El detalle: apunta cuándo te dan los calambres. Si es siempre al final y a ritmo de carrera, el bote de sales no es tu solución. El entrenamiento, sí.\n\n¿En qué kilómetro te dan? 👇\n\n📚 Nelson y Churilla, 2016 · Consenso de hiponatremia, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #calambres #sales",
+ "fuente": "El Protocolo · Garrison 2020, Cochrane CD009402: ningún ensayo de magnesio en calambres por ejercicio. Nelson y Churilla 2016 (pubmed 27159592): fatiga neuromuscular; estirar es lo que mejor corta uno. Magnesio: EFSA 2015 (350/300 mg). Alimentos: USDA (garbanzos 48 mg/100 g, pan integral 23 mg/rebanada). Suplemento: SCF/BfR, diarrea como efecto límite por encima de 250 mg/día. · Sodio durante el ejercicio: revisión sistemática de la Univ. de Monash (un solo estudio con mejora) y Veniamakis 2022 (PMC8955583). · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal."
+}

@@ -1,0 +1,95 @@
+{
+ "id": "B225-nuevo-en-el-trail",
+ "orden": 28,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 2.0,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 9.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 9.6,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 18.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en el trail,\nnecesitas escuchar esto.",
+   "tam": 60,
+   "n": 7,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "No comas por kilómetros.\nCome por tiempo.",
+   "tam": 60,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "Algo cada 20-30 minutos,\ntambién bajando.",
+   "tam": 60,
+   "n": 6,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y lleva comida de más.",
+   "tam": 60,
+   "n": 5,
+   "y": 1225,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta)",
+ "gancho": "Si eres nuevo en el trail, necesitas escuchar esto.",
+ "caption": "En montaña, 10 km pueden ser una hora o pueden ser dos y media. Por eso no se come por kilómetros.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏱ Come por reloj\n• Menos de una hora: agua.\n• De 1 a 2 horas y media: 30-60 g de hidratos por hora.\n• Más de dos horas y media: sube poco a poco hacia 90, si ya lo has entrenado.\nAlarma cada 20-30 minutos y una toma pequeña cada vez.\n\n⛰ Cuándo comer en cada terreno\n• Subida andando: el mejor momento. Vas lento y masticas bien.\n• Llano: geles y bebida.\n• Bajada: el estómago bota. Traguito y bocado pequeño, pero no te saltes la toma.\n\n🎒 Qué llevar\n• Dulce: gel, dátiles, gominolas, membrillo.\n• Salado: bocadillitos de pan blanco con pavo, patata cocida con sal.\nPasadas tres horas de dulce, lo salado salva carreras.\n\n➕ Lleva para una hora más de lo previsto\nTe puedes perder, puede cambiar el tiempo o puedes tardar más. Un gel de sobra casi no pesa. Una pájara a dos horas del coche, muchísimo.\n\n💧 Agua\n400-800 ml por hora según el calor. Mira ANTES dónde hay fuentes. Con 300-700 mg de sodio por litro si pasas de hora y media.\n\n💡 El detalle que casi nadie cuenta\nPractica abrir y tragar con el chaleco puesto y las manos frías. Suena tonto hasta que llevas veinte minutos peleándote con un gel a 1.800 metros.\n\nNada nuevo el día de la carrera. En casa todo parece fácil.\n\n¿Dulce o salado en el monte? 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #trailrunning",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

@@ -1,0 +1,76 @@
+{
+ "id": "B196-barritas-caseras-para-correr",
+ "orden": 13,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1xVbViLz6D3updt9Vom-xJYBDktuzj9DJ__IMG_5090.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1270,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1xVbViLz6D3updt9Vom-xJYBDktuzj9DJ__IMG_5090.MOV",
+   "clip": "c119",
+   "a": 0.1,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1xVbViLz6D3updt9Vom-xJYBDktuzj9DJ__IMG_5090.MOV",
+   "clip": "c119",
+   "a": 3.52,
+   "n": 4,
+   "v": 0.47,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 17.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Barritas caseras para\ntus tiradas largas",
+   "tam": 60,
+   "n": 5,
+   "y": 1270,
+   "estilo": "claro"
+  },
+  {
+   "t": "Nubes y cereales\nde chocolate.",
+   "tam": 60,
+   "n": 4,
+   "y": 1270,
+   "estilo": "claro"
+  },
+  {
+   "t": "Sin horno y\npara el bolsillo.",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Homemade protein bars» · 11,5 M de visitas con 6.675 seguidores",
+ "gancho": "Barritas caseras para tus tiradas largas",
+ "caption": "Dos ingredientes, una olla y sin horno: cada barrita lleva casi los hidratos de un gel.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n📝 Receta (10 barritas)\n• 200 g de nubes de azúcar\n• 130 g de cereales de arroz con chocolate\n• 1 cucharadita de mantequilla o aceite, para que no se pegue\n\n👨‍🍳 Cómo se hace\n1️⃣ Funde las nubes a fuego bajo, sin parar de remover.\n2️⃣ Fuera del fuego, echa los cereales y mezcla rápido.\n3️⃣ Aplasta todo en un molde con papel de horno.\n4️⃣ Una hora de reposo, corta 10 trozos y envuélvelos uno a uno.\n\n🔢 Qué lleva cada una\nUnos 26 g de hidratos, casi sin grasa ni fibra. Calculado con unos 80 g de hidratos por cada 100 g de nubes y de cereales: mira tu etiqueta.\n\n⏱ Cómo usarlas\n• Tiradas de más de hora y media: una cada 30-40 minutos, con agua.\n• Muerde trozos pequeños y mastica bien. Mejor a ritmo cómodo que en series.\n• Primera vez: en un entreno, nunca en carrera.\n\n🧠 ¿Y por qué no una de avena y frutos secos?\nEs más completa para merendar. Pero corriendo, la grasa y la fibra se quedan en el estómago. Aquí buscas justo lo contrario: simple y rápido.\n\n💡 El detalle: con mucho calor se ablandan y se pegan. En verano, mejor dátiles o gominolas.\n\nGuárdate la receta para la próxima tirada larga 📌\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #receta #barritascaseras",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Nubes ~80 g y cereal de arroz con chocolate ~75-86 g de hidratos por 100 g (etiquetas). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

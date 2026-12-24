@@ -1,0 +1,104 @@
+{
+ "id": "B190-5-meriendas-antes-de-entrenar",
+ "orden": 29,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 400,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+   "clip": "c106",
+   "a": 6.8,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 1.1,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+   "clip": "c071",
+   "a": 0.4,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+   "clip": "c051",
+   "a": 33.0,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+   "clip": "c048",
+   "a": 14.2,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jmr9JrkU2wkj6Bk1Z0GNOSc7vpWi1vJ-__IMG_9491.MOV",
+   "clip": "c089",
+   "a": 3.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "5 meriendas\npara antes\nde entrenar",
+   "tam": 76,
+   "n": 10,
+   "y": 400,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "5 meriendas para antes de entrenar",
+ "caption": "La merienda no es un capricho: es lo último que comes antes de entrenar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n1️⃣ 2 tortitas de arroz y 2 dátiles: unos 50 g de hidratos. Ideal 1 hora antes.\n\n2️⃣ Una tostada grande con 2 dátiles: unos 65 g. Mejor 90 minutos antes.\n\n3️⃣ Bol de fruta con chocolate: 2 horas antes o más. Tiene fibra y algo de grasa.\n\n4️⃣ Bocadillo de plátano y miel: unos 72 g. Para series o tirada larga.\n\n5️⃣ 3 tortitas con una cucharada de miel: unos 38 g. Cuando solo tienes media hora.\n\n🔢 ¿Cuánto te toca a ti?\nUna hora antes, alrededor de 1 g de hidratos por kilo. Con 65 kilos, 65 g. ¿Rodaje suave y corto? Con la mitad te sobra.\n\n❌ Parecen meriendas de deportista, pero aquí no\n• Un puñado grande de frutos secos: mucha grasa, pocos hidratos.\n• Solo un batido de proteína: hoy no toca reparar, toca gasolina.\n• Un café a secas: te despierta, no te alimenta.\n\n🎒 Para que pase de verdad\nDéjala preparada por la mañana. Tortitas, dátiles y plátano aguantan todo el día en la mochila, sin nevera.\n\n💡 El detalle que casi nadie cuenta\nA algunas personas les da un pequeño bajón de azúcar si comen dulce 30-60 minutos antes. Casi nunca empeora el rendimiento. Si te pasa, tómalo justo antes de calentar.\n\nGuárdatelo para el próximo día de series 📌\n\n📚 Jeukendrup y Killer, 2010\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #merienda",
+ "fuente": "El Protocolo · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento."
+}

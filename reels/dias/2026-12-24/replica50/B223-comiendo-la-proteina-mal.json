@@ -1,0 +1,95 @@
+{
+ "id": "B223-comiendo-la-proteina-mal",
+ "orden": 36,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+   "clip": "c090",
+   "a": 17.6,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+   "clip": "c046",
+   "a": 0.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+   "clip": "c041",
+   "a": 6.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+   "clip": "c076",
+   "a": 25.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\ncomiendo la proteína mal\n(y ni siquiera te das cuenta).",
+   "tam": 60,
+   "n": 8,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Casi toda en la cena,\ncasi nada en el desayuno.",
+   "tam": 60,
+   "n": 6,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Repártela:\n25-40 g por comida.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Tu músculo la usa\ntodo el día.",
+   "tam": 60,
+   "n": 5,
+   "y": 330,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Probablemente estás comiendo la proteína mal (y ni siquiera te das cuenta).",
+ "caption": "Misma proteína al día, mejor repartida: cerca de un 25 % más de síntesis muscular en un estudio.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🔎 Qué hicieron\nUn grupo comió 30 g en cada comida. El otro, 10 en el desayuno, 15 en la comida y 65 en la cena. Mismo total. El primero fabricó más músculo a lo largo del día. Eran solo 8 personas, así que no es la Biblia, pero encaja con lo que se recomienda.\n\n🧠 Por qué\nEl músculo aprovecha una cantidad cada vez. Si le das casi toda por la noche, se pasa el día entero esperando.\n\n🔢 Tu reparto con 65 kilos (unos 120 g al día)\n• Desayuno: 3 huevos, pan y un vaso de leche → unos 30 g\n• Comida: 120 g de pollo con arroz → unos 30-35 g\n• Después de entrenar o merienda: atún, pavo o 30 g de proteína en polvo → unos 25 g\n• Cena: 130 g de pescado y pan → unos 30 g\n\n✅ El cambio más fácil\nArregla el desayuno. Tostada con mermelada y café son unos 5 g. Añade huevos, pavo, queso fresco o leche y ya estás en el grupo bueno.\n\n🌙 ¿Entrenas muy fuerte?\n30-40 g antes de dormir ayudan a reparar por la noche. Requesón, yogur o leche.\n\n❌ Lo que no hace falta\n• Comer proteína cada dos horas.\n• Pasar de 2,2 g por kilo al día.\n• Quitar arroz para meter más pollo. Los hidratos siguen siendo tu gasolina.\n\n💡 El detalle: piensa en enchufes. Tres o cuatro cargas al día, no una sola por la noche.\n\n¿Cuánta llevaba tu desayuno de hoy? 👇\n\n📚 Mamerow, Journal of Nutrition, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #proteina",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo."
+}

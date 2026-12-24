@@ -1,0 +1,56 @@
+{
+ "id": "B192-mas-kilometros-mas-arroz",
+ "orden": 18,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+   "clip": "c009",
+   "a": 0.4,
+   "n": 12,
+   "v": 1.4,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 2.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "más kilómetros\n=\nmás arroz",
+   "tam": 70,
+   "n": 12,
+   "y": 420,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "más kilómetros = más arroz",
+ "caption": "El plato de un día de descanso y el de un día de 20 km no pueden ser el mismo plato.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 Hidratos al día (con 65 kilos)\n• Descanso o suave: 3-5 g por kilo → 195-325 g\n• 1 hora de entreno: 5-7 g por kilo → 325-455 g\n• 1-3 horas duras: 6-10 g por kilo → 390-650 g\n\n🍚 Traducido a arroz (en crudo, por comida)\n• Descanso: 60 g.\n• 1 hora: 90 g.\n• Tirada larga: 120 g, y además pan.\nLo demás del plato casi no cambia: tu proteína y tu verdura. Solo se mueve el arroz.\n\n🧠 Por qué\nAl subir kilómetros gastas más hidratos cada día. Si no los repones, mañana empiezas con el depósito a medias. Pasado, un poco menos. Tres semanas después dices que estás «plano».\n\n✅ Cómo subir sin acabar harto de arroz\n• Añade una comida más en vez de platos enormes.\n• Alterna: pasta, patata, pan, cuscús, ñoquis.\n• Bebe una parte: zumo o leche con cacao.\n• En tiradas de más de hora y media, come durante. Eso también suma.\n\n💡 El detalle que casi nadie cuenta\nEl día clave no es solo el de la tirada. Es también el de antes, que es cuando llenas, y la comida de después, que es cuando repones. Tres comidas alrededor de cada entreno largo y lo tienes hecho.\n\n¿Cuántos kilómetros haces por semana? Te leo 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #arroz",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo. · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM)."
+}
