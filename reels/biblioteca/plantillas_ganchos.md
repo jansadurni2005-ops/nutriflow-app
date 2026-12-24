@@ -245,3 +245,58 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B155 | Instantáneos 18 | Si estás comiendo plátanos para los calambres, haz esto en su lugar. → «Agua de pepinillos.» |
 | B160 | Instantáneos 17 | El mito sobre el picor del preentreno que mantiene a la mayoría estancada. → ««Si pica, funciona». Falso.» |
 | B159 | Instantáneos 10 | Por qué tu hambre después de correr no está funcionando (y cómo arreglarlo). → «Correr fuerte te la quita un buen rato.» |
+
+## Ganchos usados el 24/12 (B182-B231): no repetir tal cual
+
+| Reel | Sale de | Gancho |
+|---|---|---|
+| B182 | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer antes de la San Silvestre (y qué evitar) |
+| B183 | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer después de correr (y qué evitar) |
+| B184 | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer antes de unas series (y qué evitar) |
+| B185 | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer si entrenas a las 7 de la mañana (y qué evitar) |
+| B186 | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué beber antes de correr (y qué evitar) |
+| B187 | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta · y «5 disgusting things I did during my IRONMAN» · 16 M | 5 SEÑALES DE QUE COMES POCO PARA CORRER |
+| B188 | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 5 ERRORES CON LA COMIDA EN TU 1ª MARATÓN |
+| B189 | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta · y «Homemade protein bars» · 11,5 M con 6.675 seguidores | 5 desayunos para correr más rápido |
+| B190 | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 5 meriendas para antes de entrenar |
+| B191 | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | cenar bien hoy = correr bien mañana |
+| B192 | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | más kilómetros = más arroz |
+| B193 | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | miedo al pan = miedo a ir rápido |
+| B194 | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | saltarte la merienda = saltarte la última serie |
+| B195 | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Deja de tenerle miedo a esto y correrás más rápido |
+| B196 | «Homemade protein bars» · 11,5 M de visitas con 6.675 seguidores | Barritas caseras para tus tiradas largas |
+| B197 | «What happens if you blend coffee, a banana, salt, and honey?» · 4,2 M de visitas | ¿Qué pasa si juntas pan, plátano y miel? |
+| B198 | «POV: you take the cleanest pre-workout there is» · 3,9 M de visitas con 8.200 seguidores | POV: te tomas el preentreno más limpio que existe |
+| B199 | «I have eaten Coco Pops before every run for a year» · 2,4 M de visitas | ¿Chocolate antes de correr? |
+| B200 | «This is not enough fiber» · 2,1 M de visitas | Esto no es suficiente proteína. |
+| B201 | «Your daily 100 grams of plant protein btw» · 1,8 M de visitas con 15.000 seguidores | Así se ven 100 g de hidratos |
+| B202 | «How to know if the fish is fresh» · 5,3 M de visitas con 5.300 seguidores | Cómo saber si bebes suficiente para correr |
+| B203 | «POV: you slept for 3 hours and decided to go gym» · 27 M de visitas con 1.461 seguidores | POV: has comido ensalada y hoy tocan series |
+| B204 | «When I said my marathon went poorly I meant a dog bit me at mile 21» · 40 M de visitas con 3.200 seguidores | Cuando un runner dice que le fue mal la tirada |
+| B205 | «Everything was going great until...» · 21 M de visitas | Todo iba genial hasta que… |
+| B206 | «5 disgusting things I did during my IRONMAN» · 16 M de visitas con 13.000 seguidores | Cosas raras que comemos los runners (y funcionan): |
+| B207 | «Does anyone else sweat out this much salt??» · 7,7 M de visitas | ¿A alguien más le queda la camiseta blanca de sal? |
+| B208 | «Top 3 songs for running at night» · 4,7 M de visitas con 1.000 seguidores | Top 3 cenas si entrenas de noche |
+| B209 | «HYROX explained» · 10,8 M de visitas con 7.574 seguidores | La carga de hidratos, explicada: |
+| B210 | «Bro invented a new burpee» · 7,2 M de visitas con 3.300 seguidores | Alguien inventó un gel que se mastica: |
+| B211 | «Ranking Indian cooking oils from worst to best» · 2,4 M de visitas | Desayunos si corres en 1 hora, de peor a mejor: |
+| B212 | «Unpopular opinion: doing a run and a lift on the same day isn't the problem» · 1,3 M de visitas | Opinión impopular: fuerza y correr el mismo día no es el problema. |
+| B213 | «A lot of people talk about zone two training, but they don't really know what's going on» · 2 M de visitas con 3.000 seguidores | Mucha gente habla del muro, pero pocos saben qué es. |
+| B214 | «Do you really need an expensive fitness watch to become a better runner?» · 2,9 M de visitas | ¿De verdad necesitas un batido para recuperar? |
+| B215 | «Why are you running so slow? Those are just junk miles...» · 3,5 M de visitas | «¿Pero tú cuánto comes?» |
+| B216 | «Nobody talks about the dark side of high protein» · gancho de biblioteca viral de nutrición | Nadie habla del lado oscuro de comer mucha proteína si corres. |
+| B217 | «The 10 minute dinner your gut bacteria are craving» · 668 mil visitas con 7.400 seguidores | La cena de 10 minutos que te piden las piernas |
+| B218 | «If you change just one habit this week, then make it this one» · 966 mil visitas | Si solo cambias un hábito esta semana, que sea este: |
+| B219 | «"you got lucky" the luck:» · 8,2 M de visitas con 2.000 seguidores | «De noche, hidratos no.» |
+| B220 | «How to start running when you're out of shape» · 2,3 M de visitas con 4.300 seguidores | Cómo empezar con los geles si te sientan mal |
+| B221 | «Is this all you need to get your first pull up?» · 20 M de visitas | ¿Esto es todo lo que necesitas para tus 10 km? |
+| B222 | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Probablemente estás tomando la remolacha mal (y ni siquiera te das cuenta). |
+| B223 | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Probablemente estás comiendo la proteína mal (y ni siquiera te das cuenta). |
+| B224 | B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta) | Si eres nuevo en la maratón, necesitas escuchar esto. |
+| B225 | B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta) | Si eres nuevo en el trail, necesitas escuchar esto. |
+| B226 | B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta) | Si eres nuevo en las series, necesitas escuchar esto. |
+| B227 | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | Esta es la verdad que nadie te cuenta sobre las gominolas. |
+| B228 | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | Esta es la verdad que nadie te cuenta sobre correr en ayunas. |
+| B229 | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | Esta es la verdad que nadie te cuenta sobre el bicarbonato. |
+| B230 | B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta) | Si corres en Navidad, necesitas escuchar esto. |
+| B231 | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Probablemente estás usando las sales mal (y ni siquiera te das cuenta). |

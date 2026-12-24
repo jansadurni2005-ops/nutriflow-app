@@ -124,12 +124,14 @@ C = {  # id: (categoria, calidad, descripcion)
  116:("correr","A","Noche, camiseta roja, travelling (57 fps, slow-mo)"),
  117:("otros","X","POV pies en baldosas"),
  118:("recuperacion","A","Tumbado agotado en la pista junto a la colchoneta"),
+ 119:("comida","A","Nubes fundiéndose en la olla + bol de cereales de chocolate (barritas caseras)"),
 }
 idx = {l.split('\t')[0]: l.rstrip('\n').split('\t')[1] for l in open(f'{S}/index.tsv')}
 probe = {l.split('\t')[0]: l.rstrip('\n').split('\t') for l in open(f'{S}/probe.tsv')}
 clips = []
-for i in range(1, 119):
+for i in range(1, 120):
     key = f"{i:03d}"
+    if key not in idx: continue  # clip añadido después (c119): ya está en catalogo.json
     fname = idx[key]
     drive_id, title = fname.split('__', 1)
     p = probe[fname]
