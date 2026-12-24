@@ -376,3 +376,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Clip nuevo del Drive: c119 (olla de nubes y cereales de chocolate). IMG_8240 es el mismo que c015 e IMG_7421 no sirve (pantalla de portátil).
   - La receta de las barritas (B196) lleva cantidades calculadas con etiquetas, no son las de Jan: pendiente de que las confirme.
   - Medir a las 48-72 h por grupo (suyos / virales / los tres que gustan) y por tipo de primer plano (comida / Jan corriendo). Los 5 mejores se repiten con otro clip y otra frase.
+  - Revisando los terminados: en c054 y c089 el corredor parece otra persona (pelo oscuro y rizado). Cambiados en B184, B190, B194, B226 y B229; no volver a usarlos salvo que Jan diga que es él.

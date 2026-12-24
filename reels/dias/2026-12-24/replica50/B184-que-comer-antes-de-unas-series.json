@@ -1,18 +1,18 @@
 {
  "id": "B184-que-comer-antes-de-unas-series",
  "orden": 14,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U-t5xiKOdvXzCjXbFK9Tt_RTIJ1ctIb9__IMG_9493.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "serif",
- "y": 1240,
+ "y": 440,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U-t5xiKOdvXzCjXbFK9Tt_RTIJ1ctIb9__IMG_9493.MOV",
-   "clip": "c054",
-   "a": 0.1,
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0.2,
    "n": 8,
-   "v": 1,
+   "v": 0.7,
    "fijo": [
     1,
     0.5,
@@ -37,7 +37,7 @@
    "t": "Qué comer antes\nde unas series\n(y qué evitar)",
    "tam": 72,
    "n": 8,
-   "y": 1212,
+   "y": 440,
    "estilo": "serif"
   },
   {

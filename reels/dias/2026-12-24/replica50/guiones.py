@@ -37,8 +37,8 @@ reel(182, 'que-comer-antes-de-la-san-silvestre', TUYO, QUE, 'serif', 520,
      T('Qué comer antes\nde la San Silvestre\n(y qué evitar)', [S('c017', 1.8, 9)]), FIN([S('c024', 3.2, 5)]))
 reel(183, 'que-comer-despues-de-correr', TUYO, QUE, 'serif', 450,
      T('Qué comer después\nde correr\n(y qué evitar)', [S('c101', .3, 9)]), FIN([S('c028', .2, 5)], 1290))
-reel(184, 'que-comer-antes-de-unas-series', TUYO, QUE, 'serif', 1240,
-     T('Qué comer antes\nde unas series\n(y qué evitar)', [S('c054', .1, 8)]), FIN([S('c098', 8.7, 5)]))
+reel(184, 'que-comer-antes-de-unas-series', TUYO, QUE, 'serif', 440,
+     T('Qué comer antes\nde unas series\n(y qué evitar)', [S('c047', .2, 8, .7)]), FIN([S('c098', 8.7, 5)]))
 reel(185, 'que-comer-si-entrenas-a-las-7', TUYO, QUE, 'serif', 1240,
      T('Qué comer si entrenas\na las 7 de la mañana\n(y qué evitar)', [S('c083', 8.4, 9)]), FIN([S('c013', 3.0, 5)], 560))
 reel(186, 'que-beber-antes-de-correr', TUYO, QUE, 'serif', 480,
@@ -50,15 +50,15 @@ reel(188, '5-errores-en-tu-primera-maraton', TUYO, CINCO, 'errores', 480,
 reel(189, '5-desayunos-para-correr-mas-rapido', TUYO, CINCO + ' · y «Homemade protein bars» · 11,5 M con 6.675 seguidores', 'claro', 400,
      T('5 desayunos\npara correr\nmás rápido', [S('c102', 33.2, 2), S('c046', .9, 2), S('c060', .3, 2), S('c095', 7.2, 2), S('c112', 3.4, 2)], tam=76), FIN([S('c019', .2, 5)]))
 reel(190, '5-meriendas-antes-de-entrenar', TUYO, CINCO, 'claro', 400,
-     T('5 meriendas\npara antes\nde entrenar', [S('c106', 6.8, 2), S('c040', 1.1, 2), S('c071', .4, 2), S('c051', 33.0, 2), S('c048', 14.2, 2)], tam=76), FIN([S('c089', 3.4, 5)]))
+     T('5 meriendas\npara antes\nde entrenar', [S('c106', 6.8, 2), S('c040', 1.1, 2), S('c071', .4, 2), S('c051', 33.0, 2), S('c048', 14.2, 2)], tam=76), FIN([S('c017', 4.4, 5)]))
 reel(191, 'cenar-bien-correr-bien', TUYO, IGUAL, 'rojo', 480,
      T('cenar bien hoy\n=\ncorrer bien mañana', [S('c070', .8, 9)]), FIN([S('c028', 4.4, 5)], 1290))
 reel(192, 'mas-kilometros-mas-arroz', TUYO, IGUAL, 'rojo', 420,
      T('más kilómetros\n=\nmás arroz', [S('c009', .4, 12, 1.4)]), FIN([S('c083', 2.6, 5)]))
 reel(193, 'miedo-al-pan', TUYO, IGUAL, 'rojo', 420,
      T('miedo al pan\n=\nmiedo a ir rápido', [S('c040', .9, 5), S('c046', .3, 4)]), FIN([S('c047', 1.2, 5)]))
-reel(194, 'saltarte-la-merienda', TUYO, IGUAL, 'rojo', 470,
-     T('saltarte la merienda\n=\nsaltarte la última serie', [S('c054', .1, 8)], tam=64), FIN([S('c071', 10.4, 5)], 1290))
+reel(194, 'saltarte-la-merienda', TUYO, IGUAL, 'rojo', 415,
+     T('saltarte la merienda\n=\nsaltarte la última serie', [S('c098', 4.0, 8)], tam=64), FIN([S('c071', 10.4, 5)], 1290))
 reel(195, 'deja-de-tenerle-miedo-a-esto', TUYO, 'Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas', 'claro', 1290,
      T('Deja de tenerle miedo\na esto y correrás\nmás rápido', [S('c051', 14.6, 10)]), FIN([S('c065', 4.6, 5)]))
 
@@ -126,13 +126,13 @@ reel(224, 'nuevo-en-la-maraton', GUSTA, NUEVO, 'claro', 450,
 reel(225, 'nuevo-en-el-trail', GUSTA, NUEVO, 'claro', 1230,
      T('Si eres nuevo en el trail,\nnecesitas escuchar esto.', [S('c083', 2.0, 7)]), T('No comas por kilómetros.\nCome por tiempo.', [S('c111', 9.0, 5)]), T('Algo cada 20-30 minutos,\ntambién bajando.', [S('c083', 9.6, 6)]), T('Y lleva comida de más.', [S('c111', 18.2, 5)], y=1290, cta=LEE))
 reel(226, 'nuevo-en-las-series', GUSTA, NUEVO, 'claro', 1230,
-     T('Si eres nuevo en las series,\nnecesitas escuchar esto.', [S('c098', 4.4, 7)]), T('No llegues vacío.', [S('c054', .3, 4)], y=470), T('1-2 horas antes,\nun plátano y pan.', [S('c102', 5.8, 5)], y=1290), T('Y al acabar,\ncomida de verdad.', [S('c008', 3.0, 5)], y=1290, cta=LEE))
+     T('Si eres nuevo en las series,\nnecesitas escuchar esto.', [S('c098', 8.6, 7)], y=1265), T('No llegues vacío.', [S('c047', 3.4, 4)], y=440), T('1-2 horas antes,\nun plátano y pan.', [S('c102', 5.8, 5)], y=1290), T('Y al acabar,\ncomida de verdad.', [S('c008', 3.0, 5)], y=1290, cta=LEE))
 reel(227, 'la-verdad-de-las-gominolas', GUSTA, VERDAD, 'claro', 440,
      T('Esta es la verdad que nadie\nte cuenta sobre\nlas gominolas.', [S('c065', .5, 8, .5)]), T('40 g llevan lo mismo\nque un gel.', [S('c024', 3.4, 5)]), T('Corriendo, su azúcar\nes gasolina.', [S('c026', .6, 5)]), T('En el sofá, solo azúcar.', [S('c015', .3, 5)], y=1290, cta=LEE))
 reel(228, 'la-verdad-de-correr-en-ayunas', GUSTA, VERDAD, 'claro', 1230,
      T('Esta es la verdad que nadie\nte cuenta sobre correr\nen ayunas.', [S('c083', 8.4, 8)]), T('No te hace más rápido.', [S('c111', 9.2, 5)]), T('Vale para rodajes\ncortos y suaves.', [S('c049', 2.2, 5)], y=440), T('Para series y tiradas,\ndesayuna.', [S('c102', 34.0, 5)], y=1290, cta=LEE))
 reel(229, 'la-verdad-del-bicarbonato', GUSTA, VERDAD, 'claro', 470,
-     T('Esta es la verdad que nadie\nte cuenta sobre\nel bicarbonato.', [S('c089', 5.0, 7)]), T('Funciona en esfuerzos\nde 30 s a 12 minutos.', [S('c054', .2, 6)]), T('En tu maratón, no.', [S('c061', 4.0, 4)]), T('Y te puede mandar\nal baño.', [S('c101', 1.4, 6)], cta=LEE))
+     T('Esta es la verdad que nadie\nte cuenta sobre\nel bicarbonato.', [S('c116', .2, 7, .85)], y=390), T('Funciona en esfuerzos\nde 30 s a 12 minutos.', [S('c098', 7.6, 6)], y=1265), T('En tu maratón, no.', [S('c061', 4.0, 4)]), T('Y te puede mandar\nal baño.', [S('c101', 1.4, 6)], cta=LEE))
 reel(230, 'si-corres-en-navidad', GUSTA, NUEVO, 'claro', 450,
      T('Si corres en Navidad,\nnecesitas escuchar esto.', [S('c017', 22.0, 6)]), T('No tienes que\ncompensar nada.', [S('c037', 23.0, 4)], y=470), T('La cena de Navidad también\nllena el depósito.', [S('c114', .1, 6)], y=1290), T('Pon la tirada larga\nal día siguiente.', [S('c017', 2.2, 6)], cta=LEE))
 reel(231, 'usando-las-sales-mal', GUSTA, MAL, 'claro', 440,

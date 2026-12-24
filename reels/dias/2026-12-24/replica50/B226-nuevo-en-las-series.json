@@ -10,7 +10,7 @@
   {
    "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
    "clip": "c098",
-   "a": 4.4,
+   "a": 8.6,
    "n": 7,
    "v": 1,
    "fijo": [
@@ -20,9 +20,9 @@
    ]
   },
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U-t5xiKOdvXzCjXbFK9Tt_RTIJ1ctIb9__IMG_9493.MOV",
-   "clip": "c054",
-   "a": 0.3,
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 3.4,
    "n": 4,
    "v": 1,
    "fijo": [
@@ -61,14 +61,14 @@
    "t": "Si eres nuevo en las series,\nnecesitas escuchar esto.",
    "tam": 60,
    "n": 7,
-   "y": 1230,
+   "y": 1265,
    "estilo": "claro"
   },
   {
    "t": "No llegues vacío.",
    "tam": 60,
    "n": 4,
-   "y": 470,
+   "y": 440,
    "estilo": "claro"
   },
   {

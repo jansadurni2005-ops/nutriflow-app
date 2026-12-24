@@ -1,16 +1,16 @@
 {
  "id": "B194-saltarte-la-merienda",
  "orden": 38,
- "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U-t5xiKOdvXzCjXbFK9Tt_RTIJ1ctIb9__IMG_9493.MOV",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
  "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
  "mudo": true,
  "estilo_texto": "rojo",
- "y": 470,
+ "y": 415,
  "segs": [
   {
-   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U-t5xiKOdvXzCjXbFK9Tt_RTIJ1ctIb9__IMG_9493.MOV",
-   "clip": "c054",
-   "a": 0.1,
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 4.0,
    "n": 8,
    "v": 1,
    "fijo": [
@@ -37,7 +37,7 @@
    "t": "saltarte la merienda\n=\nsaltarte la última serie",
    "tam": 64,
    "n": 8,
-   "y": 470,
+   "y": 415,
    "estilo": "rojo"
   },
   {
