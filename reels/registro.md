@@ -400,3 +400,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Medir a las 48-72 h **por formato, no por reel**: visitas, retención a 3 s y a final, guardados y comentarios PROTOCOLO. El formato que gane se repite con 5 temas; los dos peores se dejan.
   - En pantalla partida cada panel enseña su clip 9:16 completo (540x960): no recorta nada. El texto va en la unión de los paneles, no sobre la comida.
   - El aviso de contraste de la previa cuenta también los iconos, la batería y el contorno blanco de la letra roja: hay que mirar la tira antes de cambiar nada.
+  - Entregados los 15 vídeos y la página de descripciones (https://claude.ai/artifact/Mq8ikpimBuBn7zTiPNWzqj). Comprobados: color igual al original en cada panel, HDR con Dolby Vision y menos de 30 MB. Pedir a Jan las capturas de su lista de Reels con visitas, también los de prueba.
