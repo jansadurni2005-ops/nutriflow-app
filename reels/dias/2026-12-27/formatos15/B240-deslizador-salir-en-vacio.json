@@ -1,0 +1,128 @@
+{
+ "id": "B240-deslizador-salir-en-vacio",
+ "orden": 8,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Deja de salir a correr así y correrás más rápido",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto.",
+ "escenas": [
+  {
+   "n": 16,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0,
+     "v": 0.15,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 16,
+   "t": "Deja de salir a correr así\ny correrás más rápido",
+   "x": 540,
+   "y": 335,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 2,
+   "fin": 16,
+   "ico": "no",
+   "x": 300,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "I"
+  },
+  {
+   "ini": 2,
+   "fin": 16,
+   "t": "en vacío",
+   "x": 335,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54,
+   "lado": "I"
+  },
+  {
+   "ini": 2,
+   "fin": 16,
+   "ico": "si",
+   "x": 780,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "D"
+  },
+  {
+   "ini": 2,
+   "fin": 16,
+   "t": "con gasolina",
+   "x": 745,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54,
+   "lado": "D"
+  },
+  {
+   "ini": 12,
+   "fin": 16,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 1285,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  }
+ ],
+ "linea": [
+  [
+   0,
+   0.97
+  ],
+  [
+   5,
+   0.97
+  ],
+  [
+   8,
+   0.05
+  ],
+  [
+   10,
+   0.05
+  ],
+  [
+   12.5,
+   0.5
+  ]
+ ],
+ "y_linea": 900,
+ "caption": "Al despertar, tu hígado tiene cerca de un 40 % menos de reservas. Salir así a apretar es ir en desventaja.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ Qué tomar según los minutos que tengas\n• 10 minutos: un dátil o una cucharada de miel. Unos 18 g de hidratos.\n• 30 minutos: un plátano. Unos 25 g.\n• 1 hora: 4 tortitas y 2 dátiles. Unos 64 g.\nNo hace falta madrugar más. Hace falta dejarlo hecho la noche antes.\n\n😵 «Es que por la mañana no me entra nada»\nBébetelo:\n• 300 ml de zumo: unos 30 g de hidratos.\n• Medio litro de isotónica: otros 30 g.\nY cena un poco mejor. Lo que no entra a las seis entra a las nueve de la noche.\n\n🧠 Qué se queda vacío y qué no\nEl depósito del músculo no baja mientras duermes. El del hígado, sí, y es el que mantiene el azúcar en sangre. Por eso sales bien y te apagas a mitad.\n\n🏃 ¿Siempre hay que comer antes?\nNo. Revisando 46 estudios, comer antes mejora los esfuerzos largos y apenas cambia los cortos.\n• Rodaje suave de menos de una hora: puedes salir en vacío.\n• Series, tirada larga o competición: come algo.\n\n❌ El error típico: salir en vacío, ir a rastras y pensar que te falta forma.\n\n💡 El detalle: empieza por la dosis más tonta, una cucharada de miel, durante dos semanas. Cuando el estómago la acepte, pasa al plátano. Casi nadie falla si empieza así de fácil.\n\n¿Tú sales en vacío o con algo? 👇\n\n📚 Aird y col., 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno"
+}

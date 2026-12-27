@@ -1,0 +1,153 @@
+{
+ "id": "B235-duelo-distinta-merienda",
+ "orden": 5,
+ "formato": "Duelo",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Mismo corredor. Distinta merienda.",
+ "fuente": "El Protocolo · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento.",
+ "escenas": [
+  {
+   "n": 7,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 2.7,
+     "v": 0.68,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 2.7,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 0,
+     "v": 0.95,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0,
+     "v": 0.24,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c048",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+     "a": 7,
+     "v": 1,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 7,
+   "t": "Mismo corredor.\nDistinta merienda.",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 8,
+   "fin": 17,
+   "ico": "no",
+   "x": 335,
+   "y": 740,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 17,
+   "t": "nada",
+   "x": 335,
+   "y": 1070,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 10,
+   "fin": 17,
+   "ico": "si",
+   "x": 745,
+   "y": 740,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 9,
+   "fin": 17,
+   "t": "tortitas,\ndátiles y miel",
+   "x": 745,
+   "y": 1070,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 925,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 50
+  }
+ ],
+ "caption": "Comes a las dos y entrenas a las ocho: seis horas sin repostar. La merienda es la parada.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🍽 El plato del vídeo\n4 tortitas de arroz, 2 dátiles y 1 cucharada de miel: unos 80 g de hidratos en tres minutos. Con 65 kilos, tómalo entre 60 y 90 minutos antes.\n\n🔢 Ajústalo\n• Falta 1 hora: alrededor de 1 g de hidratos por kilo.\n• Falta media hora: la mitad.\n• Toca rodaje suave y corto: con 2 tortitas y miel vas bien.\n\n🧠 ¿De verdad se nota tanto como en el vídeo?\nNo, ahí está exagerado 😅 Nadie pasa de tumbado a volar por una tortita. Lo que sí cambia es el final: la última serie se parece más a la primera, porque queda gasolina.\n\n🎒 Tres meriendas que aguantan en la mochila\n• Tortitas y dátiles en un táper.\n• Bocadillo de plátano y miel.\n• Plátano y una bolsita de cereales.\n\n❌ Lo que no cuenta como merienda para entrenar\n• Un café a secas.\n• Un puñado de almendras.\n• Solo un batido de proteína.\nSon buenas cosas, pero apenas llevan hidratos.\n\n💡 El detalle: si comes tarde, a las cuatro, y entrenas a las siete, no necesitas otra comida. Con un plátano media hora antes tienes de sobra. Cuenta horas, no meriendas.\n\n¿A qué hora comes y a qué hora entrenas? Te digo qué haría 👇\n\n📚 Jeukendrup y Killer, 2010\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #merienda"
+}

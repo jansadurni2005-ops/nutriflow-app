@@ -1,0 +1,136 @@
+{
+ "id": "B238-deslizador-antes-de-correr",
+ "orden": 14,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer antes de correr (y qué evitar)",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 18,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 4.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 0.5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 18,
+   "t": "Qué comer antes de correr\n(y qué evitar)",
+   "x": 540,
+   "y": 335,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 64
+  },
+  {
+   "ini": 3,
+   "fin": 18,
+   "ico": "si",
+   "x": 300,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "I"
+  },
+  {
+   "ini": 3,
+   "fin": 18,
+   "t": "Pan con miel",
+   "x": 335,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54,
+   "lado": "I"
+  },
+  {
+   "ini": 3,
+   "fin": 18,
+   "ico": "no",
+   "x": 780,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "D"
+  },
+  {
+   "ini": 3,
+   "fin": 18,
+   "t": "Huevos fritos",
+   "x": 745,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54,
+   "lado": "D"
+  },
+  {
+   "ini": 14,
+   "fin": 18,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 1285,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  }
+ ],
+ "linea": [
+  [
+   0,
+   0.5
+  ],
+  [
+   3,
+   0.5
+  ],
+  [
+   6,
+   0.93
+  ],
+  [
+   8,
+   0.93
+  ],
+  [
+   11,
+   0.07
+  ],
+  [
+   13,
+   0.07
+  ],
+  [
+   15,
+   0.5
+  ]
+ ],
+ "y_linea": 900,
+ "caption": "El pan con miel va rápido y los huevos van lentos. Los dos son buenos, pero a horas distintas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🚦 El semáforo de antes de correr\n\n🟢 Menos de 1 hora\nPan blanco, tortitas de arroz, miel, mermelada, plátano maduro, dátiles.\n\n🟡 Unas 2 horas\nYogur con cereales, avena, bocadillo de pavo, un huevo cocido con pan.\n\n🔴 3 horas o más\nHuevos fritos, aguacate, queso curado, frutos secos a puñados, legumbres, ensalada grande.\n\nRojo no es malo. Rojo es «dale tiempo».\n\n🧠 Qué decide el color\n• Grasa: la que más frena el estómago.\n• Fibra: genial todo el año, incómoda con el trote.\n• Cantidad: hasta el arroz blanco pasa a rojo si te comes una fuente.\n\n🔢 Cuánto, con 65 kilos\n• 1 hora antes: unos 65 g de hidratos. Son 60 g de pan y 2 cucharadas de miel.\n• 3 horas antes: entre 65 y 195 g, según lo que toque.\n\n🏃 Y según el entreno\nSeries o ritmo fuerte: respeta el semáforo. Rodaje suave: tienes más margen, porque al estómago le llega más sangre.\n\n🔁 Después de correr se le da la vuelta\nLos rojos ya son bienvenidos. Huevos, aguacate, garbanzos: aquí suman proteína y energía.\n\n💡 El detalle: tu semáforo puede ser algo distinto al mío. Hay quien desayuna avena una hora antes y va perfecto. Si a ti te funciona en series, no lo toques.\n\nGuárdatelo y míralo antes del próximo entreno 📌\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #antesdecorrer"
+}

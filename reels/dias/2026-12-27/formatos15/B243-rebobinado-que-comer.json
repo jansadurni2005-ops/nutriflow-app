@@ -1,0 +1,146 @@
+{
+ "id": "B243-rebobinado-que-comer",
+ "orden": 11,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer antes de correr, marcha atrás:",
+ "fuente": "El Protocolo · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 3.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 5.7,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c040",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+     "a": 6.6,
+     "v": -1.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 19,
+     "v": -2.4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 6.8,
+     "v": -1.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Qué comer\nantes de correr,\nmarcha atrás:",
+   "x": 540,
+   "y": 480,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 72
+  },
+  {
+   "ini": 6,
+   "fin": 19,
+   "rew": 1,
+   "x": 540,
+   "y": 330
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "15 minutos antes:\nun dátil",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "1 hora antes:\npan con plátano y miel",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "3 horas antes:\nun plato completo",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "15 minutos: un dátil. 1 hora: pan con plátano y miel. 3 horas: un plato completo. Guárdatelo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔢 Las cantidades, con 65 kilos\n\n🕒 3 horas antes: de 65 a 195 g de hidratos\nEjemplo: 100 g de arroz en crudo, pan y una fruta, unos 133 g. Más pollo, pescado o huevos. Poca grasa y poca verdura.\n\n🕐 1 hora antes: unos 65 g\n60 g de pan, medio plátano y 1 cucharada y media de miel. O 4 tortitas y 2 dátiles.\n\n⏳ 15 minutos antes: unos 18 g\nUn dátil o una cucharada de miel, con un sorbo de agua.\n\n🧩 No son tres comidas. Elige\n• Comiste hace 3 horas y vas a rodar: no necesitas más.\n• Comiste hace 3 horas y tocan series: suma solo el dátil.\n• Llevas 5 o 6 horas sin comer: la de 1 hora es obligatoria.\n• Acabas de levantarte: la de 1 hora si puedes, y si no, el dátil.\n\n📅 Ejemplo, entreno a las 19:00\nPlato completo a las 16:00, o comida a las 14:00 y pan con miel a las 18:00.\n\n⚠️ ¿Te da un bajón al empezar?\nA algunas personas les pasa si toman algo dulce entre 30 y 60 minutos antes. Se va en unos minutos y casi nunca empeora el rendimiento. Prueba a tomarlo justo antes de calentar.\n\n💡 El detalle: cuanto menos falta, más pequeño y más simple. Si dudas entre dos opciones, quédate con la más aburrida.\n\n¿A qué hora entrenas tú? 👇\n\n📚 Jeukendrup y Killer, 2010 · de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #antesdecorrer"
+}

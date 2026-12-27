@@ -119,3 +119,12 @@ Mismo motor: cada tramo lleva su `src` (original del Drive) y `fijo: [1, .5, .5]
 1. `RAW=<originales> python3 dias/2026-12-22/mix15/guiones.py` → planes + `FICHAS.md`. Comprueba que el gancho es la plantilla literal y que da tiempo a leer.
 2. `python3 editor/scripts/previa_mezcla.py <salida> <clips_ligeros> plan.json ...` → tira por reel; avisa de márgenes, letra encogida y contraste menor de 3:1.
 3. `python3 editor/scripts/render_carrera.py <salida> plan.json ...`
+
+## Formatos de pantalla (`render_formatos.py`, desde 2026-12-27)
+Para probar **formatos de vídeo** nuevos con ideas que ya funcionan: cuadrícula, duelo, deslizador, rebobinado, batería y reloj. Mismas reglas: plano entero (cada panel enseña su clip 9:16 completo), color original con Dolby Vision, texto entre y=250 y y=1350, sin caja blanca, sin sonido. Todos los clips de un reel tienen que ser HDR, o todos SDR.
+
+1. `RAW=<originales> python3 dias/2026-12-27/formatos15/guiones.py` → planes + `FICHAS.md` (`BORRADOR=1` si faltan descripciones en `lecciones.py`).
+2. `PREVIA=<clips_ligeros> python3 editor/scripts/render_formatos.py <salida> plan.json ...` → tira con principio, medio y final de cada escena, y avisos de márgenes y contraste.
+3. `python3 editor/scripts/render_formatos.py <salida> plan.json ...` → vídeo final. Dos procesos a la vez van bien.
+
+El formato del plan está explicado al principio de `render_formatos.py`; los textos, iconos, la batería y el reloj los dibuja `formatos_texto.mjs`.

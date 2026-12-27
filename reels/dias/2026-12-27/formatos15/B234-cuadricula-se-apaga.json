@@ -1,0 +1,116 @@
+{
+ "id": "B234-cuadricula-se-apaga",
+ "orden": 15,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Quita los hidratos uno a uno:",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo.",
+ "escenas": [
+  {
+   "n": 11,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 27,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "hasta": 5
+    },
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 0.6,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 9,
+     "v": 1,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ],
+     "hasta": 7
+    },
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "hasta": 9
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 0.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Quita los hidratos\nuno a uno:",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 11,
+   "fin": 19,
+   "t": "limitar hidratos\n=\nlimitar ritmo",
+   "x": 540,
+   "y": 430,
+   "w": 820,
+   "estilo": "rojo",
+   "tam": 74
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 660,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  }
+ ],
+ "caption": "Quitar los hidratos no se nota el primer día. Se nota el día que quieres apretar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 Haz la cuenta de «solo he quitado un poco»\n• El pan de la comida (60 g): -30 g\n• El arroz de la cena (80 g en crudo): -62 g\n• El plátano de media mañana: -25 g\n• La merienda, 2 tortitas y 2 dátiles: -50 g\nTotal: unos 167 g menos.\n\nCon 65 kilos y una hora de entreno necesitas entre 325 y 455 g al día. Te acabas de quitar entre un tercio y la mitad.\n\n🧠 Qué hace el cuerpo\nTira más de la grasa. Suena bien, pero la grasa pide más oxígeno para ir al mismo ritmo. O sea, el mismo esfuerzo te lleva más despacio.\n\n📊 La prueba\nMarchistas de élite, tres semanas de entreno duro. Con muchos hidratos mejoraron un 6,6 % en 10 km. Con casi ninguno, nada.\n\n🔁 Cómo los devuelves\n1️⃣ Primero, la merienda de antes de entrenar.\n2️⃣ Después, la base de la cena: que sea la mitad del plato.\n3️⃣ Por último, el pan y la fruta.\nCambia uno cada tres o cuatro días y apunta cómo van las piernas.\n\n💡 El detalle: en un día de descanso sí necesitas menos, 3-5 g por kilo. El fallo no es comer menos un martes libre. Es comer igual de poco el jueves de series.\n\n¿Cuál quitaste tú primero? 👇\n\n📚 Burke, Journal of Physiology, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratos"
+}

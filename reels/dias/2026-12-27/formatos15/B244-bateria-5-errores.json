@@ -1,0 +1,206 @@
+{
+ "id": "B244-bateria-5-errores",
+ "orden": 2,
+ "formato": "Batería",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "5 ERRORES QUE TE DEJAN SIN BATERÍA",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 2.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c070",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+     "a": 3.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 18.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 10.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "5 ERRORES\nQUE TE DEJAN\nSIN BATERÍA",
+   "x": 540,
+   "y": 580,
+   "w": 820,
+   "estilo": "errores",
+   "tam": 72
+  },
+  {
+   "ini": 5,
+   "fin": 8,
+   "t": "1. Series en ayunas",
+   "x": 540,
+   "y": 500,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 8,
+   "fin": 11,
+   "t": "2. Cenar poco",
+   "x": 540,
+   "y": 500,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 11,
+   "fin": 15,
+   "t": "3. El primer gel\nen el km 30",
+   "x": 540,
+   "y": 530,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 15,
+   "fin": 19,
+   "t": "4. Dos horas\nsolo con agua",
+   "x": 540,
+   "y": 530,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 19,
+   "fin": 24,
+   "t": "5. Acabar\ny no comer nada",
+   "x": 540,
+   "y": 560,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60,
+   "cta": "lee la descripción"
+  }
+ ],
+ "bateria": {
+  "x": 540,
+  "y": 335,
+  "niveles": [
+   [
+    0,
+    5
+   ],
+   [
+    5.7,
+    4
+   ],
+   [
+    8.7,
+    3
+   ],
+   [
+    11.7,
+    2
+   ],
+   [
+    15.7,
+    1
+   ],
+   [
+    19.7,
+    0
+   ]
+  ]
+ },
+ "caption": "El depósito de hidratos no avisa con tiempo. Cuando notas que se acaba, ya vas tarde.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🔋 Los 5, con su arreglo\n\n1️⃣ Series en ayunas\nEl ritmo fuerte tira de hidratos y el hígado amanece a medias.\n✅ Un plátano 30 minutos antes. O pan con miel una hora antes.\n\n2️⃣ Cenar poco\n✅ La mitad del plato, arroz, pasta o patata. Sobre todo si mañana aprietas.\n\n3️⃣ El primer gel en el km 30\nUn gel no es un botón: tarda en llegar a las piernas. Y el depósito da para 90-120 minutos a ritmo alto.\n✅ El primero, sobre el minuto 30. Después, uno cada media hora.\n\n4️⃣ Dos horas solo con agua\nEl agua hidrata, no alimenta.\n✅ 30-60 g de hidratos por hora: gel, 2 dátiles o 40 g de gominolas cada 30-40 minutos.\n\n5️⃣ Acabar y no comer nada\n✅ Come en la siguiente comida, con hidratos y 25-40 g de proteína. ¿Vuelves a entrenar en menos de 8 horas? Entonces, cuanto antes.\n\n🔢 ¿Cuánto gastan de verdad?\nNo son iguales. En un rodaje suave de 40 minutos ninguno te arruina el día. En una tirada larga, el 3 y el 4 se pagan esa misma mañana.\n\n💡 El detalle: casi nadie comete los cinco. Pero dos juntos, cenar poco y salir en ayunas, se notan más que cualquier zapatilla.\n\n¿Cuántos has hecho este mes? Sé sincero 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #5errores"
+}

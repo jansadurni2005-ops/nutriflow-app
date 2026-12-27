@@ -300,3 +300,25 @@ Fuente: carrusel de @karoempowerment (8 oct), capturas que mandó Jan.
 | B229 | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | Esta es la verdad que nadie te cuenta sobre el bicarbonato. |
 | B230 | B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta) | Si corres en Navidad, necesitas escuchar esto. |
 | B231 | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Probablemente estás usando las sales mal (y ni siquiera te das cuenta). |
+
+## Ganchos usados el 27/12 (B232-B246): no repetir tal cual
+
+Misma idea que sus reels con más visitas, formato de vídeo nuevo.
+
+| Reel | Formato | Sale de | Gancho |
+|---|---|---|---|
+| B232 | Cuadrícula | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer 1 hora antes de correr (y qué evitar) |
+| B233 | Cuadrícula | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 1 de estos 4 te hace correr lento |
+| B234 | Cuadrícula | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Quita los hidratos uno a uno: |
+| B235 | Duelo | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Mismo corredor. Distinta merienda. |
+| B236 | Duelo | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Deja de hacer esto y correrás más rápido |
+| B237 | Duelo | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Mismo plato. Distinta hora. |
+| B238 | Deslizador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer antes de correr (y qué evitar) |
+| B239 | Deslizador | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | limitar esto = limitar esto |
+| B240 | Deslizador | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Deja de salir a correr así y correrás más rápido |
+| B241 | Rebobinado | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Cómo correr más rápido, marcha atrás: |
+| B242 | Rebobinado | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 3 ERRORES QUE TE DEJAN ASÍ |
+| B243 | Rebobinado | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer antes de correr, marcha atrás: |
+| B244 | Batería | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 5 ERRORES QUE TE DEJAN SIN BATERÍA |
+| B245 | Batería | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | limitar hidratos = (batería vacía) |
+| B246 | Reloj | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer durante una tirada larga (y cuándo) |
