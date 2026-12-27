@@ -23,7 +23,7 @@ Con 65 kilos es 1 g de hidratos por kilo, justo lo que buscas a esa hora.
 
 🔎 Truco para decidir sin mirar etiquetas
 1. ¿Brilla de grasa?
-2. ¿Lleva piel, semillas o es integral?
+2. ¿Es integral o lleva muchas semillas?
 3. ¿Llena el plato entero?
 Con un solo sí, déjalo para después de correr.
 
@@ -100,7 +100,7 @@ No son iguales. En un rodaje suave de 40 minutos ninguno te arruina el día. En 
 👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.
 
 🔢 ¿Es mucho?
-Con 65 kilos y una hora de entreno necesitas entre 325 y 455 g al día. Ese plato es más o menos una cuarta parte. Visto así, ya no asusta.
+Con 65 kilos y una hora de entreno necesitas entre 325 y 455 g al día. Ese plato es entre una cuarta y una tercera parte. Visto así, ya no asusta.
 
 🧠 ¿Y el azúcar?
 Para tu músculo, el del dátil, el de la miel y el del gel acaban siendo lo mismo: gasolina. Lo que cambia es el momento.

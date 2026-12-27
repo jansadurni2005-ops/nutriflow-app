@@ -2027,7 +2027,7 @@ Con 65 kilos es 1 g de hidratos por kilo, justo lo que buscas a esa hora.
 
 🔎 Truco para decidir sin mirar etiquetas
 1. ¿Brilla de grasa?
-2. ¿Lleva piel, semillas o es integral?
+2. ¿Es integral o lleva muchas semillas?
 3. ¿Llena el plato entero?
 Con un solo sí, déjalo para después de correr.
 
@@ -2208,7 +2208,7 @@ Guárdatelo y míralo antes del próximo entreno 📌
 📚 de Oliveira, Sports Medicine, 2014""", '#antesdecorrer', ('estomago',)),
 
 'B239': ('hidratos', '4 tortitas, 4 dátiles y miel: unos 117 g de hidratos. Mucha gente les tiene miedo. Tus piernas, no.', """🔢 ¿Es mucho?
-Con 65 kilos y una hora de entreno necesitas entre 325 y 455 g al día. Ese plato es más o menos una cuarta parte. Visto así, ya no asusta.
+Con 65 kilos y una hora de entreno necesitas entre 325 y 455 g al día. Ese plato es entre una cuarta y una tercera parte. Visto así, ya no asusta.
 
 🧠 ¿Y el azúcar?
 Para tu músculo, el del dátil, el de la miel y el del gel acaban siendo lo mismo: gasolina. Lo que cambia es el momento.
