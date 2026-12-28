@@ -26,7 +26,7 @@ def T(ini, fin, t, y, estilo='claro', x=540, w=820, tam=None, **k): return {'ini
 def IZ(ini, fin, t, y, **k): return T(ini, fin, t, y, x=335, w=400, tam=k.pop('tam', 58), **k)
 def DE(ini, fin, t, y, **k): return T(ini, fin, t, y, x=745, w=400, tam=k.pop('tam', 58), **k)
 def ICO(ini, fin, cual, x, y, tam=130, **k): return {'ini': ini, 'fin': fin, 'ico': cual, 'x': x, 'y': y, 'tam': tam, 'pop': 1, **k}
-def REW(ini, fin, y=330): return {'ini': ini, 'fin': fin, 'rew': 1, 'x': 540, 'y': y}
+def REW(ini, fin, y=330, x=540): return {'ini': ini, 'fin': fin, 'rew': 1, 'x': x, 'y': y}
 def ATRAS(ini, fin, y, x=540): return {'tipo': 'atras', 'x': x, 'y': y, 'ini': ini, 'fin': fin}
 
 
@@ -111,7 +111,7 @@ reel(259, 'rebobinado-san-silvestre', 'Rebobinado', QUE, 'Tu San Silvestre, marc
      medidores=[{'tipo': 'hora', 'x': 540, 'y': 380, 'tam': 170, 'marcas': [[0, H(18)], [5, H(18)], [6.6, H(17)], [10, H(17)], [11, H(14, 30)], [14, H(14, 30)], [15, H(18)]]}])
 reel(260, 'rebobinado-km-30', 'Rebobinado', CINCO, 'Te hundes en el km 30. Rebobina:',
      [E(5, P('c010', 4.8)), E(3, P('c065', 8, v=-4)), E(3, P('c083', 12.9, v=-4)), E(3, P('c019', 7.9, v=-4)), E(7, P('c070', .1))],
-     [T(0, 5, 'Te hundes en el km 30.\nRebobina:', 1220, tam=72), REW(5, 14, 520), T(14, 21, 'Aquí tocaba\nel primer gel.', 1170, tam=84, cta=LEE)],
+     [T(0, 5, 'Te hundes en el km 30.\nRebobina:', 1220, tam=72), REW(5, 14, 372, 220), T(14, 21, 'Aquí tocaba\nel primer gel.', 1170, tam=84, cta=LEE)],
      medidores=[{'tipo': 'cuenta', 'pre': 'km ', 'x': 540, 'y': 360, 'tam': 190, 'marcas': [[0, 30], [5, 30], [14, 5]]}])
 reel(261, 'rebobinado-peor-entreno', 'Rebobinado', CINCO, 'Rebobina tu peor entreno:',
      [E(4, P('c108', 2)), E(1, P('c108', 4, v=-3)), E(4, P('c091', 6, v=-1.5)), E(4, P('c092', 7.2, v=-2.6)), E(3, P('c037', 27.5, v=-2.6)), E(6, P('c024', 1.6, v=1.1))],
@@ -128,7 +128,7 @@ reel(263, 'contador-suma-los-hidratos', 'Contador', IGUAL, 'Suma los hidratos de
 reel(264, 'bateria-90-minutos', 'Batería', DEJE, 'Tu gasolina dura unos 90 minutos:',
      [E(5, P('c083', 9.3)), E(4, P('c019', 1)), E(3, P('c010', 1)), E(8, P('c047', .1, v=1.2))],
      [T(0, 5, 'Tu gasolina dura\nunos 90 minutos:', 700, tam=76), T(5, 9, 'si vas fuerte\ny no comes', 1220, tam=76), T(9, 12, 'aquí se acaba', 1240, tam=80), T(12, 20, 'Con 30-60 g por hora,\nsigues.', 1175, tam=74, cta=LEE)],
-     bateria={'x': 540, 'y': 335, 'niveles': [[0, 5], [3, 4], [5.5, 3], [7, 2], [8.5, 1], [9.7, 0], [12.6, 1], [13.2, 2], [13.8, 3], [14.4, 4]]},
+     bateria={'x': 540, 'y': 335, 'niveles': [[0, 5], [3.5, 4], [4.8, 3], [6.0, 2], [7.2, 1], [9.3, 0], [12.6, 1], [13.2, 2], [13.8, 3], [14.4, 4]]},
      medidores=[{'tipo': 'cuenta', 'post': ' min', 'x': 540, 'y': 505, 'tam': 150, 'fin': 12, 'marcas': [[0, 90], [1, 90], [9.7, 0]]}])
 reel(265, 'semaforo-merienda', 'Semáforo', QUE, 'Sales en 1 hora. ¿Qué meriendas?',
      [E(4, P('c013', 3.2)), E(4, P('c041', .5)), E(4, P('c071', 11.8)), E(7, P('c112', .1, v=1.45))],
