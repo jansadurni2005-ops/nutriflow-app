@@ -123,7 +123,7 @@ reel(262, 'rebobinado-maraton', 'Rebobinado', QUE, 'Tu maratón no empieza el do
 # ---------- 5. medidores: contador, batería y semáforo ----------
 reel(263, 'contador-suma-los-hidratos', 'Contador', IGUAL, 'Suma los hidratos de esta merienda:',
      [E(8, P('c106', .3, v=1.8)), E(3, P('c088', .3)), E(8, P('c048', 2.0, v=.9))],
-     [T(0, 4, 'Suma los hidratos\nde esta merienda:', 1220, tam=72), T(4.3, 7, '+18 g por dátil', 1240, tam=72), T(7, 11, '4 dátiles: 72 g', 1240, tam=72), T(11, 14.6, 'y una cucharada de miel', 1240, tam=66), T(14.6, 19, '2 horas antes\nde tu tirada.', 1165, tam=84, cta=LEE)],
+     [T(0, 4, 'Suma los hidratos\nde esta merienda:', 1220, tam=72), T(4.3, 9.6, '+18 g por dátil', 1240, tam=72), T(9.6, 11.2, '4 dátiles: 72 g', 1240, tam=72), T(11.2, 14.6, 'y una cucharada de miel', 1240, tam=66), T(14.6, 19, '2 horas antes\nde tu tirada.', 1165, tam=84, cta=LEE)],
      medidores=[{'tipo': 'cuenta', 'post': ' g', 'sub': 'de hidratos', 'x': 540, 'y': 395, 'tam': 190, 'meta': 117, 'marcas': [[0, 28], [1.1, 28], [1.5, 46], [4.2, 46], [4.6, 64], [6.9, 64], [7.3, 82], [9.5, 82], [9.9, 100], [11.4, 100], [14.4, 117]]}])
 reel(264, 'bateria-90-minutos', 'Batería', DEJE, 'Tu gasolina dura unos 90 minutos:',
      [E(5, P('c083', 9.3)), E(4, P('c019', 1)), E(3, P('c010', 1)), E(8, P('c047', .1, v=1.2))],
