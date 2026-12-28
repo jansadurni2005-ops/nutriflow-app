@@ -1,0 +1,192 @@
+{
+ "id": "B264-bateria-90-minutos",
+ "orden": 8,
+ "formato": "Batería",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Tu gasolina dura unos 90 minutos:",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 9.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c019",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c010",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c047",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+     "a": 0.1,
+     "v": 1.2,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Tu gasolina dura\nunos 90 minutos:",
+   "x": 540,
+   "y": 700,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 5,
+   "fin": 9,
+   "t": "si vas fuerte\ny no comes",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 9,
+   "fin": 12,
+   "t": "aquí se acaba",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80
+  },
+  {
+   "ini": 12,
+   "fin": 20,
+   "t": "Con 30-60 g por hora,\nsigues.",
+   "x": 540,
+   "y": 1175,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "cta": "lee la descripción"
+  }
+ ],
+ "bateria": {
+  "x": 540,
+  "y": 335,
+  "niveles": [
+   [
+    0,
+    5
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5.5,
+    3
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    8.5,
+    1
+   ],
+   [
+    9.7,
+    0
+   ],
+   [
+    12.6,
+    1
+   ],
+   [
+    13.2,
+    2
+   ],
+   [
+    13.8,
+    3
+   ],
+   [
+    14.4,
+    4
+   ]
+  ]
+ },
+ "medidores": [
+  {
+   "tipo": "cuenta",
+   "post": " min",
+   "x": 540,
+   "y": 505,
+   "tam": 150,
+   "fin": 12,
+   "marcas": [
+    [
+     0,
+     90
+    ],
+    [
+     1,
+     90
+    ],
+    [
+     9.7,
+     0
+    ]
+   ]
+  }
+ ],
+ "caption": "Comer en carrera no llena el depósito. Hace que dure más. Por eso se empieza con él casi lleno.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🔋 De dónde sale tu gasolina\n• Músculo: el depósito grande.\n• Hígado: el pequeño. Mantiene tu azúcar en sangre.\n• Lo que comes corriendo: el refuerzo.\nA ritmo alto, los dos primeros dan para unos 90-120 minutos. Más suave, bastante más.\n\n⏱ Cuánto refuerzo necesitas\n• Menos de 75 minutos: nada.\n• De 75 minutos a 2 horas y media: 30-60 g por hora.\n• Más de 2 horas y media: hasta 90, mezclando glucosa y fructosa, y con práctica.\n\n🥤 Qué son 60 g en una hora\n• 2 geles con agua\n• 1 litro de isotónica\n• 2 dátiles grandes y 1 gel\n• 80 g de gominolas\n\n🐢 ¿Tu estómago protesta?\nEmpieza con 30 g por hora y suma 10 cada semana. En los estudios, dos semanas de práctica redujeron las molestias cerca de la mitad.\n\n🔌 ¿Y cómo se recarga?\nComiendo hidratos ese día y el siguiente. Con unos 10 g por kilo y descanso se ha visto lleno en 24 horas. Con una ensalada y un filete, no.\n\n❌ Lo que no es gasolina\n• Agua con sales sin hidratos\n• Café\n• Un gel «zero»\nLéelo en la etiqueta: si no pone hidratos, no empuja.\n\n💡 El detalle: el ritmo vacía más que los kilómetros. Salir 10 segundos por km más rápido se paga en la batería mucho antes que en las piernas.\n\n¿Cuánto dura tu tirada más larga? 👇\n\n📚 Jeukendrup, 2014 · Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #geles"
+}

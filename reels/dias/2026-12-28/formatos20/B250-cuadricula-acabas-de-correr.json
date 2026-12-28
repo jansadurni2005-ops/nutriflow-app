@@ -1,0 +1,166 @@
+{
+ "id": "B250-cuadricula-acabas-de-correr",
+ "orden": 11,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Acabas de correr. ¿Cuál eliges?",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c091",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+     "a": 0.2,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c112",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+     "a": 0.2,
+     "v": 0.6,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c060",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+     "a": 0.2,
+     "v": 0.55,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.9,
+     "v": 0.52,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       9,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       10,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ]
+     ]
+    }
+   ],
+   "dv": 3
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 9,
+   "t": "Acabas de correr.\n¿Cuál eliges?",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 0,
+   "fin": 9,
+   "t": "1",
+   "x": 335,
+   "y": 790,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 0,
+   "fin": 9,
+   "t": "2",
+   "x": 745,
+   "y": 790,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 0,
+   "fin": 9,
+   "t": "3",
+   "x": 335,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 0,
+   "fin": 9,
+   "t": "4",
+   "x": 745,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 10,
+   "fin": 17,
+   "t": "El 4: hidratos\ny proteína.",
+   "x": 540,
+   "y": 1160,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "atras",
+   "x": 540,
+   "y": 1210,
+   "ini": 3,
+   "fin": 9
+  }
+ ],
+ "caption": "Al acabar de correr te faltan dos cosas: hidratos y proteína. Un café no lleva ninguna.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🏆 Los cuatro, puntuados\n☕ Café: ni rellena ni repara. Tómalo por gusto, no como recuperación.\n🥣 Bol de fruta con chocolate: rellena, pero va corto de proteína.\n🍯 Tortitas, dátiles y miel: rellena muy bien. Repara poco.\n🍗 Pollo, ñoquis y ensalada: rellena y repara.\n\n🔢 Qué buscas\n• 20-40 g de proteína en las dos horas siguientes. 120 g de pollo ya son unos 25-30 g.\n• Hidratos: si hoy ya no entrenas más, los de tu comida normal. Si repites en menos de 8 horas, 1-1,2 g por kilo cada hora al principio.\n\n🔧 ¿Elegiste otro? Se arregla\n• Café → con un bocadillo de atún al lado.\n• Bol → añade yogur griego o un vaso de leche.\n• Tortitas → con 3 o 4 huevos, o un batido de proteína.\n\n😶 «Es que al acabar no tengo hambre»\nEs normal: el ejercicio puede quitarla un rato. No te fíes del hambre, fíate de la hora. Empieza por algo que se beba: leche con cacao, yogur líquido.\n\n❌ El fallo que más se repite\nEntrenar a las ocho, llegar a las diez y cenar una ensalada porque «es tarde». Justo el día que más hacía falta.\n\n💡 El detalle: prepara el plato ANTES de salir a correr. Con la ducha dada y el plato hecho, no negocias con nadie.\n\n¿Qué número elegiste tú? 👇\n\n📚 Schubert, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion"
+}

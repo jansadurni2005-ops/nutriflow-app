@@ -1,0 +1,144 @@
+{
+ "id": "B255-deslizador-tu-km-15",
+ "orden": 3,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Tu kilómetro 15:",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 22,
+     "v": 0.45,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 1.3,
+     "v": 0.44,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true,
+   "dv": 1
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 12,
+   "t": "Tu kilómetro 15:",
+   "x": 540,
+   "y": 330,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "ico": "no",
+   "x": 300,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "I"
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "t": "sin desayunar",
+   "x": 335,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "lado": "I"
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "ico": "si",
+   "x": 780,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "D"
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "t": "con desayuno",
+   "x": 745,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "lado": "D"
+  },
+  {
+   "ini": 12.2,
+   "fin": 17,
+   "t": "Mismo entreno.\nOtro desayuno.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "linea": [
+  [
+   0,
+   0.75
+  ],
+  [
+   2,
+   0.95
+  ],
+  [
+   4,
+   0.95
+  ],
+  [
+   6,
+   0.08
+  ],
+  [
+   8,
+   0.08
+  ],
+  [
+   10,
+   0.75
+  ],
+  [
+   12,
+   0
+  ]
+ ],
+ "y_linea": 900,
+ "ver_linea": [
+  [
+   0,
+   12
+  ]
+ ],
+ "caption": "En el km 15 se nota quién ha desayunado. A veces, más que quién ha entrenado más.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa por dentro\nMientras duermes, el hígado gasta cerca del 40 % de sus reservas. El músculo sigue cargado, pero el hígado es el que mantiene tu azúcar en sangre. Si sales sin comer, los primeros kilómetros engañan. Los últimos, no.\n\n🔎 Qué dicen los estudios\nUna revisión de 46 trabajos vio que comer antes mejora los esfuerzos largos. En los cortos, casi no cambia nada. Por eso para 30-40 minutos suaves puedes salir sin desayunar.\n\n🍞 Tu desayuno para 15 km (con 65 kilos)\n• 2-3 horas antes: 90 g de pan, plátano y 2 cucharadas de miel. Unos 104 g de hidratos.\n• 1 hora antes: 4 tortitas y 2 dátiles. Unos 64 g.\n• 15 minutos antes: un dátil o media isotónica.\n\n🧪 Compruébalo tú\nDos domingos, mismo recorrido y mismo ritmo. Uno sin desayunar y otro desayunado. Apunta en el km 5, 10 y 15 dos cosas: pulso y esfuerzo del 1 al 10. Compara los del km 15.\n\n⏱ 15 km a 5:30 son 1 hora y 22 minutos\nEstás en la frontera. Si vas a ritmo fuerte, lleva un gel para el minuto 40.\n\n💡 El detalle: si por la mañana no te entra nada, bébetelo. Un vaso de zumo y un yogur líquido cuentan. Y cena bien la noche antes, que es medio desayuno hecho.\n\n¿Tú sales desayunado o en ayunas? 👇\n\n📚 Aird, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga"
+}

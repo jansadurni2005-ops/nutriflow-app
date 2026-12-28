@@ -1,0 +1,169 @@
+{
+ "id": "B252-duelo-descanso-20-km",
+ "orden": 20,
+ "formato": "Duelo",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Hoy descanso. Mañana, 20 km.",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio.",
+ "escenas": [
+  {
+   "n": 18,
+   "paneles": [
+    {
+     "clip": "c079",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+     "a": 0.1,
+     "v": 0.68,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 7,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c060",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+     "a": 0.1,
+     "v": 0.54,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0,
+     "v": 0.75,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       12,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       13,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ]
+     ]
+    }
+   ],
+   "dv": 3
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Hoy descanso.\nMañana, 20 km.",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 6,
+   "fin": 12,
+   "t": "con 65 kilos",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 6,
+   "fin": 12,
+   "t": "195-325 g\nde hidratos",
+   "x": 335,
+   "y": 1110,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 12,
+   "t": "390-650 g\nde hidratos",
+   "x": 745,
+   "y": 1110,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 12,
+   "t": "descanso",
+   "x": 335,
+   "y": 830,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58
+  },
+  {
+   "ini": 6,
+   "fin": 12,
+   "t": "20 km",
+   "x": 745,
+   "y": 830,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58
+  },
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "El doble\nde hidratos.",
+   "x": 540,
+   "y": 1160,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "De un día de descanso a uno de 20 km, tus hidratos pueden doblarse. Tu proteína, no.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 Con 65 kilos\n• Descanso: 3-5 g de hidratos por kilo → 195-325 g\n• 20 km: 6-10 g por kilo → 390-650 g\n• Proteína: 104-143 g, los dos días igual\n\n➕ De dónde salen 210 g más sin comer raro\n1. Desayuno, 2-3 horas antes: 60 g de pan, plátano y miel → 72 g\n2. Durante (unas 2 horas): 45 g por hora → 90 g\n3. Al llegar: 60 g de pan y un vaso de zumo → 50 g\nY la comida y la cena, como siempre. Ya está el doble.\n\n🧠 Por qué no hace falta más carne\nLo que gastas de más corriendo a buen ritmo son sobre todo hidratos. Más filete no rellena ese hueco.\n\n⚠️ Si tu descanso es justo la víspera\nCome por arriba del rango, o un poco más. El depósito de mañana se llena hoy. Descansar y cenar ensalada es el combo que hace pesada la tirada del domingo.\n\n🔁 Y el día después\nTampoco vuelvas al mínimo de golpe. Tus músculos siguen rellenándose. Come como un día de entreno normal.\n\n❌ El error típico\nComer igual los siete días y «compensar» con un gel. Un gel son 25 g. Aquí faltaban 200.\n\n💡 El detalle: mira tu semana y marca los dos días más duros. Cambia solo esos dos. No hace falta complicarse los otros cinco.\n\n¿Qué día te toca la larga? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga"
+}

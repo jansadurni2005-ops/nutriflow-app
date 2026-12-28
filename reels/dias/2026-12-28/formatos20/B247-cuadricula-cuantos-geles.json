@@ -1,0 +1,171 @@
+{
+ "id": "B247-cuadricula-cuantos-geles",
+ "orden": 2,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "¿Cuántos geles hay en cada plato?",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 19,
+   "paneles": [
+    {
+     "clip": "c009",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+     "a": 7.7,
+     "v": 0.2,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c040",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+     "a": 0.2,
+     "v": 0.7,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 8,
+     "v": 1,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c048",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+     "a": 2,
+     "v": 1,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       11.5,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       12.5,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ]
+     ]
+    }
+   ],
+   "dv": 3
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "¿Cuántos geles\nhay en cada plato?",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 5,
+   "fin": 11.5,
+   "t": "1 gel = 25 g de hidratos",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 5,
+   "fin": 11.5,
+   "t": "1",
+   "x": 335,
+   "y": 800,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 6.5,
+   "fin": 11.5,
+   "t": "4",
+   "x": 745,
+   "y": 800,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 11.5,
+   "t": "casi 3",
+   "x": 335,
+   "y": 1110,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 9.5,
+   "fin": 11.5,
+   "t": "¿?",
+   "x": 745,
+   "y": 1110,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 90,
+   "pop": 1
+  },
+  {
+   "ini": 12.5,
+   "fin": 19,
+   "t": "Casi 5 geles",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "4 tortitas de arroz llevan los hidratos de 1 gel. Ponles 4 dátiles y miel y casi llegas a 5.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🔢 Las respuestas (1 gel = 25 g de hidratos)\n1️⃣ 4 tortitas de arroz: 28 g → 1 gel\n2️⃣ 60 g de pan y 4 dátiles grandes: 102 g → 4 geles\n3️⃣ 60 g de pan, un plátano y una cucharada de miel: 72 g → casi 3\n4️⃣ 4 tortitas, 4 dátiles y una cucharada de miel: 117 g → casi 5\n\n🤔 Entonces, ¿para qué sirve un gel?\nPara cuando no puedes masticar. Va en un bolsillo, casi no lleva fibra y se toma en diez segundos a ritmo de carrera. No es mejor comida: es comida más cómoda.\n\n⏱ Cuándo gana cada uno\n• Antes de entrenar: el plato. Sacia más y cuesta mucho menos.\n• Rodaje largo y suave: dátil, plátano o gominolas.\n• Ritmo de competición: gel con agua.\n\n📏 Tus 25 g, sin báscula\n• 1 plátano\n• 50 g de pan\n• 1 cucharada y media de miel\n• 1 dátil y 1 tortita\n\n⚠️ Ojo con el dátil en carrera\n4 dátiles llevan unos 6 g de fibra. Desayunando ni lo notas. Corriendo a tope, puede que sí.\n\n💡 El detalle: mira la etiqueta de tu gel. Los hay de 20 g y los hay de 40. Contar «geles» sin leer eso es contar vasos sin saber el tamaño.\n\n¿Cuántas acertaste? Sin trampas 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #geles"
+}

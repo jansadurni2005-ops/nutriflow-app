@@ -128,3 +128,9 @@ Para probar **formatos de vídeo** nuevos con ideas que ya funcionan: cuadrícul
 3. `python3 editor/scripts/render_formatos.py <salida> plan.json ...` → vídeo final. Dos procesos a la vez van bien.
 
 El formato del plan está explicado al principio de `render_formatos.py`; los textos, iconos, la batería y el reloj los dibuja `formatos_texto.mjs`.
+
+Desde el 28-12 (versión 2, `dias/2026-12-28/formatos20/guiones.py`):
+- `cajas` en un panel: el panel crece de su cuadrante a pantalla entera (`crece()` en `guiones.py`), sin recortar. El más grande va encima.
+- `medidores`: `cuenta` (gramos, km o minutos, con barra si hay `meta`), `hora`, `atras` (3-2-1) y `semaforo`.
+- `barridos()`: varios platos encadenados con la barra del deslizador.
+- Reglas: pantalla llena desde el primer fotograma, algo que se mueve desde el segundo 0 y el plato que gana ocupa toda la pantalla al final. Contar lo que se ve en el plato antes de poner una cifra.

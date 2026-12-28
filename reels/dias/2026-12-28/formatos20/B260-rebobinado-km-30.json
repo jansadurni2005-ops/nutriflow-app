@@ -1,0 +1,149 @@
+{
+ "id": "B260-rebobinado-km-30",
+ "orden": 7,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "Te hundes en el km 30. Rebobina:",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c010",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+     "a": 4.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 8,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 12.9,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c019",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+     "a": 7.9,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "paneles": [
+    {
+     "clip": "c070",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Te hundes en el km 30.\nRebobina:",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 5,
+   "fin": 14,
+   "rew": 1,
+   "x": 540,
+   "y": 520
+  },
+  {
+   "ini": 14,
+   "fin": 21,
+   "t": "Aquí tocaba\nel primer gel.",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "cuenta",
+   "pre": "km ",
+   "x": 540,
+   "y": 360,
+   "tam": 190,
+   "marcas": [
+    [
+     0,
+     30
+    ],
+    [
+     5,
+     30
+    ],
+    [
+     14,
+     5
+    ]
+   ]
+  }
+ ],
+ "caption": "El muro no aparece en el km 30. Llevas desde el 5 corriendo sin repostar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏪ Rebobinando\n• Km 30: el ritmo se cae. En los estudios, la caída suele llegar pasado el 30-32.\n• Km 20: todavía vas bien. Es lo que más engaña.\n• Km 10: «no tengo hambre, luego».\n• Km 5: aquí tocaba el primero.\n\n⏱ ¿En qué km es tu minuto 30?\n• A 5:00 por km → km 6\n• A 6:00 por km → km 5\n• A 7:00 por km → km 4\nDesde ahí, repite cada 30 minutos.\n\n📍 Ejemplo a 6:00 por km\nKm 5, 10, 15, 20, 25, 30 y 35. Siete geles de 25-30 g, siempre con agua. Son unos 50-60 g por hora.\n\n🧠 Por qué te hundes\nA ritmo alto, tu depósito dura unos 90-120 minutos. Una maratón, el doble o más. Lo que falta lo tienes que ir metiendo tú.\n\n🆘 ¿Ya estás en el muro?\n1. Baja el ritmo o camina el avituallamiento.\n2. Gel con agua, o isotónica. Las dos cosas a la vez, no.\n3. Dale un rato antes de volver a apretar.\nNo es magia, pero suele salvar la meta.\n\n🧪 Antes del día\nHaz al menos tres tiradas con este mismo plan. El estómago también se entrena.\n\n💡 El detalle: escribe los kilómetros de tus geles en el brazo o en el dorsal. En el 25, el cerebro ya no hace cuentas.\n\n¿En qué km te hundiste tú? 👇\n\n📚 Smyth, 2021 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton"
+}

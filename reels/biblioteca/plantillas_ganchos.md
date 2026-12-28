@@ -322,3 +322,30 @@ Misma idea que sus reels con más visitas, formato de vídeo nuevo.
 | B244 | Batería | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | 5 ERRORES QUE TE DEJAN SIN BATERÍA |
 | B245 | Batería | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | limitar hidratos = (batería vacía) |
 | B246 | Reloj | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Qué comer durante una tirada larga (y cuándo) |
+
+## Ganchos usados el 28/12 (B247-B266): no repetir tal cual
+
+Los 5 formatos en versión 2.
+
+| Reel | Formato | Sale de | Gancho |
+|---|---|---|---|
+| B247 | Cuadrícula | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | ¿Cuántos geles hay en cada plato? |
+| B248 | Cuadrícula | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Elige un plato. Te digo cuándo comerlo. |
+| B249 | Cuadrícula | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | 9 platos para correr mejor: |
+| B250 | Cuadrícula | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Acabas de correr. ¿Cuál eliges? |
+| B251 | Duelo | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Mismos huevos. Distinto momento. |
+| B252 | Duelo | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Hoy descanso. Mañana, 20 km. |
+| B253 | Duelo | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Mismo corredor. Distinto primer gel. |
+| B254 | Duelo | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Los dos son sanos. Solo uno te deja correr en 1 hora. |
+| B255 | Deslizador | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Tu kilómetro 15: |
+| B256 | Deslizador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Cuánto comer según lo que corres: |
+| B257 | Deslizador | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Lo que crees que te falta / lo que te falta |
+| B258 | Deslizador | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Mañana, tirada larga. ¿Cuál cenas? |
+| B259 | Rebobinado | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Tu San Silvestre, marcha atrás: |
+| B260 | Rebobinado | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | Te hundes en el km 30. Rebobina: |
+| B261 | Rebobinado | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | Rebobina tu peor entreno: |
+| B262 | Rebobinado | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Tu maratón no empieza el domingo. |
+| B263 | Contador | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Suma los hidratos de esta merienda: |
+| B264 | Batería | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Tu gasolina dura unos 90 minutos: |
+| B265 | Semáforo | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Sales en 1 hora. ¿Qué meriendas? |
+| B266 | Contador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Mañana, media maratón. Así llenas el depósito: |
