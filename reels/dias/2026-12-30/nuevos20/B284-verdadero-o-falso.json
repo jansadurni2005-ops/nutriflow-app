@@ -1,0 +1,108 @@
+{
+ "id": "B284-verdadero-o-falso",
+ "orden": 5,
+ "formato": "Test",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "¿Verdadero o falso? Edición runner",
+ "fuente": "El Protocolo · Killer 2014, PLoS One (PMC3886980): 50 hombres que ya tomaban café; en cantidad moderada hidrata parecido al agua. · Garrison 2020, Cochrane CD009402: ningún ensayo de magnesio en calambres por ejercicio. Nelson y Churilla 2016 (pubmed 27159592): fatiga neuromuscular; estirar es lo que mejor corta uno. Magnesio: EFSA 2015 (350/300 mg). Alimentos: USDA (garbanzos 48 mg/100 g, pan integral 23 mg/rebanada). Suplemento: SCF/BfR, diarrea como efecto límite por encima de 250 mg/día. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).",
+ "escenas": [
+  {
+   "n": 22,
+   "paneles": [
+    {
+     "clip": "c076",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+     "a": 20.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 3,
+   "t": "¿Verdadero o falso?",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 3,
+   "fin": 8,
+   "t": "El café te deshidrata",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 5.5,
+   "fin": 8,
+   "sello": "FALSO",
+   "ok": 0,
+   "x": 540,
+   "y": 1248,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 13,
+   "t": "El plátano quita\nlos calambres",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 10.5,
+   "fin": 13,
+   "sello": "FALSO",
+   "ok": 0,
+   "x": 540,
+   "y": 1248,
+   "pop": 1
+  },
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "El estómago\nse entrena",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 15.5,
+   "fin": 18,
+   "sello": "VERDADERO",
+   "ok": 1,
+   "x": 540,
+   "y": 1248,
+   "pop": 1
+  },
+  {
+   "ini": 18,
+   "fin": 22,
+   "t": "¿Cuántas has acertado?",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "El café no te deshidrata, el plátano no quita calambres y tu estómago sí se entrena. Los tres, explicados.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n☕ «El café te deshidrata» → FALSO\n50 hombres que ya tomaban café bebieron café o agua en cantidad moderada durante días. Hidrataron parecido. Tu café de antes de correr cuenta como líquido.\n\n🍌 «El plátano quita los calambres» → FALSO\nEl calambre corriendo se explica mejor por fatiga: el músculo no sabe parar. Lo que mejor lo corta es estirar. El plátano te da 25 g de hidratos, que ya es buen motivo para comerlo.\nPara prevenirlos:\n• No salgas más rápido de lo que has entrenado.\n• Come durante la carrera.\n• Haz fuerza de gemelo e isquio.\n\n🏋️ «El estómago se entrena» → VERDADERO\nEn dos estudios, tomar hidratos en los entrenos durante 2 semanas redujo cerca de la mitad las molestias. Empieza con 30 g por hora y sube poco a poco.\n\n🎯 Tres más, para nota\n• «Sin sudar no quemas»: falso. Sudar es enfriarte.\n• «El magnesio evita los calambres»: en deportistas no hay ningún ensayo que lo demuestre.\n• «Hay que cenar poco antes de una carrera»: falso. Cena normal, con hidratos y pronto.\n\n🧠 Cómo reconocer un mito\nPromete mucho, no dice cuánto ni cuándo, y te lo contó alguien en el vestuario.\n\n💡 El detalle: aunque sea falso, si a ti el plátano te da tranquilidad, cómetelo. No hace daño y lleva gasolina.\n\n¿Cuántas has acertado? ¿Qué otro mito reviso? 👇\n\n📚 Killer, 2014 · Martinez, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #mitos"
+}

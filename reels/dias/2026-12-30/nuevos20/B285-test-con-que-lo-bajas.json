@@ -1,0 +1,75 @@
+{
+ "id": "B285-test-con-que-lo-bajas",
+ "orden": 12,
+ "formato": "Test",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Te tomas un gel. ¿Con qué lo bajas?",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c082",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ho1F5Rk_6RxTJv0YaAPXGL7RCGOr6NWs__IMG_3461.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 12,
+   "t": "Te tomas un gel.\n¿Con qué lo bajas?",
+   "x": 540,
+   "y": 350,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "Con isotónica es\ndemasiado azúcar de golpe.",
+   "x": 540,
+   "y": 450,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "cta": "lee la descripción"
+  }
+ ],
+ "quiz": {
+  "y": 460,
+  "ini": 1,
+  "fin": 12,
+  "rev": 8,
+  "ok": 0,
+  "ops": [
+   [
+    1,
+    "A",
+    "agua"
+   ],
+   [
+    2,
+    "B",
+    "isotónica"
+   ],
+   [
+    3,
+    "C",
+    "nada, a pelo"
+   ]
+  ]
+ },
+ "caption": "El gel, con agua. Con isotónica juntas más de 50 g de azúcar, y sin nada lo dejas espeso en el estómago.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\nA · Agua → la buena\n150-250 ml. Diluye el gel para que salga del estómago y se absorba. Más o menos, un vaso de avituallamiento.\n\nB · Isotónica → no a la vez\nUn gel son 25 g y medio litro de isotónica, unos 30. Tu intestino absorbe unos 60 g de glucosa por hora. Si se lo das todo de golpe, lo que sobra se queda dentro y atrae agua. Resultado: hinchazón, náuseas o baño.\n\nC · Nada → tampoco\nUn gel sin agua es un jarabe muy concentrado. Tarda más en salir y puede dar náuseas. Si no hay agua cerca, espera al siguiente puesto.\n\n📍 Cómo cuadrarlo\n1. Mira en qué km están los puestos.\n2. Abre el gel 100 metros antes.\n3. Coge el vaso, píllalo por arriba y bebe en 3 o 4 tragos.\n4. Si hace falta, camina 10 segundos. Los recuperas.\n\n🔁 ¿Solo hay isotónica?\nEntonces la isotónica es tu gel. Bebe medio vaso y deja el otro para el siguiente puesto.\n\n🧪 Existen geles más líquidos\nAlgunos están pensados para tomarse sin agua. Lo pone en el envoltorio. Aun así, pruébalos antes.\n\n💡 El detalle: calor y muchas horas cambian el plan. Ahí la isotónica entra entre geles, con 20 minutos de separación.\n\n¿Eras A, B o C? Sinceridad 👇\n\n📚 Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #geles #test"
+}

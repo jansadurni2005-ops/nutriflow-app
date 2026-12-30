@@ -349,3 +349,30 @@ Los 5 formatos en versión 2.
 | B264 | Batería | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Tu gasolina dura unos 90 minutos: |
 | B265 | Semáforo | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Sales en 1 hora. ¿Qué meriendas? |
 | B266 | Contador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Mañana, media maratón. Así llenas el depósito: |
+
+## Ganchos usados el 30/12 (B267-B286): no repetir tal cual
+
+7 formatos nuevos, clips casi todos sin estrenar.
+
+| Reel | Formato | Sale de | Gancho |
+|---|---|---|---|
+| B267 | Imagen congelada | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | ¿Qué gasolina gasta este salto? |
+| B268 | Imagen congelada | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Tu tendón también come. |
+| B269 | Imagen congelada | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Compites otra vez en 2 horas. ¿Qué comes? |
+| B270 | Imagen congelada | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Km 9 de un 10K. ¿Este gel te sirve? |
+| B271 | Palabra a palabra | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | Nadie falla en el km 30. Falla el viernes, cenando poco. |
+| B272 | Palabra a palabra | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | Tu propósito 2027 no es correr más. Es no hacer otra serie en ayunas. |
+| B273 | Palabra a palabra | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Hay runners que entrenan 6 días y comen como si entrenaran dos. |
+| B274 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Km 15. Te escriben tus piernas: «¿Qué has desayunado?» |
+| B275 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Has acabado de entrenar y te escriben tus músculos: «¿Qué hay de cena?» |
+| B276 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Tu hígado, a las 7:30: «Llevo toda la noche dándote gasolina» |
+| B277 | Buscador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Correr después de comer: cuánto esperar |
+| B278 | Buscador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Correr con resaca el 1 de enero |
+| B279 | Buscador | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Geles para media maratón: cuántos según tu tiempo |
+| B280 | Baja un dedo | Juego «Put a finger down» de TikTok · un vídeo de la edición «rich kid» pasó de 108.900 me gusta | Baja un dedo si… (señales de que comes poco) |
+| B281 | Baja un dedo | Juego «Put a finger down» de TikTok · un vídeo de la edición «rich kid» pasó de 108.900 me gusta | Baja un dedo si… (edición runner) |
+| B282 | Lo que no se ve | «"you got lucky" the luck:» · 8,2 M de visitas con 2.000 seguidores | Lo que la gente ve. Lo que no ve. |
+| B283 | Lo que no se ve | «"you got lucky" the luck:» · 8,2 M de visitas con 2.000 seguidores | Lo que sale en tu Strava. Lo que no sale. |
+| B284 | Test | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | ¿Verdadero o falso? Edición runner |
+| B285 | Test | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Te tomas un gel. ¿Con qué lo bajas? |
+| B286 | Test | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | ¿Cuál lleva más hidratos? |

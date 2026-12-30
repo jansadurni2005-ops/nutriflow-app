@@ -1,0 +1,77 @@
+{
+ "id": "B286-test-cual-mas-hidratos",
+ "orden": 19,
+ "formato": "Test",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "¿Cuál lleva más hidratos?",
+ "fuente": "El Protocolo · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici.",
+ "escenas": [
+  {
+   "n": 14,
+   "paneles": [
+    {
+     "clip": "c055",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U0Fx4bw6VkqY8VTfpWIXodg07xdx0C3D__IMG_8621.MOV",
+     "a": 0.15,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 14,
+   "t": "¿Cuál lleva\nmás hidratos?",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 11,
+   "fin": 14,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 1290,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 58
+  }
+ ],
+ "quiz": {
+  "y": 860,
+  "ini": 0.5,
+  "fin": 14,
+  "rev": 9.7,
+  "ok": 2,
+  "ops": [
+   [
+    0.5,
+    "A",
+    "1 gel",
+    "25 g"
+   ],
+   [
+    1.5,
+    "B",
+    "1 plátano",
+    "25 g"
+   ],
+   [
+    2.5,
+    "C",
+    "2 dátiles grandes",
+    "36 g"
+   ]
+  ]
+ },
+ "caption": "2 dátiles medjool llevan 36 g de hidratos. Más que un gel de 25 g y más que un plátano.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🏆 El ranking del vídeo\n1. 2 dátiles grandes → 36 g\n2. 1 gel → 25 g (los hay de 20 a 40, mira el tuyo)\n3. 1 plátano → 25 g\n\n🤔 Entonces, ¿tiro los geles?\nNo. Cada uno tiene su momento.\n• Gel: se abre, se traga y listo. Para ritmo de carrera, el más cómodo.\n• Dátil: rico y barato, pero hay que masticar y lleva 1,6 g de fibra por pieza. Mejor en la tirada larga suave o 1 hora antes.\n• Plátano: lo mejor para 30 minutos antes. Corriendo, ocupa y se aplasta.\n\n📋 Más cosas de 25-30 g\n• 60 g de pan → 30 g\n• 4 tortitas de arroz → 28 g\n• Cucharada y media de miel → 25 g\n• Medio litro de isotónica → 30 g\n\n🏃 Para qué te sirve saberlo\nCorriendo buscas 30-60 g por hora. Eso son 2-3 dátiles, o 1-2 geles, o un gel y un plátano. Mézclalo como te guste, con agua.\n\n🔬 ¿Rinde igual la comida normal?\nEn un estudio pequeño con ciclistas, tras vaciar el depósito, recuperaron igual con comida normal que con productos deportivos. Lo que contaba era la cantidad.\n\n❌ El fallo\nLlevar 6 dátiles enteros, con hueso, en un bolsillo. Quítales el hueso en casa y envuélvelos de dos en dos.\n\n💡 El detalle: cambia de sabor en las tiradas largas. A las 2 horas, lo que se cansa es la boca.\n\n¿Qué habías votado: A, B o C? 👇\n\n📚 Cramer, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #datiles #test"
+}

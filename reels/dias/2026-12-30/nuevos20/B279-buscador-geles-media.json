@@ -1,0 +1,65 @@
+{
+ "id": "B279-buscador-geles-media",
+ "orden": 15,
+ "formato": "Buscador",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Geles para media maratón: cuántos según tu tiempo",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c061",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+     "a": 10.0,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "El primero,\nen el minuto 30.",
+   "x": 540,
+   "y": 450,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "busca": {
+  "y": 262,
+  "q": "geles media maratón",
+  "ya": 5,
+  "fin": 12,
+  "sug": 3.5,
+  "filas": [
+   [
+    5,
+    "si tardas 1 h 30",
+    "2 geles"
+   ],
+   [
+    7,
+    "si tardas 2 h",
+    "3 geles"
+   ],
+   [
+    9,
+    "si pasas de 2 h",
+    "4 geles"
+   ]
+  ]
+ },
+ "caption": "Media en 1 h 30: 2 geles. En 2 horas: 3. Más de 2 horas: 4. Y el primero siempre en el minuto 30.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏱ Tu horario\n• 1 h 30 → minutos 30 y 55\n• 2 h → minutos 30, 55 y 80\n• Más de 2 h → minutos 30, 55, 80 y 105\nCon geles de 25 g. Si el tuyo lleva 40, necesitas menos. Mira la etiqueta.\n\n🧮 ¿Cuánto es eso por hora?\nEntre 30 y 45 g, dentro de lo recomendado: 30-60 g por hora.\n\n💧 Con qué\n150-250 ml de agua. Hazlo coincidir con el avituallamiento: abre el gel 100 metros antes. Con isotónica no, que es demasiado azúcar junto.\n\n🧠 ¿Por qué en el 30, si voy bien?\nPorque tarda en llegar. El gel que te tomas cuando te notas vacío va para dentro de un rato. Y tu carrera se decide en ese rato.\n\n🏋️ Practícalo\n• Hoy: 1 gel en la tirada.\n• La semana que viene: 2.\n• 15 días antes: el plan completo, a ritmo de carrera.\nCon unas 2 semanas de práctica bajan las molestias.\n\n❌ Lo que falla en cada media\n• El primero en el km 15.\n• Estrenar el que regalan en la feria.\n• Guardar uno «por si acaso» y cruzar la meta con él.\n\n🍬 ¿No te gustan los geles?\nUn gel son 25 g: un plátano, o un dátil y medio.\n\n💡 El detalle: escríbete los minutos en la mano. Pasado el km 12, nadie se acuerda.\n\n¿Qué tiempo buscas? Te digo tus minutos 👇\n\n📚 Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #mediamaraton #geles"
+}

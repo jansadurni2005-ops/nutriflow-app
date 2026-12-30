@@ -1,0 +1,67 @@
+{
+ "id": "B275-mensajes-tus-musculos",
+ "orden": 17,
+ "formato": "Mensajes",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Has acabado de entrenar y te escriben tus músculos: «¿Qué hay de cena?»",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c107",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u-r4wgWDkb_XMu9iPDYx7LBdrPsEvAx9__IMG_9040.MOV",
+     "a": 1.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "20 g de proteína\ny un buen plato de arroz.",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68,
+   "cta": "lee la descripción"
+  }
+ ],
+ "chat": {
+  "y": 836,
+  "de": "Tus músculos",
+  "sub": "después de entrenar",
+  "col": "#7A3FF2",
+  "fin": 12,
+  "msgs": [
+   [
+    0,
+    "¿Qué hay de cena?"
+   ],
+   [
+    2.5,
+    "Un yogur",
+    1
+   ],
+   [
+    5,
+    "Eso son 5 g de proteína."
+   ],
+   [
+    8,
+    "Necesito cuatro."
+   ]
+  ]
+ },
+ "caption": "Un yogur natural son unos 5 g de proteína. Después de entrenar buscas entre 20 y 40.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🍽 Cómo llegar a 20 g\n• 3 huevos\n• 100 g de pollo o pavo\n• Una lata grande de atún\n• 250 g de queso fresco batido\n• 4 yogures, si te ves capaz\n\n🍚 Y falta la otra mitad\nLa proteína repara. Los hidratos rellenan. Una cena de solo proteína te deja sin gasolina para mañana: 80-100 g de arroz en crudo, patata o pan.\n\n⏱ 3 cenas de 10 minutos\n• Tortilla de 3 huevos, pan con tomate y fruta.\n• Arroz de vasito, lata de atún y tomate.\n• Bocadillo de pavo con queso fresco y un plátano.\n\n🧠 ¿Tiene que ser nada más acabar?\nNo. Tienes un par de horas de margen. Pero si entrenas a las nueve de la noche, esa cena es tu última oportunidad hasta el desayuno.\n\n📊 El día entero manda más\n• 1,6-2,2 g por kilo. Con 65 kilos: 104-143 g al día.\n• Repartidos en 3-4 comidas de 25-35 g.\nEn un estudio, repartirla subió cerca de un 25 % la síntesis muscular frente a dejarla casi toda para la cena.\n\n❌ «Es tarde, ceno ligero»\nAcostarte sin cenar después de entrenar fuerte es entrenar mañana con las piernas de hoy.\n\n💡 El detalle: ¿no tienes hambre? Hazlo líquido. Leche, plátano, avena y queso fresco batido. Un minuto.\n\n¿Qué cenaste después de tu último entreno? 👇\n\n📚 Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cena #recuperacion"
+}

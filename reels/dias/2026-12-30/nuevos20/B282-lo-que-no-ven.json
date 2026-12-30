@@ -1,0 +1,218 @@
+{
+ "id": "B282-lo-que-no-ven",
+ "orden": 6,
+ "formato": "Lo que no se ve",
+ "referencia": "«\"you got lucky\" the luck:» · 8,2 M de visitas con 2.000 seguidores",
+ "gancho": "Lo que la gente ve. Lo que no ve.",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c109",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u4RIWbMYldKli2QaQ--kTOPxZ5NQfz4e__IMG_3156.MOV",
+     "a": 4.75,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c043",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+     "a": 14.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 13.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 4.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c071",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+     "a": 13,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 3.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c055",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U0Fx4bw6VkqY8VTfpWIXodg07xdx0C3D__IMG_8621.MOV",
+     "a": 3.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Lo que la gente ve:",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80
+  },
+  {
+   "ini": 5,
+   "fin": 15,
+   "t": "Lo que no ve:",
+   "x": 540,
+   "y": 1140,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 5,
+   "fin": 7,
+   "t": "el desayuno",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 9,
+   "t": "la tostada de antes",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 9,
+   "fin": 11,
+   "t": "la merienda",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 11,
+   "fin": 13,
+   "t": "el bol de después",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 13,
+   "fin": 15,
+   "t": "la cena",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 15,
+   "fin": 20,
+   "t": "Entrenas 1 vez.\nComes 5.",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "La gente ve 3 segundos de salto. Detrás hay 5 comidas ese mismo día.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🍽 El día entero (65 kilos, un entreno)\n1. Desayuno → 2 tostadas con dátiles, y huevos o yogur. Rellena lo que gasta la noche.\n2. 1 hora antes → pan con plátano y miel. Unos 70 g de hidratos.\n3. Merienda → 4 tortitas con dátil. Un puente hasta la cena.\n4. Después → bol con fruta, avena y queso fresco batido. Aquí entran 20-40 g de proteína.\n5. Cena → ñoquis o arroz, pollo o pescado, y verdura.\n\n📊 Qué suma\n• Hidratos: 325-455 g, si es un día de calidad.\n• Proteína: 104-143 g, en 3-4 tomas de 25-35 g.\n\n🧠 ¿Por qué repartir?\nTu músculo aprovecha mejor la proteína en varias tomas. En un estudio, repartirla subió cerca de un 25 % la síntesis frente a dejarla casi toda para la noche.\n\n⏰ ¿Entrenas a otra hora?\nEl orden cambia, las piezas no. Coloca primero el entreno. Luego, una comida 1 hora antes y otra en las 2 horas de después. El resto se reparte solo.\n\n❌ El día que no luce\nCafé, ensalada, entreno, cena enorme. Mismas calorías, quizá. Muy distinto entrenar así.\n\n💡 El detalle: cocina una vez y come tres. Un kilo de arroz y dos pechugas el domingo te quitan la excusa hasta el miércoles.\n\n¿Cuántas veces comes tú el día que entrenas? 👇\n\n📚 Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #pertiga #diadeentreno"
+}

@@ -8,8 +8,11 @@ Escena: {"n", "paneles": [{"clip", "src", "a", "v" (negativa = marcha atrás des
 Con "desliza", el panel 0 se ve a la izquierda de la barra y el 1 a la derecha; "linea": [[pulso, 0-1], ...] mueve la barra.
 Panel que se mueve: "cajas": [[pulso de la escena, [x, y, w, h]], ...] (de un cuadrante a pantalla entera; siempre 9:16, no recorta). El panel más grande va encima.
 "medidores": [{"tipo": "cuenta" (marcas [[pulso, valor]], pre, post, sub, meta) | "hora" (marcas en minutos) | "atras" (3-2-1 desde ini) | "semaforo" (marcas [[pulso, "r"|"a"|"v"|""]]), "x", "y", "ini", "fin"}]
-Texto: {"ini", "fin", "x", "y", "w", + elemento de formatos_texto.mjs}; "pop": rebote al entrar. "bateria": {"x", "y", "niveles": [[pulso, 0-5], ...]}. "reloj": {"x", "y", "fin": minutos, "pasos": [min], "marcas": [[pulso, min], ...]}"""
-import functools, json, math, os, shutil, subprocess, sys, tempfile
+Texto: {"ini", "fin", "x", "y", "w", + elemento de formatos_texto.mjs}; "pop": rebote al entrar. "bateria": {"x", "y", "niveles": [[pulso, 0-5], ...]}. "reloj": {"x", "y", "fin": minutos, "pasos": [min], "marcas": [[pulso, min], ...]}
+Imagen congelada: panel con "v": 0 (el mismo fotograma toda la escena). "crece": pulsos que tarda en dibujarse una "flecha": [x1, y1, x2, y2] (del cuerpo al rótulo).
+"chat": {"y", "de", "sub", "col", "fin", "msgs": [[pulso, texto, 1 si lo escribe el corredor]]} · "busca": {"y", "q", "ini", "fin", "sug": pulso de la lista, "filas": [[pulso de la respuesta, izquierda, respuesta]]}
+"quiz": {"y", "ini", "fin", "rev": pulso de la respuesta, "ok": nº, "ops": [[pulso, letra, texto, dato]]} · "mano": {"x", "y", "ini", "fin", "baja": [pulsos en que baja un dedo]}"""
+import functools, itertools, json, math, os, shutil, subprocess, sys, tempfile
 import cv2
 import numpy as np
 from PIL import Image
@@ -64,9 +67,25 @@ def estados(plan):
             elif m['tipo'] == 'hora': v = round(clave(k, p)) % 1440; es.append({**b, 'cuenta': f'{v // 60}:{v % 60:02d}', 'pre': '', 'post': '', 'sub': m.get('sub', '')})
             elif m['tipo'] == 'atras': d = p - m.get('ini', 0); paso = (m['fin'] - m.get('ini', 0)) / 3; es.append({**b, 'atras': 3 - min(2, int(d / paso + 1e-6)), 'u': round(1 - d % paso / paso, 2)})
             else: es.append({**b, 'sem': [q[1] for q in k if q[0] <= p + 1e-6][-1]})
+        sal = lambda t: min(4, i - round(t * PULSO))  # fotogramas desde que entra (para el rebote)
+        c = plan.get('chat')
+        if c and p < c['fin']:
+            v = [m for m in c['msgs'] if m[0] <= p + 1e-6]; sig = next((m for m in c['msgs'] if m[0] > p + 1e-6), None)
+            es.append({'chat': c['de'], 'sub': c['sub'], 'col': c['col'], 'y': c['y'], 'msgs': [[m[1], int(len(m) > 2)] for m in v], 'k': sal(v[-1][0]), **({'pts': i // 5 % 3 + 1} if sig and len(sig) < 3 and sig[0] - p < 1.5 and p - v[-1][0] > .5 else {})})
+        c = plan.get('busca')
+        if c and c.get('ini', 0) <= p + 1e-6 < c['fin']:
+            f = (p - c.get('ini', 0)) / max(.1, c['sug'] - .5 - c.get('ini', 0)); n = min(len(c['q']), max(c.get('ya', 0), int(f * len(c['q'])) + 1))
+            es.append({'busca': c['q'][:n], 'y': c['y'], 'cur': int(p < c['sug'] + .5 and i // 6 % 2 == 0 or n < len(c['q'])), 'filas': [[a, b if t <= p + 1e-6 else '', sal(t) if t <= p + 1e-6 else 4] for t, a, b in c['filas']] if p + 1e-6 >= c['sug'] else []})
+        c = plan.get('quiz')
+        if c and c['ini'] <= p + 1e-6 < c['fin']:
+            v = [o for o in c['ops'] if o[0] <= p + 1e-6]; rv = p + 1e-6 >= c['rev']; u0 = c['ops'][-1][0]
+            es.append({'quiz': [[o[1], o[2], (o[3] if len(o) > 3 else '') if rv else '', '' if not rv else 'si' if j == c['ok'] else 'no', sal(o[0])] for j, o in enumerate(v)], 'n': len(c['ops']), 'y': c['y'], 'alto': c.get('alto', 112), **({} if rv or p < u0 else {'u': round(1 - (p - u0) / (c['rev'] - u0), 2)})})
+        c = plan.get('mano')
+        if c and c['ini'] <= p + 1e-6 < c['fin']: es.append({'mano': [round(1 - min(1, max(0, i - round(t * PULSO)) / 5), 1) for t in c['baja']], 'x': c['x'], 'y': c['y'], 'tam': c.get('tam', 230)})
         for t in plan['textos']:
             if not t['ini'] <= p + 1e-6 < t['fin']: continue
-            e = {k: v for k, v in t.items() if k not in ('ini', 'fin', 'pop')}
+            e = {k: v for k, v in t.items() if k not in ('ini', 'fin', 'pop', 'crece')}
+            if t.get('crece'): e['u'] = round(min(1, (i - round(t['ini'] * PULSO) + 1) / (t['crece'] * PULSO)), 2)
             if t.get('pop'): e['k'] = min(4, i - round(t['ini'] * PULSO))
             if e.get('rew'): e['rew'] = 1 + (i // 6) % 2
             if e.get('lado'): e['corte'] = corte
@@ -97,6 +116,7 @@ def instantes(pn, n):
 def leer(pn, n):
     """Fotogramas (Y, U, V en 10 bits) del panel, ya a su tamaño. Un fotograma del original por cada uno de salida."""
     x, y, w, h = grande(pn); ts = instantes(pn, n); v = abs(pn.get('v', 1)); sw, sh, _ = rc.probe(pn['src']); m = n * PULSO; t0 = max(0, min(ts) - .004)
+    if not v: q = next(leer({**pn, 'v': 1}, 1)); return itertools.repeat(q)  # imagen congelada
     ch = min(sh, sw * h // w); cw = min(sw, ch * w // h)  # un original 3:4 se recorta a 9:16, no se deforma
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-threads', '2', '-ss', f'{t0:.3f}', '-i', pn['src'], '-t', f'{m * v / FPS + .5:.3f}', '-map', '0:v:0', '-vf',
                           f'fps={FPS / v:.5f},crop={cw}:{ch},scale={w}:{h}:flags=lanczos,format=yuv420p10le', '-frames:v', str(m), '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)

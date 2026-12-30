@@ -134,3 +134,10 @@ Desde el 28-12 (versión 2, `dias/2026-12-28/formatos20/guiones.py`):
 - `medidores`: `cuenta` (gramos, km o minutos, con barra si hay `meta`), `hora`, `atras` (3-2-1) y `semaforo`.
 - `barridos()`: varios platos encadenados con la barra del deslizador.
 - Reglas: pantalla llena desde el primer fotograma, algo que se mueve desde el segundo 0 y el plato que gana ocupa toda la pantalla al final. Contar lo que se ve en el plato antes de poner una cifra.
+
+Desde el 30-12 (7 formatos nuevos, `dias/2026-12-30/nuevos20/guiones.py`):
+- **Imagen congelada**: panel con `v: 0` + `marco` + `flecha` del cuerpo al rótulo. Clips de 60 fps (c022, c061) a `v: .5` antes y después.
+- **Palabra a palabra** (`palabras()`): un corte y una palabra por pulso, la clave en amarillo. La altura se cambia palabra a palabra para no tapar la cara.
+- **Mensajes** (`chat`), **buscador** (`busca`), **test A/B/C** (`quiz`, con barra de tiempo), **verdadero o falso** (`sello`), **baja un dedo** (`mano`) y **lo que no se ve** (`nose()`).
+- Todas las tarjetas son oscuras: las cajas blancas están descartadas.
+- `izq: 1` en un texto: `x` pasa a ser el borde izquierdo (para listas con icono).

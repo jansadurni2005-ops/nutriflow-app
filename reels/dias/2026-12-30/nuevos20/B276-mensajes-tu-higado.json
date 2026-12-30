@@ -1,0 +1,67 @@
+{
+ "id": "B276-mensajes-tu-higado",
+ "orden": 10,
+ "formato": "Mensajes",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Tu hígado, a las 7:30: «Llevo toda la noche dándote gasolina»",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c043",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+     "a": 9.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "El desayuno rellena\nlo que gastas durmiendo.",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "cta": "lee la descripción"
+  }
+ ],
+ "chat": {
+  "y": 806,
+  "de": "Tu hígado",
+  "sub": "7:30",
+  "col": "#0E8F6E",
+  "fin": 12,
+  "msgs": [
+   [
+    0,
+    "Toda la noche currando."
+   ],
+   [
+    2.5,
+    "Voy al 60 %."
+   ],
+   [
+    5,
+    "Pan, dátiles y café",
+    1
+   ],
+   [
+    8,
+    "Te quiero."
+   ]
+  ]
+ },
+ "caption": "Mientras duermes, tu hígado gasta cerca del 40 % de su reserva. El desayuno es para él.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🌙 Qué pasa de noche\nEl hígado mantiene tu azúcar en sangre mientras duermes. Tira de su glucógeno. El del músculo casi no se toca: tus piernas siguen con lo que cenaste.\n\n🏃 Por qué te importa\nCorriendo, ese hígado sigue dando azúcar a la sangre. Si sales a mitad de reserva, el bajón llega antes. En 30 minutos suaves no lo notas. En la tirada larga, sí.\n\n🍞 El desayuno del vídeo\n2 tostadas con dátiles y café.\n• 60 g de pan → 30 g de hidratos\n• 4 dátiles medjool → 72 g\nUnos 100 g. Con 65 kilos es 1,5 g por kilo. Buen desayuno para correr en 2 horas.\n\n⏱ Ajusta la cantidad\n• En 3 horas → ese desayuno y algo más.\n• En 1 hora → una tostada y 2 dátiles.\n• En 30 minutos → 1 o 2 dátiles.\n• Descanso → el que quieras, sin mirar el reloj.\n\n☕ ¿Y el café?\nPerfecto, con el desayuno. Solo, despierta la cabeza y no rellena nada.\n\n❌ Desayunos que le llegan tarde\n• Solo proteína: huevos y pavo, sin pan.\n• Mucho aguacate, queso o frutos secos justo antes de salir.\n\n💡 El detalle: si madrugas mucho, adelanta trabajo. Cena con hidratos y deja un plátano en la mesilla. A las 6 no se cocina, se mastica.\n\n¿Qué desayunas antes de entrenar? 👇\n\n📚 Glucógeno del hígado tras la noche: revisión de 2020\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno"
+}
