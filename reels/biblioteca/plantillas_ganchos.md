@@ -376,3 +376,40 @@ Los 5 formatos en versión 2.
 | B284 | Test | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | ¿Verdadero o falso? Edición runner |
 | B285 | Test | B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta) | Te tomas un gel. ¿Con qué lo bajas? |
 | B286 | Test | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | ¿Cuál lleva más hidratos? |
+
+## Ganchos usados el 30/12, segundo lote (B287-B316): no repetir tal cual
+
+7 formatos sin estrenar y los 4 mejores del lote anterior con otro texto.
+
+| Reel | Formato | Sale de | Gancho |
+|---|---|---|---|
+| B287 | Fuera y dentro | Listas «ins & outs» de Año Nuevo en TikTok · una pasó de 335.000 visitas en 3 semanas y el formato vuelve cada enero | Fuera en 2027: las series en ayunas. Dentro: pan con miel. |
+| B288 | Fuera y dentro | Listas «ins & outs» de Año Nuevo en TikTok · una pasó de 335.000 visitas en 3 semanas y el formato vuelve cada enero | Fuera en 2027: salir a correr solo con un café. |
+| B289 | Fuera y dentro | Listas «ins & outs» de Año Nuevo en TikTok · una pasó de 335.000 visitas en 3 semanas y el formato vuelve cada enero | Fuera en 2027: ducha, sofá y ya cenaré. |
+| B290 | Tu 2026 en comida | Parodias del resumen del año · un «Dating Wrapped» rozó 2,5 M de visitas y 250.000 me gusta | Tu 2026 en comida: tu desayuno más repetido, el café solo. |
+| B291 | Tu 2026 en comida | Parodias del resumen del año · un «Dating Wrapped» rozó 2,5 M de visitas y 250.000 me gusta | 4 entrenos a la semana son 208 al año. ¿Cuántos desayunos te saltaste? |
+| B292 | Videojuego | Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok | Si la maratón fuera un videojuego: |
+| B293 | Videojuego | Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok | Maratón sin geles: game over en el km 30. |
+| B294 | Videojuego | Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok | Corres en 1 hora. Elige tu desayuno. |
+| B295 | Traductor | Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas) | «Hoy iban pesadas.» Traducción: ayer cenaste ensalada. |
+| B296 | Traductor | Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas) | «No me entra nada después de correr.» Traducción: bébetelo. |
+| B297 | Traductor | Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas) | «Alto en proteínas.» Traducción: al menos el 20 % de sus calorías. |
+| B298 | Ranking | «Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr» | Ranking: qué comer 1 hora antes de correr |
+| B299 | Ranking | «Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr» | Ranking: qué comer mientras corres |
+| B300 | Ranking | «Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr» | Ranking: la cena de antes de una carrera |
+| B301 | Notificaciones | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Si tu móvil supiera de nutrición: el día de la carrera |
+| B302 | Notificaciones | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Si tu móvil supiera de nutrición: el día antes de tu media |
+| B303 | Notificaciones | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Si tu móvil supiera de nutrición: después de la tirada larga |
+| B304 | Palabra a palabra | Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta | Tu reloj sabe tu ritmo. No sabe que anoche no cenaste. |
+| B305 | Palabra a palabra | Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas | No estás cansado. Estás vacío. Y el café no llena. |
+| B306 | Palabra a palabra | Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas | Zapatillas de carbono. Reloj con GPS. Y de desayuno, un café. |
+| B307 | Imagen congelada | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | En toda tu sangre hay 1 cucharadita de azúcar. |
+| B308 | Imagen congelada | B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta) | Acabas la serie. Empieza la obra. |
+| B309 | Imagen congelada | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Has desayunado hace 30 minutos. Esto pasa en la salida. |
+| B310 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Te escribe tu estómago en el km 8: «¿Qué es esto?» |
+| B311 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Te escribe tu yo del km 30, el viernes a las 21:00: «¿Qué cenas?» |
+| B312 | Mensajes | «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok | Tu madre, después de la tirada: «¿Has comido?» |
+| B313 | Ticket | Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas | La cuenta de hidratos de un día de entreno |
+| B314 | Ticket | Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas | ¿Cuántos hidratos llevan estos huevos? |
+| B315 | Ticket | Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas | Tu tirada de 20 km te pasa la cuenta: 1.300 kcal. |
+| B316 | Buscador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Correr después del roscón de Reyes |

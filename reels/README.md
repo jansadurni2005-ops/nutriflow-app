@@ -141,3 +141,8 @@ Desde el 30-12 (7 formatos nuevos, `dias/2026-12-30/nuevos20/guiones.py`):
 - **Mensajes** (`chat`), **buscador** (`busca`), **test A/B/C** (`quiz`, con barra de tiempo), **verdadero o falso** (`sello`), **baja un dedo** (`mano`) y **lo que no se ve** (`nose()`).
 - Todas las tarjetas son oscuras: las cajas blancas están descartadas.
 - `izq: 1` en un texto: `x` pasa a ser el borde izquierdo (para listas con icono).
+
+Segundo lote del 30-12 (7 formatos más, `dias/2026-12-30/mix30/guiones.py`):
+- **Fuera y dentro** (`io`: dos tarjetas, tachado y marcado), **tu 2026 en comida** (`wrap`: tarjeta de color por página, como los resúmenes del año), **videojuego** (`juego`: barras con letra de píxel, y textos con `estilo: 'pixel'`), **traductor** (`trad`: escribe lo que dices y sale lo que significa), **ranking** (`tier`: filas de la S a la D), **notificaciones** (`notis`, con reloj grande) y **ticket** (`ticket`: cuenta con total).
+- La letra de píxel no tiene buenas mayúsculas con acento (Ó, É): en esos títulos, palabras sin acento.
+- Tarjeta arriba (y=262) si Jan está lejos; tarjeta en y≈830-890 si se le ve la cara de cerca.
