@@ -1,0 +1,113 @@
+{
+ "id": "B314-ticket-huevos",
+ "orden": 26,
+ "formato": "Ticket",
+ "referencia": "Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas",
+ "gancho": "¿Cuántos hidratos llevan estos huevos?",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 6.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 0.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c095",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+     "a": 5.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 13,
+   "t": "¿Cuántos hidratos\nllevan estos huevos?",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "Gasolina, el pan.\nLos huevos reparan.",
+   "x": 540,
+   "y": 385,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "ticket": {
+  "y": 832,
+  "ini": 1.5,
+  "fin": 18,
+  "tit": "ESTE PLATO",
+  "filas": [
+   [
+    3,
+    "3 huevos",
+    "0 g"
+   ],
+   [
+    5.5,
+    "2 rebanadas grandes",
+    "60 g"
+   ],
+   [
+    7.5,
+    "1 plátano",
+    "25 g"
+   ]
+  ],
+  "total": [
+   9.5,
+   "TOTAL",
+   "85 g"
+  ]
+ },
+ "caption": "3 huevos: 0 g de hidratos. La gasolina de este plato la ponen el pan y el plátano.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧾 El ticket del plato\n• 3 huevos → casi 0 g de hidratos, 19 g de proteína.\n• 2 rebanadas grandes de pan → 60 g de hidratos y unos 8 g de proteína.\n• 1 plátano → 25 g de hidratos.\nTotal: 85 g de hidratos y unos 27 g de proteína.\nLos arándanos suman un poco más.\n\n⛽ Gasolina, el pan\nLo que gastas corriendo son sobre todo hidratos. Unos huevos solos después de una tirada te dejan el depósito como estaba.\n\n🔧 Reparación, los huevos\nSu proteína es de las más completas. 3 huevos ya te acercan a los 20 g que buscas por comida.\n\n⏰ ¿Antes o después de correr?\n• Después: perfecto así.\n• 3 horas antes: también, con menos aceite.\n• 1 hora antes: solo el pan y el plátano. Los huevos fritos llevan unos 20 g de grasa y tardan en digerirse.\n\n🍳 ¿Y 3 huevos no son muchos?\nPara una persona sana y activa, en general no son un problema. Si tienes el colesterol alto o diabetes, háblalo con tu médico.\n\n🔄 Mismo ticket, otro plato\n• 100 g de arroz en crudo y 1 lata grande de atún.\n• Patata grande y tortilla francesa.\n\n💡 El detalle: ¿corriste poco? Quita una rebanada, no los huevos.\n\n¿Cuántos hidratos habías dicho? 👇\n\n📚 Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #huevos #desayuno"
+}

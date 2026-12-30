@@ -1,0 +1,138 @@
+{
+ "id": "B308-congelado-musculo-en-obras",
+ "orden": 18,
+ "formato": "Imagen congelada",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "Acabas la serie. Empieza la obra.",
+ "fuente": "El Protocolo · Burd 2011, J Nutr (pubmed 21289204): 15 hombres; tras fuerza hasta el fallo, el músculo responde más a la proteína al menos 24 h. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c057",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+     "a": 2.9,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "paneles": [
+    {
+     "clip": "c057",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+     "a": 5.15,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c057",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+     "a": 5.15,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5.5,
+   "t": "Acabas la serie.\nEmpieza la obra.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 5,
+   "fin": 16,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 5.4,
+   "fin": 16,
+   "flecha": [
+    600,
+    1500,
+    400,
+    1330
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 6,
+   "fin": 16,
+   "t": "cuádriceps",
+   "x": 290,
+   "y": 1285,
+   "w": 310,
+   "estilo": "claro",
+   "tam": 60,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 11,
+   "t": "24 horas reparando\neste músculo.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 11,
+   "fin": 16,
+   "t": "20-40 g de proteína,\n4 veces al día.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "pop": 1
+  },
+  {
+   "ini": 16,
+   "fin": 21,
+   "t": "No toda en la cena.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Acabas la última serie de sentadillas y empieza la obra: al menos 24 horas reparando ese músculo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🏗 Qué pasa ahí dentro\nAl entrenar fuerza, el músculo se queda más atento a la proteína. En un estudio con 15 hombres seguía respondiendo mejor 24 horas después de llegar al fallo. No tienes una ventana de 30 minutos: tienes el día entero.\n\n🧱 Los ladrillos: 20-40 g, 4 veces\n• Desayuno: 3 huevos y un vaso de leche → 27 g.\n• Comida: 120 g de pollo → unos 28 g.\n• Merienda: yogur alto en proteína y fruta → 15-20 g.\n• Cena: pescado, carne magra o tofu → 25-30 g.\n\n🧮 Tu total\n1,6-2,2 g por kilo al día. Con 65 kilos, 105-145 g.\n\n🌙 Por qué no toda en la cena\nEn un estudio pequeño, repartirla dio cerca de un 25 % más de síntesis muscular que comer casi toda por la noche.\n\n🍚 A la obra también le hace falta gasolina\nSin hidratos ni calorías suficientes, parte de la proteína se gasta como energía. El arroz también construye.\n\n🏃 ¿Y si soy runner?\nCon más razón. 2 días de fuerza a la semana y proteína repartida son piernas que aguantan más km.\n\n💡 El detalle: empieza por el desayuno. Un café con tostada se queda muy lejos de los 20 g.\n\n¿En cuál de las 4 comidas vas más corto de proteína? 👇\n\n📚 Burd, 2011 · Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #fuerza #sentadilla"
+}

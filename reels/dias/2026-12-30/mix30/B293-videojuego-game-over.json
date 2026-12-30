@@ -1,0 +1,172 @@
+{
+ "id": "B293-videojuego-game-over",
+ "orden": 15,
+ "formato": "Videojuego",
+ "referencia": "Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok",
+ "gancho": "Maratón sin geles: game over en el km 30.",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock).",
+ "escenas": [
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c116",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+     "a": 0.15,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 0.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 8.75,
+     "v": 0.45,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Maratón sin geles",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 6,
+   "fin": 10.5,
+   "t": "GAME OVER",
+   "x": 540,
+   "y": 430,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 10.5,
+   "fin": 12.0,
+   "t": "¿CONTINUAR?\n3",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 64
+  },
+  {
+   "ini": 12.0,
+   "fin": 13.5,
+   "t": "¿CONTINUAR?\n2",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 64
+  },
+  {
+   "ini": 13.5,
+   "fin": 15.0,
+   "t": "¿CONTINUAR?\n1",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 64
+  },
+  {
+   "ini": 15,
+   "fin": 21,
+   "t": "1 gel cada 30 min.\nDesde el minuto 30.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "cta": "lee la descripción"
+  }
+ ],
+ "juego": {
+  "y": 262,
+  "fin": 6,
+  "tit": [
+   [
+    0,
+    "KM 10"
+   ],
+   [
+    2,
+    "KM 20"
+   ],
+   [
+    4,
+    "KM 30"
+   ]
+  ],
+  "barras": [
+   [
+    "GASOLINA",
+    [
+     [
+      0,
+      0.7
+     ],
+     [
+      5,
+      0
+     ]
+    ]
+   ],
+   [
+    "AGUA",
+    [
+     [
+      0,
+      0.9
+     ],
+     [
+      5,
+      0.55
+     ]
+    ]
+   ]
+  ]
+ },
+ "caption": "Km 10, bien. Km 20, bien. Km 30, game over. Y no fue por falta de entreno.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧱 Por qué en el km 30\nTu cuerpo guarda hidratos en el músculo y en el hígado, y ese depósito tiene un límite. Con los datos de miles de maratones, la caída de ritmo suele llegar pasado el km 30-32.\nCon la barra a cero sigues avanzando, pero con grasa. Y la grasa da energía más despacio.\n\n📉 Las señales, por orden\n1. Las piernas pesan en llano.\n2. El mismo ritmo cuesta mucho más.\n3. Te enfadas con todo.\n4. Caminas.\n\n⏱ El plan para no llegar\n• Primer gel: minuto 30. Aún no te hace falta, y por eso funciona.\n• Después: uno cada 30 minutos, con 150-250 ml de agua.\n• En 4 horas son 7 geles y unos 175 g de hidratos.\n\n🍚 Lo de antes también cuenta\n• 2 días antes: 8-10 g de hidratos por kilo al día. Con 65 kilos, 520-650 g.\n• 3 horas antes: desayuno grande, conocido y con poca fibra.\n\n🆘 ¿Y si ya estás en el muro?\nBaja el ritmo, toma un gel con agua y dale 10-15 minutos. No recuperas todo, pero puedes acabar corriendo.\n\n💡 El detalle: salir 10 segundos por km más rápido de lo que toca vacía antes la barra. El muro del 30 se construye en los 5 primeros.\n\n¿En qué km fue tu game over? 👇\n\n📚 Smyth, 2021 · Rapoport, 2010\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #elmuro"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "B299-ranking-corriendo",
+ "orden": 17,
+ "formato": "Ranking",
+ "referencia": "«Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr»",
+ "gancho": "Ranking: qué comer mientras corres",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c052",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+     "a": 2.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c052",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+     "a": 8.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c042",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LC9xRSrHAB-yJB-PcjA0FYs5AQNvZ9Q1__IMG_8429.MOV",
+     "a": 4.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 19,
+   "t": "Comer mientras corres",
+   "x": 540,
+   "y": 304,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "¿Qué llevas tú?",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "tier": {
+  "y": 362,
+  "fin": 19,
+  "filas": [
+   [
+    "S",
+    10.5,
+    "gel con agua"
+   ],
+   [
+    "A",
+    8,
+    "isotónica"
+   ],
+   [
+    "B",
+    5.5,
+    "dátiles"
+   ],
+   [
+    "C",
+    3,
+    "barrita de frutos secos"
+   ],
+   [
+    "D",
+    0.5,
+    "nada"
+   ]
+  ]
+ },
+ "caption": "Ranking de lo que comes mientras corres. La barrita de frutos secos se queda en la C.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🟥 S · Gel con agua\n25 g en 5 segundos y sin masticar. Con 150-250 ml de agua, porque solo es muy concentrado.\n\n🟧 A · Isotónica\nMedio litro son unos 30 g de hidratos, con líquido y sodio a la vez. Pierde un puesto porque hay que cargar con ella.\n\n🟨 B · Dátiles\n18 g por pieza grande. Baratos y muy ricos. Hay que masticar y llevan 1,6 g de fibra. Mejor en ritmo suave.\n\n🟩 C · Barrita de frutos secos\nMucha grasa y fibra: tarda en llegar al músculo. Para la montaña caminando, bien. A ritmo de media, pesa.\n\n⬛ D · Nada\nMenos de 1 hora: no pasa nada. Más de 90 minutos: aquí está tu bajón del final.\n\n🧮 Cuánto por hora\n• 1 a 2 horas y media: 30-60 g.\n• Más tiempo y con el estómago entrenado: hasta 90 g, mezclando glucosa y fructosa.\n\n📋 60 g en 1 hora, tres maneras\n• 2 geles y agua (50 g), y 1 trago de isotónica.\n• 1 gel, 1 dátil y 300 ml de isotónica.\n• 1 litro de isotónica, si hace calor.\n\n💡 El detalle: tu ranking personal se decide en los entrenos. Si el gel te sienta mal y el dátil no, para ti la S es el dátil.\n\n¿Qué llevas tú en el bolsillo? 👇\n\n📚 Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ranking #geles"
+}

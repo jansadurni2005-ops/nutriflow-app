@@ -1,0 +1,209 @@
+{
+ "id": "B304-palabras-tu-reloj",
+ "orden": 13,
+ "formato": "Palabra a palabra",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "Tu reloj sabe tu ritmo. No sabe que anoche no cenaste.",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo.",
+ "escenas": [
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c013",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+     "a": 1.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c045",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+     "a": 3.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 6.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c076",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+     "a": 9.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 7.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 1,
+   "t": "Tu <i>reloj</i>",
+   "x": 540,
+   "y": 520,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 1,
+   "fin": 2,
+   "t": "sabe",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 170,
+   "pop": 1
+  },
+  {
+   "ini": 2,
+   "fin": 4,
+   "t": "tu <i>ritmo.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 4,
+   "fin": 5,
+   "t": "No sabe",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 5,
+   "fin": 6,
+   "t": "que anoche",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 9,
+   "t": "no <i>cenaste.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 136,
+   "pop": 1
+  },
+  {
+   "ini": 9,
+   "fin": 14,
+   "t": "La cena de hoy corre\nla sesión de mañana.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Tu reloj sabe tu ritmo, tus pulsaciones y cuánto has dormido. No sabe que anoche no cenaste.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n⌚ Lo que ve el reloj\n«Hoy estás menos productivo.» Y te propone descansar, o entrenar más.\n\n🍽 Lo que no ve\nUna noche sin hidratos después de un entreno fuerte. El músculo se rellena mientras duermes, si le has dado con qué. El hígado, además, gasta de noche cerca del 40 % de lo suyo.\n\n🔁 Qué pasa al día siguiente\n• El mismo ritmo cuesta más.\n• Las últimas series no salen.\n• Acabas con un hambre enorme por la tarde.\n\n✅ La cena que corre mañana (65 kg)\n• 80-100 g de arroz, pasta o cuscús en crudo, o 220 g de ñoquis: 60-80 g de hidratos.\n• 120 g de pollo o pescado, o 3 huevos.\n• Verdura y aceite, al gusto.\nSi mañana toca suave o descansas, la mitad de arroz.\n\n🚨 ¿Llegaste tarde y no hay nada?\nPan con tortilla y un plátano. 10 minutos. Mucho mejor que irte a dormir sin cenar.\n\n📓 El dato que falta\nPon en la nota del entreno qué cenaste ayer. Tras 10 entrenos, compara los buenos y los malos.\n\n💡 El detalle: si por la noche no tienes hambre, adelanta. Una merienda grande con hidratos a las 18:00 cuenta igual para mañana.\n\n¿Qué cenaste anoche? Sinceridad 👇\n\n📚 Burke, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #reloj #garmin"
+}

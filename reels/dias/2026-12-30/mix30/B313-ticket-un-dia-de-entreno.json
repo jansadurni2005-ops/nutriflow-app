@@ -1,0 +1,151 @@
+{
+ "id": "B313-ticket-un-dia-de-entreno",
+ "orden": 12,
+ "formato": "Ticket",
+ "referencia": "Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas",
+ "gancho": "La cuenta de hidratos de un día de entreno",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo. · Ñoquis de patata envasados: 35-39 g de hidratos por 100 g (etiquetas). · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c046",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+     "a": 1.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 2.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c068",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ZHloesGtUkMybV2J526VyUbUY94POdnc__IMG_1517.MOV",
+     "a": 0.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 1.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c042",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LC9xRSrHAB-yJB-PcjA0FYs5AQNvZ9Q1__IMG_8429.MOV",
+     "a": 8.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 16,
+   "t": "Los hidratos de\nun día de entreno",
+   "x": 540,
+   "y": 350,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 16,
+   "fin": 21,
+   "t": "65 kilos: casi 6 g\npor kilo.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "ticket": {
+  "y": 762,
+  "fin": 16,
+  "tit": "UN DÍA DE ENTRENO",
+  "filas": [
+   [
+    0.5,
+    "pan y dátiles",
+    "102 g"
+   ],
+   [
+    4,
+    "ñoquis con carne",
+    "80 g"
+   ],
+   [
+    8,
+    "tortitas y miel",
+    "117 g"
+   ],
+   [
+    12,
+    "pollo y ñoquis",
+    "80 g"
+   ]
+  ],
+  "total": [
+   13.5,
+   "TOTAL",
+   "379 g"
+  ]
+ },
+ "caption": "379 g de hidratos en 1 día. Con 65 kilos es casi 6 g por kilo: lo normal si entrenas en serio.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧾 La cuenta\n• Pan y 4 dátiles → 102 g\n• Ñoquis con carne → 80 g\n• 4 tortitas, dátiles y miel → 117 g\n• Pollo y ñoquis → 80 g\nTotal: 379 g\n\n📊 ¿Es mucho? Depende del día (65 kg)\n• Descanso o suave: 3-5 g por kilo → 195-325 g.\n• 1 hora de entreno: 5-7 g por kilo → 325-455 g.\n• Más de 1 hora fuerte, o doble sesión: 6-10 g por kilo → 390-650 g.\nLos días no son iguales, así que el plato tampoco.\n\n🔧 Cómo subo o bajo sin calculadora\n• Toca suave: quita la merienda de tortitas y pon yogur con fruta.\n• Toca tirada larga: suma pan en la comida y geles corriendo.\n\n❌ El error típico\nComer igual el martes de series que el lunes de sofá. Las piernas pesadas del jueves suelen venir de ahí.\n\n🔬 ¿Y si como muchos menos hidratos?\nEn marchistas de élite, 3 semanas con muy pocos hidratos les hicieron gastar más oxígeno al mismo ritmo, y no mejoraron en 10 km. Los que comían muchos, sí.\n\n💡 El detalle: cuenta 1 día, solo 1. Con pesar el arroz y el pan ya sabrás si te acercas.\n\n¿Cuántos crees que comes tú? Di un número 👇\n\n📚 Burke, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratos #diadeentreno"
+}

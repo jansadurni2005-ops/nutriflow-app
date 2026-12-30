@@ -1,0 +1,225 @@
+{
+ "id": "B294-videojuego-elige-desayuno",
+ "orden": 23,
+ "formato": "Videojuego",
+ "referencia": "Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok",
+ "gancho": "Corres en 1 hora. Elige tu desayuno.",
+ "fuente": "El Protocolo · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c117",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yroWf_xSXOobOQoHXTEgjRzheH5EbN5v__IMG_9007.MOV",
+     "a": 4.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 6.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c068",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ZHloesGtUkMybV2J526VyUbUY94POdnc__IMG_1517.MOV",
+     "a": 0.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 6.2,
+     "v": 0.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Corres en 1 hora.\nElige desayuno.",
+   "x": 540,
+   "y": 640,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 5,
+   "fin": 10,
+   "t": "Para después\nde correr",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 11.5,
+   "fin": 15,
+   "t": "¡ELEGIDO!",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 15,
+   "fin": 20,
+   "t": "Llena y no pesa.",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "juego": {
+  "y": 262,
+  "fin": 15,
+  "tit": [
+   [
+    0,
+    "EN AYUNAS"
+   ],
+   [
+    5,
+    "HUEVOS FRITOS"
+   ],
+   [
+    10,
+    "TORTITAS Y MIEL"
+   ]
+  ],
+  "barras": [
+   [
+    "GASOLINA",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1.5,
+      0.08
+     ],
+     [
+      4.99,
+      0.08
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6.5,
+      0.3
+     ],
+     [
+      9.99,
+      0.3
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      11.5,
+      1
+     ],
+     [
+      14.99,
+      1
+     ]
+    ]
+   ],
+   [
+    "LIGEREZA",
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1.5,
+      0.93
+     ],
+     [
+      4.99,
+      0.93
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6.5,
+      0.2
+     ],
+     [
+      9.99,
+      0.2
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      11.5,
+      0.86
+     ],
+     [
+      14.99,
+      0.86
+     ]
+    ]
+   ]
+  ]
+ },
+ "caption": "Corres en 1 hora: ¿ayunas, huevos fritos o tortitas con miel? Solo una llena y no pesa.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n☕ EN AYUNAS\nLigereza a tope y gasolina casi a cero. Tras la noche, al hígado le falta cerca del 40 % de su depósito.\nSirve para: rodaje suave de menos de 1 hora.\n\n🍳 HUEVOS FRITOS\n3 huevos llevan unos 19 g de proteína, 20 g de grasa y casi 0 g de hidratos. Reparan muy bien, pero la grasa frena la digestión.\nSirve para: después de correr, con pan y plátano.\n\n🍯 TORTITAS, DÁTILES Y MIEL → ELEGIDO\n4 tortitas, 4 dátiles y 1 cucharada de miel son 117 g de hidratos, casi sin grasa.\nSirve para: tirada larga, si tienes 2 horas. Con 1 hora, come la mitad: unos 60 g.\n\n🧮 Tu ración (1 hora antes, 1 g por kilo)\n• 55 kg: 55 g → 2 tortitas, 2 dátiles y un poco de miel.\n• 65 kg: 65 g → lo mismo, con la cucharada entera.\n• 75 kg: 75 g → suma 1 tortita más.\n\n🔍 Cómo leer tu despensa\nAntes de correr, busca muchos hidratos y poca grasa, fibra y proteína. Pan blanco, arroz, miel, plátano, mermelada.\nDespués de correr entra todo, y la proteína hace falta.\n\n💡 El detalle: si el dátil te da gases, quita 1 y pon más miel. Cada pieza lleva 1,6 g de fibra.\n\n¿Cuál habrías elegido tú? 👇\n\n📚 Aird, 2018 · de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno #gaming"
+}

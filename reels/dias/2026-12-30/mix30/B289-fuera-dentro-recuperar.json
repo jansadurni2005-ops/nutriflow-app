@@ -1,0 +1,71 @@
+{
+ "id": "B289-fuera-dentro-recuperar",
+ "orden": 8,
+ "formato": "Fuera y dentro",
+ "referencia": "Listas «ins & outs» de Año Nuevo en TikTok · una pasó de 335.000 visitas en 3 semanas y el formato vuelve cada enero",
+ "gancho": "Fuera en 2027: ducha, sofá y ya cenaré.",
+ "fuente": "El Protocolo · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 18.1,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 11,
+   "fin": 17,
+   "t": "Se recupera comiendo.",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "cta": "lee la descripción"
+  }
+ ],
+ "io": {
+  "y": 262,
+  "fin": 17,
+  "cab": [
+   "FUERA EN 2027",
+   "DENTRO EN 2027"
+  ],
+  "filas": [
+   [
+    0,
+    0,
+    "ducha, sofá y ya cenaré"
+   ],
+   [
+    2,
+    0,
+    "ensalada tras las series"
+   ],
+   [
+    5,
+    1,
+    "arroz con pollo, sin esperar"
+   ],
+   [
+    8,
+    1,
+    "agua y algo salado"
+   ]
+  ]
+ },
+ "caption": "Entrenas a las 20:00, te duchas, te sientas… y a las 22:30 aún no has cenado. Cámbialo este año.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n❌ FUERA\n• Ducha, sofá y ya cenaré. Si mañana vuelves a entrenar, cada hora sin comer es una hora sin rellenar.\n• Ensalada tras las series. Una ensalada sola casi no lleva hidratos ni proteína, justo lo que acabas de gastar y lo que repara.\n\n✅ DENTRO\n• Arroz con pollo, sin esperar: 100 g de arroz en crudo son 78 g de hidratos, y una pechuga, unos 30 g de proteína.\n• Agua y algo salado. Has perdido las dos cosas sudando.\n\n🍽 Tu cena de después (65 kg)\n1. Hidratos: 65-80 g. Arroz, pasta, patata o ñoquis.\n2. Proteína: 20-40 g. Pollo, huevos, pescado o tofu.\n3. Color: la ensalada, sí, pero al lado.\n4. Líquido: cada kilo que pierdes corriendo es cerca de 1 litro.\n\n⏰ ¿Cuánta prisa hay?\n• Doblas o entrenas antes de 8 horas: come nada más acabar.\n• Entrenas mañana por la tarde: en 1-2 horas vas bien. Lo que manda es el total del día.\n• ¿No te entra? Bébetelo: leche, cacao y plátano mientras se hace el arroz.\n\n💡 El detalle: deja el arroz hecho antes de salir a entrenar. Con hambre y a las 22:00, cenas lo que haya en la mesa.\n\n¿Qué cenas tú después de las series? 👇\n\n📚 Burke, 2011 · Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion #2027"
+}

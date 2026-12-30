@@ -1,0 +1,82 @@
+{
+ "id": "B316-buscador-roscon",
+ "orden": 3,
+ "formato": "Buscador",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Correr después del roscón de Reyes",
+ "fuente": "El Protocolo · Roscón sin relleno 45-54 g de hidratos por 100 g; con nata 37-43 g (etiquetas de supermercado). · Morton y Callister 2015, Sports Med (PMC4281377): evitar comidas y bebidas grandes al menos 2 h antes, sobre todo azucaradas. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 12,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 1.2,
+     "v": 0.95,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 2.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "El 6 de enero,\ntirada larga.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "busca": {
+  "y": 262,
+  "q": "roscón antes de correr",
+  "ya": 6,
+  "fin": 12,
+  "sug": 3.5,
+  "filas": [
+   [
+    5,
+    "¿cuándo?",
+    "2 h antes"
+   ],
+   [
+    7,
+    "1 trozo",
+    "50 g de hidratos"
+   ],
+   [
+    9,
+    "¿con nata?",
+    "después"
+   ]
+  ]
+ },
+ "caption": "¿Roscón y luego correr? Sí. 100 g sin nata llevan unos 50 g de hidratos: casi 2 geles, con fruta escarchada.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n👑 Cuándo\n2 horas antes. Es un bollo, así que lleva también mantequilla y huevo, y la grasa retrasa la digestión.\n• 1 hora antes: medio trozo.\n• 30 minutos: déjalo para la vuelta y tómate 1 plátano.\n\n⚖️ Cuánto\nUn trozo de 100 g, sin relleno: unos 50 g de hidratos. Con 65 kilos y 2 horas de margen, puedes añadir 1 dátil o un vaso de leche.\n\n🍦 ¿Con nata?\nDespués de correr. Lleva bastante más grasa y te puede dar flato o pesadez.\n\n🎁 El plan del 6 de enero\n1. Desayuna roscón sin nata y café.\n2. Espera 2 horas: abre los regalos.\n3. Tirada larga de 80-90 minutos, suave.\n4. Vuelve y come el que lleva nata. Suma proteína: un vaso de leche o yogur, y luego la comida de Reyes.\n\n🚫 Lo que no hace falta\n• Correr para «merecértelo». El roscón no se paga. Se come.\n• Salir en ayunas para compensar. La tirada larga sale mejor con algo dentro.\n\n🔍 Mira la etiqueta\nCambia según la marca: sin relleno, 45-54 g de hidratos por 100 g. Con nata, 37-43.\n\n💡 El detalle: lo que sobra se congela muy bien en porciones. Tienes previa de tirada larga para medio enero.\n\n¿Con nata, con crema o solo? 👇\n\n📚 Etiquetas de roscón de supermercado · Morton y Callister, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #roscon #reyes"
+}

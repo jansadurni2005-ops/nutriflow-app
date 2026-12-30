@@ -1,0 +1,164 @@
+{
+ "id": "B307-congelado-cucharadita-de-azucar",
+ "orden": 6,
+ "formato": "Imagen congelada",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "En toda tu sangre hay 1 cucharadita de azúcar.",
+ "fuente": "El Protocolo · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 7.85,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 9.1,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 9.1,
+     "v": 0.4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 17,
+   "t": "En toda tu sangre hay\n1 cucharadita de azúcar.",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 5,
+   "fin": 17,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 5.5,
+   "fin": 17,
+   "flecha": [
+    505,
+    800,
+    730,
+    590
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 6,
+   "fin": 17,
+   "t": "sangre: 4 g",
+   "x": 780,
+   "y": 545,
+   "w": 330,
+   "estilo": "claro",
+   "tam": 58,
+   "pop": 1
+  },
+  {
+   "ini": 8.5,
+   "fin": 17,
+   "flecha": [
+    500,
+    930,
+    330,
+    960
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 9,
+   "fin": 17,
+   "t": "hígado\n100 g",
+   "x": 245,
+   "y": 965,
+   "w": 230,
+   "estilo": "claro",
+   "tam": 58,
+   "pop": 1
+  },
+  {
+   "ini": 11.5,
+   "fin": 17,
+   "flecha": [
+    540,
+    1130,
+    770,
+    1130
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "piernas\n400 g",
+   "x": 838,
+   "y": 1140,
+   "w": 200,
+   "estilo": "claro",
+   "tam": 58,
+   "pop": 1
+  },
+  {
+   "ini": 17,
+   "fin": 22,
+   "t": "Un gel lleva 25 g.",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "En toda tu sangre hay unos 4 g de azúcar. Una cucharadita. Y corres con eso y lo que guardas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🩸 Sangre: 4 g\nEs la cantidad normal en una persona de unos 70 kilos. El cuerpo la mantiene casi fija: si baja, el cerebro protesta.\n\n🟤 Hígado: unos 100 g\nEs el que repone la sangre. De noche gasta cerca del 40 %. Por eso el desayuno importa, aunque anoche cenaras bien.\n\n🦵 Músculo: unos 400 g\nEl depósito grande, con un truco: cada músculo usa el suyo. El de los brazos no se lo presta a las piernas.\n\n⚡ Un gel: 25 g\nSeis veces lo que llevas en la sangre. No entra todo de golpe: pasa poco a poco desde el intestino. Por eso se toma antes de necesitarlo.\n\n🧮 Haz la cuenta\nCorrer gasta alrededor de 1 kcal por kilo y km. En una maratón con 65 kilos son unas 2.700 kcal. Los 500 g guardados son 2.000, y no puedes usarlos todos.\n\n✅ Qué haces con esto\n• Llenar músculo: 2 días con más hidratos y poco entreno.\n• Llenar hígado: desayuno 3 horas antes.\n• Cuidar la sangre: 30-60 g por hora si corres más de 90 minutos.\n\n💡 El detalle: un mareo a mitad de tirada, con sudor frío, puede ser un bajón de azúcar. Para, toma azúcar y espera. Si se repite, consulta.\n\n¿Lo sabías o te ha sorprendido? 👇\n\n📚 Wasserman, 2009 · Fletcher, 2013\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #fisiologia #glucogeno"
+}

@@ -11,7 +11,10 @@ Panel que se mueve: "cajas": [[pulso de la escena, [x, y, w, h]], ...] (de un cu
 Texto: {"ini", "fin", "x", "y", "w", + elemento de formatos_texto.mjs}; "pop": rebote al entrar. "bateria": {"x", "y", "niveles": [[pulso, 0-5], ...]}. "reloj": {"x", "y", "fin": minutos, "pasos": [min], "marcas": [[pulso, min], ...]}
 Imagen congelada: panel con "v": 0 (el mismo fotograma toda la escena). "crece": pulsos que tarda en dibujarse una "flecha": [x1, y1, x2, y2] (del cuerpo al rótulo).
 "chat": {"y", "de", "sub", "col", "fin", "msgs": [[pulso, texto, 1 si lo escribe el corredor]]} · "busca": {"y", "q", "ini", "fin", "sug": pulso de la lista, "filas": [[pulso de la respuesta, izquierda, respuesta]]}
-"quiz": {"y", "ini", "fin", "rev": pulso de la respuesta, "ok": nº, "ops": [[pulso, letra, texto, dato]]} · "mano": {"x", "y", "ini", "fin", "baja": [pulsos en que baja un dedo]}"""
+"quiz": {"y", "ini", "fin", "rev": pulso de la respuesta, "ok": nº, "ops": [[pulso, letra, texto, dato]]} · "mano": {"x", "y", "ini", "fin", "baja": [pulsos en que baja un dedo]}
+"juego": {"y", "ini", "fin", "tit": [[pulso, texto]], "barras": [[nombre, [[pulso, 0-1]]]]} · "tier": {"y", "ini", "fin", "alto", "filas": [[letra, pulso, texto]]} · "trad": {"y", "fin", "de", "a", "pares": [[pulso, original, pulso, traducción]]}
+"notis": {"y", "ini", "fin", "max", "reloj": 1 = hora grande arriba, "items": [[pulso, emoji, color, título, texto, hora]]} · "io": {"y", "ini", "fin", "cab": [fuera, dentro], "filas": [[pulso, 0 fuera | 1 dentro, texto]]}
+"wrap": {"y", "alto", "pags": [[ini, fin, arriba, grande, abajo, tamaño]]} · "ticket": {"y", "ini", "fin", "tit", "filas": [[pulso, izquierda, derecha]], "total": [pulso, izquierda, derecha]}"""
 import functools, itertools, json, math, os, shutil, subprocess, sys, tempfile
 import cv2
 import numpy as np
@@ -21,6 +24,7 @@ out, *planes = sys.argv[1:]; sys.argv = ['x', out]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_carrera as rc, dolby
 FPS, W, H, PULSO = rc.FPS, rc.W, rc.H, rc.PULSO
+COL = {'S': '#C51D27', 'A': '#B3550A', 'B': '#8A6A00', 'C': '#17803D', 'D': '#4A5058'}  # filas del ranking: tonos oscuros, el HDR los aclara
 
 
 def clave(marcas, p, suave=True):
@@ -82,6 +86,25 @@ def estados(plan):
             es.append({'quiz': [[o[1], o[2], (o[3] if len(o) > 3 else '') if rv else '', '' if not rv else 'si' if j == c['ok'] else 'no', sal(o[0])] for j, o in enumerate(v)], 'n': len(c['ops']), 'y': c['y'], 'alto': c.get('alto', 112), **({} if rv or p < u0 else {'u': round(1 - (p - u0) / (c['rev'] - u0), 2)})})
         c = plan.get('mano')
         if c and c['ini'] <= p + 1e-6 < c['fin']: es.append({'mano': [round(1 - min(1, max(0, i - round(t * PULSO)) / 5), 1) for t in c['baja']], 'x': c['x'], 'y': c['y'], 'tam': c.get('tam', 230)})
+        def activo(q): c = plan.get(q); return c if c and c.get('ini', 0) <= p + 1e-6 < c['fin'] else None
+        c = activo('juego')
+        if c: es.append({'juego': [q[1] for q in c['tit'] if q[0] <= p + 1e-6][-1], 'y': c['y'], 'barras': [[n, 0 if v < .12 and i // 5 % 2 else round(v * 14) / 14] for n, m in c['barras'] for v in [clave(m, p, False)]]})  # casi vacía: parpadea
+        c = activo('tier')
+        if c: es.append({'tier': [[l, COL[l], x if q <= p + 1e-6 else '', sal(q) if q <= p + 1e-6 else 4] for l, q, x in c['filas']], 'y': c['y'], 'alto': c.get('alto', 92)})
+        c = activo('notis')
+        if c:
+            v = [q for q in c['items'] if q[0] <= p + 1e-6][::-1][:c.get('max', 3)]
+            if v: es.append({'notis': [[*q[1:], sal(q[0])] for q in v], 'y': c['y'], 'hora': v[0][5] if c.get('reloj') else ''})
+        c = activo('trad')
+        if c:
+            q = [q for q in c['pares'] if q[0] <= p + 1e-6][-1]; n = int((p - q[0]) / max(.1, q[2] - q[0] - .8) * len(q[1])) + 1; n2 = int((p - q[2]) / 1.2 * len(q[3])) + 1 if p + 1e-6 >= q[2] else 0
+            es.append({'trad': [c['de'], c['a']], 'a': q[1][:n], 'b': q[3][:n2], 'cur': int(n < len(q[1])), 'y': c['y']})
+        c = activo('io')
+        if c: es.append({'io': [[c['cab'][j], [[x if q <= p + 1e-6 else '', sal(q) if q <= p + 1e-6 else 4] for q, l, x in c['filas'] if l == j]] for j in (0, 1)], 'y': c['y'], 'alto': c.get('alto', 80)})
+        for n, q in enumerate(plan.get('wrap', {}).get('pags', [])):
+            if q[0] <= p + 1e-6 < q[1]: es.append({'wrap': q[2:5], 'tam': q[5] if len(q) > 5 else 120, 'n': n, 'alto': plan['wrap'].get('alto', 460), 'y': plan['wrap']['y'], 'k': sal(q[0])})
+        c = activo('ticket')
+        if c: es.append({'ticket': c['tit'], 'filas': [[a, b, sal(q)] for q, a, b in c['filas'] if q <= p + 1e-6], 'total': [*c['total'][1:], sal(c['total'][0])] if c['total'][0] <= p + 1e-6 else None, 'y': c['y']})
         for t in plan['textos']:
             if not t['ini'] <= p + 1e-6 < t['fin']: continue
             e = {k: v for k, v in t.items() if k not in ('ini', 'fin', 'pop', 'crece')}

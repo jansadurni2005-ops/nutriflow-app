@@ -1,0 +1,159 @@
+{
+ "id": "B302-notificaciones-dia-antes",
+ "orden": 19,
+ "formato": "Notificaciones",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Si tu móvil supiera de nutrición: el día antes de tu media",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Ñoquis de patata envasados: 35-39 g de hidratos por 100 g (etiquetas). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 2.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c068",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ZHloesGtUkMybV2J526VyUbUY94POdnc__IMG_1517.MOV",
+     "a": 0.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 5.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c077",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1e0l72NiEskrJ90fWML1kp2QKr-DQOpWl__IMG_3159.MOV",
+     "a": 6.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "El día antes\nde tu media:",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 16,
+   "fin": 21,
+   "t": "Nada nuevo.\nMás pan.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92,
+   "cta": "lee la descripción"
+  }
+ ],
+ "notis": {
+  "y": 262,
+  "fin": 16,
+  "max": 2,
+  "reloj": 1,
+  "items": [
+   [
+    0,
+    "🍽️",
+    "#A3201C",
+    "Comida",
+    "Ñoquis. Repite.",
+    "14:00"
+   ],
+   [
+    4,
+    "🍯",
+    "#7A4A00",
+    "Merienda",
+    "Tortitas, dátiles y miel.",
+    "17:30"
+   ],
+   [
+    8,
+    "🥗",
+    "#17803D",
+    "Cena",
+    "La ensalada, el lunes.",
+    "20:30"
+   ],
+   [
+    12,
+    "😴",
+    "#3B0A78",
+    "A dormir",
+    "Y los geles, en la mochila.",
+    "22:30"
+   ]
+  ]
+ },
+ "caption": "El día antes de tu media no se come raro ni se come poco. Se come lo de siempre, con más pan.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🍽 14:00 · Comida\nÑoquis, y repite: 220 g llevan unos 80 g de hidratos. Haz aquí la comida fuerte del día: te queda toda la tarde para digerirla.\n\n🍯 17:30 · Merienda\n4 tortitas, 4 dátiles y miel: 117 g. La merienda que casi todos se saltan.\n\n🥗 20:30 · Cena\nLa ensalada, el lunes. Hoy arroz, pasta o patata con pollo o pescado. Cena pronto y sin acabar lleno.\n\n😴 22:30 · A dormir\nGeles en la mochila, desayuno en la mesa y dos alarmas.\n\n🧮 ¿Cuánto en total?\n• Media: 7-8 g de hidratos por kilo ese día. Con 65 kilos, 455-520 g.\n• Maratón: 8-10 g por kilo, durante 2 días.\nAprovecha que ese día descansas: lo que comes se guarda.\n\n⚖️ ¿Has subido 1 kilo en la báscula?\nBuena señal. Cada gramo de hidratos se guarda con 3-4 g de agua. Es depósito lleno.\n\n🚫 Lo que hoy no toca\n• Restaurantes nuevos.\n• Legumbres, mucha fibra y picante.\n• Alcohol.\n• Probar los geles de la bolsa del corredor.\n\n💡 El detalle: reparte. Cuatro comidas con hidratos sientan mucho mejor que una cena gigante, y duermes mejor.\n\n¿Qué comes tú el día antes? 👇\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #mediamaraton #vispera"
+}

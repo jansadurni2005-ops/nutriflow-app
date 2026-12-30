@@ -1,0 +1,206 @@
+{
+ "id": "B292-videojuego-maraton",
+ "orden": 5,
+ "formato": "Videojuego",
+ "referencia": "Correr como un personaje de videojuego (#fakerun) · 249,2 M de visitas en TikTok",
+ "gancho": "Si la maratón fuera un videojuego:",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal.",
+ "escenas": [
+  {
+   "n": 22,
+   "paneles": [
+    {
+     "clip": "c045",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NJclSw2IMEA-8nBXF5L0qWwb_X8vVIhv__IMG_2856.MOV",
+     "a": 0.1,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Si la maratón fuera\nun videojuego:",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78
+  },
+  {
+   "ini": 4,
+   "fin": 6,
+   "t": "+25 g",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 96,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 10,
+   "t": "+25 g",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 96,
+   "pop": 1
+  },
+  {
+   "ini": 12,
+   "fin": 14,
+   "t": "+25 g",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "pixel",
+   "tam": 96,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 8,
+   "t": "gel: cada 30 min",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74
+  },
+  {
+   "ini": 10,
+   "fin": 12,
+   "t": "agua: cada 15 min",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74
+  },
+  {
+   "ini": 17,
+   "fin": 22,
+   "t": "Come antes de\nquedarte sin barra.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "juego": {
+  "y": 262,
+  "fin": 22,
+  "tit": [
+   [
+    0,
+    "KM 0 DE 42"
+   ],
+   [
+    4,
+    "KM 10 DE 42"
+   ],
+   [
+    8,
+    "KM 20 DE 42"
+   ],
+   [
+    12,
+    "KM 30 DE 42"
+   ],
+   [
+    17,
+    "KM 42 DE 42"
+   ]
+  ],
+  "barras": [
+   [
+    "GASOLINA",
+    [
+     [
+      0,
+      1
+     ],
+     [
+      4,
+      0.58
+     ],
+     [
+      4.6,
+      0.82
+     ],
+     [
+      8,
+      0.48
+     ],
+     [
+      8.6,
+      0.74
+     ],
+     [
+      12,
+      0.38
+     ],
+     [
+      12.6,
+      0.64
+     ],
+     [
+      17,
+      0.3
+     ]
+    ]
+   ],
+   [
+    "AGUA",
+    [
+     [
+      0,
+      1
+     ],
+     [
+      6,
+      0.6
+     ],
+     [
+      6.5,
+      0.85
+     ],
+     [
+      10,
+      0.55
+     ],
+     [
+      10.5,
+      0.85
+     ],
+     [
+      14,
+      0.5
+     ],
+     [
+      14.5,
+      0.8
+     ],
+     [
+      17,
+      0.5
+     ]
+    ]
+   ]
+  ]
+ },
+ "caption": "Si la maratón fuera un videojuego, el gel sería la vida extra. Y casi todos la cogen demasiado tarde.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🎮 Cómo se juega\nEmpiezas con la barra llena, si has cenado y desayunado bien. A ritmo de carrera, los hidratos que llevas dentro no dan para 42 km. Hay que recargar en marcha.\n\n⚡ La barra de gasolina\n• Un gel son unos 25 g de hidratos.\n• 1 cada 30 minutos son 50 g por hora. Estás dentro de los 30-60 g recomendados.\n• Mucho nivel y estómago entrenado: hasta 90 g por hora, mezclando glucosa y fructosa.\n\n💧 La barra de agua\n• 150-250 ml con cada gel.\n• Entre geles, sorbos según tu sed y el calor.\n• Beber de más también resta. No acabes pesando más que al salir.\n\n🗺 El mapa, si corres en 4 horas\n• Gel en el minuto 30, 60, 90, 120, 150, 180 y 210. Son 7.\n• Llévalos encima: 4 en el cinturón y 3 en los bolsillos.\n• Mira antes en qué km hay agua y ajusta el gel a ese puesto.\n\n🏋️ El tutorial\nPractica en tus tiradas. En dos estudios, 2 semanas entrenando el estómago redujeron cerca de la mitad las molestias.\n\n💡 El detalle: la barra baja aunque no la veas. Por eso se come por reloj, no por sensaciones.\n\n¿En qué km cogiste tu primera vida extra? 👇\n\n📚 Jeukendrup, 2014 · Martinez, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #geles"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "B288-fuera-dentro-desayuno",
+ "orden": 10,
+ "formato": "Fuera y dentro",
+ "referencia": "Listas «ins & outs» de Año Nuevo en TikTok · una pasó de 335.000 visitas en 3 semanas y el formato vuelve cada enero",
+ "gancho": "Fuera en 2027: salir a correr solo con un café.",
+ "fuente": "El Protocolo · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 15,
+   "paneles": [
+    {
+     "clip": "c043",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+     "a": 17.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c040",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+     "a": 3.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 15,
+   "fin": 20,
+   "t": "El mejor desayuno:\nel que ya has probado.",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70,
+   "cta": "lee la descripción"
+  }
+ ],
+ "io": {
+  "y": 846,
+  "fin": 15,
+  "cab": [
+   "FUERA EN 2027",
+   "DENTRO EN 2027"
+  ],
+  "filas": [
+   [
+    0,
+    0,
+    "salir solo con un café"
+   ],
+   [
+    2,
+    0,
+    "aguacate a última hora"
+   ],
+   [
+    5,
+    1,
+    "pan, dátiles y café"
+   ],
+   [
+    8,
+    1,
+    "1 hora para digerirlo"
+   ]
+  ]
+ },
+ "caption": "Un café solo son unas 2 kcal. Te despierta, pero no te da nada con lo que correr.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n❌ FUERA\n• Salir solo con un café. La cafeína ayuda, pero el motor quema hidratos y de esos lleva cero.\n• El aguacate a última hora. Es buena comida, con mucha grasa y fibra. Las dos tardan en salir del estómago.\n\n✅ DENTRO\n• Pan, dátiles y café: 60 g de pan y 4 dátiles grandes son 102 g de hidratos.\n• 1 hora para digerirlo. Si tienes menos, come menos.\n\n⏱ Ajusta la ración a tu reloj (65 kg)\n• 1 hora antes: 1 g por kilo, unos 65 g. Es el pan con 2 dátiles.\n• 30 minutos: 1 plátano, 25 g.\n• 10 minutos: 1 dátil, 18 g, con un sorbo de agua.\n• 3 horas: el plato del vídeo entero, y algo de proteína.\n\n☕ El café, bien puesto\n• Unos 60 minutos antes.\n• La dosis estudiada es de 3-6 mg por kilo: con 65 kilos, desde unos 195 mg. Empieza por menos.\n• Si te manda al baño, tómalo antes y no lo estrenes el día de la carrera.\n\n🥑 ¿Y dónde pongo el aguacate?\nEn la comida o en la cena, o en el desayuno del día que no corres.\n\n💡 El detalle: el mejor desayuno de carrera es el que ya has probado 4 o 5 veces en tiradas. Si te ha sentado bien siempre, no lo cambies por uno «mejor».\n\n¿Qué desayunas tú antes de correr? 👇\n\n📚 Guest, 2021 · de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno #2027"
+}
