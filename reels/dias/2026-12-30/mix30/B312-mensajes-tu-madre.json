@@ -3,7 +3,7 @@
  "orden": 21,
  "formato": "Mensajes",
  "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
- "gancho": "Tu madre, después de la tirada: «¿Has comido?»",
+ "gancho": "Tu madre, después de entrenar: «¿Has cenado?»",
  "fuente": "El Protocolo · Ñoquis de patata envasados: 35-39 g de hidratos por 100 g (etiquetas). · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal. · Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici.",
  "escenas": [
   {
@@ -57,13 +57,13 @@
  "chat": {
   "y": 826,
   "de": "Tu madre",
-  "sub": "domingo, 12:40",
+  "sub": "martes, 21:40",
   "col": "#A3104F",
   "fin": 13,
   "msgs": [
    [
     0,
-    "¿Has comido?"
+    "¿Has cenado?"
    ],
    [
     2.5,
@@ -72,7 +72,7 @@
    ],
    [
     5,
-    "Eso no es comida."
+    "Eso no es cenar."
    ],
    [
     8,
@@ -80,5 +80,5 @@
    ]
   ]
  },
- "caption": "Un gel no es una comida. Tu madre lo sabe, y tu músculo también.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n👩 Tu madre: «¿Has comido?»\nTú: «Un gel.»\nUn gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No repara nada.\n\n🍽 Lo que hay en su plato\n• Ñoquis: 220 g → unos 80 g de hidratos. Rellenan el músculo.\n• Carne guisada → 25-30 g de proteína y hierro. Reparan.\n• Salsa y sal → parte del sodio que has sudado.\n• Setas → color y sabor.\nSin mirar ni una tabla, lo ha clavado.\n\n🧮 Después de la tirada (65 kg)\n• Hidratos: 1 g por kilo, unos 65-80 g.\n• Proteína: 20-40 g.\n• Agua: cerca de 1 litro por cada kilo perdido.\nEn las 2 primeras horas, y antes si mañana entrenas.\n\n🔁 Otros platos de madre que recuperan\n• Arroz al horno.\n• Macarrones con carne.\n• Patatas guisadas con pescado.\n• Lentejas con arroz: ya has corrido, hoy sí.\n\n📌 Cuándo sí toca gel\nDurante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, comida.\n\n💡 El detalle: llama antes de llegar. Con el plato en la mesa a las 13:00 comes. Si te toca cocinar, acabas con otro gel y una siesta.\n\nEtiqueta a la persona que te guarda el plato 👇\n\n📚 Mamerow, 2014 · Cramer, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga #comidacasera"
+ "caption": "Un gel no es una comida. Tu madre lo sabe, y tu músculo también.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n👩 Tu madre: «¿Has cenado?»\nTú: «Un gel.»\nUn gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No repara nada.\n\n🍽 Lo que hay en su plato\n• Ñoquis: 220 g → unos 80 g de hidratos. Rellenan el músculo.\n• Carne guisada → 25-30 g de proteína y hierro. Reparan.\n• Salsa y sal → parte del sodio que has sudado.\n• Setas → color y sabor.\nSin mirar ni una tabla, lo ha clavado.\n\n🧮 Tu cena después de entrenar fuerte (65 kg)\n• Hidratos: 1 g por kilo, unos 65-80 g.\n• Proteína: 20-40 g.\n• Agua: cerca de 1 litro por cada kilo perdido.\nEn las 2 primeras horas, y antes si mañana entrenas.\n\n🔁 Otros platos de madre que recuperan\n• Arroz al horno.\n• Macarrones con carne.\n• Patatas guisadas con pescado.\n• Lentejas con arroz: ya has corrido, hoy sí.\n\n📌 Cuándo sí toca gel\nDurante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, cena.\n\n💡 El detalle: llama antes de llegar. Con el plato en la mesa, cenas. Si te toca cocinar a las 22:00, acabas picando de pie.\n\nEtiqueta a la persona que te guarda el plato 👇\n\n📚 Mamerow, 2014 · Cramer, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cena #comidacasera"
 }

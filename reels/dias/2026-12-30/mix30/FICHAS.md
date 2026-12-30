@@ -857,7 +857,7 @@ Son una estimación. No hace falta que cuadre al céntimo: come de más los día
 #running #corredores #nutriciondeportiva #tiradalarga #20km
 ```
 
-## 21. Tu madre, después de la tirada: «¿Has comido?»
+## 21. Tu madre, después de entrenar: «¿Has cenado?»
 - **B312-mensajes-tu-madre** · Mensajes · 9 s
 - Sale de: «POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok
 - Clips: c101, c028
@@ -867,7 +867,7 @@ Un gel no es una comida. Tu madre lo sabe, y tu músculo también.
 
 👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.
 
-👩 Tu madre: «¿Has comido?»
+👩 Tu madre: «¿Has cenado?»
 Tú: «Un gel.»
 Un gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No repara nada.
 
@@ -878,7 +878,7 @@ Un gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No r
 • Setas → color y sabor.
 Sin mirar ni una tabla, lo ha clavado.
 
-🧮 Después de la tirada (65 kg)
+🧮 Tu cena después de entrenar fuerte (65 kg)
 • Hidratos: 1 g por kilo, unos 65-80 g.
 • Proteína: 20-40 g.
 • Agua: cerca de 1 litro por cada kilo perdido.
@@ -891,9 +891,9 @@ En las 2 primeras horas, y antes si mañana entrenas.
 • Lentejas con arroz: ya has corrido, hoy sí.
 
 📌 Cuándo sí toca gel
-Durante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, comida.
+Durante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, cena.
 
-💡 El detalle: llama antes de llegar. Con el plato en la mesa a las 13:00 comes. Si te toca cocinar, acabas con otro gel y una siesta.
+💡 El detalle: llama antes de llegar. Con el plato en la mesa, cenas. Si te toca cocinar a las 22:00, acabas picando de pie.
 
 Etiqueta a la persona que te guarda el plato 👇
 
@@ -901,7 +901,7 @@ Etiqueta a la persona que te guarda el plato 👇
 
 📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.
 
-#running #corredores #nutriciondeportiva #tiradalarga #comidacasera
+#running #corredores #nutriciondeportiva #cena #comidacasera
 ```
 
 ## 22. No estás cansado. Estás vacío. Y el café no llena.

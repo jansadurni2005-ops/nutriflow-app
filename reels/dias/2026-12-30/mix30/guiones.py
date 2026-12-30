@@ -137,7 +137,7 @@ reel(303, 'notificaciones-despues-tirada', 'Notificaciones', MSG, 'Si tu móvil 
 # ---------- 7. palabra a palabra ----------
 es, tx, p = palabras([(1, 'c013', 1.2, 1, 'Tu *reloj*', 150, 520), (1, 'c045', 3.2, 1, 'sabe', 170), (2, 'c065', 6.6, 1, 'tu *ritmo.*'), (1, 'c076', 9.7, 1, 'No sabe'), (1, 'c108', 7.2, 1, 'que anoche', 140), (3, 'c092', .0, 1, 'no *cenaste.*', 136)])
 reel(304, 'palabras-tu-reloj', 'Palabra a palabra', CINCO, 'Tu reloj sabe tu ritmo. No sabe que anoche no cenaste.', es + [E(5, P('c008', .2))], tx + [T(p, p + 5, 'La cena de hoy corre\nla sesión de mañana.', 420, 72, cta=LEE)])
-es, tx, p = palabras([(1, 'c037', 18.9, 1, 'No estás', 160), (2, 'c118', 1.4, 1, '*cansado.*', 150, 420), (1, 'c090', 17.3, 1, 'Estás', 160, 1265), (3, 'c009', .0, 1, '*vacío.*', 200, 1040), (1, 'c091', 1.7, 1, 'Y el café', 150, 1280), (2, 'c091', 7.4, 1, 'no *llena.*', 150)])
+es, tx, p = palabras([(1, 'c037', 18.9, 1, 'No estás', 160), (2, 'c118', 1.4, 1, '*cansado.*', 150, 420), (1, 'c090', 17.3, 1, 'Estás', 160, 1265), (3, 'c009', .0, .5, '*vacío.*', 200, 1040), (1, 'c091', 1.7, 1, 'Y el café', 150, 1280), (2, 'c091', 7.4, 1, 'no *llena.*', 150)])
 reel(305, 'palabras-estas-vacio', 'Palabra a palabra', DEJE, 'No estás cansado. Estás vacío. Y el café no llena.', es + [E(5, P('c102', 5.6))], tx + [T(p, p + 5, 'Pan, plátano y miel.\nEso sí llena.', 1190, 76, cta=LEE)])
 es, tx, p = palabras([(1, 'c116', .1, 1, 'Zapatillas', 138), (2, 'c047', .9, 1, 'de *carbono.*', 122, 1262), (1, 'c013', 2.5, 1, 'Reloj', 170, 560), (2, 'c013', 4.7, 1, 'con *GPS.*', 160, 560), (2, 'c117', .4, 1, 'Y de desayuno', 106), (3, 'c091', 1.9, 1, 'un *café.*', 160, 1282)])
 reel(306, 'palabras-carbono-y-cafe', 'Palabra a palabra', IGUAL, 'Zapatillas de carbono. Reloj con GPS. Y de desayuno, un café.', es + [E(5, P('c051', 36.6))], tx + [T(p, p + 5, 'Tu mejora más barata:\npan, plátano y miel.', 1190, 72, cta=LEE)])
@@ -164,10 +164,10 @@ reel(311, 'mensajes-tu-yo-del-km-30', 'Mensajes', MSG, 'Te escribe tu yo del km 
      [E(12, P('c107', 9.3)), E(5, P('c049', 7.8))],
      [T(12, 17, 'La carrera es el domingo.\nSe come el viernes.', 420, 64, cta=LEE)],
      chat={'y': 826, 'de': 'Tu yo del km 30', 'sub': 'viernes, 21:00', 'col': '#7A3FF2', 'fin': 12, 'msgs': [[0, '¿Qué cenas?'], [2.5, 'Una ensalada', 1], [5, 'Te odio.'], [8, 'Ponte arroz. Dos platos.']]})
-reel(312, 'mensajes-tu-madre', 'Mensajes', MSG, 'Tu madre, después de la tirada: «¿Has comido?»',
+reel(312, 'mensajes-tu-madre', 'Mensajes', MSG, 'Tu madre, después de entrenar: «¿Has cenado?»',
      [E(13, P('c101', .1)), E(5, P('c028', 2.6))],
      [T(13, 18, 'Hazle caso\na tu madre.', 1180, 90, cta=LEE)],
-     chat={'y': 826, 'de': 'Tu madre', 'sub': 'domingo, 12:40', 'col': '#A3104F', 'fin': 13, 'msgs': [[0, '¿Has comido?'], [2.5, 'Un gel', 1], [5, 'Eso no es comida.'], [8, 'Hay ñoquis con carne.']]})
+     chat={'y': 826, 'de': 'Tu madre', 'sub': 'martes, 21:40', 'col': '#A3104F', 'fin': 13, 'msgs': [[0, '¿Has cenado?'], [2.5, 'Un gel', 1], [5, 'Eso no es cenar.'], [8, 'Hay ñoquis con carne.']]})
 
 # ---------- 10. ticket ----------
 reel(313, 'ticket-un-dia-de-entreno', 'Ticket', PRECIO, 'La cuenta de hidratos de un día de entreno',

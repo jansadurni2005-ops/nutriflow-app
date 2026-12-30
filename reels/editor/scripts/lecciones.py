@@ -4351,7 +4351,7 @@ Media: con 1 día subiendo hidratos vas bien. 10K: cena normal con arroz y listo
 
 📚 Bussau, 2002""", '#maraton #cargadehidratos', ('carga', 'muro')),
 'B312': ('proteina', 'Un gel no es una comida. Tu madre lo sabe, y tu músculo también.', """
-👩 Tu madre: «¿Has comido?»
+👩 Tu madre: «¿Has cenado?»
 Tú: «Un gel.»
 Un gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No repara nada.
 
@@ -4362,7 +4362,7 @@ Un gel son 25 g de hidratos y 0 g de proteína. Es gasolina para el camino. No r
 • Setas → color y sabor.
 Sin mirar ni una tabla, lo ha clavado.
 
-🧮 Después de la tirada (65 kg)
+🧮 Tu cena después de entrenar fuerte (65 kg)
 • Hidratos: 1 g por kilo, unos 65-80 g.
 • Proteína: 20-40 g.
 • Agua: cerca de 1 litro por cada kilo perdido.
@@ -4375,13 +4375,13 @@ En las 2 primeras horas, y antes si mañana entrenas.
 • Lentejas con arroz: ya has corrido, hoy sí.
 
 📌 Cuándo sí toca gel
-Durante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, comida.
+Durante la carrera, a partir de 60-90 minutos: 30-60 g de hidratos por hora. En cuanto paras el reloj, cena.
 
-💡 El detalle: llama antes de llegar. Con el plato en la mesa a las 13:00 comes. Si te toca cocinar, acabas con otro gel y una siesta.
+💡 El detalle: llama antes de llegar. Con el plato en la mesa, cenas. Si te toca cocinar a las 22:00, acabas picando de pie.
 
 Etiqueta a la persona que te guarda el plato 👇
 
-📚 Mamerow, 2014 · Cramer, 2015""", '#tiradalarga #comidacasera', ('noquis', 'reparto', 'agua', 'comida')),
+📚 Mamerow, 2014 · Cramer, 2015""", '#cena #comidacasera', ('noquis', 'reparto', 'agua', 'comida')),
 'B313': ('hidratos', '379 g de hidratos en 1 día. Con 65 kilos es casi 6 g por kilo: lo normal si entrenas en serio.', """
 🧾 La cuenta
 • Pan y 4 dátiles → 102 g
