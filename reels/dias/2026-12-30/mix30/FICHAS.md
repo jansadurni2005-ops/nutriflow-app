@@ -258,7 +258,7 @@ Correr gasta alrededor de 1 kcal por kilo y km. En una maratón con 65 kilos son
 ## 7. Ranking: qué comer 1 hora antes de correr
 - **B298-ranking-una-hora-antes** · Ranking · 9 s
 - Sale de: «Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr»
-- Clips: c083, c111, c042
+- Clips: c083, c017, c042
 
 ```
 Ranking de lo que comes 1 hora antes de correr. Los huevos con aguacate no salen bien parados.

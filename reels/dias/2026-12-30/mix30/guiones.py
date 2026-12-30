@@ -114,9 +114,9 @@ reel(297, 'traductor-etiquetas', 'Traductor', TRAD, '«Alto en proteínas.» Tra
 def ranking(tit, filas, fin, cta):
     return [T(0, fin, tit, 304, 70), T(fin - 5, fin, cta, 1180, 76, cta=LEE)], {'y': 362, 'fin': fin, 'filas': [[l, p, x] for l, p, x in zip('SABCD', (10.5, 8, 5.5, 3, .5), filas)]}
 tx, m = ranking('1 hora antes de correr', ['pan blanco con miel', 'plátano y tortitas', 'avena', 'huevos con aguacate', 'nada'], 18, '¿Qué cambiarías?')
-reel(298, 'ranking-una-hora-antes', 'Ranking', SNACK, 'Ranking: qué comer 1 hora antes de correr', [E(7, P('c083', 3.2)), E(6, P('c111', 9.6)), E(5, P('c042', 3.2))], tx, tier=m)
+reel(298, 'ranking-una-hora-antes', 'Ranking', SNACK, 'Ranking: qué comer 1 hora antes de correr', [E(7, P('c083', 3.2)), E(6, P('c017', .2)), E(5, P('c042', 3.2))], tx, tier=m)
 tx, m = ranking('Comer mientras corres', ['gel con agua', 'isotónica', 'dátiles', 'barrita de frutos secos', 'nada'], 19, '¿Qué llevas tú?')
-reel(299, 'ranking-corriendo', 'Ranking', SNACK, 'Ranking: qué comer mientras corres', [E(8, P('c052', 2.1)), E(6, P('c052', 8.0)), E(5, P('c042', 4.2))], tx, tier=m)
+reel(299, 'ranking-corriendo', 'Ranking', SNACK, 'Ranking: qué comer mientras corres', [E(8, P('c052', 2.1)), E(4, P('c052', 8.0)), E(7, P('c042', 4.2))], tx, tier=m)
 tx, m = ranking('La cena de antes de correr', ['arroz con pollo', 'pasta con tomate', 'pizza', 'lentejas', 'ensalada'], 19, '¿Y tú qué cenas?')
 reel(300, 'ranking-cena', 'Ranking', SNACK, 'Ranking: la cena de antes de una carrera', [E(11, P('c022', 4.9, .8)), E(8, P('c042', 8.4))], tx, tier=m)
 
