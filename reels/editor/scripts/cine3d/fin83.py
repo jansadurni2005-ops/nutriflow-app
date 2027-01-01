@@ -1,5 +1,5 @@
 from acabado import *; from cam83 import *
-z=np.load('sim83.npz'); q=z['q']; T0,TC,TBk,g1,g2=[int(a) for a in z['T']]; P=Placa('a83'); BG=np.load('a83/bg.npy').astype(np.float32); G=.31; BL='#FFFFFF'; AM='#FFD84A'
+NITS=480; z=np.load('sim83.npz'); q=z['q']; T0,TC,TBk,g1,g2=[int(a) for a in z['T']]; P=Placa('a83'); BG=np.load('a83/bg.npy').astype(np.float32); G=.31; BL='#FFFFFF'; AM='#FFD84A'
 def dup(k): return None if k<7 else 62 if 63<=k<95 else k
 def textos(k):
     t=k/30; tb=TBk/30; bs=[]
@@ -40,7 +40,7 @@ def compon(k,con_texto=True):
     if j is not None:
         s=exr(f'r/ws/{j:04d}.exr'); o=limpia_alfa(exr(f'r/wo/{j:04d}.exr')); sh=np.clip(cv2.GaussianBlur(s[...,3],(0,0),1.5),0,1)[...,None]; ja=al[...,None]; L=L0*(1-sh*(1-ja*(k>=TBk))); L=sobre(L,o,G,(1,1,1)); vis=ja*(1-np.clip(o[...,3:],0,1))*(k>=TBk+6)
     D=L.copy(); polvo(D,k); D=D*(1-vis)+L*vis; dif=np.abs(D-L0).max(-1); toca=cv2.dilate((dif>4e-4).astype(np.uint8),np.ones((3,3)))[...,None]; E=np.where(toca>0,hlg(D),E0); d=temblor(t); E=mueve(E,*d); cj=None
-    if con_texto: E,cj=pon_texto(E,textos(k),325)
+    if con_texto: E,cj=pon_texto(E,textos(k),NITS)
     return E,cj,d
 def cuadro(k): return rgb2yuv(compon(k)[0])
 if __name__=='__main__':

@@ -146,3 +146,14 @@ Segundo lote del 30-12 (7 formatos más, `dias/2026-12-30/mix30/guiones.py`):
 - **Fuera y dentro** (`io`: dos tarjetas, tachado y marcado), **tu 2026 en comida** (`wrap`: tarjeta de color por página, como los resúmenes del año), **videojuego** (`juego`: barras con letra de píxel, y textos con `estilo: 'pixel'`), **traductor** (`trad`: escribe lo que dices y sale lo que significa), **ranking** (`tier`: filas de la S a la D), **notificaciones** (`notis`, con reloj grande) y **ticket** (`ticket`: cuenta con total).
 - La letra de píxel no tiene buenas mayúsculas con acento (Ó, É): en esos títulos, palabras sin acento.
 - Tarjeta arriba (y=262) si Jan está lejos; tarjeta en y≈830-890 si se le ve la cara de cerca.
+
+## Cine 3D (`editor/scripts/cine3d`, desde 2027-01-01)
+Para pocos reels muy elaborados. Objetos gigantes con física dentro de un plano real de Jan, sin tocarle el color ni la cara.
+
+1. **Plano:** extraer los fotogramas en YUV de 10 bits (`base.Placa`) y recortar a Jan (`mate.py`). Cámara fija o que gira: homografía. Cámara en mano: `sfm22.py` + `ba2.py` (posición por fotograma y persiana rodante) y comprobar con una rejilla de 1 m que se pega al suelo.
+2. **Física:** MuJoCo (`sim*.py`). Jan entra como elipsoide que se mueve con su silueta; la cámara lenta va en el tiempo de la física, no en el render.
+3. **Render:** Blender/Cycles (`render*.py`) en dos pasadas: `MODO=som` (solo sombras, 360 px) y `MODO=obj` (objetos, 864 px). Jan es una tarjeta que recorta los objetos que quedan detrás.
+4. **Montaje:** `fin*.py` en luz lineal HLG; fuera de los objetos los píxeles son los originales. Texto con `acabado.pon_texto`; acaba en HEVC HLG + Dolby Vision 8.4 con el RPU del original.
+5. **Sonido:** sintetizado a medida (`sonido.py`, `son*.py`): cada golpe cae en el fotograma del golpe. -14 LUFS.
+
+Orientativo con 4 núcleos: 1 h de render por reel de 8-12 s. Probar siempre 2 fotogramas antes de lanzar la tirada.
