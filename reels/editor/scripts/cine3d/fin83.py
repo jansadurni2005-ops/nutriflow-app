@@ -8,7 +8,7 @@ def textos(k):
     elif t>tb+1.05:
         a=tb+1.05; bs.append(([[('El muro se rompe comiendo:','ExtraBold',56,BL)]],262,sale(t,a,.15),pop(t,a)))
         if t>a+.75: bs.append(([[('60-90 g de hidratos','Black',74,AM)],[('cada hora de maratón','ExtraBold',62,BL)]],338,sale(t,a+.75,.12),pop(t,a+.75)))
-        if t>a+2.3: bs.append(([[('¿En qué km te chocaste tú?','SemiBold',46,BL)]],520,sale(t,a+2.3,.2),1))
+        if t>a+2.3: bs.append(([[('¿En qué km te chocaste tú?','ExtraBold',54,BL)]],524,sale(t,a+2.3,.2),1))
     return bs
 def temblor(t):
     dx=dy=0.
@@ -44,7 +44,7 @@ def compon(k,con_texto=True):
         if bs_: zo=((yy>YBASE-32)&(yy<YBASE+14))[...,None]*bs_[2][None,:,None]; sh=np.where(zo>.01,sh*(1-zo)+zo*np.minimum(sh,.5),sh); sh=1-(1-sh)*(1-np.clip(bs_[1],0,1)[...,None])
         L=L0*(1-sh*(1-ja*(k>=TBk))); L=sobre(L,o,G,(.95,1.,1.10)); vis=ja*(1-np.clip(o[...,3:],0,1))*(k>=TBk+6)
     D=L.copy(); polvo(D,k); D=D*(1-vis)+L*vis; dif=np.abs(D-L0).max(-1); toca=cv2.dilate((dif>4e-4).astype(np.uint8),np.ones((3,3)))[...,None]; E=np.where(toca>0,hlg(D),E0); d=temblor(t); E=mueve(E,*d); cj=None
-    if con_texto: E,cj=pon_texto(E,textos(k),NITS)
+    if con_texto: E,cj=pon_texto(E,textos(k),NITS,.5)
     return E,cj,d
 _z=q[40,:,2]; R0=np.where(_z<_z.min()+.02)[0]; Bd=.146; YB=YBASE=1471.
 _r=np.random.default_rng(3); _n=cv2.GaussianBlur(_r.random((1,W)).astype(np.float32),(0,0),9)[0]; _n=(_n-_n.min())/(_n.max()-_n.min()); _m=cv2.GaussianBlur(_r.random((1,W)).astype(np.float32),(0,0),2.6)[0]; _m=(_m-_m.min())/(_m.max()-_m.min()); HOJ=3+13*_n+9*_m   # altura en px de la hojarasca que tapa la base
@@ -59,8 +59,8 @@ def base(k,j):
     if k>=TBk:   # no recortar ladrillos sueltos que pasan por delante
         for b in np.where(np.linalg.norm(Q[:,:3]-q[40,:,:3],axis=1)>=.08)[0]:
             X,Y,d=px(*[float(a) for a in Q[b,:3]]); r=.16*F/d
-            if abs(Y-YB)<r+30: ok[max(0,int(X-r)):max(0,int(X+r))]=0
-    ok=cv2.GaussianBlur(ok[None],(0,0),3)[0]; hoja=np.clip((yy-(YBASE-HOJ[None]))/3+.5,0,1); d=yy-YBASE; som=np.where(d>-32,np.exp(-np.maximum(d,0)/46.)*.50+np.exp(-np.abs(d+HOJ[None])/5.)*.28,0); return hoja*ok[None],som*ok[None],ok
+            if d<ZW+.25 and abs(Y-YB)<r+40: ok[max(0,int(X-r)):max(0,int(X+r))]=0
+    ok=cv2.GaussianBlur(ok[None],(0,0),3)[0]; hoja=np.clip((yy-(YBASE-HOJ[None]))/3+.5,0,1)*(yy<YBASE+3); d=yy-YBASE; som=np.where(d>-32,np.exp(-np.maximum(d,0)/46.)*.50+np.exp(-np.abs(d+HOJ[None])/5.)*.28,0); return hoja*ok[None],som*ok[None],ok
 def cuadro(k): return rgb2yuv(compon(k)[0])
 if __name__=='__main__':
     if sys.argv[1]=='ver':
