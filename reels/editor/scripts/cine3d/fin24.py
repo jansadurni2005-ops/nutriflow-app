@@ -11,7 +11,7 @@ def textos(k):
         bs.append(([[('Un maratón = ','ExtraBold',66,BL),('26 plátanos','Black',66,AM)]],290,1,pop(t,9.35)))
         if t>10.05: bs.append(([[('Los tuyos: tu peso × 0,4','ExtraBold',64,BL)]],404,sale(t,10.05,.12),pop(t,10.05)))
         if t>10.75: bs.append(([[('¿Cuántos te salen?','ExtraBold',64,BL)]],490,sale(t,10.75,.12),pop(t,10.75)))
-    bs.append(([[('corredor de 65 kg · 1 plátano mediano = 105 kcal','Medium',32,'#E8E8E8')]],704 if t<9.35 else 612,.95,1)); return bs
+    bs.append(([[('corredor de 65 kg · 1 plátano mediano = 105 kcal','SemiBold',36,'#FFFFFF')]],704 if t<9.35 else 612,.95,1)); return bs
 def temblor(t):
     dx=dy=0.
     for j,q in enumerate(IMP):
@@ -31,7 +31,9 @@ def compon(k,con_texto=True):
         for e,(ox,oy,r) in enumerate(((-.6,-.05,.75),(.6,-.05,.75),(0,-.10,1.))): nube(D,cx+ox*R,cy+oy*R-R*.10*w,R*r,R*r*.55,a,(.20,.19,.17),j*3+e)
     L=D; L=L*(1-al)+L0*al; dif=np.abs(L-L0).max(-1); toca=cv2.dilate((dif>4e-4).astype(np.uint8),np.ones((3,3)))[...,None]; E=np.where(toca>0,hlg(L),E0)
     dx,dy=temblor(t); E=mueve(E,dx,dy); cj=None
-    if con_texto: E,cj=pon_texto(E,textos(k),300)
+    if con_texto:
+        B=E; E,cj=pon_texto(B,textos(k),440,.62)
+        if al[:780].any(): ja=mueve(np.repeat(al,3,2),dx,dy); E=E*(1-ja)+B*ja
     return E,cj,(dx,dy)
 def cuadro(k): return rgb2yuv(compon(k)[0])
 if __name__=='__main__':

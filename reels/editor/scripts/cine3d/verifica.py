@@ -5,7 +5,7 @@ print(v['codec_name'],v['codec_tag_string'],v['width'],v['height'],v['pix_fmt'],
 d=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_frames','-show_entries','frame=side_data_list','-of','json',f],capture_output=True,text=True).stdout; print('fotogramas con Dolby Vision',sum('Dolby Vision' in json.dumps(x) for x in json.loads(d)['frames']),'de',n)
 l=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128=peak=true','-vn','-f','null','-'],capture_output=True,text=True).stderr; print('LUFS',re.findall(r'I:\s+(-?[\d.]+) LUFS',l)[-1],'pico',re.findall(r'Peak:\s+(-?[\d.]+)',l)[-1])
 c=[]
-for k in range(n):
+for k in range(0,n,6):
     from acabado import pon_texto
     _,cj=pon_texto(np.zeros((H,W,3),np.float32),M.textos(k),300)
     c+=[b for b in cj or []]

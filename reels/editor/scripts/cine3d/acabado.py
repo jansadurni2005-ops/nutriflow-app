@@ -27,10 +27,10 @@ def capa(bs):
             cx,cy=(cj[0]+cj[2])/2,(cj[1]+cj[3])/2; S=S.transform((W,H),Image.AFFINE,(1/es,0,cx-cx/es,0,1/es,cy-cy/es),Image.BICUBIC)
         q=np.asarray(S,np.float32)/255; a=q[...,3]*al; so=np.maximum(cv2.GaussianBlur(a,(0,0),5)*.75,np.clip(cv2.GaussianBlur(a,(0,0),22)*1.35,0,.62)); so=np.roll(so,3,0); So=1-(1-So)*(1-so); C=C*(1-a[...,None])+q[...,:3]*a[...,None]; A=A*(1-a)+a
     C=C/np.maximum(A,1e-4)[...,None]; return C,A,So,cajas
-def pon_texto(E,bs,nits=300):
+def pon_texto(E,bs,nits=300,halo=0.):
     """E señal HLG rgb; oscurece con la sombra y pone la letra"""
     if not bs: return E,None
-    C,A,So,cj=capa(bs); y0,y1=max(0,int(min(c[1] for c in cj))-90),min(H,int(max(c[3] for c in cj))+90); z=slice(y0,y1); c=sdr2hlg(C[z]*255,nits); E=E.copy(); E[z]=E[z]*(1-So[z][...,None]*.82); E[z]=E[z]*(1-A[z][...,None])+c*A[z][...,None]; return E,cj
+    C,A,So,cj=capa(bs); y0,y1=max(0,int(min(c[1] for c in cj))-90),min(H,int(max(c[3] for c in cj))+90); z=slice(y0,y1); c=sdr2hlg(C[z]*255,nits); E=E.copy(); E[z]=E[z]*(1-halo*np.clip(cv2.GaussianBlur(A[z],(0,0),9)*1.9,0,1)[...,None]) if halo else E[z]; E[z]=E[z]*(1-So[z][...,None]*.82); E[z]=E[z]*(1-A[z][...,None])+c*A[z][...,None]; return E,cj
 def sale(t,a,d=.22):   # 0..1 con frenada
     u=np.clip((t-a)/d,0,1); return float(1-(1-u)**3)
 def pop(t,a,d=.16): u=np.clip((t-a)/d,0,1); return float(1+.10*(1-u)**2)
