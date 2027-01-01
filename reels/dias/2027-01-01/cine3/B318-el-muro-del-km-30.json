@@ -1,0 +1,43 @@
+{
+ "id": "B318-el-muro-del-km-30",
+ "orden": 2,
+ "gancho": "Más de 4 de cada 10 maratonianos se estrellan contra esto",
+ "clip": "c083 (bosque, trípode)",
+ "dur": 9.4,
+ "idea": "Un muro de 388 ladrillos con «KM 30» pintado cae en mitad del camino. Dos golpes por detrás y Jan lo revienta corriendo.",
+ "textos": [
+  [
+   "0-2,3 s",
+   "Más de 4 de cada 10 maratonianos se estrellan contra esto"
+  ],
+  [
+   "2,3-4,2 s",
+   "No te fallan las piernas: se te acaba el glucógeno"
+  ],
+  [
+   "5,2 s",
+   "El muro se rompe comiendo:"
+  ],
+  [
+   "6,0 s",
+   "60-90 g de hidratos cada hora de maratón"
+  ],
+  [
+   "7,5 s",
+   "¿En qué km te chocaste tú?"
+  ]
+ ],
+ "scripts": [
+  "interp.py",
+  "mate83.py",
+  "cam83.py",
+  "pinta.py",
+  "sim83.py",
+  "render83.py",
+  "son83.py",
+  "fin83.py"
+ ],
+ "formato": "Cine 3D",
+ "caption": "El muro del km 30 no está en tu cabeza: es tu depósito de hidratos vacío. Así se rompe.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧱 Qué es el muro\nGuardas unos 500 g de hidratos entre músculos e hígado. Cuando casi no quedan, tu cuerpo tira de grasa, que da energía más despacio. Mismas piernas, otro ritmo.\nMás de 4 de cada 10 maratonianos lo sufren.\n\n📍 Por qué en el 30\nEs cuando se juntan 2 cosas: llevas más de 2 horas gastando y has comido menos de lo que gastas. El ritmo suele caer pasado el km 30-32.\n\n🔨 Cómo lo rompes (65 kg)\n1. La víspera: hasta 10 g de hidratos por kilo, repartidos en 5 o 6 comidas. Y descansa.\n2. 3 horas antes: 90 g de pan, plátano y miel.\n3. Minuto 30: primer gel. Aunque no lo necesites.\n4. Cada 25 minutos: otro gel de 25 g, con agua. Son 60 g por hora.\n5. Si pasas de 2 h 30: hasta 90 g por hora, mezclando glucosa y fructosa.\n6. Sal a tu ritmo. Cuanto más fuerte vas, más hidratos gastas.\n\n🧪 Entrena el estómago\nPractica los geles en las tiradas largas. En 2 estudios, 2 semanas de práctica bajaron las molestias casi a la mitad.\n\n❌ El error típico\nGuardarte los geles «para cuando haga falta». Cuando hace falta, ya llegan tarde.\n\n💡 El detalle: el gel que te salva en el km 30 es el que te tomaste en el km 5.\n\n¿En qué km te chocaste tú? 👇\n\n📚 Rapoport, 2010 · Smyth, 2021 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #elmuro",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios)."
+}

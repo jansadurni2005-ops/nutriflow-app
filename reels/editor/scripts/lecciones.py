@@ -44,6 +44,7 @@ FUENTES = {
     'sales': 'Sodio durante el ejercicio: revisión sistemática de la Univ. de Monash (un solo estudio con mejora) y Veniamakis 2022 (PMC8955583).',
     'datil': 'Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).',
     'nubes': 'Nubes ~80 g y cereal de arroz con chocolate ~75-86 g de hidratos por 100 g (etiquetas).',
+    'nubes85': 'Nube de golosina normal: 7,2 g, 5,85 g de hidratos (USDA, vía University Hospitals y FatSecret). 500 / 5,85 = 85.',
     'tendon': 'Shaw 2017, AJCN (pubmed 27852613): 15 g de gelatina con vitamina C (48 mg) 1 h antes de 6 min de comba, el doble de un marcador de síntesis de colágeno en sangre; 8 hombres sanos.',
     'enjuague': 'Carter, Jeukendrup y Jones 2004 (pubmed 15570147): enjuague con hidratos, +2,9 % en ~1 h de contrarreloj en bici; se repite durante toda la prueba.',
     'alcohol': 'Parr 2014, PLoS One (PMC3922864): alcohol tras entrenar, -24 % de síntesis muscular con proteína y -37 % con hidratos, frente a proteína sola; 8 hombres, dosis alta. Resaca y deshidratación son cosas distintas (revisión 2024, revista Alcohol).',
@@ -4500,6 +4501,90 @@ Cambia según la marca: sin relleno, 45-54 g de hidratos por 100 g. Con nata, 37
 ¿Con nata, con crema o solo? 👇
 
 📚 Etiquetas de roscón de supermercado · Morton y Callister, 2015""", '#roscon #reyes', ('roscon', 'flato', 'estomago')),
+'B317': ('geles', 'Un maratón gasta la energía de 26 plátanos. Tranquilo: no tienes que comértelos. Esta es la cuenta real.', """
+🧮 De dónde salen los 26
+Correr gasta alrededor de 1 kcal por kilo y km. Con 65 kilos y 42,2 km: 2.740 kcal. Un plátano mediano tiene 105.
+Tu número, rápido: tu peso × 0,4.
+• 55 kg → 22 plátanos
+• 70 kg → 28
+• 80 kg → 32
+
+🔋 Por qué no te los tienes que comer
+Ya sales con gasolina puesta: unos 400 g de hidratos en los músculos y 100 g en el hígado. Son 2.000 kcal. Y una parte del gasto la pone la grasa.
+
+🧱 ¿Entonces por qué se choca tanta gente?
+Porque cuanto más rápido vas, más hidratos usas y menos grasa. La cuenta se queda justa pasado el km 30.
+
+⛽ Lo que sí tienes que meter
+• La víspera: arroz, pasta y pan en cada comida.
+• 3 horas antes: pan, plátano y miel.
+• Corriendo: unos 60 g de hidratos por hora. Si pasas de 2 h 30, hasta 90, mezclando glucosa y fructosa y con el estómago entrenado.
+
+🍌 ¿Y si lo hago con plátanos?
+60 g son más de 2 plátanos cada hora, masticando a ritmo de carrera. Por eso existen los geles: 25 g en un trago.
+
+💡 El detalle: no esperes a notar el bajón. El primer gel va sobre el minuto 30, cuando todavía te sientes de lujo.
+
+¿Cuántos plátanos te salen a ti? Peso × 0,4 👇
+
+📚 Fletcher, 2013 · Wasserman, 2009 · Jeukendrup, 2014""", '#maraton #42k', ('gasto', 'cuatrogramos', 'dosis', 'muro')),
+'B318': ('geles', 'El muro del km 30 no está en tu cabeza: es tu depósito de hidratos vacío. Así se rompe.', """
+🧱 Qué es el muro
+Guardas unos 500 g de hidratos entre músculos e hígado. Cuando casi no quedan, tu cuerpo tira de grasa, que da energía más despacio. Mismas piernas, otro ritmo.
+Más de 4 de cada 10 maratonianos lo sufren.
+
+📍 Por qué en el 30
+Es cuando se juntan 2 cosas: llevas más de 2 horas gastando y has comido menos de lo que gastas. El ritmo suele caer pasado el km 30-32.
+
+🔨 Cómo lo rompes (65 kg)
+1. La víspera: hasta 10 g de hidratos por kilo, repartidos en 5 o 6 comidas. Y descansa.
+2. 3 horas antes: 90 g de pan, plátano y miel.
+3. Minuto 30: primer gel. Aunque no lo necesites.
+4. Cada 25 minutos: otro gel de 25 g, con agua. Son 60 g por hora.
+5. Si pasas de 2 h 30: hasta 90 g por hora, mezclando glucosa y fructosa.
+6. Sal a tu ritmo. Cuanto más fuerte vas, más hidratos gastas.
+
+🧪 Entrena el estómago
+Practica los geles en las tiradas largas. En 2 estudios, 2 semanas de práctica bajaron las molestias casi a la mitad.
+
+❌ El error típico
+Guardarte los geles «para cuando haga falta». Cuando hace falta, ya llegan tarde.
+
+💡 El detalle: el gel que te salva en el km 30 es el que te tomaste en el km 5.
+
+¿En qué km te chocaste tú? 👇
+
+📚 Rapoport, 2010 · Smyth, 2021 · Jeukendrup, 2014""", '#maraton #elmuro', ('muro', 'carga', 'dosis', 'intestino')),
+'B319': ('hidratos', 'Tu cuerpo guarda unos 500 g de hidratos. En nubes de golosina son 85. Y corriendo se acaban.', """
+🔋 Dónde los guardas (70 kg)
+• Músculos: unos 400 g. Es lo que mueve las piernas.
+• Hígado: unos 100 g. Mantiene el azúcar en sangre.
+• Sangre: 4 g. Menos de 1 nube.
+
+🍬 De dónde salen las 85
+Una nube normal pesa 7 g y lleva casi 6 de hidratos. 500 entre 5,85 son 85.
+
+⏱ Cuánto duran
+Son 2.000 kcal. Un maratón con 65 kilos gasta unas 2.700. El resto sale de la grasa y de lo que comas por el camino. Por eso existen los geles.
+
+🍚 Cómo se llena (sin nubes)
+Con 1 día de 10 g por kilo y descanso, el músculo se llena. Para 65 kg son 650 g, repartidos en 5 o 6 comidas:
+• 100 g de arroz en crudo → 78 g
+• 60 g de pan → 30 g
+• 1 plátano → 25 g
+• 1 dátil medjool → 18 g
+
+⚖️ ¿Pesas más al día siguiente?
+Es agua: 3-4 g por cada gramo de hidratos guardado. Te viene bien para correr.
+
+🌙 El truco de la mañana
+Durmiendo, el hígado pierde cerca del 40 %. El músculo, no. El desayuno de carrera sirve para rellenar ese hueco.
+
+💡 El detalle: una tirada suave de 40 minutos no vacía el depósito. Guarda la carga para el día que de verdad la gastas.
+
+¿Con qué llenas tú el depósito la víspera? 👇
+
+📚 Wasserman, 2009 · Bussau, 2002""", '#cargadehidratos #decatlon', ('cuatrogramos', 'nubes85', 'carga', 'gasto', 'higado', 'datil')),
 }
 
 def clase(rid):
@@ -4517,7 +4602,7 @@ def fuente(rid): return ' · '.join(['El Protocolo'] + [FUENTES[k] for k in LECC
 if __name__ == '__main__':
     base = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'dias'); mal = []
     for rid in LECCIONES:
-        f, = glob.glob(f'{base}/2026-12-*/*/{rid}-*.json'); d = json.load(open(f)); viejo = d['caption']
+        f, = glob.glob(f'{base}/202[67]-*/*/{rid}-*.json'); d = json.load(open(f)); viejo = d['caption']
         try: cap = clase(rid)
         except AssertionError as e: mal.append(str(e)); continue
         fi = os.path.join(os.path.dirname(f), 'FICHAS.md'); t = open(fi).read(); assert viejo in t, rid

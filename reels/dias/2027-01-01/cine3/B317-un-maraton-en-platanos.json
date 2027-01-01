@@ -1,0 +1,44 @@
+{
+ "id": "B317-un-maraton-en-platanos",
+ "orden": 3,
+ "gancho": "Lo que gasta tu cuerpo en un maratón, en plátanos",
+ "clip": "c024 (pista de noche, 60 fps)",
+ "dur": 11.8,
+ "idea": "Jan corre hacia la cámara mientras caen 26 plátanos gigantes detrás de él. El contador de plátanos y el de km avanzan con cada golpe.",
+ "textos": [
+  [
+   "0-9,3 s",
+   "Lo que gasta tu cuerpo en un maratón, en plátanos + contador (plátanos y km)"
+  ],
+  [
+   "todo",
+   "corredor de 65 kg · 1 plátano mediano = 105 kcal"
+  ],
+  [
+   "9,3 s",
+   "Un maratón = 26 plátanos"
+  ],
+  [
+   "10,0 s",
+   "Los tuyos: tu peso × 0,4"
+  ],
+  [
+   "10,7 s",
+   "¿Cuántos te salen?"
+  ]
+ ],
+ "scripts": [
+  "alinea2.py",
+  "camara.py",
+  "tex.py",
+  "banana.py",
+  "sim24.py",
+  "part24b.py",
+  "render24.py",
+  "son24.py",
+  "fin24.py"
+ ],
+ "formato": "Cine 3D",
+ "caption": "Un maratón gasta la energía de 26 plátanos. Tranquilo: no tienes que comértelos. Esta es la cuenta real.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧮 De dónde salen los 26\nCorrer gasta alrededor de 1 kcal por kilo y km. Con 65 kilos y 42,2 km: 2.740 kcal. Un plátano mediano tiene 105.\nTu número, rápido: tu peso × 0,4.\n• 55 kg → 22 plátanos\n• 70 kg → 28\n• 80 kg → 32\n\n🔋 Por qué no te los tienes que comer\nYa sales con gasolina puesta: unos 400 g de hidratos en los músculos y 100 g en el hígado. Son 2.000 kcal. Y una parte del gasto la pone la grasa.\n\n🧱 ¿Entonces por qué se choca tanta gente?\nPorque cuanto más rápido vas, más hidratos usas y menos grasa. La cuenta se queda justa pasado el km 30.\n\n⛽ Lo que sí tienes que meter\n• La víspera: arroz, pasta y pan en cada comida.\n• 3 horas antes: pan, plátano y miel.\n• Corriendo: unos 60 g de hidratos por hora. Si pasas de 2 h 30, hasta 90, mezclando glucosa y fructosa y con el estómago entrenado.\n\n🍌 ¿Y si lo hago con plátanos?\n60 g son más de 2 plátanos cada hora, masticando a ritmo de carrera. Por eso existen los geles: 25 g en un trago.\n\n💡 El detalle: no esperes a notar el bajón. El primer gel va sobre el minuto 30, cuando todavía te sientes de lujo.\n\n¿Cuántos plátanos te salen a ti? Peso × 0,4 👇\n\n📚 Fletcher, 2013 · Wasserman, 2009 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #42k",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32."
+}
