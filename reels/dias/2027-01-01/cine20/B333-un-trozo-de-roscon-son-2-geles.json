@@ -1,0 +1,28 @@
+{
+ "id": "B333-un-trozo-de-roscon-son-2-geles",
+ "orden": 1,
+ "gancho": "Estos días, el mejor gel está en la pastelería",
+ "clip": "c019 (pista, atardecer)",
+ "dur": 7.3,
+ "idea": "Un roscón gigante rueda detrás de Jan por la pista y a los 3 s cae un gel al lado. Caduca el 6 de enero.",
+ "textos": [
+  [
+   "0 s",
+   "Estos días, el mejor gel está en la pastelería"
+  ],
+  [
+   "2,9 s",
+   "1 trozo de roscón = 2 geles"
+  ],
+  [
+   "5,0 s",
+   "Unos 50 g de hidratos: gasolina para 1 hora"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "1 trozo de roscón = 2 geles. Estos días, el mejor gel está en la pastelería.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n👑 Las cuentas\n100 g de roscón sin relleno: 45-54 g de hidratos, según la marca. Dos geles de 25 g: 50 g.\n\n🏃 Cómo usarlo para correr\n• 2 horas antes: 1 trozo de 100 g y un café.\n• 1 hora antes: medio trozo.\n• Al acabar: 1 trozo y un vaso de leche. Hidratos y proteína, y listo.\n\n🍦 ¿Con nata?\nMejor después. La nata es grasa y se queda más tiempo en el estómago. Además baja a 37-43 g de hidratos.\n\n⏱ Para qué te da\n50 g son la gasolina de 1 hora corriendo a buen ritmo, si pasas de la primera hora.\n\n📅 El plan del 6 de enero\n1. Tirada por la mañana, con medio trozo antes.\n2. Roscón en familia, sin cuentas.\n3. Comida normal: no te la saltes para compensar.\n\n❌ El error típico\nQuitarte la cena del 5 y salir el 6 en ayunas. Así no corres mejor: corres vacío.\n\n🎽 ¿Y en carrera?\nAhí, el gel. El roscón es incómodo de llevar, seco y pide agua.\n\n💡 El detalle: un día de roscón no cambia tu marca. Un enero entero comiendo poco, sí.\n\n🫘 ¿Te ha tocado el haba o el rey? 👇\n\n📚 Etiquetas de supermercado · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #roscondereyes #reyes",
+ "fuente": "El Protocolo · Roscón sin relleno 45-54 g de hidratos por 100 g; con nata 37-43 g (etiquetas de supermercado). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

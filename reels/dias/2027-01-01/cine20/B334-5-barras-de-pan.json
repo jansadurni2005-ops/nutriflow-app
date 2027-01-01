@@ -1,0 +1,28 @@
+{
+ "id": "B334-5-barras-de-pan",
+ "orden": 12,
+ "gancho": "La carga de hidratos antes de un maratón, en pan",
+ "clip": "c021 (jabalina)",
+ "dur": 8.4,
+ "idea": "Se lanza una jabalina y en el campo se clavan cinco barras de pan gigantes.",
+ "textos": [
+  [
+   "0 s",
+   "La carga de hidratos antes de un maratón, en pan:"
+  ],
+  [
+   "3,7 s",
+   "contador de 1 a 5 barras"
+  ],
+  [
+   "7,5 s",
+   "5 barras en un día: 650 g de hidratos si pesas 65 kg"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Cargar hidratos para un maratón es comerse 5 barras de pan en un día. Literal.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🥖 Las cuentas (65 kg)\n• 10 g de hidratos por kilo: 650 g.\n• 1 barra de 250 g: unos 130 g.\n650 entre 130 son 5 barras.\n\n🍝 Por eso la «cena de pasta» no basta\nUn plato de 100 g en seco son 73 g. Te faltan otros 577. La carga es todo el día anterior, no la cena.\n\n🍽 Cómo llegar sin reventar\n• Desayuno: 120 g de pan, mermelada y zumo → 110 g\n• Media mañana: 2 plátanos y 2 tortitas → 65 g\n• Comida: 150 g de arroz en crudo, pan y fruta → 170 g\n• Merienda: 4 dátiles, yogur y cereales → 120 g\n• Cena: 130 g de pasta en seco, pan y fruta → 145 g\n• Antes de dormir: 1 vaso de zumo y 2 tortitas → 40 g\n\n✅ Las 3 reglas\n1. Poca fibra: pan blanco, sin legumbre ni ensalada grande.\n2. Poca grasa: ocupa sitio.\n3. Descanso: con 1 día sin entrenar, el músculo se llena.\n\n⚖️ Pesarás más\n1 o 2 kilos. Es agua pegada a los hidratos y te viene bien.\n\n🏁 ¿Para qué carreras?\nMás de 90 minutos. Para un 10K, tu comida normal.\n\n❌ El error típico\nProbarlo por primera vez la víspera. Ensáyalo antes de una tirada larga.\n\n💡 El detalle: bebe parte de los hidratos. Masticar 650 g cansa.\n\n¿Te ves capaz? 👇\n\n📚 Bussau, 2002 · MAPA\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cargadehidratos #maraton",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Pan blanco: 48-58 g de hidratos por 100 g según la tabla (MAPA 58; otras 48-52). Barra de 250 g: ~130 g. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

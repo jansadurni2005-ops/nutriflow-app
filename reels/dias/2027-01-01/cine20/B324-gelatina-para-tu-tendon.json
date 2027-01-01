@@ -1,0 +1,24 @@
+{
+ "id": "B324-gelatina-para-tu-tendon",
+ "orden": 20,
+ "gancho": "Lo que pide tu tendón antes de saltar",
+ "clip": "c080 (salto al cajón)",
+ "dur": 5.1,
+ "idea": "Jan salta encima de una gelatina gigante que tiembla.",
+ "textos": [
+  [
+   "0 s",
+   "Lo que pide tu tendón antes de saltar"
+  ],
+  [
+   "2,7 s",
+   "15 g de gelatina + vitamina C, 1 hora antes: el doble de señal de colágeno nuevo (estudio, 8 personas)"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Lo que pide tu tendón antes de saltar se compra en el súper: gelatina.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🧪 El estudio\n8 hombres sanos tomaron 15 g de gelatina con vitamina C, 1 hora antes de 6 minutos de comba. El marcador de colágeno nuevo en sangre fue el doble que sin gelatina.\n\n🦵 Por qué tiene sentido\nEl tendón es casi todo colágeno y le llega poca sangre. Saltar lo exprime como una esponja. Si en ese momento hay material en la sangre, entra.\n\n🥄 La receta\n1. 15 g de gelatina neutra en polvo.\n2. Un vaso de zumo de naranja: pone la vitamina C.\n3. Remueve y bebe 1 hora antes.\n4. Salta: 6-10 minutos de comba, multisaltos o cuestas.\n\n📅 Cuándo\n2 o 3 días por semana, antes de la fuerza o los saltos. En la tirada larga no hace falta.\n\n⚠️ Sin venderte humo\nEs un estudio pequeño y mide un marcador en sangre, no lesiones. Lo que más fortalece un tendón sigue siendo cargarlo poco a poco.\n\n❌ El error típico\nTomar colágeno caro por la noche, sentado, y no hacer fuerza.\n\n🍗 La base\n1,6 g de proteína por kilo al día. Sin eso, la gelatina no arregla nada.\n\n💡 El detalle: si te duele más de 2 semanas, primero un fisio.\n\n¿Qué tendón te da guerra: Aquiles o rótula? 👇\n\n📚 Shaw, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #tendones #colageno",
+ "fuente": "El Protocolo · Shaw 2017, AJCN (pubmed 27852613): 15 g de gelatina con vitamina C (48 mg) 1 h antes de 6 min de comba, el doble de un marcador de síntesis de colágeno en sangre; 8 hombres sanos. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo."
+}

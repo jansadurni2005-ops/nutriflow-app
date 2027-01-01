@@ -1,0 +1,28 @@
+{
+ "id": "B320-llevas-anos-huyendo-del-azucar",
+ "orden": 2,
+ "gancho": "Llevas años huyendo del azúcar",
+ "clip": "c024 (pista de noche, a cámara lenta)",
+ "dur": 6.2,
+ "idea": "Un donut rosa de 2,5 m persigue a Jan por la pista.",
+ "textos": [
+  [
+   "0 s",
+   "Llevas años huyendo del azúcar"
+  ],
+  [
+   "2,4 s",
+   "Y es lo que te falta en el km 15"
+  ],
+  [
+   "4,5 s",
+   "Más de 1 hora corriendo: 30-60 g cada hora"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Llevas años huyendo del azúcar. Y en el km 15 es justo lo que te falta.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🍩 El malentendido\nSentado en el sofá, el azúcar sobra. Corriendo, tu músculo lo quema casi según entra. Mismo alimento, otro momento.\n\n📍 Por qué lo notas hacia el km 15\nTu cuerpo guarda unos 500 g de hidratos. Cuanto más fuerte corres, antes se gastan. Al bajar el depósito, bajan el ritmo y la cabeza.\n\n🔢 Cuánto tomar mientras corres\n• Menos de 1 hora: nada, o un enjuague de boca.\n• De 1 h a 2 h 30: 30-60 g por hora.\n• Más de 2 h 30: hasta 90 g por hora, mezclando glucosa y fructosa.\n\n🍌 30 g son\n• 1 gel de 25-30 g\n• 2 dátiles sin hueso\n• 1 plátano grande\n\n🕒 Fuera de la carrera\nArroz, pan, patata, fruta y legumbre. El azúcar rápido, para antes, durante y justo después de entrenar fuerte.\n\n❌ El error típico\nQuitar los hidratos «para estar más ligero». En marchistas de élite, 3 semanas con muy pocos hidratos les quitaron la mejora que sí tuvo el otro grupo.\n\n💡 El detalle: el dulce no te hace rápido. Te deja seguir siendo rápido más rato.\n\n¿Qué tomas tú a partir de la hora? 👇\n\n📚 Jeukendrup, 2014 · Burke, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #azucar #mediamaraton",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg. · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo. · Carter, Jeukendrup y Jones 2004 (pubmed 15570147): enjuague con hidratos, +2,9 % en ~1 h de contrarreloj en bici; se repite durante toda la prueba. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

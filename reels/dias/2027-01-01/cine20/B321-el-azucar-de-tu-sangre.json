@@ -1,0 +1,24 @@
+{
+ "id": "B321-el-azucar-de-tu-sangre",
+ "orden": 10,
+ "gancho": "Todo el azúcar que hay en tu sangre",
+ "clip": "c083 (bosque, trípode)",
+ "dur": 7.0,
+ "idea": "Cae un solo terrón de azúcar. Luego caen 100 y Jan los atraviesa corriendo.",
+ "textos": [
+  [
+   "0 s",
+   "Todo el azúcar que hay en tu sangre: 1 terrón"
+  ],
+  [
+   "3,7 s",
+   "Lo que guardan tus músculos: 100 terrones"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Todo el azúcar que corre por tu sangre cabe en 1 terrón.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧊 Las cuentas (persona de 70 kg)\n• Sangre: 4 g. Es 1 terrón.\n• Hígado: unos 100 g. Son 25 terrones.\n• Músculos: unos 400 g. Son 100 terrones.\n\n🧠 Por qué ese terrón importa tanto\nEs el que usa tu cerebro. Cuando baja, llegan el mareo, la visión rara y las ganas de parar. El hígado lo va rellenando gota a gota.\n\n🏃 Qué pasa cuando corres\nTus piernas gastan sus 100 terrones. Si se acaban, tiran del azúcar de la sangre. Y el hígado no da abasto.\n\n🌙 El detalle de la mañana\nDurmiendo, el hígado pierde cerca del 40 % de lo suyo. El músculo no. Por eso el desayuno importa más antes de una tirada larga.\n\n🍽 Cómo mantenerlos llenos\n• Día suave (1 h o menos): 3-5 g de hidratos por kilo.\n• Día de series o 90 minutos: 5-7 g por kilo.\n• Víspera de maratón: hasta 10 g por kilo y descanso.\n\n❌ El error típico\nEntrenar 5 días y comer hidratos 2. El depósito no se llena con una cena de pasta al mes.\n\n💡 El detalle: cada gramo guardado se lleva 3-4 g de agua. Pesar más la víspera es buena señal.\n\n¿Cómo llegas tú al final de las tiradas? 👇\n\n📚 Wasserman, 2009 · Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #glucogeno #hidratos",
+ "fuente": "El Protocolo · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32."
+}

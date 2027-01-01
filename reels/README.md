@@ -157,3 +157,14 @@ Para pocos reels muy elaborados. Objetos gigantes con física dentro de un plano
 5. **Sonido:** sintetizado a medida (`sonido.py`, `son*.py`): cada golpe cae en el fotograma del golpe. -14 LUFS.
 
 Orientativo con 4 núcleos: 1 h de render por reel de 8-12 s. Probar siempre 2 fotogramas antes de lanzar la tirada.
+
+### Versión rápida (`editor/scripts/cine3d/rapido`, desde 2027-01-01)
+Para tandas de 10-20 reels con el mismo aspecto. Cada objeto se dibuja en 3D una vez y se anima en 2D.
+
+1. **Concepto:** una clase por reel en `guiones20.py` (clip y trozo, cámara `F, HC, HY`, luz, textos `TX`, objetos `obj()`, movimiento `dibuja(t)`, golpes y sonido). Bases: `Piezas` (cámara fija o que gira), `VPiezas` (cámara que sigue a Jan), `Cajon` (salto al cajón) y `Discos` (comida en la barra; antes hay que seguir los discos con `disco.py`).
+2. **Objetos:** `pieza.py REEL hilos [nombres]` dibuja cada uno con su sombra. Los modelos están en `comida.py`. Lo que rueda son 12 posturas y el resto del giro se hace en 2D. Para cientos de piezas con física: `rinde.py`.
+3. **Previa:** `monta.py REEL ver 20 60 100…` (tira en `hojas/`; `Z=1080` para verla a tamaño real) y `compara.py` (original arriba, montado abajo) para revisar el recorte de Jan.
+4. **Final:** `monta.py REEL final` y `verifica.py REEL` (formato, Dolby Vision en cada fotograma, volumen, fotogramas repetidos y color contra el original). `colaF.sh` los hace solos según se apuntan en `aprobados.txt`. `audio.py REEL` rehace solo el sonido.
+5. **Cámara lenta** en clips de 30 fps: `inter.py REEL` calcula los fotogramas que faltan; nunca repetirlos.
+
+Hace falta tener al lado las siluetas (`m/CLIP/`), los clips y Blender como módulo de Python (`bpy`). Unos 2 min de exportación por reel con 4 núcleos.

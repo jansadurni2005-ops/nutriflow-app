@@ -1,0 +1,24 @@
+{
+ "id": "B325-un-plato-de-pasta-en-tortitas",
+ "orden": 7,
+ "gancho": "¿Cuántas tortitas de arroz son un plato de pasta?",
+ "clip": "c080 (salto al cajón)",
+ "dur": 5.0,
+ "idea": "El cajón de saltos se convierte en una pila de tortitas de arroz y Jan salta encima.",
+ "textos": [
+  [
+   "0 s",
+   "¿Cuántas tortitas de arroz son un plato de pasta?"
+  ],
+  [
+   "2,4 s",
+   "10 tortitas son 1 plato de pasta (unos 75 g de hidratos)"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Un plato de pasta son 10 tortitas de arroz. Y una de las dos te deja correr en 1 hora.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 Las cuentas\n• 100 g de pasta en seco: 73 g de hidratos.\n• 1 tortita de arroz: unos 7 g. Diez, 73 g.\n\n⚖️ Por qué parecen tan distintas\nLa tortita es arroz inflado: casi todo es aire. Llenan la vista, pero 1 sola no es un desayuno. Es menos de un tercio de un plátano.\n\n🕒 Cuándo cada una\n• 3 horas antes: el plato de pasta.\n• 1 hora antes: 4 tortitas con miel. Son 62 g.\n• 30 minutos antes: 2 tortitas con miel. Son 31 g.\n• Al acabar: las dos valen.\n\n🍯 Cómo sumarles hidratos\n• 1 cucharada de miel: +17 g\n• 1 dátil medjool: +18 g\n• 1 plátano: +25 g\n\n🎯 Cuánto necesitas antes\n1 g por kilo si falta 1 hora. Con 65 kilos son 65 g. Es decir: 4 tortitas con miel.\n\n❌ El error típico\nComer 2 tortitas solas antes de 90 minutos y pensar que has desayunado. Son 14 g.\n\n🥜 Cuidado con lo de encima\nCrema de cacahuete o aguacate antes de correr: tardan más en irse del estómago. Déjalos para después.\n\n💡 El detalle: si te cuesta comer con nervios, lo que ocupa poco y se mastica fácil gana.\n\n¿Cuántas te comes tú? 👇\n\n📚 USDA · ACSM, 2016\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tortitasdearroz #preentreno",
+ "fuente": "El Protocolo · Tortita de arroz integral de 9 g: 7,3 g de hidratos (USDA). Pasta en seco: 73 g por 100 g. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

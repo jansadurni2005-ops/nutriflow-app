@@ -1,0 +1,32 @@
+{
+ "id": "B337-acabas-vacio-3-cosas",
+ "orden": 19,
+ "gancho": "Acabas de entrenar. Tu cuerpo pide 3 cosas",
+ "clip": "c017 (pista de noche, andando)",
+ "dur": 6.5,
+ "idea": "Detrás de Jan caen un bol de arroz, dos mitades de huevo y una botella de agua.",
+ "textos": [
+  [
+   "0 s",
+   "Acabas de entrenar. Tu cuerpo pide 3 cosas:"
+  ],
+  [
+   "1,4 s",
+   "1. Hidratos: 65 g en la primera hora"
+  ],
+  [
+   "3,0 s",
+   "2. Proteína: 20-25 g"
+  ],
+  [
+   "4,6 s",
+   "3. Agua y algo salado"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Acabas de entrenar y tu cuerpo te pide 3 cosas. La mayoría solo le da una.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🍚 1. Hidratos: 1 g por kilo\n65 kilos, 65 g:\n• 80 g de arroz en crudo\n• o 2 plátanos y 1 dátil\nLlenan el depósito para mañana.\n\n🥚 2. Proteína: 20-25 g\n• 3 o 4 huevos\n• o 100 g de pollo\n• o 1 lata y media de atún\nRepara el músculo.\n\n💧 3. Agua y sal\nPésate antes y después. Por cada kilo perdido, 1,25-1,5 litros en las horas siguientes, con algo salado. Sin sal, la mitad se va en el baño.\n\n⏰ ¿Hay que correr a comer?\n• Vuelves a entrenar en menos de 8 horas: sí, empieza ya.\n• Entrenas mañana: tienes 1 o 2 horas. Tu cena cuenta.\n\n🍽 Las 3 en un plato\nArroz con huevos y tomate, un vaso grande de agua y fruta. 15 minutos.\n\n🎒 Las 3 en la mochila\nBocadillo de pavo, plátano y botella de agua con una pizca de sal.\n\n❌ El error típico\nSolo batido de proteína. Repara las paredes y deja la nevera vacía: mañana las piernas pesan.\n\n😴 La cuarta\nDormir. Ninguna comida sustituye 8 horas.\n\n💡 El detalle: si al acabar no tienes hambre, es normal. Empieza por lo líquido: leche con cacao y un plátano.\n\n¿Cuál de las 3 se te olvida? 👇\n\n📚 ACSM, 2016 · Burke, 2011\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #postentreno #recuperacion",
+ "fuente": "El Protocolo · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · Posición conjunta AND/DC/ACSM 2016: reponer el 125-150 % de lo perdido, con sodio. · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio."
+}

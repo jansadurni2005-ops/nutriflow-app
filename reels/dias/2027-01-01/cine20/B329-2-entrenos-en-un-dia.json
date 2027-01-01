@@ -1,0 +1,28 @@
+{
+ "id": "B329-2-entrenos-en-un-dia",
+ "orden": 16,
+ "gancho": "Entrenas 2 veces en un día: entre medias, carga esto",
+ "clip": "c090 (peso muerto)",
+ "dur": 7.5,
+ "idea": "Los discos del peso muerto son dos bagels.",
+ "textos": [
+  [
+   "0 s",
+   "Entrenas 2 veces en un día: entre medias, carga esto"
+  ],
+  [
+   "2,9 s",
+   "1 g de hidratos por kilo cada hora, 4 horas"
+  ],
+  [
+   "5,3 s",
+   "1 bagel = 56 g de hidratos"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Gimnasio por la mañana y pista por la tarde: esto es lo que va entre medias.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏳ El problema\nCon menos de 8 horas entre sesiones, comer «normal» no llega. El depósito se recarga despacio y la segunda sesión la pagas tú.\n\n🔢 Cuánto\n1 g de hidratos por kilo cada hora, las 4 primeras horas. Con 65 kilos: 65 g por hora.\n\n🥯 Un ejemplo que se puede comer\n• Al acabar: 1 bagel con miel y un yogur.\n• 1 hora después: 1 plátano, 2 dátiles y zumo.\n• Comida: un plato grande de arroz con pollo.\n• 1 hora antes de la pista: 2 tostadas con mermelada.\nUn bagel mediano lleva unos 56 g.\n\n🍗 Y la proteína\n20-25 g al acabar cada sesión. El resto, en las comidas.\n\n💧 Sal y agua\nSi acabas con la camiseta blanca, come algo salado o bebe con sales.\n\n🔁 ¿Qué va primero?\nSi te importa más correr, las series antes y la fuerza después. Si no puedes, separa las dos lo máximo posible.\n\n❌ El error típico\nBatido de proteína y a esperar. La proteína repara, pero no llena el depósito.\n\n🗓 Si entrenas 1 vez al día\nOlvida las prisas. Tus comidas de siempre recargan en 24 horas.\n\n💡 El detalle: prepara la comida de entre medias la noche antes. El día de doble sesión no hay ganas.\n\n¿Cuántos días doblas tú? 👇\n\n📚 Burke, 2011 · ACSM, 2016\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #doblesesion #entrenamientohibrido",
+ "fuente": "El Protocolo · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Bagel mediano: 56 g de hidratos y 11 g de proteína (USDA)."
+}
