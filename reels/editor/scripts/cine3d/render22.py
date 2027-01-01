@@ -16,8 +16,8 @@ for i in range(N):
 def caja(n,x0,x1,y0,y1,z0,z1,col):
     me=bpy.data.meshes.new(n); me.from_pydata([(x,y,zz) for x in(x0,x1) for y in(y0,y1) for zz in(z0,z1)],[],[(0,1,3,2),(4,6,7,5),(0,4,5,1),(2,3,7,6),(0,2,6,4),(1,5,7,3)]); o=bpy.data.objects.new(n,me); s.collection.objects.link(o); m=bpy.data.materials.new(n); m.use_nodes=True; p=m.node_tree.nodes['Principled BSDF']; p.inputs['Base Color'].default_value=(*col,1); p.inputs['Roughness'].default_value=.8; me.materials.append(m)
     if MODO=='som': o.is_shadow_catcher=True
-    else: o.visible_camera=False
-caja('c1',-7,-.1,2.95,8.0,-.79,0,(.42,.075,.08)); caja('c2',-.62,1.2,1.75,4.3,-.79,0,(.42,.075,.08)); caja('c3',-.1,1.5,7.0,8.2,-.79,0,(.42,.075,.08)); caja('pista',-30,30,-3,60,-.9,-.8,(.25,.06,.06))
+    else: o.is_holdout=True
+caja('c1',-7,-.1,2.95,8.0,-.79,0,(.42,.075,.08)); caja('c2',-.62,1.2,1.75,2.95,-.79,0,(.42,.075,.08)); caja('c2b',-.1,1.2,2.95,4.3,-.79,0,(.42,.075,.08)); caja('c3',-.099,1.5,7.0,8.2,-.79,0,(.42,.075,.08)); caja('pista',-30,30,-3,60,-.9,-.8,(.25,.06,.06))
 if MODO=='som':
     for o in O: o.visible_camera=False
 c=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',c); s.collection.objects.link(co); s.camera=co; c.sensor_fit='VERTICAL'; c.sensor_height=36; c.lens=36*F/1920; c.clip_start=.15; c.clip_end=200; co.rotation_mode='QUATERNION'
@@ -40,5 +40,9 @@ for k in ks:
         jj=min(max(j,0),NF-1)
         for i,o in enumerate(O): a=mu.Quaternion(q[jj,i,3:]); a=-a if ant[i] is not None and ant[i].dot(a)<0 else a; ant[i]=a; o.location=q[jj,i,:3]; o.rotation_quaternion=a; o.keyframe_insert('location',frame=j); o.keyframe_insert('rotation_quaternion',frame=j)
         M=mcam(SRC[jj]); co.location=M.translation; a=M.to_quaternion(); a=-a if ant[N] is not None and ant[N].dot(a)<0 else a; ant[N]=a; co.rotation_quaternion=a; co.keyframe_insert('location',frame=j); co.keyframe_insert('rotation_quaternion',frame=j)
+    if os.environ.get('SOLAPE'):   # solo el trozo de lona donde antes se solapaban dos cajas
+        u=px(np.array([[-.62,2.95,0],[-.1,2.95,0],[-.1,4.3,0],[-.62,4.3,0]]),min(SRC[k],270.)); a0,b0=u[:,:2].min(0)-60; a1,b1=u[:,:2].max(0)+60
+        if a1<=8: continue
+        s.render.use_border=True; s.render.border_min_x=max(0,a0/1080); s.render.border_max_x=min(1,a1/1080); s.render.border_min_y=max(0,1-b1/1920); s.render.border_max_y=min(1,1-b0/1920)
     s.frame_set(k); jan(k); s.cycles.seed=k; s.render.filepath=os.path.abspath(f)[:-4]+'_t.exr'; bpy.ops.render.render(write_still=True); os.replace(s.render.filepath,f); print('FR',k,round(time.time()-t0,1),flush=True)
     for o in O+[co]: o.animation_data_clear()
