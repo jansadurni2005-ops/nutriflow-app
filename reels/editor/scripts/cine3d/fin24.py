@@ -22,7 +22,7 @@ def proy(p,i):
     X,Y,_=px(*p) if len(px(*p))==3 else (*px(*p),1); h=Hs[i]@np.array([X,Y,1.]); return h[0]/h[2],h[1]/h[2],float(np.hypot(p[0],p[1]))
 def compon(k,con_texto=True):
     t=k/30; i=int(round(SRC[k])); y,u,v=P.yuv(i); E0=yuv2rgb(y,u,v); L0=lin(E0); m=cv2.imread(f'a24/m{i:04d}.png',0); al=np.zeros((H,W,1),np.float32) if m is None else m[...,None].astype(np.float32)/255
-    s=exr(f'r/s/{k:04d}.exr'); o=limpia_alfa(exr(f'r/o/{k:04d}.exr')); sh=np.clip(cv2.GaussianBlur(s[...,3],(0,0),1.5),0,1); L=L0*(1-sh[...,None]); L=sobre(L,o,G)
+    s=exr(f'r/s/{k:04d}.exr'); o=limpia_alfa(exr(f'r/o7/{k:04d}.exr')); sh=np.clip(cv2.GaussianBlur(s[...,3],(0,0),1.5),0,1); L=L0*(1-sh[...,None]); L=sobre(L,o,G)
     D=L.copy()
     for j,q in enumerate(IMP):
         w=(i-q['src'])/60
@@ -38,6 +38,7 @@ if __name__=='__main__':
     if sys.argv[1]=='ver':
         o=[]
         for k in map(int,sys.argv[2:]):
-            if not (os.path.exists(f'r/o/{k:04d}.exr') and os.path.exists(f'r/s/{k:04d}.exr')): print('falta',k); continue
+            if not (os.path.exists(f'r/o7/{k:04d}.exr') and os.path.exists(f'r/s/{k:04d}.exr')): print('falta',k); continue
             E,cj,_=compon(k); o.append((np.clip(E,0,1)*255).astype(np.uint8)[...,::-1]); print(k,[[int(a) for a in c] for c in cj])
         cv2.imwrite('v.jpg',np.hstack(o),[1,92])
+    else: codifica('B317-un-maraton-en-platanos',NF,cuadro,'/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV',[float(x)/60 for x in SRC],'son24.wav')

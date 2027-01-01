@@ -49,3 +49,4 @@ if __name__=='__main__':
         for k in map(int,sys.argv[2:]):
             E,cj,_=compon(k); o.append((np.clip(E,0,1)*255).astype(np.uint8)[...,::-1]); print(k,[[int(a) for a in c] for c in cj or []])
         cv2.imwrite('v.jpg',np.hstack(o),[1,92])
+    else: codifica('B318-el-muro-del-km-30',NF,cuadro,'/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV',[float(x)/30 for x in SRC],'son83.wav')
