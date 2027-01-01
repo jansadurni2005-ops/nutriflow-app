@@ -73,5 +73,5 @@ for k in ks:
     for j in (k-1,k,k+1):
         jj=min(max(j,0),NF-1)
         for i,o in enumerate(O): o.location=q[jj,i,:3]; o.rotation_quaternion=q[jj,i,3:]; o.keyframe_insert('location',frame=j); o.keyframe_insert('rotation_quaternion',frame=j)
-    s.frame_set(k); migas(TS[k]); jan(k); s.cycles.seed=k; s.render.filepath=os.path.abspath(f)[:-4]+'_t.exr'; bpy.ops.render.render(write_still=True); os.replace(s.render.filepath,f); print('FR',k,round(time.time()-t0,1),flush=True)
+    s.frame_set(k); migas(TS[k] if not os.environ.get('SINMIGAS') else -1e9); jan(k); s.cycles.seed=k; s.render.filepath=os.path.abspath(f)[:-4]+'_t.exr'; bpy.ops.render.render(write_still=True); os.replace(s.render.filepath,f); print('FR',k,round(time.time()-t0,1),flush=True)
     for o in O: o.animation_data_clear()

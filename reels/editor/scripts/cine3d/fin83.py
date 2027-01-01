@@ -1,6 +1,6 @@
 from acabado import *; from cam83 import *
 NITS=480; z=np.load('sim83.npz'); q=z['q']; T0,TC,TBk,g1,g2=[int(a) for a in z['T']]; P=Placa('a83'); BG=np.load('a83/bg.npy').astype(np.float32); G=.31; BL='#FFFFFF'; AM='#FFD84A'
-def dup(k): return None if k<7 else 62 if 63<=k<95 else k
+def dup(k): return None if k<7 else 16 if 12<=k<95 else 104 if 103<=k<111 else 122 if 120<=k<125 else k
 def textos(k):
     t=k/30; tb=TBk/30; bs=[]
     if t<2.35: bs.append(([[('Más de 4 de cada 10','Black',74,AM)],[('maratonianos se estrellan','ExtraBold',62,BL)],[('contra esto','ExtraBold',62,BL)]],262,1,1))
@@ -38,10 +38,29 @@ def placa(k):
 def compon(k,con_texto=True):
     t=k/30; E0,al=placa(k); L0=lin(E0); L=L0; j=dup(k); vis=al[...,None]
     if j is not None:
-        s=exr(f'r/ws/{j:04d}.exr'); o=limpia_alfa(exr(f'r/wo/{j:04d}.exr')); sh=np.clip(cv2.GaussianBlur(s[...,3],(0,0),1.5),0,1)[...,None]; ja=al[...,None]; L=L0*(1-sh*(1-ja*(k>=TBk))); L=sobre(L,o,G,(1,1,1)); vis=ja*(1-np.clip(o[...,3:],0,1))*(k>=TBk+6)
+        s=exr(f'r/ws/{j:04d}.exr'); quieto=j in (16,104,122); o=limpia_alfa(exr(f'r/{"wq" if quieto else "wo"}/{j:04d}.exr')); sh=np.clip(cv2.GaussianBlur(s[...,3],(0,0),1.5),0,1)[...,None]; ja=al[...,None]; o[...,:3]=o[...,:3]*.86+o[...,:3].mean(-1,keepdims=True)*.14; bs_=base(k,j)
+        if bs_: o=o*(1-bs_[0][...,None])
+        if quieto: mi=exr(f'r/wm/{min(k,62) if k<95 else k:04d}.exr'); o=mi+o*(1-np.clip(mi[...,3:],0,1))
+        if bs_: zo=((yy>YBASE-32)&(yy<YBASE+14))[...,None]*bs_[2][None,:,None]; sh=np.where(zo>.01,sh*(1-zo)+zo*np.minimum(sh,.5),sh); sh=1-(1-sh)*(1-np.clip(bs_[1],0,1)[...,None])
+        L=L0*(1-sh*(1-ja*(k>=TBk))); L=sobre(L,o,G,(.95,1.,1.10)); vis=ja*(1-np.clip(o[...,3:],0,1))*(k>=TBk+6)
     D=L.copy(); polvo(D,k); D=D*(1-vis)+L*vis; dif=np.abs(D-L0).max(-1); toca=cv2.dilate((dif>4e-4).astype(np.uint8),np.ones((3,3)))[...,None]; E=np.where(toca>0,hlg(D),E0); d=temblor(t); E=mueve(E,*d); cj=None
     if con_texto: E,cj=pon_texto(E,textos(k),NITS)
     return E,cj,d
+_z=q[40,:,2]; R0=np.where(_z<_z.min()+.02)[0]; Bd=.146; YB=YBASE=1471.
+_r=np.random.default_rng(3); _n=cv2.GaussianBlur(_r.random((1,W)).astype(np.float32),(0,0),9)[0]; _n=(_n-_n.min())/(_n.max()-_n.min()); _m=cv2.GaussianBlur(_r.random((1,W)).astype(np.float32),(0,0),2.6)[0]; _m=(_m-_m.min())/(_m.max()-_m.min()); HOJ=3+13*_n+9*_m   # altura en px de la hojarasca que tapa la base
+yy=np.arange(H,dtype=np.float32)[:,None]
+def base(k,j):
+    """columnas donde la primera hilada sigue en su sitio: hojarasca por delante y sombra de contacto"""
+    if k<11: return None
+    ok=np.zeros(W,np.float32); Q=q[j]; yf=ZW
+    for b in R0:
+        if np.linalg.norm(Q[b,:3]-q[40,b,:3])<.08:
+            x0=px(Q[b,0]-Bd-.012,yf,.03)[0]; x1=px(Q[b,0]+Bd+.012,yf,.03)[0]; ok[max(0,int(x0)):max(0,int(x1)+1)]=1
+    if k>=TBk:   # no recortar ladrillos sueltos que pasan por delante
+        for b in np.where(np.linalg.norm(Q[:,:3]-q[40,:,:3],axis=1)>=.08)[0]:
+            X,Y,d=px(*[float(a) for a in Q[b,:3]]); r=.16*F/d
+            if abs(Y-YB)<r+30: ok[max(0,int(X-r)):max(0,int(X+r))]=0
+    ok=cv2.GaussianBlur(ok[None],(0,0),3)[0]; hoja=np.clip((yy-(YBASE-HOJ[None]))/3+.5,0,1); d=yy-YBASE; som=np.where(d>-32,np.exp(-np.maximum(d,0)/46.)*.50+np.exp(-np.abs(d+HOJ[None])/5.)*.28,0); return hoja*ok[None],som*ok[None],ok
 def cuadro(k): return rgb2yuv(compon(k)[0])
 if __name__=='__main__':
     if sys.argv[1]=='ver':
