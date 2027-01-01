@@ -630,12 +630,12 @@ Café solo y nada más. Despierta, pero no llena el depósito. Ponle pan con mie
 
 **Qué pasa:** Se lanza una jabalina y en el campo se clavan cinco barras de pan gigantes.
 
-**Clip:** c021 (jabalina) · 8.4 s
+**Clip:** c021 (jabalina) · 9.0 s
 
 **Texto en pantalla:**
 - 0 s: La carga de hidratos antes de un maratón, en pan:
-- 3,7 s: contador de 1 a 5 barras
-- 7,5 s: 5 barras en un día: 650 g de hidratos si pesas 65 kg
+- 3,6 s: contador de 1 a 5 barras
+- 7,0 s: 5 barras en un día: 650 g de hidratos si pesas 65 kg
 
 **Descripción:**
 

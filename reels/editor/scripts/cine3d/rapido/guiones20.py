@@ -231,7 +231,9 @@ class B335(Piezas):
         tic(M,2.9); tic(M,5.6); remate(M,2.9,.5)
 class B336(Piezas):
     nombre='te-despiertas-al-60'; clip='c108'; tramo=(11.0,17.1,.9333); HC,HY=.985,1085.; luz='noche'; col_suelo=(.30,.10,.04); G=.60; X0,YB=-1.35,7.6
-    def prepara(s): r=int(np.abs(s.I-np.abs(pts('c108')-14.0).argmin()).argmin()); s.T=fija(s.clip,s.I,True,r)
+    def prepara(s):
+        """el clip va a 24 fps: se calculan los fotogramas intermedios (inter.py) para que no repita uno de cada cuatro"""
+        P=pts(s.clip); t=11.0+np.arange(s.NF)*.9333/30; s.I=np.searchsorted(P,t+1e-6,'right')-1; s.frac=np.clip((t-P[s.I])/(P[s.I+1]-P[s.I]),0,1); r=int(np.abs(t-14.0).argmin()); T=fija(s.clip,np.r_[s.I,s.I+1],True,r); n=s.NF; s.T=T[:n]*(1-s.frac)[:,None,None]+T[n:]*s.frac[:,None,None]
     def niv(s,t): return 100-40*rampa(t,1.2,2.9)
     def obj(s):
         def antes(i,o,bpy):
@@ -336,11 +338,11 @@ class B328(Discos):
     TX=[(0,2.5,'Cargas la barra.|*¿Y el plato?*',290,88),(2.5,4.3,'Después de la fuerza:|*25-30 g de proteína*',290,72),(4.3,99,'Y repítelo|*4 veces al día*',290,84)]
     def sonido(s,M): fondo(M,s,True,False); [tic(M,t,.2) for t in (2.5,4.3)]; remate(M,2.5,.5); M.pon(0,M.golpe(110,45),.4,0,.2)
 class B334(Piezas):
-    nombre='5-barras-de-pan'; clip='c021'; HC,HY=1.5,1172.; luz='gris'; col_suelo=(.14,.17,.07); G=.50; tinte=(1.06,.88,.68); halo=.6; mat_jan=False; TC=[3.75,4.55,5.35,6.1,6.8]; polvo_col=(.16,.15,.10)
-    def __init__(s): a=indices(s.clip,4.1,7.3,1); b=indices(s.clip,7.3,9.9,.5); s.I=np.r_[a,b[1:]]; s.k0=len(a)-4; s.NF=len(s.I); s.prepara()
+    nombre='5-barras-de-pan'; clip='c021'; HC,HY=1.5,1172.; luz='gris'; col_suelo=(.14,.17,.07); G=.50; tinte=(1.06,.88,.68); halo=.6; mat_jan=False; TC=[3.6,4.35,5.1,5.75,6.4]; polvo_col=(.16,.15,.10)
+    def __init__(s): a=indices(s.clip,4.1,7.3,1); b=np.unique(indices(s.clip,7.3,9.9,.5)); s.I=np.r_[a,b[1:],b[::-1][1:34]]; s.k0=len(a)-4; s.NF=len(s.I); s.prepara()
     def prepara(s): J=s.I[s.k0:]; r=int(len(J)*.6); T=fija(s.clip,J,True,r); s.T=np.concatenate([np.repeat(T[:1],s.k0,0),T])
     def n(s,t): return sum(t>=a for a in s.TC)
-    TX=[(0,3.2,'La carga de hidratos antes|de un maratón, *en pan*:',280,66),(3.75,7.5,lambda t: '*'+str(sum(t>=a for a in B334.TC))+'*',300,170,'Black',lambda t: max([a for a in B334.TC if a<=t],default=0)),(3.75,7.5,lambda t: 'barra' if t<4.55 else 'barras',475,60,'Bold'),(7.5,99,'*5 barras en un día*',300,82),(7.5,99,'650 g de hidratos si pesas 65 kg',405,44,'Bold')]
+    TX=[(0,3.2,'La carga de hidratos antes|de un maratón, *en pan*:',280,66),(3.6,7.0,lambda t: '*'+str(sum(t>=a for a in B334.TC))+'*',300,170,'Black',lambda t: max([a for a in B334.TC if a<=t],default=0)),(3.6,7.0,lambda t: 'barra' if t<4.35 else 'barras',475,60,'Bold'),(7.0,99,'*5 barras en un día*',300,82),(7.0,99,'650 g de hidratos si pesas 65 kg',405,44,'Bold')]
     SIT=[(-3.6,15.5,1.9),(3.3,17,2.0),(.2,13,1.9),(-2.0,9.2,1.7),(2.3,9.6,1.7)]
     def golpes(s): return [dict(t=a,p=(x,y,0),f=.9,polvo=1.2,r=.9) for a,(x,y,_) in zip(s.TC,s.SIT)]
     def obj(s): q=qm(qm(Yr(-.33),Yr(math.pi/2)),Xr(math.radians(72))); return dict(h=(lambda K: K.baguette(),0.,12.,1.18*1.9,q,1.9,dict(hold=True)),v=(lambda K: K.baguette(),0.,12.,1.6*1.9,q,1.9,dict(som=False,rebote=False)))
@@ -352,7 +354,7 @@ class B334(Piezas):
             if u<0: r=-u*26.; o.append(dict(n='v',a=a[:2],dx=-math.sin(.33)*r*s.F/a[2],alt=(math.cos(.33)*r-.42*e)*s.F/a[2],s=g,som=0))
             else: o.append(dict(n='h',a=a[:2],s=g*(1+.0*u),rot=.05*math.exp(-u*5)*math.sin(u*46)))
         return o
-    def sonido(s,M): fondo(M,s,False,False); caidas(M,s,.45,1.2); M.pon(2.0,M.silbido(.6,1500,500),.2); remate(M,7.5,.6)
+    def sonido(s,M): fondo(M,s,False,False); caidas(M,s,.45,1.2); M.pon(2.0,M.silbido(.6,1500,500),.2); remate(M,7.0,.6)
 class B327(Piezas):
     nombre='que-hacer-con-la-bascula'; clip='c055'; F,HC,HY=1500.,1.46,850.; luz='contraluz'; col_suelo=(.30,.30,.30); G=.60; capas=('tras','del'); suelo=False; res=900
     KF=[(51,677,1005,300,.9,.2),(54,260,1084,300,.9,.3),(57,75,1131,300,.5,.5),(60,108,1143,300,.85,.5),(63,334,1072,270,.5,.3),(66,560,960,250,.4,.1),(69,694,820,250,.6,0),(72,765,741,280,.95,-.05),(75,795,713,290,1,-.08),(78,788,718,290,1,-.06),(81,803,740,290,1,0),(84,802,765,290,1,.05),(87,742,803,270,.85,.1),(90,594,834,240,.4,.1),(93,400,885,250,.5,0),(96,252,957,290,1,-.1),(99,190,1040,310,.9,-.3),(102,325,1122,320,.6,-.2),(105,681,1138,330,.95,0),(108,915,1102,330,1,.2),(111,905,1019,300,1,.2),(114,790,909,250,.55,.2),(117,606,830,200,.4,0),(120,375,800,210,.5,-.2),(123,240,861,240,.9,-.2),(126,392,1051,260,.9,0),(129,751,985,240,.85,.3),(132,665,676,215,1,.5),(135,604,505,185,1,.9),(138,553,415,165,1,1.3),(142,515,350,145,1,1.9),(148,485,325,128,1,2.8),(155,467,345,115,1,3.9),(162,458,430,106,1,5.0),(170,450,585,98,1,6.2),(178,444,800,92,1,7.3),(181,442,880,90,1,7.6),(184,440,845,89,1,8.0),(187,438,880,88,1,8.3),(190,437,882,88,1,8.3),(200,437,882,88,1,8.3)]

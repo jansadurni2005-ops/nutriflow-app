@@ -8,7 +8,9 @@ def pts(c):
     return np.load(f)
 def indices(c,t0,t1,vel=1.,fps=30):
     """fotogramas del original para cada fotograma de salida; vel<1 = cámara lenta"""
-    T=pts(c); n=int(round((t1-t0)/vel*fps)); return np.array([int(np.abs(T-(t0+k*vel/fps)).argmin()) for k in range(n)])
+    T=pts(c); n=int(round((t1-t0)/vel*fps)); paso=float(np.median(np.diff(T))); f=lambda d: np.array([int(np.abs(T-(t0+d+k*vel/fps)).argmin()) for k in range(n)]); rep=lambda I: int((np.diff(I)==0).sum()); I=f(0.)
+    if rep(I)==0: return I
+    return min((f(d*paso) for d in (0.,.25,-.25,.5,-.5,.125,-.125,.375,-.375)),key=rep)   # si t0 cae justo entre dos fotogramas, el redondeo repite uno y se salta otro: se corre la fase
 def lee(c,I,esc=None):
     """cuadros (i,y,u,v) 10 bits en orden, sólo los índices pedidos (I creciente, puede repetir)"""
     T=pts(c); a,b=int(min(I)),int(max(I)); w,h=(W,H) if esc is None else esc; vf=f'scale={w}:{h}:flags=lanczos,format=yuv420p10le'

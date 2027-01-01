@@ -3,7 +3,7 @@
  "orden": 12,
  "gancho": "La carga de hidratos antes de un maratón, en pan",
  "clip": "c021 (jabalina)",
- "dur": 8.4,
+ "dur": 9.0,
  "idea": "Se lanza una jabalina y en el campo se clavan cinco barras de pan gigantes.",
  "textos": [
   [
@@ -11,11 +11,11 @@
    "La carga de hidratos antes de un maratón, en pan:"
   ],
   [
-   "3,7 s",
+   "3,6 s",
    "contador de 1 a 5 barras"
   ],
   [
-   "7,5 s",
+   "7,0 s",
    "5 barras en un día: 650 g de hidratos si pesas 65 kg"
   ]
  ],
