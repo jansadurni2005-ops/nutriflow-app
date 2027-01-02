@@ -504,3 +504,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - El de la resaca caduca: subirlo el primero.
   - Datos que NO se han podido confirmar y no se usan: «la resaca baja el rendimiento un 11 %» y «el 20-30 % no responde a la creatina». El ayuno se trata desde el rendimiento, nunca como forma de adelgazar.
   - Medir: gancho de plantilla (B350-B354) contra gancho libre (B340-B349), mismo formato.
+- 2027-01-02 · Jan pide la descripción de B195 («Deja de tenerle miedo a esto y correrás más rápido», miel) desde la pantalla de compartir: lo está subiendo. Pedirle sus números a las 48-72 h.
