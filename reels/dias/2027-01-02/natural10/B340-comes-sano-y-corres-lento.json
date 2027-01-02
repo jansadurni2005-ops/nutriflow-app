@@ -1,0 +1,46 @@
+{
+ "id": "B340-comes-sano-y-corres-lento",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 460,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 3.5,
+   "n": 14,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Comes sano y corres lento.\nNo es casualidad.",
+   "tam": 62,
+   "y": 460,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Comes sano y corres lento.\nNo es casualidad.",
+   "tam": 62,
+   "y": 460,
+   "estilo": "ig",
+   "n": 9,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "negativo",
+ "referencia": "Negativo / aviso: lo que más lejos llega en running (reel medio, 28-35 veces los seguidores de la cuenta; biblioteca de Aubrium, 22/10/2026)",
+ "gancho": "Comes sano y corres lento. No es casualidad.",
+ "caption": "Comer sano y comer para correr no son lo mismo. Mira este plato.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🥗 El plato «perfecto»\nEnsalada, pechuga, medio aguacate y una manzana. Sano, sí. Pero lleva unos 30 g de hidratos.\n\nSi pesas 65 kilos y entrenas 1 hora al día, necesitas entre 325 y 455 g. Con ese plato no llegas ni al 10 %.\n\n🔬 Qué pasa si te quedas corto\nEn 2017, marchistas de élite entrenaron igual 3 semanas, con dietas distintas:\n• Con muchos hidratos: un 6,6 % más rápidos en 10 km.\n• Con muy pocos: ninguna mejora. Y gastaban más oxígeno al mismo ritmo.\n\n🍚 No quites nada. Añade\n• Desayuno: 2 tostadas grandes con miel y un plátano → ~80 g\n• Comida: 100 g de arroz o pasta en crudo → ~75 g\n• Antes de entrenar: plátano y 3 tortitas de arroz → ~45 g\n• Cena: 2 patatas medianas y pan → ~85 g\nCon 2 piezas de fruta más, ya estás en 325 g.\n\nY la ensalada, al lado. No en el centro.\n\n🚦 Señales de que te pasa\n• Te apagas en las últimas series.\n• Piernas pesadas en rodajes fáciles.\n• Hambre feroz por la noche.\n\n💡 El detalle: en un día de descanso bastan 3-5 g por kilo. Ahí el plato «perfecto» encaja mejor.\n\n¿Qué has comido hoy antes de entrenar? 👇\n\n📚 Burke, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #atletismo #hidratos",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Pan blanco: 48-58 g de hidratos por 100 g según la tabla (MAPA 58; otras 48-52). Barra de 250 g: ~130 g."
+}

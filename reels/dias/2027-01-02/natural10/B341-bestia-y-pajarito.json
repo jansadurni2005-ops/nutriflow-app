@@ -1,0 +1,46 @@
+{
+ "id": "B341-bestia-y-pajarito",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 318,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+   "clip": "c076",
+   "a": 18.6,
+   "n": 14,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Entrenas como una bestia\ny comes como un pajarito.",
+   "tam": 62,
+   "y": 318,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Entrenas como una bestia\ny comes como un pajarito.",
+   "tam": 62,
+   "y": 318,
+   "estilo": "ig",
+   "n": 9,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "esto me pasa a mí",
+ "referencia": "«Esto me pasa a mí»: 24 veces los seguidores de la cuenta en running (Aubrium, 22/10/2026)",
+ "gancho": "Entrenas como una bestia y comes como un pajarito.",
+ "caption": "Levantar pesado es la mitad del trabajo. La otra mitad va en el plato.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🐦 El día pajarito\nCafé solo. Ensalada con atún. Un yogur. Y a las nueve, hambre de lobo.\n\nEntrenar fuerte con eso es encargar una casa y no pagar los ladrillos.\n\n💪 Qué necesitas con 65 kilos\n1,6 g de proteína por kilo al día: 104 g, en 4 tomas.\n\n🍽 El día bestia\n• Desayuno: 3 huevos con 2 tostadas → ~25 g\n• Comida: 150 g de pollo con arroz → ~38 g\n• Merienda: yogur griego, avena y nueces → ~12 g\n• Cena: 150 g de salmón con patata → ~33 g\nTotal: unos 108 g.\n\n🕒 Repartida gana\nTomar 30 g en cada comida dio un 25 % más de síntesis muscular en 24 horas que dejar casi todo para la cena.\n\n🍚 Los hidratos también cuentan\nLa fuerza gasta glucógeno. Si comes poco arroz, pan o patata, tu cuerpo usa parte de la proteína como energía.\n\n🚨 Señales de que comes poco\n• Siempre tienes frío.\n• Te resfrías a menudo.\n• Duermes mal.\n• Llevas semanas sin progresar.\nSi te pasan varias, no entrenes más: come más. Y si se te retira la regla, consulta.\n\n💡 El detalle: tu músculo aprovecha mejor la proteína al menos 24 horas. No corras al batido. Come bien todo el día.\n\nSé sincero: ¿bestia o pajarito? 👇\n\n📚 Burd, 2011 · Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #fuerza #proteina",
+ "fuente": "El Protocolo · Burd 2011, J Nutr (pubmed 21289204): 15 hombres; tras fuerza hasta el fallo, el músculo responde más a la proteína al menos 24 h. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento. · Huevo de 50 g: 6,3 g de proteína (USDA). Patata cruda: 18 g de hidratos y 2,5 g de proteína por 100 g (MAPA)."
+}

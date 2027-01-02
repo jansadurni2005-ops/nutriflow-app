@@ -29,6 +29,10 @@ const html = `<style>${fuente('Inter', 'inter-latin-700-normal.woff2', 700)}${fu
 .claro #m{font-weight:700;letter-spacing:-.018em;line-height:1.26;-webkit-text-stroke:10px rgba(0,0,0,.8);paint-order:stroke fill;text-shadow:none}
 .claro #m div{text-align:left}.claro #m div.no{visibility:hidden}
 .claro #c{font-weight:700;font-size:46px;margin-top:30px;letter-spacing:-.012em;-webkit-text-stroke:9px rgba(0,0,0,.8);paint-order:stroke fill;text-shadow:none}
+/* ig (Jan 2/1/2027: «que se vean mucho más naturales»): como el texto que se pone en la app, solo contorno fino, sin halo oscuro alrededor */
+.ig #q{filter:drop-shadow(0 1px 2px rgba(0,0,0,.35)) drop-shadow(0 0 11px rgba(0,0,0,.32))}
+.ig #m{font-weight:700;letter-spacing:-.008em;word-spacing:.07em;line-height:1.24;-webkit-text-stroke:8px rgba(0,0,0,.9);paint-order:stroke fill;text-shadow:none}
+.ig #c{font-weight:700;font-size:46px;margin-top:30px;letter-spacing:-.004em;word-spacing:.07em;-webkit-text-stroke:7px rgba(0,0,0,.88);paint-order:stroke fill;text-shadow:none}
 /* las letras de los reels de Jan que funcionaron (registro.md, 17/12): serif blanca («Qué comer antes de correr»), roja con contorno blanco («limitar el azúcar») y «5 ERRORES» (1ª línea serif roja, el resto en mayúsculas blancas) */
 .serif #q,.rojo #q,.errores #q{filter:drop-shadow(0 0 5px rgba(0,0,0,.65)) drop-shadow(0 0 18px rgba(0,0,0,.5))}
 .serif #m{font-family:Gruesa;font-weight:700;letter-spacing:-.012em;line-height:1.17;-webkit-text-stroke:7px rgba(0,0,0,.6);paint-order:stroke fill;text-shadow:none}
@@ -44,7 +48,7 @@ window.pinta=(e)=>{const g=(i)=>document.getElementById(i),m=g('m');document.bod
  else if(e.lista)m.innerHTML=e.lista.map((x,i)=>'<div class="l'+(i<e.vis?'':' no')+'" style="transform:scale('+(i==e.vis-1?esc(e.k):1)+')"><s>'+(e.check?'<svg width=".62em" height=".62em" viewBox="0 0 20 20"><path d="M3 11l5 5L17 4" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>':i+1)+'</s><span>'+rico(x)+'</span></div>').join('');
  else if(e.estilo=='errores')m.innerHTML=e.t.replace(/^([^\\n]+)\\n/,'<b>$1</b>');
  else m.innerHTML=e.estilo=='caja'?'<span class=f>'+rico(e.t)+'</span>':rico(e.t);
- const fijo=['claro','serif','rojo','errores'].includes(e.estilo);m.style.transform=e.lista||fijo?'':'scale('+esc(e.k)+')';if(fijo)g('c').style.transform='';let s=e.tam;m.style.fontSize=s+'px';while(m.offsetWidth>788&&s>30){s--;m.style.fontSize=s+'px'}
+ const fijo=['claro','ig','serif','rojo','errores'].includes(e.estilo);m.style.transform=e.lista||fijo?'':'scale('+esc(e.k)+')';if(fijo)g('c').style.transform='';let s=e.tam;m.style.fontSize=s+'px';while(m.offsetWidth>788&&s>30){s--;m.style.fontSize=s+'px'}
  const b=g('b');b.style.top=(e.y-m.offsetHeight/2)+'px';return s}</script>`;
 fs.mkdirSync(dir, {recursive: true});
 const nav = await chromium.launch(); const tam = [];

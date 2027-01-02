@@ -1,0 +1,46 @@
+{
+ "id": "B348-piernas-de-plomo",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 690,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+   "clip": "c118",
+   "a": 0.1,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿Piernas de plomo\nen el km 1?\nMira qué cenaste ayer.",
+   "tam": 70,
+   "y": 690,
+   "estilo": "ig",
+   "n": 4
+  },
+  {
+   "t": "¿Piernas de plomo\nen el km 1?\nMira qué cenaste ayer.",
+   "tam": 70,
+   "y": 690,
+   "estilo": "ig",
+   "n": 5,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "esto me pasa a mí",
+ "referencia": "«Shin splints made me quit running» · 3,3 M de visitas (un dolor que todos conocen)",
+ "gancho": "¿Piernas de plomo en el km 1? Mira qué cenaste ayer.",
+ "caption": "Si te pesan las piernas desde el km 1, quizá el problema empezó ayer.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧠 Qué pasa\nHoy corres con lo que guardaste ayer. Si cenaste pocos hidratos tras entrenar, sales con el depósito a medias. Vas más lento y todo te parece más duro.\n\n🍽 La cena que te da piernas\nCon 65 kilos y entreno al día siguiente:\n• 100 g de arroz o pasta en crudo → ~75 g\n• Pan y una fruta → ~50 g\n• Pollo, pescado o huevos → 25-30 g de proteína\nTotal: unos 125 g de hidratos.\n\n❌ La cena que te las quita\nEnsalada con atún después de unas series. Sana, rica y con 10 g de hidratos.\n\n⏰ ¿Ya es tarde?\nArréglalo hoy: 1 hora antes de salir, pan con miel y medio plátano. No lo llena todo, pero ayuda.\n\n🔍 Si cenas bien y sigue pasando\n• Duermes poco.\n• Llevas semanas sin un día suave.\n• Hierro bajo: pide una analítica con ferritina.\n• Te falta calentar. Los primeros minutos siempre cuestan.\n\n💡 El detalle: llenar el músculo del todo lleva cerca de 24 horas, con muchos hidratos y descanso. Cuenta la cena de ayer. Y también la comida.\n\n¿Qué cenaste ayer? Sin mentir 👇\n\n📚 ACSM, 2016 · Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #piernaspesadas #cena",
+ "fuente": "El Protocolo · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): sin glucógeno baja el ritmo y sube la sensación de esfuerzo; 0,4-0,8 l/h como orientación de bebida. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

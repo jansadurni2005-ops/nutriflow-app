@@ -194,7 +194,7 @@ def video(plan, sw, sh, hlg, ruta):
     else:
         cod = ['-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-maxrate', vbv + 'k', '-bufsize', vbv + 'k', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
                '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-f', 'mp4']
-    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p10le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *cod, ruta], stdin=subprocess.PIPE)
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p10le', '-s', f'{W}x{H}', '-r', str(plan.get('fps_final', FPS)), '-i', '-', *cod, ruta], stdin=subprocess.PIPE)
     capas = None
     todos = [t for sg in plan['segs'] for t in tiempos(sg)[0]]
     if plan.get('textos'):
@@ -316,9 +316,9 @@ for pp in plans:
     if cajas:  # Dolby Vision del iPhone: el RPU de cada fotograma del original
         fu = {f: dolby.Fuente(f, min(t for g, t in origen if g == f), max(t for g, t in origen if g == f)) for f in fuentes}; dv = os.path.join(tmp, 'dv.hevc')
         dolby.inyectar(v, dv, [fu[f].en(t) for f, t in origen]); os.remove(v); v = dv
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *(['-f', 'hevc', '-r', str(FPS)] if hlg else []), '-i', v, *([] if mudo else ['-i', a]), '-map', '0:v', *([] if mudo else ['-map', '1:a']), '-c', 'copy',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *(['-f', 'hevc', '-r', str(plan.get('fps_final', FPS))] if hlg else []), '-i', v, *([] if mudo else ['-i', a]), '-map', '0:v', *([] if mudo else ['-map', '1:a']), '-c', 'copy',
                     *(['-tag:v', 'hvc1', '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv'] if hlg
                       else ['-movflags', '+faststart']), out], check=True)
     if cajas: dolby.anadir_cajas(out, cajas)
     shutil.rmtree(tmp)
-    print(f"{plan['id']}: {len(origen) / FPS:.1f} s · {os.path.getsize(out) / 1e6:.1f} MB · {'HDR original + Dolby Vision' if cajas else 'HLG original' if hlg else 'SDR original'}", flush=True)
+    print(f"{plan['id']}: {len(origen) / plan.get('fps_final', FPS):.1f} s · {os.path.getsize(out) / 1e6:.1f} MB · {'HDR original + Dolby Vision' if cajas else 'HLG original' if hlg else 'SDR original'}", flush=True)

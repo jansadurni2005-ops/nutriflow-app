@@ -1,0 +1,46 @@
+{
+ "id": "B343-no-le-des-al-play",
+ "orden": 7,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 520,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+   "clip": "c013",
+   "a": 0.3,
+   "n": 12,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿4 horas sin comer?\nNo le des al play.",
+   "tam": 66,
+   "y": 520,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "¿4 horas sin comer?\nNo le des al play.",
+   "tam": 66,
+   "y": 520,
+   "estilo": "ig",
+   "n": 7,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "aviso",
+ "referencia": "Negativo / aviso: lo que más lejos llega en running (reel medio, 28-35 veces los seguidores de la cuenta; biblioteca de Aubrium, 22/10/2026) · y «Stop eating this NOW» · 1,8 M de visitas",
+ "gancho": "¿4 horas sin comer? No le des al play.",
+ "caption": "¿Hace 4 horas que no comes y vas a correr? Mira esto antes de salir.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🟢 Puedes salir ya\n40 minutos suaves. No te hace falta nada. En una revisión de 46 estudios, comer antes ayudó en lo largo, no en lo corto.\n\n🔴 Todavía no\nSeries, más de 1 hora o competición. Ahí el depósito a medias se paga al final.\n\n⏰ Qué tomar según lo que falte (65 kilos)\n• 10 minutos: 2 dátiles → ~35 g\n• 30 minutos: 1 plátano y 1 tortita de arroz → ~32 g\n• 1 hora: pan con miel y medio plátano → ~60 g\n• 3 horas: comida normal. Arroz o pasta, algo de pollo y poca grasa.\n\n😰 «¿Y si me da un bajón por el azúcar?»\nA algunas personas les pasa si comen 30-60 minutos antes. Casi nunca empeora el rendimiento. Pruébalo en un rodaje.\n\n🚫 A última hora, no\n• Un puñado grande de frutos secos.\n• Barritas con mucha fibra.\n• Queso o embutido.\nTardan más en salir del estómago.\n\n💡 El detalle: si comes a las 14:00 y entrenas a las 19:00, van 5 horas. No te falta fuerza de voluntad. Te falta merendar.\n\n¿Cuándo fue tu última comida? 👇\n\n📚 Aird, 2018 · Jeukendrup, 2010\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #series #merienda",
+ "fuente": "El Protocolo · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

@@ -147,7 +147,16 @@ Segundo lote del 30-12 (7 formatos más, `dias/2026-12-30/mix30/guiones.py`):
 - La letra de píxel no tiene buenas mayúsculas con acento (Ó, É): en esos títulos, palabras sin acento.
 - Tarjeta arriba (y=262) si Jan está lejos; tarjeta en y≈830-890 si se le ve la cara de cerca.
 
-## Cine 3D (`editor/scripts/cine3d`, desde 2027-01-01)
+## Formato natural (desde 2027-01-02, el que se hace ahora)
+Un solo plano real, tal cual, y una frase de 7-11 palabras con el estilo `ig` (letra como la de la app, contorno fino). Sin 3D, cortes ni zoom. Ejemplo y generador: `dias/2027-01-02/natural10/guiones.py`.
+```bash
+RAW=<carpeta de originales> python3 dias/<fecha>/natural10/guiones.py      # escribe los planes y FICHAS.md (BORRADOR=1 si faltan descripciones)
+python3 editor/scripts/previa_mezcla.py <salida> <clips ligeros> plan.json…  # márgenes, tamaño de letra y contraste
+python3 editor/scripts/render_carrera.py <salida> plan.json…                # final HLG + Dolby Vision
+```
+La previa avisa de «CONTRASTE» con `ig` sobre fondos claros: el contorno negro lo compensa, pero hay que mirar el fotograma a tamaño real.
+
+## Cine 3D (`editor/scripts/cine3d`, 2027-01-01 · parado: Jan rechazó la tanda de 20)
 Para pocos reels muy elaborados. Objetos gigantes con física dentro de un plano real de Jan, sin tocarle el color ni la cara.
 
 1. **Plano:** extraer los fotogramas en YUV de 10 bits (`base.Placa`) y recortar a Jan (`mate.py`). Cámara fija o que gira: homografía. Cámara en mano: `sfm22.py` + `ba2.py` (posición por fotograma y persiana rodante) y comprobar con una rejilla de 1 m que se pega al suelo.

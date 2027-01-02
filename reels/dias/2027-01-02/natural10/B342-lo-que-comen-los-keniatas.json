@@ -1,0 +1,46 @@
+{
+ "id": "B342-lo-que-comen-los-keniatas",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 400,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+   "clip": "c061",
+   "a": 13.2,
+   "n": 10,
+   "v": 0.5,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Los corredores keniatas\ncomen justo lo que\ntú evitas.",
+   "tam": 64,
+   "y": 400,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Los corredores keniatas\ncomen justo lo que\ntú evitas.",
+   "tam": 64,
+   "y": 400,
+   "estilo": "ig",
+   "n": 5,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "curiosidad",
+ "referencia": "Hueco de curiosidad: el tipo de gancho más usado en los virales de running (17 %; Aubrium, 22/10/2026)",
+ "gancho": "Los corredores keniatas comen justo lo que tú evitas.",
+ "caption": "3 de cada 4 calorías que comían eran hidratos. Y eran corredores keniatas de élite.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔬 Qué vieron\nEn 2004 siguieron 7 días a 10 corredores keniatas de élite en pleno entreno:\n• Hidratos: 76,5 % de su energía. 10,4 g por kilo al día.\n• Grasa: 13,4 %.\n• Proteína: 1,3 g por kilo.\nOtro estudio, en 2006, encontró un 67 % de hidratos. La misma idea.\n\n🍽 Qué había en el plato\nPan, arroz, patata, gachas, alubias, col y ugali, una masa de harina de maíz. Y más de un litro de té con leche al día.\n\nJusto lo que aquí mucha gente se quita de la cena.\n\n⚠️ Lo que NO significa\n• No corren así solo por la comida. Hay muchos kilómetros y muchos años.\n• No copies la cantidad. 10 g por kilo es para quien entrena como ellos.\n• Tampoco lo hacían perfecto: comían unas 600 kcal menos de las que gastaban.\n\n✅ Lo que sí puedes copiar (65 kilos)\n• Día suave: 3-5 g por kilo → 195-325 g\n• 1 hora de entreno: 5-7 g por kilo → 325-455 g\n• Tirada larga: 6-10 g por kilo → 390-650 g\n\nUn plato con 100 g de arroz en crudo lleva 78 g. Haz tu cuenta de hoy.\n\n💡 El detalle: era comida barata y de toda la vida. Lo caro no es comer para correr. Es correr sin comer.\n\n¿Qué hidrato te da más miedo? 👇\n\n📚 Onywera, 2004 · Fudge, 2006\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #kenia #hidratos",
+ "fuente": "El Protocolo · Onywera 2004, IJSNEM (pubmed 15657475): 10 corredores keniatas de élite, 7 días de entreno intenso; 76,5 % de la energía en hidratos (10,4 g/kg), 13,4 % grasa, 10,1 % proteína (1,3 g/kg); 2.987 kcal comidas frente a 3.605 gastadas; ~1,2 l de té al día. Alimentos: pan, arroz, patata, gachas, col, alubias, ugali. Fudge 2006, Br J Nutr: 67,3 %. El azúcar NO se ha podido confirmar: no darlo."
+}
