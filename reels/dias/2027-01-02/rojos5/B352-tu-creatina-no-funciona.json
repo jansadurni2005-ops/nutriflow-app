@@ -1,0 +1,47 @@
+{
+ "id": "B352-tu-creatina-no-funciona",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/rojos5/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 1150,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+   "clip": "c080",
+   "a": 12.4,
+   "n": 12,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Por qué tu *creatina*\nno está funcionando\n(y cómo arreglarlo).",
+   "tam": 62,
+   "y": 1150,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Por qué tu *creatina*\nno está funcionando\n(y cómo arreglarlo).",
+   "tam": 62,
+   "y": 1150,
+   "estilo": "ig",
+   "n": 7,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 10 (literal)",
+ "grupo": "creatina",
+ "referencia": "Hooks instantáneos 10 (captura roja): «Por qué tu ___ no está funcionando (y cómo arreglarlo).»",
+ "gancho": "Por qué tu creatina no está funcionando (y cómo arreglarlo).",
+ "caption": "Muchas veces no falla la creatina. Falla cómo la tomas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n❌ 5 motivos por los que no la notas\n1. Te saltas días. Funciona por acumulación, no por la dosis de hoy.\n2. Llevas una semana. Con 3 g al día, el músculo tarda unas 4 semanas en llenarse.\n3. La pruebas en lo que no toca. Ayuda en series, cuestas, cambios de ritmo y fuerza. En un rodaje suave no vas a notar nada.\n4. Ya ibas lleno. Si comes mucha carne y pescado, partes de más arriba y subes menos.\n5. Pagas de más. Ninguna forma cara ha ganado al monohidrato.\n\n✅ Cómo arreglarlo\n• 3-5 g de monohidrato. Todos los días, también los de descanso.\n• Con una comida que ya hagas siempre. La hora da igual.\n• 4 semanas antes de opinar.\n• No te hace falta fase de carga.\n\n📏 Cómo saber si funciona\nNo la juzgues por el espejo. Apunta lo mismo antes y después de 4 semanas:\n• Repeticiones con el mismo peso en sentadilla.\n• Tiempo de la última serie de 200 o de 400.\n\n⚖️ ¿Has subido de peso?\nLos primeros días puedes ganar algo de agua dentro del músculo. Si compites en menos de 2 semanas, no empieces ahora.\n\n🩺 Si tienes un problema de riñón, pregunta antes a tu médico.\n\n💡 El detalle: si la dejas, en un mes vuelves al punto de partida. Un día olvidado no es un drama. Dos semanas, sí.\n\n¿Cuánto llevas tomándola? 👇\n\n📚 Hultman, 1996 · Syrotuik, 2004 · Forbes, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #creatina #fuerza",
+ "fuente": "El Protocolo · Hultman 1996, J Appl Physiol: 3 g/día, +20 % en 28 días, igual que con carga; vuelve al punto de partida ~30 días después de dejarla. Antonio 2021, JISSN (PMC7871530): agua los primeros días, creatinina, riñón sano. Forbes 2023, JISSN (PMC10132248): cambios de ritmo y sprint final. Otras formas no superan al monohidrato: PMC8912867. Vegetarianos responden más: pubmed 14600563, 12432177. Resistencia pura sin mejora clara: pubmed 36877404. · Syrotuik y Bell 2004, J Strength Cond Res (pubmed 15320650): respondieron más a la creatina quienes partían con menos en el músculo. El «20-30 % no responde» NO está en el resumen: no darlo."
+}

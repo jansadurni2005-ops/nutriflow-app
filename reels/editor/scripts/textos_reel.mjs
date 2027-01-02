@@ -33,6 +33,7 @@ const html = `<style>${fuente('Inter', 'inter-latin-700-normal.woff2', 700)}${fu
 .ig #q{filter:drop-shadow(0 1px 2px rgba(0,0,0,.35)) drop-shadow(0 0 11px rgba(0,0,0,.32))}
 .ig #m{font-weight:700;letter-spacing:-.008em;word-spacing:.07em;line-height:1.24;-webkit-text-stroke:8px rgba(0,0,0,.9);paint-order:stroke fill;text-shadow:none}
 .ig #c{font-weight:700;font-size:46px;margin-top:30px;letter-spacing:-.004em;word-spacing:.07em;-webkit-text-stroke:7px rgba(0,0,0,.88);paint-order:stroke fill;text-shadow:none}
+.ig #m i{font:inherit;letter-spacing:inherit;color:#E3262B;-webkit-text-stroke:11px #fff} /* *hueco* de la plantilla en rojo */
 /* las letras de los reels de Jan que funcionaron (registro.md, 17/12): serif blanca («Qué comer antes de correr»), roja con contorno blanco («limitar el azúcar») y «5 ERRORES» (1ª línea serif roja, el resto en mayúsculas blancas) */
 .serif #q,.rojo #q,.errores #q{filter:drop-shadow(0 0 5px rgba(0,0,0,.65)) drop-shadow(0 0 18px rgba(0,0,0,.5))}
 .serif #m{font-family:Gruesa;font-weight:700;letter-spacing:-.012em;line-height:1.17;-webkit-text-stroke:7px rgba(0,0,0,.6);paint-order:stroke fill;text-shadow:none}

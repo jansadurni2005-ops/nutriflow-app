@@ -413,3 +413,8 @@ Los 5 formatos en versión 2.
 | B314 | Ticket | Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas | ¿Cuántos hidratos llevan estos huevos? |
 | B315 | Ticket | Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas | Tu tirada de 20 km te pasa la cuenta: 1.300 kcal. |
 | B316 | Buscador | Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta | Correr después del roscón de Reyes |
+| B350 | Instantáneos 3 (literal) | Esta es la verdad que nadie te cuenta sobre correr con resaca. |
+| B353 | Instantáneos 6 (literal) | Probablemente estás haciendo la carga de hidratos mal (y ni siquiera te das cuenta). |
+| B351 | Instantáneos 18 (literal) | Si estás haciendo ayuno intermitente, haz esto en su lugar. |
+| B352 | Instantáneos 10 (literal) | Por qué tu creatina no está funcionando (y cómo arreglarlo). |
+| B354 | Instantáneos 2 (literal) | Si eres nuevo en entrenar a las 6 de la mañana, necesitas escuchar esto. |

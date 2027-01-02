@@ -348,6 +348,11 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
 | 2027-01-02 | B349-el-agua-tambien | El agua también puede arruinarte un maratón. | nutrición | Natural · puesto 8 · aviso · un plano real (c058) y una frase, 6.2 s · mudo (canción en IG) · busca lectura | PROTOCOLO | | | | | | | |
 | 2027-01-02 | B344-nunca-estoy-lleno | Lo que un runner no ha dicho nunca: «estoy lleno» | nutrición | Natural · puesto 9 · humor · un plano real (c079) y una frase, 6 s · mudo (canción en IG) · busca envíos | PROTOCOLO | | | | | | | |
 | 2027-01-02 | B348-piernas-de-plomo | ¿Piernas de plomo en el km 1? Mira qué cenaste ayer. | nutrición | Natural · puesto 10 · esto me pasa a mí · un plano real (c118) y una frase, 4.5 s · mudo (canción en IG) · busca lectura | PROTOCOLO | | | | | | | |
+| 2027-01-02 | B350-correr-con-resaca | Esta es la verdad que nadie te cuenta sobre correr con resaca. | nutrición | Ganchos rojos · puesto 1 · Instantáneos 3 (literal) · un plano real (c113), 4.4 s · hueco en rojo · mudo (canción en IG) | PROTOCOLO | | | | | | | |
+| 2027-01-02 | B353-la-carga-de-hidratos-mal | Probablemente estás haciendo la carga de hidratos mal (y ni siquiera te das cuenta). | nutrición | Ganchos rojos · puesto 2 · Instantáneos 6 (literal) · un plano real (c017), 5.5 s · hueco en rojo · mudo (canción en IG) | PROTOCOLO | | | | | | | |
+| 2027-01-02 | B351-ayuno-intermitente | Si estás haciendo ayuno intermitente, haz esto en su lugar. | nutrición | Ganchos rojos · puesto 3 · Instantáneos 18 (literal) · un plano real (c043), 6.0 s · hueco en rojo · mudo (canción en IG) | PROTOCOLO | | | | | | | |
+| 2027-01-02 | B352-tu-creatina-no-funciona | Por qué tu creatina no está funcionando (y cómo arreglarlo). | nutrición | Ganchos rojos · puesto 4 · Instantáneos 10 (literal) · un plano real (c080), 6.0 s · hueco en rojo · mudo (canción en IG) | PROTOCOLO | | | | | | | |
+| 2027-01-02 | B354-entrenar-a-las-6 | Si eres nuevo en entrenar a las 6 de la mañana, necesitas escuchar esto. | nutrición | Ganchos rojos · puesto 5 · Instantáneos 2 (literal) · un plano real (c108), 5.6 s · hueco en rojo · mudo (canción en IG) | PROTOCOLO | | | | | | | |
 
 ## Aprendizajes
 - Jan prefiere para reels sin voz el formato BÁSICO (sus reels: clip natural + una frase + "lee la descripción"). Los de texto explicativo (T01-T05) NO le gustan: no repetir.
@@ -492,3 +497,10 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Clips a 24 fps (c058): con la salida a 30 se repetía un fotograma de cada cinco (tirones). Ahora `fps_final: 24` en el plan y v 1,25: cada fotograma real sale una vez y a velocidad normal.
   - Medir a las 48-72 h: retención a 3 s, envíos y comentarios, contra los 3D si llegó a subir alguno.
   - Preguntar a Jan si B342 (corredores keniatas) le encaja y pedirle los números de estos 10.
+- 2027-01-02 (mañana) · Jan: «¿te acuerdas de los hooks en rojo? sigue sus pautas, dame 5 reels». B350-B354 (`dias/2027-01-02/rojos5`). **Pauta que se ha seguido:**
+  - **Plantilla literal** de sus capturas rojas (`biblioteca/plantillas_ganchos.md`), palabra por palabra; `guiones.py` lo comprueba solo. Solo se usan «Hooks instantáneos», entre ellos la 10 (le gustó) y las 2, 3 y 6 (las de B140, B144 y B137, los 3 reels que le gustaron).
+  - **Hueco muy concreto y sin usar:** correr con resaca, ayuno intermitente, creatina, la carga de hidratos, a las 6 de la mañana. Ninguno en primera persona: no hay nada que Jan tenga que confirmar.
+  - **Formato natural** del 2 de enero (un plano, sin efectos). Novedad: **el hueco va en rojo con contorno blanco** (`*hueco*` en el estilo `ig`). El rojo con contorno negro se veía sucio sobre fondo claro.
+  - El de la resaca caduca: subirlo el primero.
+  - Datos que NO se han podido confirmar y no se usan: «la resaca baja el rendimiento un 11 %» y «el 20-30 % no responde a la creatina». El ayuno se trata desde el rendimiento, nunca como forma de adelgazar.
+  - Medir: gancho de plantilla (B350-B354) contra gancho libre (B340-B349), mismo formato.

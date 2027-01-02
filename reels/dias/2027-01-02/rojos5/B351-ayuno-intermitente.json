@@ -1,0 +1,47 @@
+{
+ "id": "B351-ayuno-intermitente",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/rojos5/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 1010,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+   "clip": "c043",
+   "a": 15.8,
+   "n": 12,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si estás haciendo\n*ayuno intermitente*,\nhaz esto en su lugar.",
+   "tam": 62,
+   "y": 1010,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Si estás haciendo\n*ayuno intermitente*,\nhaz esto en su lugar.",
+   "tam": 62,
+   "y": 1010,
+   "estilo": "ig",
+   "n": 7,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 18 (literal)",
+ "grupo": "ayuno intermitente",
+ "referencia": "Hooks instantáneos 18 (captura roja): «Si estás haciendo ___, haz esto en su lugar.»",
+ "gancho": "Si estás haciendo ayuno intermitente, haz esto en su lugar.",
+ "caption": "El ayuno intermitente no te hace más rápido. Ya lo han probado con corredores.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔬 Qué vieron\n• 23 corredores de medio fondo y fondo. 8 semanas comiendo en 8 horas. Corrían igual de eficientes que antes.\n• Otro grupo, 4 semanas. Mismo tiempo en 10 km.\nNo empeoraron. Tampoco mejoraron. Son estudios cortos y con poca gente.\n\n⚠️ El problema es otro\nSi entrenas 1 hora al día y pesas 65 kilos, necesitas entre 325 y 455 g de hidratos. Meterlos en 8 horas es difícil. Y casi siempre te quedas corto justo antes o después de entrenar.\n\n✅ Haz esto en su lugar\n1. Ayuna mientras duermes: cena a las 21:00, desayuna a las 8:00.\n2. Come entre 1 y 3 horas antes de lo duro.\n3. Come en la primera hora al acabar.\n4. Reparte la proteína en 4 tomas de unos 25 g.\n\n🍞 Cómo queda un día\n• 8:00 pan con dátiles y huevos\n• 14:00 arroz con pollo\n• 17:30 plátano y yogur\n• 19:00 entreno\n• 21:00 patata con pescado\n\n🤝 ¿Lo llevas bien y no quieres dejarlo?\nPon el entreno dentro de la ventana, no al final del ayuno. Y guarda las mañanas sin comer para rodajes suaves.\n\n🚫 No es para ti si…\nEstás embarazada, creciendo, tienes diabetes o has tenido problemas con la comida.\n\n💡 El detalle: el cuerpo no mira el reloj. Mira si llegas con gasolina.\n\n¿Lo has probado corriendo? ¿Qué tal te fue? 👇\n\n📚 Brady, 2021 · Tovar, 2021\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ayunointermitente #desayuno",
+ "fuente": "El Protocolo · 16:8 en corredores: Brady 2021, MSSE (pubmed 32796255), 23 corredores de medio fondo y fondo, 8 semanas, sin efecto en economía de carrera ni lactato. Tovar 2021, Nutrients (PMC8469445), corredores entrenados, 4 semanas, mismo tiempo en 10 km. Los dos vieron menos masa corporal o grasa: no usarlo como reclamo (Jan no habla de adelgazar). · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo."
+}

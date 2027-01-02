@@ -1,0 +1,47 @@
+{
+ "id": "B353-la-carga-de-hidratos-mal",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/rojos5/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 21.3,
+   "n": 11,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\nhaciendo *la carga de\nhidratos* mal (y ni\nsiquiera te das cuenta).",
+   "tam": 62,
+   "y": 420,
+   "estilo": "ig",
+   "n": 6
+  },
+  {
+   "t": "Probablemente estás\nhaciendo *la carga de\nhidratos* mal (y ni\nsiquiera te das cuenta).",
+   "tam": 62,
+   "y": 420,
+   "estilo": "ig",
+   "n": 5,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 6 (literal)",
+ "grupo": "carga",
+ "referencia": "Hooks instantáneos 6 (captura roja): «Probablemente estás haciendo ___ mal (y ni siquiera te das cuenta).»",
+ "gancho": "Probablemente estás haciendo la carga de hidratos mal (y ni siquiera te das cuenta).",
+ "caption": "Un plato de pasta la noche antes no es una carga. Son 73 g y te hacen falta unos 650.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🧮 La cuenta\nPara llenar el músculo en un día hacen falta cerca de 10 g de hidratos por kilo y descanso. Con 65 kilos, 650 g.\n\n❌ 4 fallos típicos\n1. Dejarlo todo para la cena. Acabas hinchado y a medias.\n2. Cargar de salsa, queso y aceite. Eso es grasa.\n3. Hacerlo con integral, legumbres y ensalada. Demasiada fibra para el día siguiente.\n4. Entrenar fuerte ese día. Vacías lo que metes.\n\n🍚 Un día de carga (65 kilos)\n• Desayuno: 4 rebanadas de pan blanco con miel y plátano → ~120 g\n• Media mañana: 5 tortitas de arroz con mermelada y zumo → ~90 g\n• Comida: 150 g de arroz en crudo y pan → ~145 g\n• Merienda: bocadillo de membrillo y plátano → ~95 g\n• Cena pronto: 150 g de pasta en crudo y pan → ~140 g\n• Durante el día: 1 litro de isotónica → ~60 g\nTotal: unos 650 g.\n\n🏃 ¿Sirve de algo?\nEn el maratón de Londres, quienes tomaron más de 7 g por kilo el día antes corrieron más rápido y aguantaron mejor el ritmo.\n\n🚦 ¿Cuándo toca?\nSolo si vas a competir más de 90 minutos. Para un 10K, come normal.\n\n⚖️ La báscula sube. Es agua que se guarda con los hidratos. Buena señal.\n\n💡 El detalle: ensáyalo antes de una tirada larga. El estómago también tiene que aprender.\n\n¿Qué cenas tú la noche antes? 👇\n\n📚 Bussau, 2002 · Atkinson, 2011\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #cargadehidratos",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Atkinson 2011, Int J Sports Med (doi 10.1055/s-0031-1273739): 257 corredores del maratón de Londres 2009; con más de 7 g/kg de hidratos el día antes corrieron más rápido y aguantaron mejor el ritmo. Observacional: no prueba causa. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

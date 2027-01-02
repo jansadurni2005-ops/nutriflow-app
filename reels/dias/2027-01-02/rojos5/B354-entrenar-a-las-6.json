@@ -1,0 +1,48 @@
+{
+ "id": "B354-entrenar-a-las-6",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/rojos5/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "fps_final": 24,
+ "estilo_texto": "ig",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 12.05,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en entrenar\n*a las 6 de la mañana*,\nnecesitas escuchar esto.",
+   "tam": 62,
+   "y": 420,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Si eres nuevo en entrenar\n*a las 6 de la mañana*,\nnecesitas escuchar esto.",
+   "tam": 62,
+   "y": 420,
+   "estilo": "ig",
+   "n": 4,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 2 (literal)",
+ "grupo": "madrugar",
+ "referencia": "Hooks instantáneos 2 (captura roja): «Si eres nuevo en ___, necesitas escuchar esto.»",
+ "gancho": "Si eres nuevo en entrenar a las 6 de la mañana, necesitas escuchar esto.",
+ "caption": "Entrenar a las 6 se gana la noche antes. En la cena.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🌙 La noche antes\nMientras duermes, el hígado gasta cerca del 40 % de su reserva. El músculo no. Si cenas bien, sales con las piernas llenas.\n• 100 g de arroz o pasta en crudo, o 2 patatas → 55-75 g de hidratos\n• Pescado, pollo o huevos\n• Poca fibra y poca grasa, para no acostarte pesado\nCena pronto. No cenes menos.\n\n⏰ 5:45. ¿Qué tomo?\n• Rodaje suave de menos de 1 hora: agua y sales. Con café, si te sienta bien.\n• Series o cuestas: 1 plátano o 2 dátiles → 25-36 g\n• Más de 1 hora: lo mismo, y un gel o 2 dátiles a los 30 minutos.\n\n🤢 ¿No te entra nada?\nEmpieza con medio plátano una semana. Después, uno entero. El estómago se acostumbra.\n\n🍳 Al volver (con 65 kilos)\n• 2 tostadas con miel y 1 plátano → ~75 g de hidratos\n• 3 huevos, o yogur griego con leche → ~20 g de proteína\nSi vas directo al trabajo, llévalo hecho: bocadillo, fruta y yogur para beber.\n\n☕ Ojo con el café\nSi entrenas a las 6, el último café, antes de comer. Lo que más te va a faltar es sueño.\n\n💡 El detalle: no necesitas desayunar a las 4. Necesitas cenar bien a las 8.\n\nEtiqueta a quien entrena contigo cuando aún es de noche 👇\n\n📚 ACSM, 2016 · Aird, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #madrugar #entrenarpronto",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): sin glucógeno baja el ritmo y sube la sensación de esfuerzo; 0,4-0,8 l/h como orientación de bebida."
+}
