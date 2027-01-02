@@ -1,0 +1,162 @@
+{
+ "id": "B232-cuadricula-1-hora-antes",
+ "orden": 1,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer 1 hora antes de correr (y qué evitar)",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).",
+ "escenas": [
+  {
+   "n": 18,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 4.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 3,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 0.6,
+     "v": 1,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0,
+     "v": 0.77,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Qué comer\n1 hora antes de correr\n(y qué evitar)",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 72
+  },
+  {
+   "ini": 6,
+   "fin": 18,
+   "ico": "si",
+   "x": 335,
+   "y": 715,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 18,
+   "t": "Pan con miel",
+   "x": 335,
+   "y": 850,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 8,
+   "fin": 18,
+   "ico": "si",
+   "x": 745,
+   "y": 715,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 18,
+   "t": "Tortitas\ny dátiles",
+   "x": 745,
+   "y": 850,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 10,
+   "fin": 18,
+   "ico": "no",
+   "x": 335,
+   "y": 1205,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 18,
+   "t": "Huevos fritos",
+   "x": 335,
+   "y": 1070,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 12,
+   "fin": 18,
+   "ico": "no",
+   "x": 745,
+   "y": 1205,
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 12,
+   "fin": 18,
+   "t": "Ñoquis\ncon carne",
+   "x": 745,
+   "y": 1070,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 14,
+   "fin": 18,
+   "t": "lee la descripción",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 50
+  }
+ ],
+ "caption": "A 60 minutos de salir, a tu estómago solo le va bien una cosa: hidratos fáciles.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n✅ Qué sí\n• Pan con miel: 60 g de pan y 2 cucharadas. Unos 64 g de hidratos.\n• 4 tortitas de arroz y 2 dátiles. Otros 64 g.\nCon 65 kilos es 1 g de hidratos por kilo, justo lo que buscas a esa hora.\n\n❌ Qué evitar (ahora, no siempre)\n• Huevos fritos: 3 llevan unos 20 g de grasa. La grasa frena el estómago.\n• Ñoquis con carne: tienen hidratos, sí, pero también grasa y mucha cantidad. Es un platazo para 3 horas antes.\n\n🔎 Truco para decidir sin mirar etiquetas\n1. ¿Brilla de grasa?\n2. ¿Es integral o lleva muchas semillas?\n3. ¿Llena el plato entero?\nCon un solo sí, déjalo para después de correr.\n\n⏱ ¿Y si queda menos?\n• 30 minutos: la mitad de la ración.\n• 15 minutos: un dátil y un sorbo de agua.\n\n🏃 Cuándo te lo puedes saltar\nRodaje suave de 40 minutos y comiste hace tres horas. Sal tranquilo.\n\n💡 El detalle: si nunca comes antes de correr, no estrenes la ración entera en un día de series. Empieza con media tostada en un rodaje suave y sube poco a poco. El estómago también se acostumbra.\n\n¿Qué tomas tú una hora antes? 👇\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #antesdecorrer"
+}

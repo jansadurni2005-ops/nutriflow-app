@@ -1,0 +1,28 @@
+{
+ "id": "B338-lo-que-sudas-en-un-maraton",
+ "orden": 9,
+ "gancho": "Lo que sudas en un maratón",
+ "clip": "c010 (pista de noche)",
+ "dur": 6.1,
+ "idea": "Ocho botellas gigantes de sudor caen alrededor de Jan, medio litro cada una.",
+ "textos": [
+  [
+   "0 s",
+   "Lo que sudas en un maratón + contador de litros"
+  ],
+  [
+   "4,1 s",
+   "4 litros en 4 horas"
+  ],
+  [
+   "4,1 s",
+   "¿Y tú? Pésate antes y después de correr"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Lo que sudas en un maratón: 8 botellas. Y casi nadie sabe cuáles son las suyas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n💦 De dónde salen las 8\nSudando 1 litro por hora durante 4 horas, son 4 litros: 8 botellas de medio. Según el calor, el ritmo y tu cuerpo, puede ser la mitad o el doble.\n\n⚖️ Tu número en 1 hora\n1. Haz pis y pésate sin ropa.\n2. Corre 1 hora a ritmo de carrera.\n3. Sécate y vuelve a pesarte.\n4. Kilos perdidos + litros bebidos = lo que sudas por hora.\nEjemplo: 0,8 kilos y 0,3 litros → 1,1 litros.\n\n🚰 Cuánto beber\nNo hace falta reponerlo todo. La idea es no perder más de un 2-3 % de tu peso. Con 65 kilos, entre 1,3 y 2 kilos.\n\n🧂 La sal también se va\nDe 420 a 1.630 mg de sodio por litro: 4 veces de diferencia entre personas. ¿Camiseta con cercos blancos? Eres de los salados.\n\n⚠️ Pasarse es peor\nBeber mucho más de lo que sudas puede ser grave: baja el sodio en sangre. Si acabas pesando más que al salir, has bebido de más.\n\n📅 Repítelo\nEn verano y en invierno. Con 10 grados más, el número cambia.\n\n❌ El error típico\nBeber «lo que te dijeron». Tu amigo suda el doble o la mitad.\n\n💡 El detalle: la camiseta escurrida no mide nada. La báscula, sí.\n\n¿Cuántas botellas pierdes tú? 👇\n\n📚 Baker, 2016 · Consenso de hiponatremia, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratacion #sudor",
+ "fuente": "El Protocolo · Pérdidas habituales de ~0,5-1,9 l/h según intensidad y calor; ejemplo de 1 l/h en 4 h de maratón (revisiones PMC5634236 y PMC6682880). Baker 2017 (PMC5371639): la forma más sencilla y precisa de medirlo es el cambio de peso. · Baker 2016, J Sports Sci (pubmed 26070030): 506 deportistas, media 35,9 mmol/l de sodio en sudor (~825 mg/l), de 18,2 a 70,8 (~420-1.630 mg/l). · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal."
+}

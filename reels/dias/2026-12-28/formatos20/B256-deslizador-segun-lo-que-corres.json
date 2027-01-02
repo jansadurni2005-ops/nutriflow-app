@@ -1,0 +1,270 @@
+{
+ "id": "B256-deslizador-segun-lo-que-corres",
+ "orden": 9,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Cuánto comer según lo que corres:",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 4.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 5.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "hasta": 1.2
+    },
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0,
+     "v": 0.3,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true,
+   "dv": 1
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 4.3,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0.6,
+     "v": 0.3,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "hasta": 1.2
+    }
+   ],
+   "desliza": true,
+   "dv": 0
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 5.3,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "hasta": 1.2
+    },
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 14,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true,
+   "dv": 1
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0.4,
+     "v": 0.8,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 16.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ],
+     "hasta": 1.2
+    }
+   ],
+   "desliza": true,
+   "dv": 0
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 21,
+   "t": "Cuánto comer según\nlo que corres:",
+   "x": 540,
+   "y": 335,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 76
+  },
+  {
+   "ini": 3,
+   "fin": 8.1,
+   "t": "40 minutos suaves:\nnada",
+   "x": 540,
+   "y": 1185,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "lado": "D"
+  },
+  {
+   "ini": 7,
+   "fin": 12.1,
+   "t": "1 hora fuerte:\n4 tortitas y 2 dátiles",
+   "x": 540,
+   "y": 1185,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "lado": "I"
+  },
+  {
+   "ini": 11,
+   "fin": 16.1,
+   "t": "2 horas:\npan, plátano y miel",
+   "x": 540,
+   "y": 1185,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "lado": "D"
+  },
+  {
+   "ini": 15,
+   "fin": 21,
+   "t": "maratón:\n2 días de carga",
+   "x": 540,
+   "y": 1160,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "lado": "I",
+   "cta": "lee la descripción"
+  }
+ ],
+ "linea": [
+  [
+   0,
+   1
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   4.1,
+   0
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   8.1,
+   1
+  ],
+  [
+   11,
+   1
+  ],
+  [
+   12.1,
+   0
+  ],
+  [
+   15,
+   0
+  ],
+  [
+   16.1,
+   1
+  ]
+ ],
+ "ver_linea": [
+  [
+   3,
+   4.1
+  ],
+  [
+   7,
+   8.1
+  ],
+  [
+   11,
+   12.1
+  ],
+  [
+   15,
+   16.1
+  ]
+ ],
+ "y_linea": 900,
+ "caption": "Comer lo mismo para 40 minutos que para 2 horas es pasarte un día y quedarte corto el otro.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n📏 Tu tabla (con 65 kilos)\n\n🟢 40 minutos suaves\nNada especial. Si comiste hace 3 o 4 horas, sal. Agua y listo.\n\n🟡 1 hora fuerte\n4 tortitas y 2 dátiles, una hora antes: 64 g de hidratos.\n\n🟠 2 horas\n60 g de pan, plátano y miel, dos o tres horas antes: 72 g. Y durante, 30-60 g por hora desde el minuto 30.\n\n🔴 Maratón\nDos días de carga: 8-10 g por kilo al día, unos 520-650 g. El desayuno solo termina el trabajo.\n\n⚖️ ¿Pesas otra cosa?\nUna hora antes, cuenta 1 g de hidratos por kilo:\n• 55 kilos → 55 g\n• 75 kilos → 75 g\n\n🧠 Por qué manda la duración\nTu depósito aguanta unos 90-120 minutos a ritmo alto. Si vas a gastar un trozo pequeño, no hay nada que rellenar. Si lo vas a vaciar, sales lleno y repones por el camino.\n\n❌ Los dos fallos de siempre\n• Gel y barrita para un rodaje de 40 minutos.\n• Un café para una tirada de dos horas.\n\n💡 El detalle: suave y fuerte no gastan lo mismo. Si tus 40 minutos son series, súbete al escalón de «1 hora fuerte».\n\n¿Qué te toca mañana? Dímelo y te digo escalón 👇\n\n📚 Bussau, 2002 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #nutriciondeportiva"
+}

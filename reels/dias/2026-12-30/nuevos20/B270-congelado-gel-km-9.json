@@ -1,0 +1,140 @@
+{
+ "id": "B270-congelado-gel-km-9",
+ "orden": 9,
+ "formato": "Imagen congelada",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Km 9 de un 10K. ¿Este gel te sirve?",
+ "fuente": "El Protocolo · Carter, Jeukendrup y Jones 2004 (pubmed 15570147): enjuague con hidratos, +2,9 % en ~1 h de contrarreloj en bici; se repite durante toda la prueba. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c061",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+     "a": 14.35,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "paneles": [
+    {
+     "clip": "c061",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+     "a": 15.6,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c061",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+     "a": 15.6,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Km 9 de un 10K.\n¿Este gel te sirve?",
+   "x": 540,
+   "y": 390,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78
+  },
+  {
+   "ini": 5,
+   "fin": 15,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 6,
+   "fin": 15,
+   "flecha": [
+    655,
+    1090,
+    560,
+    1210
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 6.5,
+   "fin": 15,
+   "t": "En las piernas:\nno llega a tiempo",
+   "x": 540,
+   "y": 1265,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 62,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 15,
+   "flecha": [
+    690,
+    830,
+    600,
+    640
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 10.5,
+   "fin": 15,
+   "t": "En la cabeza:\nsí, y al momento",
+   "x": 540,
+   "y": 540,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "pop": 1
+  },
+  {
+   "ini": 15,
+   "fin": 19,
+   "t": "Enjuágate y sigue.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "En el km 9 de un 10K, el gel ya no llega a tus piernas. A tu cabeza, sí.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏳ Por qué no llega\nTiene que pasar por el estómago, el intestino y la sangre. Te quedan unos 5 minutos. Cuando esté listo, tú estarás en el avituallamiento.\n\n🧠 Por qué algo notas\nLa boca detecta los hidratos y avisa al cerebro de que viene energía. En un estudio con ciclistas, enjuagarse con una bebida con hidratos y escupirla mejoró casi un 3 % una contrarreloj de 1 hora. Sin tragar nada.\n\n👅 Cómo se hace\n• Un trago de isotónica.\n• 5-10 segundos en la boca.\n• Traga o escupe, como prefieras.\n\n⚠️ Sin vender humo\nEn el estudio lo repitieron durante toda la hora. En el último kilómetro espera un empujón pequeño, no un milagro.\n\n📏 ¿Cuándo sí necesitas un gel?\n• 5K y 10K → no, si has comido bien.\n• 10K de más de 1 hora → opcional, en el minuto 30.\n• Media → sí. El primero, en el minuto 30.\n• Maratón → uno cada 30 minutos.\n\n🍞 Lo que sí decide tu 10K\n• La cena de la noche antes, con hidratos.\n• El desayuno, 3 horas antes.\n• Un café, si ya lo tomas siempre.\n\n💡 El detalle: el gel de tu bolsillo te rinde más el domingo que viene, en la tirada larga, entrenando el estómago.\n\n¿Tú llevas gel en un 10K? 👇\n\n📚 Carter, 2004\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #10k #gel"
+}

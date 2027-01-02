@@ -1,0 +1,58 @@
+{
+ "id": "B12-la-salida-empieza-en-el-plato",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/u4839.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 6.6,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "raw": "/tmp/claude-0/s/068651428803/scratchpad/raw/propios/IMG_4839.mp4"
+  }
+ ],
+ "textos": [
+  {
+   "text": "Esta salida no empieza\nen los tacos.\n¿Dónde empieza?",
+   "at": 0,
+   "until": 4.0,
+   "font": "serif",
+   "size": 62,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840
+  },
+  {
+   "text": "Empieza en tu *plato*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "serif",
+   "size": 66,
+   "weight": 700,
+   "y": 400,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "Esta salida no empieza en los tacos. ¿Dónde empieza? En tu plato.",
+ "tipo_gancho": "negación + pregunta + respuesta corta",
+ "estilo": "clip propio (salida de tacos) · serif blanca",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLa velocidad se entrena en la pista… y se prepara en la cocina.\nSi llegas a una sesión de velocidad con el depósito vacío, no hay técnica que lo arregle.\nCome hidrato de carbono en las horas previas y llega con energía para que cada salida cuente.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

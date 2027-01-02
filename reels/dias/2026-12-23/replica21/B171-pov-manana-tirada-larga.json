@@ -1,0 +1,56 @@
+{
+ "id": "B171-pov-manana-tirada-larga",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+   "clip": "c092",
+   "a": 1.1,
+   "n": 12,
+   "v": 1.25,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 19.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "POV: mañana toca\ntirada larga",
+   "tam": 60,
+   "n": 12,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«POV: runners when it's time to carb load for a weekend long run» · 148 mil visitas (los POV son de lo que más se mueve en running)",
+ "gancho": "POV: mañana toca tirada larga",
+ "caption": "Cargar hidratos no va de una cena gigante. Son sumas pequeñas durante todo el día.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 Cuánto\nEl día antes de una tirada larga, 6-8 g de hidratos por kilo. Con 65 kilos: 390-520 g.\n\n➕ Sumas fáciles (gramos de hidratos)\n• 2 tortitas de arroz: 15\n• 1 cucharada de miel: 17\n• 1 vaso de zumo: 20\n• 1 plátano: 25\n• 2 rebanadas de pan (60 g): 30\n• 2 dátiles grandes: 35\nUna de cada, repartidas en el día, son unos 140 g extra sin tocar tus platos.\n\n🧠 Por qué repartir gana\n• Mucho volumen de golpe te deja pesado y durmiendo mal.\n• En 4-5 tomas pequeñas entra más sin darte cuenta.\n• La tortita de arroz es la reina de esto: hidratos sin apenas fibra ni grasa. Llena poco y suma.\n\n✅ Las otras tres reglas del día\n• Menos fibra y menos grasa que un día normal.\n• Bebe a sorbos, no dos litros por la noche.\n• Cena conocida, normal y pronto.\n\n💡 Dos detalles\n• Si mañana la báscula sube, es agua: cada gramo de hidrato se guarda con 3-4. Vas a usarla.\n• ¿Tirada de una hora suave? No hace falta nada de esto. Come normal.\n\nMándaselo a quien corre contigo mañana 🏃\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

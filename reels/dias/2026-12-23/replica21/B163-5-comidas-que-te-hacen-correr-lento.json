@@ -1,0 +1,68 @@
+{
+ "id": "B163-5-comidas-que-te-hacen-correr-lento",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "errores",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 7.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+   "clip": "c026",
+   "a": 1.9,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 0.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "5 COMIDAS\nQUE TE HACEN\nCORRER LENTO",
+   "tam": 68,
+   "n": 8,
+   "y": 480,
+   "estilo": "errores"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas · y «7 Things Killing Your Speed» (892 mil)",
+ "gancho": "5 COMIDAS QUE TE HACEN CORRER LENTO",
+ "caption": "Ninguna de estas 5 comidas es mala. Justo antes de correr, todas te frenan.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n1️⃣ Fritos y embutido graso. La grasa es lo que más tarda en salir del estómago.\n2️⃣ Legumbres. Su fibra fermenta y da gases, justo cuando más se te mueve el intestino.\n3️⃣ Ensalada grande. Mucho volumen, mucha fibra y casi nada de energía.\n4️⃣ Queso curado, nata y salsas. Con poca cantidad ya es mucha grasa.\n5️⃣ Picante. Puede dar ardor, y corriendo se nota el doble.\n\n🧠 Qué pasa dentro\nAl correr, la sangre se va a las piernas y al intestino le llega menos. Lo que está a medio digerir se queda ahí, botando contigo. Entre el 30 y el 50 % de los deportistas de resistencia tiene molestias de este tipo.\n\n🔁 Cámbialas por\n• Frito → a la plancha o al horno.\n• Legumbre → arroz, pasta o patata.\n• Ensalada → un poco de verdura cocida.\n• Queso curado → pavo o huevo cocido.\n• Salsa de nata → tomate.\n\n⏱ ¿Y cuándo sí? Después de entrenar, o el día que descansas. Las legumbres y la verdura te hacen falta: solo cambia la hora.\n\n💡 Encuentra TU culpable\nUna semana, tres notas en el móvil: qué comiste, cuántas horas antes y cómo fue el estómago (del 1 al 5). Suele ser uno o dos alimentos, no diez.\n\n¿Cuál te la ha jugado a ti?\n\n📚 de Oliveira y col., Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

@@ -1,0 +1,146 @@
+{
+ "id": "E11-los-3-pasos",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 162.7,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    620,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 30.6,
+   "n": 2,
+   "v": 1,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 64.7,
+   "n": 2,
+   "v": 1,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 91.8,
+   "n": 4,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 660,
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 129.3,
+   "n": 4,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.2,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 77,
+   "t": "Los *3 pasos*\ncon los que gané\neste 1000:"
+  },
+  {
+   "n": 4,
+   "lista": [
+    "Esconderme",
+    "Atacar",
+    "No mirar atrás"
+   ],
+   "vis": 1,
+   "tam": 64,
+   "y": 640,
+   "pill": "3 PASOS"
+  },
+  {
+   "n": 4,
+   "lista": [
+    "Esconderme",
+    "Atacar",
+    "No mirar atrás"
+   ],
+   "vis": 2,
+   "tam": 64,
+   "y": 640,
+   "pill": "3 PASOS"
+  },
+  {
+   "n": 4,
+   "lista": [
+    "Esconderme",
+    "Atacar",
+    "No mirar atrás"
+   ],
+   "vis": 3,
+   "tam": 64,
+   "y": 640,
+   "pill": "3 PASOS"
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Esconderme",
+    "Atacar",
+    "No mirar atrás"
+   ],
+   "vis": 3,
+   "tam": 64,
+   "y": 640,
+   "pill": "3 PASOS",
+   "cta": "guárdalo y comenta PROTOCOLO",
+   "sigue": 1
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 2,
+ "plantilla": "Principiantes 3",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLos 3 pasos:\n1. Esconderme: dos vueltas segundo, gastando lo mínimo.\n2. Atacar: cambio de ritmo en la tercera, de golpe.\n3. No mirar atrás: a partir de ahí, solo mi ritmo.\n\nY el paso 0, el que no se ve: llegar bien comido y descansado.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

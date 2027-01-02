@@ -1,0 +1,218 @@
+{
+ "id": "B283-lo-que-no-sale-en-strava",
+ "orden": 13,
+ "formato": "Lo que no se ve",
+ "referencia": "«\"you got lucky\" the luck:» · 8,2 M de visitas con 2.000 seguidores",
+ "gancho": "Lo que sale en tu Strava. Lo que no sale.",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c061",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+     "a": 20.9,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 5.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 34.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c091",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+     "a": 1.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c094",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mLoKuD0p1esWmFh4wFIV-GfHPC4UHb5e__IMG_1176.MOV",
+     "a": 1.5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c060",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+     "a": 1.5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 14,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Lo que sale\nen tu Strava:",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 5,
+   "fin": 15,
+   "t": "Lo que no sale:",
+   "x": 540,
+   "y": 1140,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 54
+  },
+  {
+   "ini": 5,
+   "fin": 7,
+   "t": "la cena de ayer",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 9,
+   "t": "el pan de las 7:30",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 9,
+   "fin": 11,
+   "t": "el café de antes",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 11,
+   "fin": 13,
+   "t": "todo el sudor",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 13,
+   "fin": 15,
+   "t": "el bol de después",
+   "x": 540,
+   "y": 1250,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78,
+   "pop": 1
+  },
+  {
+   "ini": 15,
+   "fin": 20,
+   "t": "Mismos km.\nDistinto plato.",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Strava apunta el ritmo. Lo que cenaste ayer no lo apunta nadie, y también explica ese ritmo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧾 Lo que falta en tu Strava\n• La cena de ayer → rellena el músculo.\n• El pan de las 7:30 → rellena el hígado, que de noche gasta cerca del 40 %.\n• El café de antes → ayuda, si no va solo.\n• El sudor → pésate antes y después. Cada kilo menos es cerca de 1 litro.\n• El bol de después → 20-40 g de proteína e hidratos.\n\n📓 Hazlo tú: 4 líneas en la descripción de la actividad\n1. Qué cené.\n2. Qué comí antes, y cuánto rato antes.\n3. Qué tomé corriendo, y en qué minuto.\n4. Cómo acabé, del 1 al 10.\nDiez entrenos y ves el patrón: tus mejores días suelen parecerse en la mesa.\n\n🧮 Así se vería (ejemplo)\n• Día A: ensalada, café solo, 16 km. Nota: 5.\n• Día B: arroz con pollo, pan con miel 1 hora antes, 2 geles, 16 km. Nota: 8.\nEl entreno es el mismo. Cambia lo que llevabas dentro.\n\n💧 Con el sudor\nSi pierdes más de un 2 % de tu peso, en la siguiente bebe un poco más. Con 65 kilos son 1,3 kilos. Si llegas pesando más que al salir, has bebido de más.\n\n💡 El detalle: las calorías que marca el reloj son una estimación. No comas para cuadrarlas. Come para llegar bien al siguiente entreno.\n\n¿Qué pondría hoy tu Strava en «cena de ayer»? 👇\n\n📚 Consenso de hiponatremia, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #strava #diariorunner"
+}

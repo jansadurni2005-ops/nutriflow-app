@@ -1,0 +1,44 @@
+{
+ "id": "V02a-arroz-para-desayunar",
+ "formato": "clip_voz",
+ "fuente": "IMG_5063.mov (clip de Jan, 8,1 s, voz en directo)",
+ "hdr": true,
+ "locucion": "Una de las mejores opciones que puedes escoger antes de competir: crema de arroz con miel, con fruta y canela.",
+ "tramos": [
+  [
+   5.33,
+   7.76
+  ],
+  [
+   2.665,
+   3.905
+  ],
+  [
+   4.064,
+   5.28
+  ]
+ ],
+ "enfasis": {
+  "mejores": 1,
+  "arroz": 1
+ },
+ "capStyle": "ig",
+ "capY": 1270,
+ "musica": "Opcional: instrumental suave en tendencia al 10-15 % para que mande la voz (en IG: Añadir audio → Tendencias).",
+ "gancho": "¿Arroz para desayunar antes de competir?",
+ "tipo_gancho": "curiosidad: alimento inesperado (arroz en el desayuno)",
+ "estilo": "clip con voz HDR · frase gancho abierta primero (voz reordenada) · subtítulos aesthetic (minúscula + cursiva serif)",
+ "textos": [
+  {
+   "text": "¿*Arroz* para desayunar\nantes de competir?",
+   "at": 0,
+   "until": 99,
+   "font": "sans",
+   "weight": 700,
+   "size": 70,
+   "y": 340,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSí, arroz para desayunar antes de competir.\nCrema de arroz con miel, fruta y canela: hidrato de carbono fácil de digerir para llegar con energía y sin sentirte pesado.\n\nRegla de oro: pruébalo antes en un entrenamiento. El día de la carrera no se estrena nada.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

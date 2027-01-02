@@ -1,0 +1,159 @@
+{
+ "id": "B303-notificaciones-despues-tirada",
+ "orden": 27,
+ "formato": "Notificaciones",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Si tu móvil supiera de nutrición: después de la tirada larga",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal. · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes.",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c094",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mLoKuD0p1esWmFh4wFIV-GfHPC4UHb5e__IMG_1176.MOV",
+     "a": 0.75,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 6.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c071",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+     "a": 8.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c101",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1rMCRQhM76LuYorqPn8BoIY8XYVKX8UAO__IMG_3420.MOV",
+     "a": 4.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Después de tu\ntirada larga:",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 16,
+   "fin": 21,
+   "t": "Recuperar son 4 comidas,\nno 1 batido.",
+   "x": 540,
+   "y": 1200,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "cta": "lee la descripción"
+  }
+ ],
+ "notis": {
+  "y": 262,
+  "fin": 16,
+  "max": 2,
+  "reloj": 1,
+  "items": [
+   [
+    0,
+    "💧",
+    "#0A4FC4",
+    "Bebe",
+    "Agua y algo salado.",
+    "12:05"
+   ],
+   [
+    4,
+    "🍳",
+    "#8A6A00",
+    "Come",
+    "Huevos, pan y plátano.",
+    "12:30"
+   ],
+   [
+    8,
+    "🍓",
+    "#A3104F",
+    "Merienda",
+    "Bol de fruta y granola.",
+    "17:00"
+   ],
+   [
+    12,
+    "🍗",
+    "#7A4A00",
+    "Cena",
+    "Pollo y ñoquis. Hoy sí.",
+    "21:00"
+   ]
+  ]
+ },
+ "caption": "Recuperar de una tirada larga no es 1 batido. Son 4 comidas, y aquí tienes un día entero.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n💧 12:05 · Bebe\nAgua y algo salado. Pésate antes y después: cada kilo menos es cerca de 1 litro. Reponlo poco a poco, no de golpe.\n\n🍳 12:30 · Come\n3 huevos, 2 rebanadas grandes de pan y 1 plátano: 85 g de hidratos y unos 27 g de proteína.\n\n🍓 17:00 · Merienda\nBol de yogur o leche, fruta y granola. Suma hidratos y otros 15-20 g de proteína.\n\n🍗 21:00 · Cena\nPollo y ñoquis. Unos 80 g de hidratos y 30 g de proteína. Hoy sí toca repetir.\n\n🧮 El total del día (65 kg)\n• Hidratos: 6-8 g por kilo si mañana entrenas. Son 390-520 g.\n• Proteína: 1,6-2,2 g por kilo. Son 105-145 g, en 4 tomas.\n\n🔬 Por qué repartir\nEn un estudio pequeño, la misma proteína repartida en 3 comidas dio cerca de un 25 % más de síntesis muscular que casi toda en la cena.\n\n😴 ¿Mañana descansas?\nEntonces no hay prisa. Come con hambre y sin saltarte ninguna. En 24 horas lo rellenas casi igual.\n\n💡 El detalle: el hambre de verdad suele llegar por la tarde, no al acabar. Si a las 17:00 no tienes nada preparado, acabas picando lo que haya.\n\n¿Cuántas comidas haces tú el día de la tirada larga? 👇\n\n📚 Mamerow, 2014 · Burke, 2004\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga #recuperacion"
+}

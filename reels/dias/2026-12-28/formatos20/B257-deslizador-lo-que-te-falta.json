@@ -1,0 +1,118 @@
+{
+ "id": "B257-deslizador-lo-que-te-falta",
+ "orden": 13,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Lo que crees que te falta / lo que te falta",
+ "fuente": "El Protocolo · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento. · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio.",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c037",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+     "a": 18.7,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0.4,
+     "v": 0.72,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true,
+   "dv": 1
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 12,
+   "t": "Lo que crees\nque te falta",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "lado": "I"
+  },
+  {
+   "ini": 0,
+   "fin": 12,
+   "t": "Lo que\nte falta",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "lado": "D"
+  },
+  {
+   "ini": 12.2,
+   "fin": 17,
+   "t": "Cenar hidratos.",
+   "x": 540,
+   "y": 1200,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "linea": [
+  [
+   0,
+   0.9
+  ],
+  [
+   1.5,
+   0.97
+  ],
+  [
+   3,
+   0.9
+  ],
+  [
+   5,
+   0.06
+  ],
+  [
+   7,
+   0.06
+  ],
+  [
+   9,
+   0.94
+  ],
+  [
+   10.3,
+   0.94
+  ],
+  [
+   12,
+   0
+  ]
+ ],
+ "y_linea": 900,
+ "ver_linea": [
+  [
+   0,
+   12
+  ]
+ ],
+ "caption": "¿Entrenas más que nunca y vas igual? Antes de sumar otro día, mira qué estás cenando.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔍 Señales de que falta comida, no entreno\n• Las series no salen y antes sí.\n• Duermes mal y te levantas cansado.\n• Te lesionas o te resfrías cada dos por tres.\n• De noche arrasas con la despensa.\n• Si tienes la regla: se retrasa o desaparece.\n\n🔢 La cuenta que casi nadie hace\nCada 10 km de más a la semana gastan unas 650 kcal con 65 kilos. Si subiste de 30 a 50 km y comes igual, ese hueco lo pagan tu descanso y tus músculos.\n\n🍽 Una cena que entrena contigo\n• 90 g de pasta o arroz en crudo, o un buen plato de ñoquis\n• 120 g de carne o pollo, 130 g de pescado o 4 huevos\n• Verdura cocinada y un chorro de aceite\n• Fruta o yogur\n\n🧪 Prueba de 14 días\n1. No subas ni un kilómetro.\n2. Añade hidratos a la cena los días de entreno.\n3. Apunta cada mañana sueño y ganas, del 1 al 10.\nSi la nota sube, ya sabes qué faltaba.\n\n⚠️ Y si no mejora\nCansancio de meses, lesiones repetidas o sin regla: consulta con un profesional. Comer de menos hay que descartarlo antes de hablar de sobreentrenamiento.\n\n💡 El detalle: entrenar no te hace mejor. Te hace mejor recuperarte de lo que entrenas. Y eso empieza en el plato.\n\n¿Qué cenaste ayer? Cuéntamelo sin filtros 👇\n\n📚 Consenso del COI, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "B298-ranking-una-hora-antes",
+ "orden": 7,
+ "formato": "Ranking",
+ "referencia": "«Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr»",
+ "gancho": "Ranking: qué comer 1 hora antes de correr",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja.",
+ "escenas": [
+  {
+   "n": 7,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 3.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c017",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+     "a": 0.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c042",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LC9xRSrHAB-yJB-PcjA0FYs5AQNvZ9Q1__IMG_8429.MOV",
+     "a": 3.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 18,
+   "t": "1 hora antes de correr",
+   "x": 540,
+   "y": 304,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "¿Qué cambiarías?",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "tier": {
+  "y": 362,
+  "fin": 18,
+  "filas": [
+   [
+    "S",
+    10.5,
+    "pan blanco con miel"
+   ],
+   [
+    "A",
+    8,
+    "plátano y tortitas"
+   ],
+   [
+    "B",
+    5.5,
+    "avena"
+   ],
+   [
+    "C",
+    3,
+    "huevos con aguacate"
+   ],
+   [
+    "D",
+    0.5,
+    "nada"
+   ]
+  ]
+ },
+ "caption": "Ranking de lo que comes 1 hora antes de correr. Los huevos con aguacate no salen bien parados.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🟥 S · Pan blanco con miel\n60 g de pan y 1 cucharada de miel son 47 g de hidratos, casi sin grasa ni fibra. Sale rápido del estómago.\n\n🟧 A · Plátano y tortitas\n1 plátano y 3 tortitas de arroz son 46 g. Igual de bueno, algo más de fibra.\n\n🟨 B · Avena\nBuenos hidratos, pero lleva fibra y absorbe agua. Con 2-3 horas de margen sube a la S. Con 1 hora, media ración.\n\n🟩 C · Huevos con aguacate\nMucha grasa y casi nada de hidratos. Desayuno muy bueno para después o para el día de descanso.\n\n⬛ D · Nada\nPara un rodaje suave de 40 minutos, sin problema. Para series o más de 1 hora, sales con el hígado a medias: de noche gasta cerca del 40 %.\n\n⏱ El ranking cambia con el reloj\n• 3-4 horas antes: la avena y el plato completo ganan.\n• 1 hora: gana el pan con miel.\n• 30 minutos: 1 plátano.\n• 10 minutos: 1 dátil.\n\n🧮 Tu cantidad\n1 hora antes, 1 g de hidratos por kilo. Con 65 kilos: pan con miel y 1 dátil.\n\n💡 El detalle: ¿avena sí o sí? Prueba copos finos, con más líquido y la mitad de cantidad. Cuanto más fino, menos trabajo para tu estómago.\n\n¿Qué cambiarías de sitio? Defiéndelo 👇\n\n📚 de Oliveira, 2014 · Aird, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ranking #tierlist"
+}

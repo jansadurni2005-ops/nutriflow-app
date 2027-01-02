@@ -1,0 +1,209 @@
+{
+ "id": "B305-palabras-estas-vacio",
+ "orden": 22,
+ "formato": "Palabra a palabra",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "No estás cansado. Estás vacío. Y el café no llena.",
+ "fuente": "El Protocolo · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c037",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+     "a": 18.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 1.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c090",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+     "a": 17.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c009",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+     "a": 0.0,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c091",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+     "a": 1.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c091",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+     "a": 7.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 5.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 1,
+   "t": "No estás",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 160,
+   "pop": 1
+  },
+  {
+   "ini": 1,
+   "fin": 3,
+   "t": "<i>cansado.</i>",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 3,
+   "fin": 4,
+   "t": "Estás",
+   "x": 540,
+   "y": 1265,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 160,
+   "pop": 1
+  },
+  {
+   "ini": 4,
+   "fin": 7,
+   "t": "<i>vacío.</i>",
+   "x": 540,
+   "y": 1040,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 200,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 8,
+   "t": "Y el café",
+   "x": 540,
+   "y": 1280,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 10,
+   "t": "no <i>llena.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 15,
+   "t": "Pan, plátano y miel.\nEso sí llena.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "No siempre estás cansado. A veces estás vacío, y se arregla con pan, no con otro café.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔍 ¿Cansado o vacío?\nVacío:\n• Empiezas bien y te caes de golpe.\n• Te irritas y te cuesta concentrarte.\n• Comes algo y en 20-30 minutos vuelves a ser persona.\nCansado:\n• Vas pesado desde el primer minuto.\n• Comer no lo cambia.\n• Llevas días durmiendo mal o entrenando mucho.\n\n☕ Por qué el café no llena\nLa cafeína hace que notes menos el esfuerzo. No añade ni un gramo de hidratos. Es subir el volumen con la batería al 5 %.\n\n🥖 Lo que sí llena\nPan, plátano y miel: 60 g de pan, 1 plátano y 1 cucharada son 72 g de hidratos. 1 hora antes y listo.\nCon 30 minutos: solo el plátano. Con 10: 1 dátil.\n\n🕐 Los tres momentos en los que te vacías\n1. Por la mañana, sin desayunar.\n2. A las 19:00, con la comida a las 14:00 y sin merienda.\n3. Pasados los 90 minutos de tirada, sin geles.\n\n🚩 Si comes bien y sigues agotado\nMás de 2-3 semanas así, no es la merienda. Puede ser comer de menos durante meses, falta de hierro o de descanso. Consúltalo con un profesional.\n\n💡 El detalle: deja una merienda fija en la mochila o en el coche. La de las 18:00 es la que más entrenos salva.\n\n¿Tú qué estás hoy, cansado o vacío? 👇\n\n📚 Guest, 2021 · Mountjoy, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #energia #cafe"
+}

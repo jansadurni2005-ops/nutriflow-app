@@ -1,0 +1,58 @@
+{
+ "id": "B02-3-errores-marcas",
+ "formato": "basico",
+ "duration": 8.5,
+ "gancho": "3 errores que no te dejan mejorar tus marcas",
+ "shots": [
+  {
+   "src": "lib/c065.mp4",
+   "clip": "c065",
+   "from": 0.0,
+   "dur": 8.5,
+   "clipStart": 1.6,
+   "rate": 0.5,
+   "zoom": 1.0,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "3 ERRORES",
+   "at": 0,
+   "until": 5.2,
+   "font": "times",
+   "weight": 400,
+   "size": 150,
+   "y": 345,
+   "color": "#E3262B",
+   "lineHeight": 1.0,
+   "maxWidth": 840
+  },
+  {
+   "text": "QUE NO TE DEJAN\nMEJORAR TUS MARCAS",
+   "at": 0,
+   "until": 5.2,
+   "font": "sans",
+   "weight": 800,
+   "size": 64,
+   "y": 492,
+   "lineHeight": 1.12,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "weight": 700,
+   "size": 60,
+   "y": 1300,
+   "maxWidth": 840
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n3 errores que no te dejan mejorar tus marcas:\n\n1️⃣ Hacer series sin hidratos → te cuesta rendir y sacas menos del entreno.\n2️⃣ Comer igual un día de descanso que un día de series → cada día necesita su combustible.\n3️⃣ Dormir poco → recuperas peor y rindes peor.\n\nEntrenar bien es la mitad. La otra mitad es cómo comes y cómo recuperas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Algo 'slowed'/phonk con energía (tu rollo Roncona Hyper Slowed). En IG: Añadir audio → Tendencias (↗)."
+}

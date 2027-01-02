@@ -1,0 +1,99 @@
+{
+ "id": "B144-la-verdad-de-la-creatina",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 0,
+   "n": 7,
+   "v": 0.68,
+   "fijo": [
+    [
+     1.2,
+     1.24
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+   "clip": "c057",
+   "a": 2.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1.25,
+     1.28
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 0.6,
+   "n": 5,
+   "v": 0.9,
+   "fijo": [
+    [
+     1.12,
+     1.15
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.8,
+   "n": 6,
+   "v": 0.72,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre la creatina.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "No es solo para\nel gimnasio.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "También te ayuda\nen series y cuestas.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "3-5 g al día,\ntodos los días.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 3",
+ "cta": "lee la descripción",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre la creatina.",
+ "caption": "La creatina no te da más kilómetros. Te da más chispa cuando toca cambiar de ritmo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🧠 Qué hace\nEn esfuerzos de pocos segundos, el músculo tira de una reserva rapidísima: la fosfocreatina. Con más creatina, esa reserva es mayor y se rellena mejor entre series.\n\n🔎 Qué dicen los estudios, sin adornos\n• Series, cuestas, fuerza y sprint final: ayuda.\n• Rodaje largo a ritmo estable: no hay una mejora clara.\n\n🔢 Cómo tomarla\n• 3-5 g al día, todos los días. También los de descanso.\n• La hora da igual. Con agua, yogur o lo que quieras.\n• Sin fase de carga: con 3 g al día llenas el músculo en unas 4 semanas. Con carga llegas antes, al mismo sitio.\n• Monohidrato, el de siempre. Las versiones caras no han demostrado ser mejores.\n\n⚖️ Lo que nadie te avisa\n• Al principio puedes pesar un poco más: es agua. No la empieces a dos semanas de tu carrera. Mejor lejos de competir.\n• Si comes poca carne y pescado, seguramente la notes más.\n• En la analítica puede subir la creatinina sin que pase nada. Dile a tu médico que la tomas.\n• Si la dejas, en un mes vuelves al punto de partida.\n\nEn personas sanas, a dosis normales, no hay pruebas de que dañe el riñón. Si tienes un problema renal, pregunta antes.\n\n📚 Hultman, 1996 · Antonio, 2021 · Forbes, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Hultman 1996, J Appl Physiol: 3 g/día, +20 % en 28 días, igual que con carga; vuelve al punto de partida ~30 días después de dejarla. Antonio 2021, JISSN (PMC7871530): agua los primeros días, creatinina, riñón sano. Forbes 2023, JISSN (PMC10132248): cambios de ritmo y sprint final. Otras formas no superan al monohidrato: PMC8912867. Vegetarianos responden más: pubmed 14600563, 12432177. Resistencia pura sin mejora clara: pubmed 36877404."
+}

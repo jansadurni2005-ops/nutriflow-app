@@ -1,0 +1,62 @@
+{
+ "id": "B21-estancado-hasta-que-probe-esto",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.6,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "from": 0,
+   "dur": 3.3,
+   "clipStart": 13.6,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c108.mp4",
+   "from": 3.3,
+   "dur": 3.3,
+   "clipStart": 13.6,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Pensé que me quedaría\nestancado para siempre,\nhasta que probé *esto*.",
+   "at": 0,
+   "until": 6.6,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 350,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.6,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 500,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Pensé que me quedaría estancado para siempre, hasta que probé esto.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "boomerang c108 (pista de noche: camina hacia atrás y vuelve) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLo que probé: dejar de entrenar con el depósito a medias.\n\n• Hidrato de carbono en la comida previa a las sesiones de calidad.\n• Recargar al terminar: hidrato + proteína.\n• Comer más los días de más carga, no lo mismo todos los días.\n\nCuando el cuerpo tiene energía para entrenar y para recuperar, vuelve a ser posible progresar.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

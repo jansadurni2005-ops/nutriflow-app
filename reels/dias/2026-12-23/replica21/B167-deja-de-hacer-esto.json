@@ -1,0 +1,56 @@
+{
+ "id": "B167-deja-de-hacer-esto",
+ "orden": 20,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1040,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 0.5,
+   "n": 9,
+   "v": 0.9,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 2.7,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Deja de hacer esto\ncon la comida\ny correrás mejor",
+   "tam": 60,
+   "n": 9,
+   "y": 1040,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Deja de hacer esto con la comida y correrás mejor",
+ "caption": "Comes a las dos, entrenas a las ocho y en medio nada. Puede que tus series no salgan por eso.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa en esas 6 horas\nLo que comiste ya está digerido y guardado. Llegas sin energía reciente, te cuesta entrar en ritmo y la última serie se te hace eterna. La gente lo llama «hoy no tenía el día».\n\n🥪 La merienda que lo arregla\n1-2 horas antes, 30-60 g de hidratos y poca grasa:\n• 2 tostadas con miel: unos 45 g.\n• Yogur, plátano y una cucharada de miel: unos 45 g.\n• Bocadillo pequeño de pavo: unos 40 g.\n• Plátano y 2 tortitas de arroz con mermelada: unos 50 g.\n\n⏱ ¿Solo te quedan 30 minutos? Un plátano o 2 dátiles.\n\n🎒 ¿Sales directo del trabajo? Deja en la mochila cosas que no necesitan nevera: plátano, dátiles, tortitas de arroz, una barrita.\n\n🧪 Compruébalo tú\nDos semanas, la misma sesión de series: una sin merienda y otra con ella. Compara la ÚLTIMA serie con la primera. Si se acercan más, ya sabes qué era.\n\n🌙 ¿Y la cena, si acabas a las nueve y media?\nHidratos y proteína, sin miedo a la hora. Lo que cuenta es el total del día, y mañana entrenas con lo que cenes hoy.\n\n💡 El detalle: esto va para series y tiradas. Si es un rodaje suave de 40 minutos, no hace falta.\n\n¿A qué hora entrenas tú?\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo"
+}

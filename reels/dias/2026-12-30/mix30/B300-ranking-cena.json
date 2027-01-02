@@ -1,0 +1,99 @@
+{
+ "id": "B300-ranking-cena",
+ "orden": 25,
+ "formato": "Ranking",
+ "referencia": "«Snackgate», los snacks de una maratoniana · 3,7 M de visitas, con el tema de tu reel «Qué comer antes de correr»",
+ "gancho": "Ranking: la cena de antes de una carrera",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 11,
+   "paneles": [
+    {
+     "clip": "c022",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+     "a": 4.9,
+     "v": 0.8,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c042",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LC9xRSrHAB-yJB-PcjA0FYs5AQNvZ9Q1__IMG_8429.MOV",
+     "a": 8.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 19,
+   "t": "La cena de antes de correr",
+   "x": 540,
+   "y": 304,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "¿Y tú qué cenas?",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "tier": {
+  "y": 362,
+  "fin": 19,
+  "filas": [
+   [
+    "S",
+    10.5,
+    "arroz con pollo"
+   ],
+   [
+    "A",
+    8,
+    "pasta con tomate"
+   ],
+   [
+    "B",
+    5.5,
+    "pizza"
+   ],
+   [
+    "C",
+    3,
+    "lentejas"
+   ],
+   [
+    "D",
+    0.5,
+    "ensalada"
+   ]
+  ]
+ },
+ "caption": "Ranking de la cena de antes de una carrera. La ensalada es la última, y tiene explicación.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🟥 S · Arroz con pollo\n100 g de arroz en crudo son 78 g de hidratos. Poca grasa, poca fibra y proteína fácil. Aburrido y perfecto.\n\n🟧 A · Pasta con tomate\n100 g en crudo, 73 g. Baja un puesto solo porque se suele llenar de queso, nata o chorizo. Sin eso, empata.\n\n🟨 B · Pizza\nTiene muchos hidratos, pero también grasa. Mejor de masa gorda, con poco queso y si ya la has cenado antes de una tirada.\n\n🟩 C · Lentejas\nUn gran plato de lunes. La víspera, su fibra fermenta y puedes acabar buscando baños en el km 8.\n\n⬛ D · Ensalada\nMucho volumen, mucha fibra y casi nada de hidratos. Te llenas sin llenar el depósito.\n\n🧮 Tu plato de la víspera (65 kg)\n• 100-120 g de arroz o pasta en crudo.\n• 120 g de pollo, pavo o pescado blanco.\n• Verdura: poca y cocida.\n• Pan y un plátano de postre.\n\n📅 Una noche no basta\nPara una maratón, sube los hidratos los 2 días de antes: 8-10 g por kilo al día.\n\n💡 El detalle: cena pronto, 3 horas antes de dormir. Y no te atiborres: el trabajo de verdad lo hacen también el desayuno, la comida y la merienda de ese día.\n\n¿Y tú qué cenas la noche de antes? 👇\n\n📚 Bussau, 2002 · de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ranking #cena"
+}

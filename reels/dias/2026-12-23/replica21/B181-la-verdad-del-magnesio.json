@@ -1,0 +1,95 @@
+{
+ "id": "B181-la-verdad-del-magnesio",
+ "orden": 21,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 415,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 7.6,
+   "n": 7,
+   "v": 0.45,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 3.3,
+   "n": 6,
+   "v": 0.9,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 9.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 22.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre el magnesio.",
+   "tam": 60,
+   "n": 7,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "No hay pruebas de que quite\nlos calambres al correr.",
+   "tam": 60,
+   "n": 6,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "Solo hace falta\nsi te falta.",
+   "tam": 60,
+   "n": 4,
+   "y": 415,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y está en los frutos secos\ny las legumbres.",
+   "tam": 60,
+   "n": 6,
+   "y": 415,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre el magnesio.",
+ "caption": "¿Magnesio para los calambres de correr? No hay ni un ensayo clínico que demuestre que funciona.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🔎 Qué se sabe\nUna revisión Cochrane de 2020 buscó ensayos de magnesio en calambres por ejercicio. No encontró ni uno.\n\n🧠 Entonces, ¿por qué te dan?\nLa explicación con más apoyo es la fatiga: el músculo se cansa y el nervio se queda «encendido». Por eso salen al final y a ritmos que no entrenas.\n\n✅ Qué hacer\n• Cuando te da: para y estira ese músculo hasta que afloje. Es lo que mejor lo corta.\n• En carrera: no salgas más rápido de lo que has entrenado.\n• En casa: fuerza de gemelo e isquios, 2 días por semana.\n• Antes: hidratos suficientes. Vacío te fatigas antes.\n\n🔢 Cuánto magnesio necesitas\nUnos 350 mg al día si eres hombre y 300 si eres mujer. Con comida:\n• 30 g de pipas de calabaza: unos 150 mg.\n• 30 g de almendras: unos 80 mg.\n• Un plato de garbanzos (170 g cocidos): unos 80 mg.\n• 2 rebanadas de pan integral: unos 45 mg.\nYa son 355. Sin bote.\n\n💡 ¿Cuándo sí tiene sentido?\nSi te falta de verdad, y eso lo dice un profesional viendo tu dieta y tu caso. Dato útil: en suplemento, si te pasas de dosis, puede dar diarrea. Mala idea antes de correr.\n\nSi te lo ha pautado tu médico, sigue con él.\n\n📚 Garrison y col., Cochrane, 2020 · Nelson y Churilla, 2016\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Garrison 2020, Cochrane CD009402: ningún ensayo de magnesio en calambres por ejercicio. Nelson y Churilla 2016 (pubmed 27159592): fatiga neuromuscular; estirar es lo que mejor corta uno. Magnesio: EFSA 2015 (350/300 mg). Alimentos: USDA (garbanzos 48 mg/100 g, pan integral 23 mg/rebanada). Suplemento: SCF/BfR, diarrea como efecto límite por encima de 250 mg/día."
+}

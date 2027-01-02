@@ -1,0 +1,118 @@
+{
+ "id": "B291-tu-2026-en-numeros",
+ "orden": 4,
+ "formato": "Tu 2026 en comida",
+ "referencia": "Parodias del resumen del año · un «Dating Wrapped» rozó 2,5 M de visitas y 250.000 me gusta",
+ "gancho": "4 entrenos a la semana son 208 al año. ¿Cuántos desayunos te saltaste?",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Ñoquis de patata envasados: 35-39 g de hidratos por 100 g (etiquetas).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c057",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+     "a": 0.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c080",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+     "a": 12.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c090",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+     "a": 20.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c076",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+     "a": 14.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [],
+ "wrap": {
+  "y": 884,
+  "alto": 460,
+  "pags": [
+   [
+    0,
+    5,
+    "4 días a la semana en 2026:",
+    "208",
+    "entrenos",
+    220
+   ],
+   [
+    5,
+    10,
+    "O sea,",
+    "208",
+    "desayunos de antes",
+    220
+   ],
+   [
+    10,
+    15,
+    "Y otras",
+    "208",
+    "comidas de después",
+    220
+   ],
+   [
+    15,
+    20,
+    "¿Cuántas te saltaste?",
+    "En 2027,\nninguna.",
+    "lee la descripción",
+    118
+   ]
+  ]
+ },
+ "caption": "4 entrenos a la semana son 208 al año. Y 208 veces decides qué comes antes y qué comes después.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧮 La cuenta\n4 entrenos × 52 semanas = 208.\nSon 208 desayunos o meriendas de antes, y 208 comidas de después. Más de 400 ocasiones de rendir mejor sin entrenar ni un minuto más.\n\n🥖 Los 208 de antes\n• Objetivo 1 hora antes: 1 g de hidratos por kilo. Con 65 kilos, 65 g.\n• Son 60 g de pan, 1 cucharada de miel y 1 dátil.\n• Rodaje suave de 40 minutos y has comido hace poco: puedes saltártelo.\n\n🍳 Las 208 de después\n• Proteína: 20-40 g. Por ejemplo, 3 huevos (19 g) y un vaso de leche.\n• Hidratos: 1 g por kilo si mañana repites. Con 65 kilos, 200 g de ñoquis.\n\n📉 ¿Y si te saltas algunas?\nUna no se nota. Una cada semana son 52 al año. Ahí empiezan las piernas pesadas y las series que no salen.\n\n✅ Cómo no fallar\n1. Mira tu semana el domingo y marca los 4 entrenos.\n2. Escribe al lado qué comes antes y qué comes después.\n3. Compra solo para esas 8 comidas. El resto ya te sale.\n\n💡 El detalle: ten un comodín que no caduque. Tortitas de arroz, miel y leche en la despensa salvan el día que no hay nada hecho.\n\n¿Cuántos días entrenas tú? Multiplícalo por 52 👇\n\n📚 Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #2027 #fuerza"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "B278-buscador-resaca",
+ "orden": 1,
+ "formato": "Buscador",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Correr con resaca el 1 de enero",
+ "fuente": "El Protocolo · Parr 2014, PLoS One (PMC3922864): alcohol tras entrenar, -24 % de síntesis muscular con proteína y -37 % con hidratos, frente a proteína sola; 8 hombres, dosis alta. Resaca y deshidratación son cosas distintas (revisión 2024, revista Alcohol).",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c117",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yroWf_xSXOobOQoHXTEgjRzheH5EbN5v__IMG_9007.MOV",
+     "a": 0.1,
+     "v": 0.85,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "Hoy rellena.\nMañana corres.",
+   "x": 540,
+   "y": 560,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 90,
+   "cta": "lee la descripción"
+  }
+ ],
+ "busca": {
+  "y": 330,
+  "q": "correr con resaca",
+  "ya": 6,
+  "fin": 12,
+  "sug": 3.5,
+  "filas": [
+   [
+    5,
+    "¿hago series?",
+    "hoy no"
+   ],
+   [
+    7,
+    "¿qué bebo?",
+    "agua y sal"
+   ],
+   [
+    9,
+    "¿qué como?",
+    "pan y huevos"
+   ]
+  ]
+ },
+ "caption": "El agua no te quita la resaca. Te quita la sed. Para volver a correr bien hace falta un poco más.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🥴 Qué te pasa hoy\n• Has dormido poco y mal, aunque hayan sido 9 horas.\n• Has bebido alcohol y has orinado más de lo normal.\n• Seguramente cenaste mucho y tarde.\nResaca y deshidratación suelen venir juntas, pero no son lo mismo.\n\n✅ Tu día 1, por horas\n• Al levantarte → un vaso de agua con una pizca de sal, o caldo. A sorbos.\n• Desayuno → pan, huevos y fruta. Los hidratos rellenan el hígado.\n• Mediodía → arroz o pasta con algo de proteína.\n• Tarde → paseo de 30 minutos. Si te apetece trotar, muy suave.\n• Noche → cena normal y a dormir pronto. Es lo que más te va a ayudar.\n\n🚫 Hoy no\n• Series, cuestas o tirada larga.\n• «Sudarlo». No se suda, se espera.\n• Café tras café con el estómago vacío.\n\n🔬 Por qué ayer no fue buen día para recuperar\nEn un estudio con 8 hombres, beber mucho alcohol tras entrenar bajó un 24 % la síntesis muscular, y eso tomando proteína. Con copas y sin proteína, un 37 %.\n\n📆 El plan de vuelta\n• Día 2 → rodaje suave.\n• Día 3 → ya puedes apretar, si has dormido.\n\n💡 El detalle: un día no te quita la forma. Encadenar uno de fiesta con uno de series, quizá sí te quite la semana.\n\n¿Tú hoy corres o sofá? Se acepta sofá 👇\n\n📚 Parr, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #1deenero #añonuevo"
+}

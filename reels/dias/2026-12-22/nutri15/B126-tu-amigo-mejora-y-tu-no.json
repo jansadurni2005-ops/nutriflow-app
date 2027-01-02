@@ -1,0 +1,78 @@
+{
+ "id": "B126-tu-amigo-mejora-y-tu-no",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 640,
+ "segs": [
+  {
+   "a": 64.6,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    640,
+    720
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 89.05,
+   "n": 3,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    430,
+    470
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 31.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.4,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    600,
+    680
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 3,
+   "t": "Por qué tu amigo\nmejora y *tú no*, con\nel mismo entreno:"
+  },
+  {
+   "tam": 86,
+   "n": 13,
+   "t": "Por qué tu amigo\nmejora y *tú no*, con\nel mismo entreno:",
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 10",
+ "cta": "lee la descripción",
+ "gancho": "Por qué tu amigo mejora y tú no, con el mismo entreno:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nMismo plan y mismos kilómetros. Muchas veces la diferencia está en el plato: uno come igual todos los días y el otro come según lo que entrena.\n\nHidratos al día, por kilo de peso:\n• Descanso o rodaje suave: 3-5 g.\n• Una hora de entreno: 5-7 g.\n• De 1 a 3 horas fuertes: 6-10 g.\n\nEjemplo con 65 kg: unos 260 g un día suave y más de 500 g el de la tirada larga.\n\nTambién cuentan el descanso y los años entrenando. Pero esto lo puedes cambiar hoy.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

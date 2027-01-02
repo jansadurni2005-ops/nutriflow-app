@@ -1,0 +1,83 @@
+{
+ "id": "B315-ticket-20-km",
+ "orden": 20,
+ "formato": "Ticket",
+ "referencia": "Adivina el precio en el súper (#guesstheprice) · 6,4 M de visitas",
+ "gancho": "Tu tirada de 20 km te pasa la cuenta: 1.300 kcal.",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento.",
+ "escenas": [
+  {
+   "n": 19,
+   "paneles": [
+    {
+     "clip": "c047",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+     "a": 0.05,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 7,
+   "t": "Tu tirada te pasa\nla cuenta:",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 8,
+   "fin": 13.5,
+   "t": "Se paga hoy,\nen 3 comidas.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 13.5,
+   "fin": 19,
+   "t": "O te la cobra mañana.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "cta": "lee la descripción"
+  }
+ ],
+ "ticket": {
+  "y": 262,
+  "fin": 19,
+  "tit": "TIRADA DE 20 KM",
+  "filas": [
+   [
+    1,
+    "65 kg x 20 km",
+    "1.300 kcal"
+   ],
+   [
+    4,
+    "3 geles",
+    "−300 kcal"
+   ]
+  ],
+  "total": [
+   7,
+   "A DEBER",
+   "1.000 kcal"
+  ]
+ },
+ "caption": "20 km con 65 kilos son unas 1.300 kcal. Si no las pagas hoy, te las cobra el entreno de mañana.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧮 De dónde sale\nCorrer gasta alrededor de 1 kcal por kilo y km. 65 kg × 20 km = 1.300 kcal. El ritmo cambia poco esa cuenta.\n\n⚡ Lo que ya has pagado\n3 geles de 25 g son 75 g de hidratos: 300 kcal.\nQuedan 1.000, aparte de lo que comes un día normal.\n\n🍽 Cómo se paga hoy, en 3 comidas\n1. Al llegar: vaso de leche con cacao, plátano y 2 tortitas → unas 350 kcal.\n2. En la comida: 70 g más de arroz o pasta en crudo → 250.\n3. Entre merienda y cena: 4 tortitas con miel y 80 g de pan → 400.\nSiempre con proteína: 20-40 g en cada una.\n\n📆 Lo que te cobra si no pagas\nMañana, piernas pesadas y series que no salen. Un día se arregla. Meses así pueden bajar el rendimiento y las defensas, y subir el riesgo de lesión.\n\n🤔 «Pero no tengo hambre»\nNormal. El hambre baja un rato tras correr y vuelve por la tarde. Empieza bebiendo.\n\n⌚ ¿Y las calorías del reloj?\nSon una estimación. No hace falta que cuadre al céntimo: come de más los días largos y listo.\n\n💡 El detalle: lo que más pesa en esta factura son los hidratos. Si solo sumas proteína, el depósito sigue vacío.\n\n¿Cuántos km haces tú el domingo? Te digo cuánto debes 👇\n\n📚 Fletcher, 2013 · Mountjoy, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga #20km"
+}

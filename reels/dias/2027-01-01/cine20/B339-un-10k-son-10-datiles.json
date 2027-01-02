@@ -1,0 +1,24 @@
+{
+ "id": "B339-un-10k-son-10-datiles",
+ "orden": 17,
+ "gancho": "Lo que gasta tu cuerpo en un 10K, en dátiles",
+ "clip": "c042 (pista, gradas)",
+ "dur": 7.5,
+ "idea": "Caen diez dátiles gigantes en la pista mientras Jan da la vuelta al fondo.",
+ "textos": [
+  [
+   "0 s",
+   "Lo que gasta tu cuerpo en un 10K, en dátiles + contador"
+  ],
+  [
+   "5,6 s",
+   "1 dátil = 1 km (corredor de 65 kg, dátil medjool sin hueso)"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "1 dátil = 1 km. Un 10K entero cabe en la palma de la mano.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🌴 Las cuentas\n• 1 dátil medjool sin hueso (24 g): 66 kcal.\n• 1 km con 65 kilos: unas 65-70 kcal.\nCasi clavado: 1 dátil, 1 km.\n\n🧮 El tuyo\n• 55 kilos: 10K = 9 dátiles\n• 65 kilos: 10\n• 75 kilos: 12\n• 85 kilos: 13\n\n🤔 ¿Te los tienes que comer?\nNo. En un 10K tu depósito ya lleva de sobra: guardas unos 500 g de hidratos y gastas menos de 200. Lo importante es salir con él lleno.\n\n🏁 Tu 10K, hora a hora\n• Noche antes: un plato de arroz o pasta, como siempre.\n• 3 horas antes: tostadas con miel y plátano.\n• 30 minutos antes: 1 o 2 dátiles.\n• Durante: nada. Agua si hace calor.\n• Después: dátiles, yogur y a celebrarlo.\n\n🍬 Por qué el dátil gusta tanto\n18 g de hidratos, cabe en el bolsillo y cuesta céntimos. Lleva 1,6 g de fibra: más de 3 antes de correr puede sentarte mal.\n\n❌ El error típico\nTomarte un gel en el km 8 de un 10K. Cuando haga efecto, estarás en la ducha.\n\n💡 El detalle: en maratón la regla es la misma: 42 dátiles. Por eso ahí sí que se come corriendo.\n\n¿Cuál es tu marca en 10K? 👇\n\n📚 Fletcher, 2013 · USDA\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #10k #datiles",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg."
+}

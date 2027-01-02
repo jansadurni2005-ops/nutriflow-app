@@ -1,0 +1,60 @@
+{
+ "id": "B20-tiradas-largas-sin-comer",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/c083.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 6.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Haces tiradas largas\nsin comer nada?",
+   "at": 0,
+   "until": 4.0,
+   "font": "serif",
+   "size": 66,
+   "weight": 700,
+   "y": 700,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "El estómago también\nse *entrena*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "serif",
+   "size": 70,
+   "weight": 700,
+   "y": 700,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 840,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "¿Haces tiradas largas sin comer nada? El estómago también se entrena.",
+ "tipo_gancho": "pregunta de hábito + revelación",
+ "estilo": "clip biblioteca (trail en el bosque) · serif + cursiva",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi el día de la carrera vas a tomar geles o bebida, tu estómago tiene que estar acostumbrado.\nPracticar la ingesta en las tiradas largas es parte del entrenamiento.\nEmpieza poco a poco y prueba lo que usarás en carrera.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

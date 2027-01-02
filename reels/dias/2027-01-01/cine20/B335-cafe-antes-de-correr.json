@@ -1,0 +1,28 @@
+{
+ "id": "B335-cafe-antes-de-correr",
+ "orden": 11,
+ "gancho": "Te tomas el café y sales a correr",
+ "clip": "c116 (pista de noche, a cámara lenta)",
+ "dur": 8.7,
+ "idea": "Jan corre dentro de una nube de granos de café que flotan.",
+ "textos": [
+  [
+   "0 s",
+   "Te tomas el café y sales a correr"
+  ],
+  [
+   "2,9 s",
+   "Llegas tarde: 60 minutos antes"
+  ],
+  [
+   "5,6 s",
+   "3 mg por kilo. Con 65 kg: 2 o 3 expresos"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Te tomas el café y sales a correr. Llegas tarde: su hora es 60 minutos antes.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n☕ Por qué 60 minutos\nLa cafeína tarda cerca de 1 hora en estar a tope en la sangre. Si sales con la taza en la mano, el subidón te pilla acabando.\n\n🔢 Cuánta\n3 mg por kilo ya funcionan. Con 65 kilos: 195 mg.\n• 1 expreso: unos 80 mg\n• 1 taza de filtro: unos 90 mg\nSon 2 o 3 expresos. Con más de 6 mg por kilo no corres más: tiemblas más.\n\n🎯 Cuándo guardarla\nPara competir y para 1 o 2 entrenos clave. Si la usas para levantarte cada día, es un café, no un suplemento.\n\n🏁 En un maratón\nParte antes y parte en un gel con cafeína hacia el km 25-30, si ya lo has probado.\n\n🌙 ¿Entrenas por la tarde?\n6 horas antes de dormir todavía te quita sueño. Entreno a las 19:00, mejor sin café. Dormir mal te frena más de lo que el café te empuja.\n\n🚽 Aviso de corredor\nTambién mueve la tripa. Pruébalo un martes, no el día de la carrera.\n\n❌ El error típico\nCafé solo y nada más. Despierta, pero no llena el depósito. Ponle pan con miel al lado.\n\n🩺 Si tienes arritmias, tensión alta o estás embarazada, consulta antes.\n\n💡 El detalle: a cada uno le sienta distinto. Empieza por 1 expreso.\n\n¿Cuántos llevas hoy? 👇\n\n📚 Guest, 2021 · EFSA, 2015 · Drake, 2013\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #cafe #cafeina",
+ "fuente": "El Protocolo · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora. · EFSA 2015, opinión sobre la cafeína: un expreso de 60 ml ~80 mg, una taza de filtro de 200 ml ~90 mg; hasta 200 mg por toma y 400 mg al día sin problemas en adultos sanos."
+}

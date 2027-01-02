@@ -1,0 +1,95 @@
+{
+ "id": "B224-nuevo-en-la-maraton",
+ "orden": 12,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+   "clip": "c061",
+   "a": 13.4,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+   "clip": "c009",
+   "a": 5.2,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 18.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 3.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en la maratón,\nnecesitas escuchar esto.",
+   "tam": 60,
+   "n": 7,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "No empieza en el km 1.\nEmpieza 2 días antes.",
+   "tam": 60,
+   "n": 7,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "Primer gel: minuto 30.\nNo el km 30.",
+   "tam": 60,
+   "n": 6,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y luego, uno cada\nmedia hora.",
+   "tam": 60,
+   "n": 5,
+   "y": 450,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta)",
+ "gancho": "Si eres nuevo en la maratón, necesitas escuchar esto.",
+ "caption": "Una maratón de 4 horas son unos 7 geles. Si sales con dos en el bolsillo, ya sabes cómo acaba.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n📅 2 días antes\n8-10 g de hidratos por kilo. Con 65 kilos, 520-650 g al día. Arroz, pasta, pan blanco, zumo y miel. Menos fibra y menos grasa.\n\n🌅 Esa mañana\nDesayuno 3 horas antes, el mismo de tus tiradas: pan con miel, plátano y tu café. Entre 1 y 3 g de hidratos por kilo.\n\n🏃 En carrera (4 horas)\n• Minuto 30: primer gel. Todavía te sentirás genial. Ese es el momento.\n• Después, uno cada media hora: 1h, 1h30, 2h, 2h30, 3h y 3h30.\n• Total: 7. Llévate 8.\n• Con agua en cada avituallamiento, 150-250 ml. Nunca con isotónica.\n• Entre 50 y 60 g de hidratos por hora, según tu gel.\n\n🧠 Por qué tan pronto\nTu depósito da para 90-120 minutos a ritmo alto. No comes para el kilómetro en el que estás, comes para el que viene dentro de media hora.\n\n✅ Tres cosas que haría si fuera tu primera\n1️⃣ Ensayar el plan completo en tres tiradas largas.\n2️⃣ Escribir los minutos de cada gel en la mano.\n3️⃣ Caminar mientras bebes en los avituallamientos. Pierdes segundos y ganas estómago.\n\n❌ Y una que no: nada nuevo ese día. Ni gel, ni desayuno, ni zapatillas.\n\n💡 El detalle: pon la alarma del reloj cada 30 minutos. En el km 28 ya no se piensa bien.\n\n¿Cuál va a ser la tuya? Dime ciudad y fecha 👇\n\n📚 Rapoport, 2010 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #primeramaraton",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

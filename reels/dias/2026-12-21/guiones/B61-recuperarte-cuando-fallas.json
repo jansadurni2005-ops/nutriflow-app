@@ -1,0 +1,49 @@
+{
+ "id": "B61-recuperarte-cuando-fallas",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.88,
+ "shots": [
+  {
+   "src": "lib/c017.mp4",
+   "from": 0,
+   "dur": 5.882,
+   "clipStart": 1.5,
+   "rate": 0.85,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo recuperarte\ncuando *fallas*\nen tu alimentación.",
+   "at": 0,
+   "until": 5.88,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.88,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 530,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Cómo recuperarte cuando fallas en tu alimentación.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 19",
+ "estilo": "c017 (pista de noche, camiseta roja, viene corriendo, a 0,85)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nUn día malo no estropea nada. Lo que lo estropea es intentar compensarlo.\n\n• No te saltes comidas para «compensar».\n• Vuelve a lo normal en la siguiente comida.\n• Si tienes un entreno duro cerca, prioriza llegar con energía.\n\nLo que cuenta es la semana entera, no un día.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

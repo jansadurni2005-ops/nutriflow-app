@@ -1,0 +1,58 @@
+{
+ "id": "B141-si-se-te-olvida-beber",
+ "orden": 11,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 5.0,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 8.5,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si siempre se te olvida\nbeber agua, prueba esto.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Un vaso en cada comida.\nY otro antes de correr.",
+   "tam": 58,
+   "n": 7,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Consejos 10",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Si siempre se te olvida beber agua, prueba esto.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nNo hace falta contar litros. Solo pegar el agua a cosas que ya haces.\n\nAsí de simple:\n• Un vaso con el desayuno, otro con la comida y otro con la cena.\n• Uno antes de salir a correr y otro al volver.\n• En invierno se nota menos la sed: una infusión o un caldo también cuentan.\n• En sesiones de más de 90 minutos, bebida con sales.\n• Orina amarillo claro: vas bien. Oscura: te falta agua.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

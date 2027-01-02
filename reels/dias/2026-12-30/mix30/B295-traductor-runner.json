@@ -1,0 +1,118 @@
+{
+ "id": "B295-traductor-runner",
+ "orden": 9,
+ "formato": "Traductor",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas)",
+ "gancho": "«Hoy iban pesadas.» Traducción: ayer cenaste ensalada.",
+ "fuente": "El Protocolo · Morton y Callister 2015, Sports Med (PMC4281377): evitar comidas y bebidas grandes al menos 2 h antes, sobre todo azucaradas. · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c049",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+     "a": 7.75,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c052",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+     "a": 8.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 1.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 8.6,
+     "v": 0.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 16,
+   "fin": 21,
+   "t": "¿Cuál dices tú?",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92,
+   "cta": "lee la descripción"
+  }
+ ],
+ "trad": {
+  "y": 262,
+  "fin": 16,
+  "de": "Runner",
+  "a": "Dietista",
+  "pares": [
+   [
+    0,
+    "Hoy iban pesadas.",
+    2,
+    "Ayer cené ensalada."
+   ],
+   [
+    5,
+    "Me ha dado el flato.",
+    7,
+    "He comido hace\n20 minutos."
+   ],
+   [
+    10,
+    "Voy bien sin geles.",
+    12,
+    "Me verás andando\nen el km 30."
+   ]
+  ]
+ },
+ "caption": "«Hoy iban pesadas.» Traducción: ayer cenaste ensalada. Y no es la única frase que hay que traducir.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🦵 «Hoy iban pesadas» → Ayer cené ensalada\nUna noche sin hidratos deja el músculo a medio rellenar. Si vienes de series, más.\nArreglo: 100 g de arroz o pasta en crudo la noche de antes. Son 73-78 g de hidratos.\n\n😖 «Me ha dado el flato» → He comido hace 20 minutos\nComer o beber mucho en las 2 horas previas lo hace más fácil, sobre todo si va muy azucarado.\nArreglo: lo grande, 3 horas antes. Lo pequeño, 30 minutos antes: 1 plátano y sorbos de agua.\n\n⚡ «Voy bien sin geles» → Me verás andando en el km 30\nEn 10 km es verdad. En maratón, el depósito no llega.\nArreglo: 30-60 g de hidratos por hora desde el minuto 30.\n\n📖 Tres más para el diccionario\n• «Es que no me entra nada» → Nadie me ha dicho que se puede beber.\n• «Soy de sudar poco» → No me he pesado nunca antes y después.\n• «El gel me sienta mal» → Me lo tomo sin agua.\n\n🔎 Por qué importa traducirlo\nSi crees que es mala forma, entrenas más. Si es la cena, cenas. Primero mira el plato de ayer y luego toca el plan.\n\n💡 El detalle: si vas pesado 2 semanas seguidas comiendo bien, ya no es la cena. Descansa y consúltalo con un profesional.\n\n¿Cuál de las tres has dicho esta semana? 👇\n\n📚 Morton y Callister, 2015 · Smyth, 2021\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #humorrunner"
+}

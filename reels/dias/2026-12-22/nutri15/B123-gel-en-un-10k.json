@@ -1,0 +1,88 @@
+{
+ "id": "B123-gel-en-un-10k",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 30.7,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    640,
+    720
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 100.8,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    440,
+    480
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 128.6,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.8,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "El *mito* del gel\nen una carrera\nde 10 km:"
+  },
+  {
+   "tam": 83,
+   "n": 4,
+   "t": "Si tardas menos\nde 1 hora, *sobra*."
+  },
+  {
+   "tam": 90,
+   "n": 4,
+   "t": "Tu depósito\nya llega."
+  },
+  {
+   "tam": 90,
+   "n": 5,
+   "t": "Lo que decide\nes el *desayuno*.",
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 17",
+ "cta": "lee la descripción",
+ "gancho": "El mito del gel en una carrera de 10 km:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nSi acabas tus 10 km en menos de una hora, tu cuerpo ya lleva guardada la energía para llegar.\n\nPor tiempo, no por distancia:\n• Menos de 1 hora: agua, si la necesitas.\n• De 1 a 2 horas y media: 30-60 g de hidratos por hora.\n• Más de 2 horas y media: hasta 90 g por hora, y entrenado antes.\n\n¿Tardas más de una hora en tus 10 km? Un gel a mitad puede ayudarte. Pruébalo primero en un entreno.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

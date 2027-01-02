@@ -1,0 +1,117 @@
+{
+ "id": "E04-la-mentira",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 123.6,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    500,
+    620
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 96.4,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.3,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.5,
+   "n": 6,
+   "v": 0.55,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 86,
+   "t": "La *mentira* que\nte dices cuando\nquieres rendirte:"
+  },
+  {
+   "n": 3,
+   "tam": 100,
+   "t": "«Solo una\nvuelta más»",
+   "pill": "VUELTA 3",
+   "vuelta": 3
+  },
+  {
+   "n": 3,
+   "tam": 100,
+   "t": "«Solo una\nvuelta más»",
+   "sigue": 1,
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 3,
+   "tam": 100,
+   "t": "«Solo una\nvuelta más»",
+   "sigue": 1,
+   "pill": "VUELTA 5",
+   "vuelta": 5
+  },
+  {
+   "n": 6,
+   "tam": 100,
+   "t": "Hasta que\nes *verdad*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 5,
+ "plantilla": "Narrativa 20",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nNo pienses en lo que queda. Piensa en la siguiente vuelta.\n\nFunciona en un 1000, en una tirada larga y en las series:\n• Divide el esfuerzo en trozos pequeños.\n• Cumple solo el que toca.\n• Repite.\n\nY llega con energía: con el depósito vacío, la cabeza se rinde antes.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

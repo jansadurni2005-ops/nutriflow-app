@@ -1,0 +1,56 @@
+{
+ "id": "B161-que-cenar-antes-de-una-carrera",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 1165,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 4.2,
+   "n": 10,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 21.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué cenar antes\nde una carrera\n(y qué evitar)",
+   "tam": 72,
+   "n": 10,
+   "y": 1165,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué cenar antes de una carrera (y qué evitar)",
+ "caption": "La cena de antes de la carrera cuenta menos que lo que comes los dos días de antes.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🧠 Por qué\nEl músculo se llena en un día entero, no en una cena. Un plato gigante a las diez de la noche solo te da mala noche.\n• Media o maratón: 2-3 días subiendo hidratos, hasta 8-10 g por kilo al día. Con 65 kilos, 520-650 g.\n• 10K o menos: come normal. Tu depósito ya te llega de sobra.\n\n🍽 La cena, con medidas\n• Arroz o pasta: 100 g en crudo.\n• Pollo o pescado blanco: 120-150 g. O 2 huevos.\n• Verdura: poca y cocida.\n• Pan blanco y un plátano.\n• Pronto, para acostarte con el estómago tranquilo.\n\n❌ Hoy no\n• Fritos, nata y quesos curados: digestión lenta.\n• Legumbres, integral y ensalada grande: gases mañana.\n• Picante y alcohol: peor sueño y peor estómago.\n• Lo que no hayas cenado nunca antes de entrenar. El japonés nuevo, otro día.\n\n💡 Dos cosas que asustan y son buena señal\n• Pesas algo más: cada gramo de hidrato se guarda con 3-4 g de agua. Es depósito lleno.\n• Te notas lleno. Se pasa. Para que sea menos, reparte en 4-5 comidas en vez de 2 enormes.\n\nHaz un ensayo: cena esto antes de tu próxima tirada larga y apunta cómo te sienta.\n\n📚 Bussau y col., 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

@@ -1,0 +1,95 @@
+{
+ "id": "B230-si-corres-en-navidad",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 22.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 23.0,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x83SqyPMNu05HE_HK1JxaAvdtnQHRW1t__IMG_1312.MOV",
+   "clip": "c114",
+   "a": 0.1,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 2.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si corres en Navidad,\nnecesitas escuchar esto.",
+   "tam": 60,
+   "n": 6,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "No tienes que\ncompensar nada.",
+   "tam": 60,
+   "n": 4,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "La cena de Navidad también\nllena el depósito.",
+   "tam": 60,
+   "n": 6,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Pon la tirada larga\nal día siguiente.",
+   "tam": 60,
+   "n": 6,
+   "y": 450,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B140 «Si eres nuevo en los 10K, necesitas escuchar esto» (te gusta)",
+ "gancho": "Si corres en Navidad, necesitas escuchar esto.",
+ "caption": "El turrón no se paga corriendo. Se disfruta, y mañana entrenas con el depósito lleno.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🎄 Lo que NO tienes que hacer\n• Correr «para gastarlo». Correr es tu deporte, no un castigo.\n• Saltarte el desayuno del día siguiente.\n• Pasar dos días a ensalada.\nEntrenar sin gasolina no arregla nada: solo entrenas peor.\n\n✅ Dale la vuelta\nUna cena de fiesta lleva pan, patata, postre y buena proteína. Es bastante parecido a una carga de hidratos con familia. Aprovéchala.\n\n📅 Así lo haría\n• El día de la cena: rodaje suave por la mañana y merienda. No llegues a la mesa con hambre de lobo.\n• Al día siguiente: tirada larga con el depósito lleno, sin prisa y a la hora que quieras.\n• ¿Has dormido poco? Pásala un día y haz 40 minutos tranquilos.\n• El 31, San Silvestre si te apetece.\n\n🍽 En la mesa\n• Marisco, carne o pescado: tu proteína.\n• Pan, patata o pasta: tus hidratos.\n• 30 g de turrón son unos 14 g de hidratos y 9 de grasa. Un trozo no cambia nada.\n• Agua entre copa y copa. El alcohol te estropea el sueño, y eso sí se nota al correr.\n\n🌅 A la mañana siguiente\nPan con miel y un plátano, aunque cenaras mucho. Y dale una hora antes de salir.\n\n💡 El detalle: dos semanas de fiestas no estropean un año de entreno. Un enero a base de restricciones, sí puede.\n\n¿Sales a correr estos días? ¿Cuándo? 👇\n\n📚 Composición del turrón: Distribución y Consumo, 2006\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #navidad #navidadrunner",
+ "fuente": "El Protocolo · Turrón de Jijona/Alicante: ~46 % hidratos, 29-31 % grasa, 13 % proteína (Distribución y Consumo, MAPA 2006)."
+}

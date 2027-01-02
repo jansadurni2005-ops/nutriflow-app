@@ -1,0 +1,71 @@
+{
+ "id": "B105-este-error-en-la-cena",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 640,
+ "segs": [
+  {
+   "a": 126.4,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    580,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 60.0,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 640,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 94.6,
+   "n": 3,
+   "v": 0.85,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 158.3,
+   "n": 4,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 86,
+   "n": 3,
+   "t": "Este *error* en la cena\nte deja sin piernas\nal día siguiente:"
+  },
+  {
+   "tam": 86,
+   "n": 12,
+   "t": "Este *error* en la cena\nte deja sin piernas\nal día siguiente:",
+   "sigue": 1,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "BÁSICO",
+ "plantilla": "Instantáneos 4 (en segunda persona)",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Este error en la cena te deja sin piernas al día siguiente:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nEl error: cenar solo ensalada y proteína la noche antes de entrenar fuerte.\n\nTe acuestas con el depósito a medias y lo notas en las primeras series.\n\nMonta el plato así:\n• Arroz, patata, pasta o pan.\n• Huevo, pescado, pollo o tofu.\n• Verdura, sin que ocupe todo el plato.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

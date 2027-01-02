@@ -1,0 +1,56 @@
+{
+ "id": "B166-entrenar-mas-comer-mas",
+ "orden": 16,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 520,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 12.0,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 0.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "entrenar más\n=\ncomer más",
+   "tam": 70,
+   "n": 8,
+   "y": 520,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "entrenar más = comer más",
+ "caption": "De 30 a 50 km por semana gastas unas 1.300 kcal más. Si comes igual, ese hueco sale de ti.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧮 La cuenta (65 kilos)\n20 km más × 65 kilos = 1.300 kcal a la semana. Son unas 190 al día: un plátano y un yogur. Parece nada, pero semana tras semana se nota.\n\n🧠 De dónde recorta tu cuerpo\nSi el hueco se alarga, de lo que no es urgente: recuperación, defensas, hormonas y huesos. Sigues entrenando, pero ya no mejoras.\n\n🚨 Señales de que comes poco\n• Cansancio que no se va con un día libre.\n• Duermes peor.\n• Te resfrías cada dos por tres.\n• Molestias que no se curan.\n• Se te va la regla o te baja la libido.\n• Entrenas más y corres igual.\n\n✅ Qué subir, en este orden\n1. Hidratos antes y después de entrenar. Es donde antes se nota.\n2. Una merienda los días fuertes.\n3. Proteína: 1,6-1,8 g por kilo al día, en tomas de 25-40 g.\n\n💡 El detalle que cambia el diagnóstico\nMucha gente cree que está sobreentrenada. El Comité Olímpico recomienda descartar primero que no estés comiendo poco: los síntomas son casi los mismos.\n\nSi has perdido la regla o encadenas lesiones de hueso, ve al médico. Eso no se arregla con un batido.\n\n¿Cuántas de esas señales tienes tú?\n\n📚 Consenso del COI sobre RED-S, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento."
+}

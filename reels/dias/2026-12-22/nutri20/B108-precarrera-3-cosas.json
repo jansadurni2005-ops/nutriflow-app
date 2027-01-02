@@ -1,0 +1,129 @@
+{
+ "id": "B108-precarrera-3-cosas",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 91.9,
+   "n": 5,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 30.5,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 96.5,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.2,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 5,
+   "v": 0.52,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Todo el mundo complica\nla *precarrera*.\nSon 3 cosas:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos",
+    "Poca fibra y grasa",
+    "Tiempo para digerir"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "PRECARRERA",
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos",
+    "Poca fibra y grasa",
+    "Tiempo para digerir"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "PRECARRERA",
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Hidratos",
+    "Poca fibra y grasa",
+    "Tiempo para digerir"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "PRECARRERA",
+   "vis": 3
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Hidratos",
+    "Poca fibra y grasa",
+    "Tiempo para digerir"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "PRECARRERA",
+   "vis": 3,
+   "cta": "guárdalo y lee la descripción",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Instantáneos 14",
+ "cta": "guárdalo y lee la descripción",
+ "gancho": "Todo el mundo complica la precarrera. Son 3 cosas:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\nTu comida precarrera en 3 cosas:\n1. Hidratos: arroz, pasta, pan o patata. Son la base.\n2. Poca fibra y poca grasa: se digieren lento y pesan.\n3. Tiempo: que no salgas con el estómago lleno.\n\nEjemplo fácil: arroz blanco con pollo y un plátano. Y siempre algo que ya hayas probado.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

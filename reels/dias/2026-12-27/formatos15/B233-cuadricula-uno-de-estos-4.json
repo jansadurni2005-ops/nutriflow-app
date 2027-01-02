@@ -1,0 +1,139 @@
+{
+ "id": "B233-cuadricula-uno-de-estos-4",
+ "orden": 6,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "1 de estos 4 te hace correr lento",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 18,
+   "paneles": [
+    {
+     "clip": "c040",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+     "a": 0.2,
+     "v": 0.7,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "hasta": 10
+    },
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 8,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "hasta": 10
+    },
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 0.4,
+     "v": 1,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ]
+    },
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 26,
+     "v": 1,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "hasta": 10
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 10,
+   "t": "1 de estos 4\nte hace correr lento\nsi sales en 1 hora",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 1,
+   "fin": 10,
+   "t": "1",
+   "x": 335,
+   "y": 330,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 1,
+   "fin": 10,
+   "t": "2",
+   "x": 745,
+   "y": 330,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 1,
+   "fin": 18,
+   "t": "3",
+   "x": 335,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 1,
+   "fin": 10,
+   "t": "4",
+   "x": 745,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 110
+  },
+  {
+   "ini": 10,
+   "fin": 18,
+   "ico": "no",
+   "x": 455,
+   "y": 1270,
+   "tam": 110,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 18,
+   "t": "El 3.\nLa grasa tarda\nen dejar el estómago.",
+   "x": 540,
+   "y": 640,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Los huevos fritos son un gran desayuno. A una hora de salir a correr, son el peor de los cuatro.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔎 Los 4 platos, uno a uno\n1️⃣ Pan con 2 dátiles: unos 66 g de hidratos, casi sin grasa. ✅\n2️⃣ 4 tortitas y 3 dátiles: unos 82 g. Muy fácil de digerir. ✅\n3️⃣ 3 huevos fritos: unos 20 g de grasa y casi nada de hidratos. ❌\n4️⃣ Tostada con plátano y miel: unos 72 g. ✅\n\n🧠 Qué pasa con el 3\nLa grasa sale despacio del estómago. Empiezas a correr, la sangre se va a las piernas y el huevo se queda donde estaba. Resultado: peso, ardor o flato… y la gasolina sin llegar.\n\n🔁 ¿Y si te encantan los huevos?\n• 3-4 horas antes: adelante, con pan y fruta.\n• 2 horas antes: uno, cocido, con más pan.\n• Después de correr: pasan a ser el número 1. Unos 19 g de proteína para reparar y pan para recargar.\n\n🏃 ¿Importa siempre?\nEn un rodaje muy suave quizá ni lo notes. Cuanto más aprietas, más se nota.\n\n💡 El detalle: la crema de cacahuete y el aguacate juegan en el equipo del huevo. Son sanísimos y lentos. Mucha gente culpa al gel, y era la tostada de aguacate.\n\n¿Habías acertado? Dime tu número 👇\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayuno"
+}

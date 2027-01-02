@@ -1,0 +1,28 @@
+{
+ "id": "B331-cuantos-km-corres-con-una-pizza",
+ "orden": 4,
+ "gancho": "¿Cuántos km corres con una pizza?",
+ "clip": "c047 (pista de noche, de lado)",
+ "dur": 6.1,
+ "idea": "Jan persigue una pizza que rueda y pierde una porción cada 2 km.",
+ "textos": [
+  [
+   "0 s",
+   "¿Cuántos km corres con una pizza?"
+  ],
+  [
+   "0,9 s",
+   "contador de 2 a 15 km"
+  ],
+  [
+   "4,4 s",
+   "1 pizza de 400 g ≈ 1.000 kcal · corredor de 65 kg"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Con la energía de 1 pizza correrías unos 15 km. Pero no todos se corren igual.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🍕 Las cuentas\n• Pizza de 400 g: unas 1.000 kcal, según la marca.\n• Corredor de 65 kilos: unas 65-70 kcal por km.\n1.000 entre 67 son 15 km.\n\n🧮 Tu cuenta\nTu peso es casi lo que gastas por km, en kcal. Con 75 kilos, 75-80 por km: 13 km por pizza.\n\n⚡ El truco: no toda la pizza es gasolina rápida\nDe esas 1.000 kcal, unas 480 son hidratos: 120 g, lo de la masa. El queso y el aceite son energía lenta. Por eso sirve para recuperar, no para correr con ella encima.\n\n🕒 Cuándo\n• La noche antes de un rodaje: sí.\n• Al acabar una tirada larga: sí, con ensalada.\n• 1 hora antes de correr: no. La grasa se queda en el estómago.\n\n🏁 ¿Y la víspera de competir?\nMasa gruesa, tomate y poco queso. Nada picante.\n\n❌ El error típico\nPensar en «compensarla» corriendo. Al revés: se come para poder entrenar, no se entrena para poder comer.\n\n🍝 Otros 15 km en comida\n• 10 dátiles y 3 plátanos\n• Un plato de 200 g de pasta en seco con tomate\n\n💡 El detalle: los días de tirada larga gastas fácil 1 pizza y media. Si cenas ensalada, la cuenta no sale.\n\n¿De qué la pides? 👇\n\n📚 Fletcher, 2013 · etiquetas de supermercado\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #pizza #tiradalarga",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Pizza margarita: 204-259 kcal y 28-40 g de hidratos por 100 g (etiquetas: Lidl, Dia, Hacendado, Prozis). 400 g: ~1.000 kcal y ~120 g. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

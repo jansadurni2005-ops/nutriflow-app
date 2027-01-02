@@ -1,0 +1,28 @@
+{
+ "id": "B328-cargas-la-barra-y-el-plato",
+ "orden": 13,
+ "gancho": "Cargas la barra. ¿Y el plato?",
+ "clip": "c057 (sentadilla)",
+ "dur": 5.8,
+ "idea": "Los discos de la sentadilla son dos platos con arroz, huevo, brócoli y tomate.",
+ "textos": [
+  [
+   "0 s",
+   "Cargas la barra. ¿Y el plato?"
+  ],
+  [
+   "2,5 s",
+   "Después de la fuerza: 25-30 g de proteína"
+  ],
+  [
+   "4,3 s",
+   "Y repítelo 4 veces al día"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Cargas la barra con cuidado. ¿Y el plato?\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🏋️ Qué pasa después de la fuerza\nTu músculo responde mejor a la proteína durante al menos 24 horas. La sesión abre la obra. La comida trae los ladrillos.\n\n🍽 Cómo se carga un plato\n• La mitad, hidratos: arroz, patata o pasta.\n• Un cuarto, proteína: pollo, huevos, pescado o legumbre.\n• Un cuarto, verdura.\n• Una cucharada de aceite de oliva.\n\n🔢 Cuánta proteína\n1,6 g por kilo al día. Con 65 kilos son 104 g: unos 26 g en 4 comidas.\n\n🥚 26 g de proteína son\n• 4 huevos\n• 110 g de pechuga de pollo\n• 100 g de atún en lata\n• 3 yogures griegos altos en proteína pequeños, según marca\n\n🕒 Repartida gana\n30 + 30 + 30 g dieron un 25 % más de síntesis muscular en 24 horas que 10 + 15 + 65. Misma cantidad, otro reparto.\n\n🏃 Si al día siguiente corres\nNo quites los hidratos de la cena. La fuerza también gasta glucógeno.\n\n❌ El error típico\nCafé en el desayuno, ensalada a mediodía y toda la proteína por la noche.\n\n💡 El detalle: el plato se carga como la barra: un poco más cuando entrenas más.\n\n¿Qué llevaba tu última cena de fuerza? 👇\n\n📚 Burd, 2011 · Mamerow, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #fuerza #proteina",
+ "fuente": "El Protocolo · Burd 2011, J Nutr (pubmed 21289204): 15 hombres; tras fuerza hasta el fallo, el músculo responde más a la proteína al menos 24 h. · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo. · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM)."
+}

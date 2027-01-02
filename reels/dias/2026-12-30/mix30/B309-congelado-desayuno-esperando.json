@@ -1,0 +1,140 @@
+{
+ "id": "B309-congelado-desayuno-esperando",
+ "orden": 28,
+ "formato": "Imagen congelada",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Has desayunado hace 30 minutos. Esto pasa en la salida.",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Morton y Callister 2015, Sports Med (PMC4281377): evitar comidas y bebidas grandes al menos 2 h antes, sobre todo azucaradas. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian).",
+ "escenas": [
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c053",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SuvG4Yt5skOj8-FGSfetXT5cNE7YT9G-__v24044gl0000d8a2nsfog65vn6q4lj5g.mp4",
+     "a": 0.02,
+     "v": 0.44,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "paneles": [
+    {
+     "clip": "c053",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SuvG4Yt5skOj8-FGSfetXT5cNE7YT9G-__v24044gl0000d8a2nsfog65vn6q4lj5g.mp4",
+     "a": 0.68,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c053",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SuvG4Yt5skOj8-FGSfetXT5cNE7YT9G-__v24044gl0000d8a2nsfog65vn6q4lj5g.mp4",
+     "a": 0.68,
+     "v": 0.4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 16,
+   "t": "Has desayunado\nhace 30 minutos.",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78
+  },
+  {
+   "ini": 3,
+   "fin": 16,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 4,
+   "fin": 16,
+   "flecha": [
+    690,
+    1190,
+    520,
+    1265
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 4.5,
+   "fin": 16,
+   "t": "La sangre,\na las piernas",
+   "x": 325,
+   "y": 1255,
+   "w": 380,
+   "estilo": "claro",
+   "tam": 56,
+   "pop": 1
+  },
+  {
+   "ini": 8.5,
+   "fin": 16,
+   "flecha": [
+    672,
+    985,
+    500,
+    905
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 9,
+   "fin": 16,
+   "t": "El desayuno,\nesperando",
+   "x": 325,
+   "y": 895,
+   "w": 370,
+   "estilo": "claro",
+   "tam": 56,
+   "pop": 1
+  },
+  {
+   "ini": 16,
+   "fin": 22,
+   "t": "La próxima:\n3 horas antes.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Has desayunado hace 30 minutos y dan la salida. Tu sangre se va a las piernas y el desayuno espera.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🩸 Qué está pasando\nAl apretar, el cuerpo manda la sangre a los músculos y le quita parte al intestino. La digestión se frena. Lo que hay dentro se mueve con cada zancada, pero avanza poco.\nResultado: peso, náuseas, flato o baño. Entre el 30 y el 50 % de los deportistas de resistencia tiene molestias.\n\n⏱ Cuánto necesita cada cosa\n• 3-4 horas: plato completo o desayuno grande.\n• 2 horas: pan con miel y plátano.\n• 1 hora: pan con miel, 47 g de hidratos.\n• 30 minutos: 1 plátano.\n• 10 minutos: 1 dátil o el primer gel.\n\n🚫 Lo que más tarda\nGrasa, fibra y mucha proteína. El café con leche y el aguacate, otro día.\n\n😰 Los nervios también cuentan\nEn carrera digieres peor que en un entreno. Da un margen extra de 30 minutos.\n\n🆘 Ya has comido tarde, ¿y ahora?\n1. No bebas medio litro de golpe.\n2. Calienta suave y largo.\n3. Sal más lento los 2 primeros km.\n4. Retrasa el primer gel 10-15 minutos.\n\n🌅 ¿Carrera a las 8:00?\nDesayuna a las 5:00 y vuelve a la cama. O come menos, a las 6:30, y cena mejor.\n\n💡 El detalle: ensaya la hora, no solo la comida. Una tirada con el horario exacto de la carrera te ahorra muchos sustos.\n\n¿Cuánto rato antes desayunas tú? 👇\n\n📚 de Oliveira, 2014 · Morton y Callister, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #salida #atletismo"
+}

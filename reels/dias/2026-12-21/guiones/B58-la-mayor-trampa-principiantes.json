@@ -1,0 +1,49 @@
+{
+ "id": "B58-la-mayor-trampa-principiantes",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c047.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 2.5,
+   "rate": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "La mayor *trampa* para\nprincipiantes en el running\ny cómo evitarla.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 350,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 480,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "La mayor trampa para principiantes en el running y cómo evitarla.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 14",
+ "estilo": "c047 (noche, camiseta roja, lateral, cámara lenta 0,6)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nLa trampa: aumentar los kilómetros y seguir comiendo igual.\n\nEntrenas más y gastas más, pero el plato no cambia. Al principio aguantas; luego llegan el cansancio, las piernas pesadas y el estancamiento.\n\nCómo evitarla:\n• Si sube la carga, sube la comida (sobre todo el hidrato de carbono).\n• Recarga después de cada sesión.\n• Escucha el hambre: también es información.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

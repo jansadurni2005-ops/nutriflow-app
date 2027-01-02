@@ -1,0 +1,24 @@
+{
+ "id": "B327-que-hacer-con-la-bascula",
+ "orden": 3,
+ "gancho": "Qué hacer con la báscula si quieres correr más rápido",
+ "clip": "c055 (lanzamiento de disco)",
+ "dur": 5.8,
+ "idea": "Jan gira como en el disco, pero lanza una báscula de baño que acaba en el campo.",
+ "textos": [
+  [
+   "0 s",
+   "Qué hacer con la báscula si quieres correr más rápido"
+  ],
+  [
+   "4,0 s",
+   "Mide esto: marcas, sueño y energía"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Qué hacer con la báscula si quieres correr más rápido.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n⚖️ Por qué no sirve como jefa\n• Cada gramo de hidratos guardado se lleva 3-4 g de agua. Cargar bien antes de competir sube el peso.\n• Sudar lo baja. No eres más rápido: estás deshidratado.\n• Puedes comer de menos durante meses y pesar lo mismo, porque el cuerpo baja el gasto para aguantar.\n\n📏 Mide esto otro\n1. Tu ritmo en la misma serie, cada 4 semanas.\n2. Cómo duermes.\n3. Las ganas de entrenar al levantarte.\n4. Cuánto tardas en recuperar piernas.\n5. Si te lesionas o te resfrías más de lo normal.\n\n🚨 Señales de que comes poco\n• Siempre tienes frío.\n• Te despiertas con hambre.\n• Entrenas más y vas más lento.\n• Pierdes la regla o el deseo.\nCon 2 o más, pide ayuda antes de entrenar más.\n\n🍚 Por dónde empezar\nHidratos en las 2 comidas alrededor del entreno. Es el cambio que antes se nota.\n\n✅ Cuándo sí usar la báscula\nAntes y después de una tirada, para saber cuánto sudas. 1 kilo menos es cerca de 1 litro.\n\n💡 El detalle: el récord no lo bate el que menos pesa. Lo bate el que llega entrenado, comido y entero.\n\n¿Qué mides tú? 👇\n\n📚 Consenso REDs del COI, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #rendimiento #reds",
+ "fuente": "El Protocolo · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Revisión (PMC9724109 y otras): con poca energía disponible el peso puede no moverse porque baja el gasto en reposo."
+}

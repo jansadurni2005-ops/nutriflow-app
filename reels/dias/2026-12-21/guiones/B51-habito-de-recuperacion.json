@@ -1,0 +1,49 @@
+{
+ "id": "B51-habito-de-recuperacion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c081.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 4.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cómo construir un hábito\nde *recuperación* que de\nverdad se mantenga.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Cómo construir un hábito de recuperación que de verdad se mantenga.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 6",
+ "estilo": "c081 (bosque de día, caminando)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEngánchalo a algo que ya haces:\n• Terminas de entrenar → bebes y tomas tu recarga (déjala preparada antes de salir).\n• Llegas a casa → comida completa.\n• Te acuestas a una hora parecida casi todos los días.\n\nSi depende de acordarte, fallará. Si está preparado, se cumple.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

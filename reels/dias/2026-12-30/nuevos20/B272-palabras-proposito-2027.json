@@ -1,0 +1,265 @@
+{
+ "id": "B272-palabras-proposito-2027",
+ "orden": 4,
+ "formato": "Palabra a palabra",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Tu propósito 2027 no es correr más. Es no hacer otra serie en ayunas.",
+ "fuente": "El Protocolo · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios).",
+ "escenas": [
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c107",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u-r4wgWDkb_XMu9iPDYx7LBdrPsEvAx9__IMG_9040.MOV",
+     "a": 8.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c013",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+     "a": 5.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c080",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+     "a": 23.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c042",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LC9xRSrHAB-yJB-PcjA0FYs5AQNvZ9Q1__IMG_8429.MOV",
+     "a": 9.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c076",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+     "a": 25.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c057",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+     "a": 7.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c082",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ho1F5Rk_6RxTJv0YaAPXGL7RCGOr6NWs__IMG_3461.MOV",
+     "a": 4.5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c115",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1xglwDMhEt5l10LOQH7jegY8e4DIaEe_P__IMG_1311.MOV",
+     "a": 7.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 2,
+   "t": "Tu <i>propósito</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 116,
+   "pop": 1
+  },
+  {
+   "ini": 2,
+   "fin": 3,
+   "t": "<i>2027</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 180,
+   "pop": 1
+  },
+  {
+   "ini": 3,
+   "fin": 4,
+   "t": "no es",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 4,
+   "fin": 6,
+   "t": "correr más.",
+   "x": 540,
+   "y": 1270,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 7,
+   "t": "Es",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 8,
+   "t": "no hacer",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 10,
+   "t": "otra serie",
+   "x": 540,
+   "y": 1270,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 13,
+   "t": "en <i>ayunas.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "1 hora antes:\npan, plátano y miel.",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "El propósito que más se nota en tus series no es sumar kilómetros. Es dejar de hacerlas en ayunas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔬 Qué se sabe\nUna revisión de 46 estudios vio que comer antes mejora el ejercicio aeróbico largo. En esfuerzos cortos cambia poco. Pero suma: calentamiento, series, pausas y vuelta a la calma. Casi siempre pasas de una hora.\n\n🕐 Qué comer según lo que te quede\n• 1 hora → 60 g de pan, plátano y miel. Unos 70 g de hidratos.\n• 30 minutos → un plátano.\n• 10 minutos → un dátil y un sorbo de agua.\n\n📆 Enero, por semanas\n• Semana 1 → medio plátano antes de salir.\n• Semana 2 → el plátano entero.\n• Semana 3 → añade una tostada con miel.\n• Semana 4 → el desayuno completo, 1 hora antes.\nTu estómago también se entrena. Dale un par de semanas.\n\n🏃 ¿Y en ayunas nunca?\nUn rodaje suave de menos de una hora, si te sienta bien, sin problema. Series, umbral y tirada larga, con gasolina.\n\n🌙 La noche de antes\n• Deja el pan cortado y el plátano encima.\n• Cena con hidratos. Si te levantas muy pronto, medio trabajo ya está hecho.\n\n❌ Los clásicos de enero\n• Doblar kilómetros y comer menos a la vez.\n• Quitar el pan de la cena.\n• Estrenar tres suplementos el mismo lunes.\n\n💡 El detalle: no te propongas «comer mejor». Propón «desayunar antes de las series». Eso se puede cumplir.\n\n¿Cuál es tu propósito de correr para 2027? 👇\n\n📚 Aird, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #propositos2027 #series"
+}

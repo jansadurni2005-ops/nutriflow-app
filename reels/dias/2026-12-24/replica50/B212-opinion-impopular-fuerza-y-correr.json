@@ -1,0 +1,75 @@
+{
+ "id": "B212-opinion-impopular-fuerza-y-correr",
+ "orden": 30,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+   "clip": "c090",
+   "a": 9.2,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+   "clip": "c051",
+   "a": 29.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 2.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Opinión impopular:\nfuerza y correr el mismo día\nno es el problema.",
+   "tam": 60,
+   "n": 8,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "No comer\nentre medias, sí.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 4,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Unpopular opinion: doing a run and a lift on the same day isn't the problem» · 1,3 M de visitas",
+ "gancho": "Opinión impopular: fuerza y correr el mismo día no es el problema.",
+ "caption": "Fuerza a la una y series a las ocho se puede. Con un yogur entre medias, no.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧠 Dónde está el problema de verdad\nLa fuerza también gasta hidratos. Si acabas, comes una ensalada y te plantas en la pista, haces series con lo que sobró. Y le echas la culpa a la sentadilla.\n\n🔢 Con menos de 8 horas entre sesiones\n• 1-1,2 g de hidratos por kilo y hora, las primeras horas. Con 65 kilos: 65-78 g cada hora.\n• 20-40 g de proteína al acabar la primera.\n• Bebe hasta que el pis vuelva a ser clarito.\n\n🕐 Un día real\n• 13:00 fuerza\n• 14:15 comida: 120 g de arroz en crudo, 120 g de pollo y fruta\n• 16:00 tortitas de arroz con miel\n• 18:30 un plátano\n• 20:00 series\n• 21:30 cena: pasta, huevos o pescado, y pan\n\n📋 El orden también ayuda\n• Primero lo que más te importa ese día.\n• Si toca calidad en la pista, que la fuerza no sea a reventar piernas.\n• Cuantas más horas entre una y otra, mejor.\n\n✅ La ventaja que nadie dice\nJuntar lo duro en un día te deja el siguiente para descansar de verdad. Dos sesiones de fuerza por semana son suficientes para un corredor.\n\n💡 El detalle: ese día es de los que más comida pide de toda la semana. Trátalo como una tirada larga, no como un día de gimnasio.\n\n¿Tú los juntas o los separas? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #fuerza #entrenamientohibrido",
+ "fuente": "El Protocolo"
+}

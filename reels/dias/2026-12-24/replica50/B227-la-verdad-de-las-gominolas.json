@@ -1,0 +1,95 @@
+{
+ "id": "B227-la-verdad-de-las-gominolas",
+ "orden": 21,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 0.5,
+   "n": 8,
+   "v": 0.5,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 3.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+   "clip": "c026",
+   "a": 0.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/166DWyBs6Io671EFSIYCSvKM_0IbYpky8__IMG_8240.MOV",
+   "clip": "c015",
+   "a": 0.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre\nlas gominolas.",
+   "tam": 60,
+   "n": 8,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "40 g llevan lo mismo\nque un gel.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Corriendo, su azúcar\nes gasolina.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "En el sofá, solo azúcar.",
+   "tam": 60,
+   "n": 5,
+   "y": 1225,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre las gominolas.",
+ "caption": "40 g de gominolas llevan unos 30 g de hidratos. Lo mismo que muchos geles y bastante más baratas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🧠 Qué son en realidad\nAzúcar y jarabe de glucosa. Casi sin grasa y sin fibra. En la mesa de la oficina eso es un problema. En el km 15 es exactamente lo que buscas.\n\n✅ Cuándo sí\n• Tiradas de más de hora y media.\n• Entrenos de bici o montaña largos.\n• Entre dos sesiones del mismo día, cuando no te entra comida.\n\n❌ Cuándo no aportan\n• Rodaje de 40 minutos. Agua.\n• Tarde de sofá. Un día no pasa nada, pero no las llames «recuperación».\n• Como merienda diaria: la fruta y el pan te dan lo mismo y algo más.\n\n🔢 Cómo usarlas\n• 60 a 150 minutos: 30-60 g de hidratos por hora. Son 40-80 g de gominolas.\n• Tres o cuatro cada 10-15 minutos, mejor que el puñado entero.\n• Con agua. Pegadas al paladar no hacen nada.\n\n⚖️ Gominola contra gel\n• A ritmo suave: empate.\n• A ritmo de carrera: gel. Masticar y respirar fuerte a la vez no se lleva bien.\n• Con mucho frío se ponen duras. Con calor se funden. Pruébalas antes.\n\n🏷 Mira la etiqueta\nBusca unos 75-80 g de hidratos por 100 g. Y que no sean «sin azúcar»: llevan polialcoholes, y tu intestino se va a enterar en el peor momento.\n\n💡 El detalle: pésalas una vez en casa y cuenta cuántas son 40 g. Ya no tendrás que volver a pesarlas nunca.\n\n¿Cuál es tu favorita? 😄\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #gominolas",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

@@ -1,0 +1,56 @@
+{
+ "id": "B194-saltarte-la-merienda",
+ "orden": 38,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 415,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 4.0,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+   "clip": "c071",
+   "a": 10.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "saltarte la merienda\n=\nsaltarte la última serie",
+   "tam": 64,
+   "n": 8,
+   "y": 415,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "saltarte la merienda = saltarte la última serie",
+ "caption": "La última serie no sale por orgullo. Sale por lo que merendaste a media tarde.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa dentro\nA ritmo de series tiras sobre todo de hidratos. Las primeras salen con lo que haya. Las últimas dependen de cuánto habías guardado. Por eso el entreno se te cae siempre en el mismo sitio.\n\n⏱ Tu merienda, según la hora\n• Entrenas a las 18:00 → merienda a las 16:30\n• A las 19:30 → a las 18:00\n• A las 21:00 → a las 19:30 y cena al volver\n\n🔢 Cuánto\n• 1-2 horas antes: alrededor de 1 g de hidratos por kilo. Con 65 kilos: un bocadillo pequeño con miel y un plátano.\n• ¿Solo media hora? Un plátano o dos dátiles.\n\n🎒 Aguantan en la mochila\nPlátano, dátiles, tortitas de arroz, pan con mermelada. Sin nevera y sin excusas.\n\n❌ Los clásicos que no cuentan\n• «Me tomé un café.»\n• «Comí bien al mediodía.» Hace seis horas.\n• «Un puñado de almendras.» Grasa y poca gasolina.\n\n📝 Hazlo medible\nMismo entreno, dos semanas. Una sin merendar y otra merendando. Apunta el tiempo de la primera y de la última serie. Si la diferencia entre las dos se hace pequeña, ya sabes de qué era.\n\n💡 El detalle: si llegas con hambre, llegas tarde. Pon una alarma. Suena ridículo y es lo que mejor funciona.\n\n¿A qué hora entrenas tú? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #series #merienda",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Jeukendrup y Killer 2010 (pubmed 21346333): el bajón de azúcar por comer 30-60 min antes existe en algunos, y casi nunca empeora el rendimiento."
+}

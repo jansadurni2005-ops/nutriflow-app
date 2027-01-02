@@ -1,0 +1,146 @@
+{
+ "id": "B241-rebobinado-correr-mas-rapido",
+ "orden": 4,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Cómo correr más rápido, marcha atrás:",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM). · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 1.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c065",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+     "a": 3.5,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c048",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+     "a": 13.4,
+     "v": -2,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 6.8,
+     "v": -2,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c116",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Cómo correr más rápido,\nmarcha atrás:",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 5,
+   "fin": 14,
+   "rew": 1,
+   "x": 540,
+   "y": 330
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "1 hora antes:\ntortitas, dátiles y miel",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "La noche antes:\nñoquis con carne",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "Se corre\ndesde la cena.",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 60,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "El entreno de mañana empieza en la cena de hoy. El desayuno solo lo remata.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n⏪ Marcha atrás, paso a paso\n\n🏃 Sales a correr\nAquí ya no hay nada que arreglar. Lo que llevas es lo que hay.\n\n⏪ 1 hora antes\n2 tortitas de arroz, 2 dátiles y 1 cucharada de miel: unos 65 g de hidratos. Rellena lo que tu hígado ha gastado durmiendo.\n\n⏪ La noche antes\nAquí llenas las piernas. El plato, por partes:\n• La mitad, hidratos: ñoquis, arroz, pasta o patata.\n• Un cuarto, proteína: carne, pescado o huevos.\n• Un cuarto, verdura. Poca si madrugas para apretar.\n\n⏪ Ayer al acabar de entrenar\nSí, también cuenta. Esa comida empezó a rellenar lo de hoy.\n\n🔧 ¿Ha fallado un paso? Plan B\n• Cenaste poco: haz un desayuno más grande y dale 2-3 horas.\n• No te da tiempo a desayunar: un dátil al salir y otro a los 30 minutos.\n• Fallaron los dos: cambia las series por un rodaje. No pasa nada.\n\n📅 No todos los días son iguales\nMañana toca suave → cena normal.\nMañana toca series o tirada larga → esta cena manda.\n\n💡 El detalle: cenar mucho una noche no arregla una semana de comer poco. El depósito se llena con varias comidas seguidas, no con una sola gigante.\n\n¿Qué cenas la noche antes de una tirada larga? 👇\n\n📚 Revisión sobre glucógeno del hígado y ejercicio, 2020 · Athlete's Plate\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cena"
+}

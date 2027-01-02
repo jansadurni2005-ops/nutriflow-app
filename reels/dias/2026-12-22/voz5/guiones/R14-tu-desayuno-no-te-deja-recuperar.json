@@ -1,0 +1,30 @@
+{
+ "id": "R14-tu-desayuno-no-te-deja-recuperar",
+ "tema": "Proteína en el desayuno",
+ "tipo": "Pregunta + prueba en directo",
+ "plantilla": "Instantáneos 15",
+ "gancho": "Lo que frena tu *recuperación* en silencio",
+ "enfasis": {
+  "recuperar": 2,
+  "desayuno": 2,
+  "proteína": 2,
+  "cena": 1,
+  "día": 1,
+  "huevos": 1,
+  "yogur": 1,
+  "protocolo": 2
+ },
+ "planos": [
+  "comida",
+  "correr",
+  "recuperacion"
+ ],
+ "falta": "tu desayuno con huevos o yogur, montándolo",
+ "locucion": "¿Y si lo que no te deja recuperar no es el entreno, sino el desayuno? Haz una prueba. Piensa en lo que has desayunado hoy. ¿Café, tostadas, algo de fruta? Vale. Ahora dime dónde está la proteína. Ahí lo tienes. Muchos corredores la dejan casi toda para la cena. Pero el músculo no se repara solo por la noche. Se repara durante todo el día. Por eso aprovechas mejor la proteína en tres o cuatro comidas que toda de golpe. ¿Qué cambias mañana? No quites las tostadas, que esa energía la necesitas. Ponles huevos al lado. O queso fresco. O yogur con la fruta. Y si quieres saber cuánta te toca a ti, comenta PROTOCOLO y te mando cómo calcularla y cómo repartirla.",
+ "palabras": 123,
+ "cajas": [],
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "musica": "Fondo suave en tendencia, al 10-15 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nSi desayunas café, tostadas y fruta, te falta una pieza: la proteína.\n\nSuma una de estas a lo que ya comes:\n• Huevos.\n• Queso fresco.\n• Yogur natural o skyr.\n• Tofu revuelto, si no comes nada animal.\n\nLas tostadas se quedan: esa energía la necesitas para entrenar.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

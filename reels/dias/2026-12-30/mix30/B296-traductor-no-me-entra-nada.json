@@ -1,0 +1,95 @@
+{
+ "id": "B296-traductor-no-me-entra-nada",
+ "orden": 24,
+ "formato": "Traductor",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas)",
+ "gancho": "«No me entra nada después de correr.» Traducción: bébetelo.",
+ "fuente": "El Protocolo · Amiri 2019, Eur J Clin Nutr (pubmed 29921963): 12 estudios; leche con cacao, +0,78 min hasta el agotamiento frente a placebo; pruebas limitadas. · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 9,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 5.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c094",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mLoKuD0p1esWmFh4wFIV-GfHPC4UHb5e__IMG_1176.MOV",
+     "a": 0.75,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c071",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+     "a": 8.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 13,
+   "fin": 18,
+   "t": "Leche, cacao y plátano.\nY en una hora, comes.",
+   "x": 540,
+   "y": 400,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68,
+   "cta": "lee la descripción"
+  }
+ ],
+ "trad": {
+  "y": 262,
+  "fin": 13,
+  "de": "Runner",
+  "a": "Dietista",
+  "pares": [
+   [
+    0,
+    "Después de correr\nno me entra nada.",
+    3.5,
+    "Pues bébetelo."
+   ],
+   [
+    8,
+    "¿El qué?",
+    9.5,
+    "Hidratos y proteína,\nen un vaso."
+   ]
+  ]
+ },
+ "caption": "«Después de correr no me entra nada.» Normal. Entonces no lo mastiques: bébetelo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🤢 Por qué se te cierra el estómago\nTras un esfuerzo fuerte, el hambre baja un rato. Al correr, además, llega menos sangre al intestino. No te pasa nada raro: suele volver sola.\n\n🥛 Lo que sí entra\nVaso de recuperación (65 kg):\n• 400 ml de leche → 13 g de proteína y 19 g de hidratos.\n• 1 plátano → 25 g de hidratos.\n• 2 cucharadas de cacao y 1 de miel → unos 20 g más.\nTotal: unos 64 g de hidratos y 15 g de proteína, bebiendo.\n\n🔬 ¿Está estudiado?\nSí. Una revisión de 12 estudios vio que la leche con cacao alargaba un poco el siguiente esfuerzo frente a un placebo. Poco: menos de 1 minuto. Es una buena opción, no magia.\n\n⏰ El orden\n1. Al llegar: agua a sorbos.\n2. En 20-30 minutos: el vaso.\n3. En 1-2 horas: comida de verdad, con 20-40 g de proteína.\n\n🔁 ¿Sin lactosa o sin leche?\nBebida de soja: lleva una proteína parecida. La de avena y la de arroz llevan muy poca, así que añade yogur de soja o proteína en polvo.\n\n💡 El detalle: déjalo hecho en la nevera antes de salir. Frío entra mucho mejor, y no tienes que decidir nada con las piernas temblando.\n\n¿Qué es lo primero que tomas tú al llegar? 👇\n\n📚 Amiri, 2019 · Schubert, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion #batido"
+}

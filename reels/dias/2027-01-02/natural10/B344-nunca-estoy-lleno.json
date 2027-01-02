@@ -1,0 +1,37 @@
+{
+ "id": "B344-nunca-estoy-lleno",
+ "orden": 9,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 1215,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fbJrEitwUTTpx7A6HMJfcuNLc5KFtlw7__IMG_8244.MOV",
+   "clip": "c079",
+   "a": 0,
+   "n": 12,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Lo que un runner\nno ha dicho nunca:\n«estoy lleno»",
+   "tam": 62,
+   "y": 1215,
+   "estilo": "ig",
+   "n": 12
+  }
+ ],
+ "grupo": "humor",
+ "referencia": "«They don't warn you about this» · 3,4 M de visitas (el hambre de correr)",
+ "gancho": "Lo que un runner no ha dicho nunca: «estoy lleno»",
+ "caption": "El hambre de correr no llega al acabar. Llega a las once de la noche, con la nevera abierta.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n😅 Por qué pasa\nAl acabar un entreno fuerte, la grelina, la hormona del hambre, baja un poco. Por eso no te apetece nada.\n\nLuego vuelve. Y vuelve con la cuenta.\n\n🔢 La cuenta\nCorrer gasta cerca de 1 kcal por kilo y kilómetro. Con 65 kilos y 10 km, unas 650. Es, más o menos, un plato de 100 g de pasta con atún y aceite, y un plátano.\n\n🍚 Cómo no asaltar la nevera\n1. Merienda antes de entrenar, aunque no tengas hambre.\n2. Come algo en la primera hora al acabar: pan, fruta, yogur. Si no te entra sólido, bébetelo: leche con cacao y un plátano.\n3. Cena de verdad. Si mañana entrenas, medio plato de arroz, pasta o patata.\n4. El día de tirada larga, reparte: 3 comidas y 2 meriendas.\n\n🚦 ¿Hambre normal o aviso?\n• Normal: comes, se pasa y entrenas bien.\n• Aviso: hambre todo el día, frío, mal sueño y marcas estancadas. Puede que comas de menos.\n\n💡 El detalle: tener hambre no es falta de control. Es tu cuerpo pidiendo lo que ha gastado.\n\nEtiqueta a quien siempre se acaba tu plato 👇\n\n📚 Schubert, 2014 · Fletcher, 2013\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #humorrunner #hambre",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento."
+}

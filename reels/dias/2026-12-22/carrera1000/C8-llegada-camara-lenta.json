@@ -1,0 +1,32 @@
+{
+ "id": "C8-llegada-camara-lenta",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "track": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track.json",
+ "segs": [
+  {
+   "a": 161.9,
+   "n": 7,
+   "v": 0.5,
+   "z": [
+    1.8,
+    2.1
+   ],
+   "ax": 0.42,
+   "aud": "sub",
+   "hit": 0.6
+  },
+  {
+   "a": 163.5,
+   "n": 7,
+   "v": 0.5,
+   "z": [
+    2.2,
+    1.7
+   ],
+   "punch": 0.22,
+   "shake": 26,
+   "hit": 1
+  }
+ ],
+ "estilo": "llegada en cámara lenta; corto, para historias"
+}

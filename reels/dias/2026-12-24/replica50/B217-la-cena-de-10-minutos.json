@@ -1,0 +1,57 @@
+{
+ "id": "B217-la-cena-de-10-minutos",
+ "orden": 46,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 450,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 11.4,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 3.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "La cena de 10 minutos\nque te piden las piernas",
+   "tam": 60,
+   "n": 7,
+   "y": 450,
+   "estilo": "claro"
+  },
+  {
+   "t": "Ñoquis, carne\ny setas.",
+   "tam": 60,
+   "n": 6,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«The 10 minute dinner your gut bacteria are craving» · 668 mil visitas con 7.400 seguidores",
+ "gancho": "La cena de 10 minutos que te piden las piernas",
+ "caption": "Los ñoquis se hacen en dos minutos. Tardas más en decidir qué pedir a domicilio.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n📝 Para 1 persona con entreno hecho\n• Medio paquete de ñoquis\n• 120-150 g de carne en tiras (ternera, pollo o pavo)\n• Un buen puñado de setas o champiñones\n• 1 cucharada de aceite, sal, pimienta y ajo\n\n👨‍🍳 En 10 minutos\n1️⃣ Agua a hervir.\n2️⃣ Sartén fuerte: carne 3-4 minutos. Aparta.\n3️⃣ En la misma sartén, setas y ajo, 4 minutos.\n4️⃣ Ñoquis al agua. Cuando flotan, están.\n5️⃣ Todo a la sartén un minuto con un poco del agua de cocer. Hace salsa sola.\n\n🧠 Por qué es tan buena después de correr\n• Ñoquis: hidratos fáciles, para rellenar.\n• Carne: 25-30 g de proteína, para reparar. Y si es ternera, también hierro.\n• Setas: sabor y volumen sin caer pesado.\n\n🔁 Ajústala a mañana\n• ¿Tirada larga o series? Paquete casi entero y pan.\n• ¿Descanso? Menos ñoquis y más setas.\n• ¿Sin carne? Garbanzos o tofu, y listo.\n\n❌ Lo que la estropea\nMedio brik de nata y un puñado de queso. Está riquísimo, pero es mucha grasa a las diez de la noche. Guárdalo para el domingo.\n\n💡 El detalle: compra dos paquetes y ten siempre uno en la nevera. La diferencia entre cenar bien o cualquier cosa suele ser lo que hay cuando llegas.\n\nGuárdala para hoy 📌\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #receta #cena",
+ "fuente": "El Protocolo"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "B67-se-te-olvida-comer-despues",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.67,
+ "shots": [
+  {
+   "src": "lib/c045.mp4",
+   "from": 0,
+   "dur": 6.667,
+   "clipStart": 0.0,
+   "rate": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si siempre se te olvida\ncomer después de entrenar,\nprueba *esto*.",
+   "at": 0,
+   "until": 6.67,
+   "font": "sans",
+   "size": 54,
+   "weight": 700,
+   "y": 348,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.67,
+   "font": "sans",
+   "size": 44,
+   "weight": 700,
+   "y": 476,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Si siempre se te olvida comer después de entrenar, prueba esto.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 10",
+ "estilo": "c045 (noche, camiseta roja, travelling cercano, cámara lenta 0,6)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nPrueba esto: deja la recarga preparada antes de salir a entrenar.\n\nEn la mochila o en el coche:\n• Algo con hidrato de carbono: fruta, un bocadillo, tortitas de arroz.\n• Algo con proteína: un yogur o un batido de leche.\n• Agua.\n\nSi ya está hecho, no depende de acordarte.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "B265-semaforo-merienda",
+ "orden": 14,
+ "formato": "Semáforo",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Sales en 1 hora. ¿Qué meriendas?",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c013",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+     "a": 3.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c041",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LA319aET_R_sBxVSNZFKoVgcWf9auHq0__IMG_1762.MOV",
+     "a": 0.5,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c071",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1aKboy2AM7sUadS4nKDV6EVjF4AIpDPl2__IMG_3502.MOV",
+     "a": 11.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "paneles": [
+    {
+     "clip": "c112",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+     "a": 0.1,
+     "v": 1.45,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Sales en 1 hora.\n¿Qué meriendas?",
+   "x": 540,
+   "y": 560,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 4,
+   "fin": 8,
+   "t": "huevos fritos:\nmucha grasa",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74
+  },
+  {
+   "ini": 8,
+   "fin": 12,
+   "t": "bol con chocolate:\nmedia ración",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74
+  },
+  {
+   "ini": 12,
+   "fin": 19,
+   "t": "tortitas, dátiles y miel:\ntodo tuyo",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "semaforo",
+   "x": 540,
+   "y": 345,
+   "marcas": [
+    [
+     0,
+     ""
+    ],
+    [
+     1,
+     "r"
+    ],
+    [
+     2,
+     "a"
+    ],
+    [
+     3,
+     "v"
+    ],
+    [
+     4,
+     "r"
+    ],
+    [
+     8,
+     "a"
+    ],
+    [
+     12,
+     "v"
+    ]
+   ]
+  }
+ ],
+ "caption": "¿Sales en una hora? Huevos fritos en rojo, bol con chocolate en ámbar y tortitas en verde.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🚦 Meriendas de siempre, a 60 minutos de correr\n\n🟢 Tira\n• Tortitas de arroz con dátiles y miel\n• Pan con mermelada\n• Plátano maduro\n• Galletas tipo María y un vaso de zumo\n\n🟡 Media ración\n• Bol de fruta con chocolate\n• Bocadillo pequeño de pavo\n• Yogur con cereales\n• Pan con tomate y poco aceite\n\n🔴 Guárdalo para después\n• Huevos fritos\n• Cruasán o bollería\n• Un puñado grande de frutos secos\n• Bocadillo de chorizo o queso curado\n\n🧠 Cómo se decide el color\nGrasa, fibra y cantidad. Con mucho de una de las tres, frena. Con las tres a la vez, ni lo intentes.\n\n🔧 Cómo pasar de ámbar a verde\n• Bol: sin crema, sin chocolate y la mitad.\n• Bocadillo de pavo: quédate el pan y añade miel.\n• Yogur con cereales: más cereal y menos yogur.\n\n🔢 Cuánto verde necesitas\nCon 65 kilos, unos 65 g de hidratos: 4 tortitas y 2 dátiles. Para un rodaje suave, con la mitad basta.\n\n🏃 Excepción\nSi comiste bien hace dos horas, puede que no te haga falta merendar nada.\n\n💡 El detalle: ten siempre algo verde en el cajón del trabajo o en el coche. Las malas meriendas no se eligen: se encuentran.\n\nDime tu merienda y te digo el color 👇\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #merienda"
+}

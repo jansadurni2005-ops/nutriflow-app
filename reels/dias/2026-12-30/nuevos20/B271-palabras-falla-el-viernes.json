@@ -1,0 +1,237 @@
+{
+ "id": "B271-palabras-falla-el-viernes",
+ "orden": 11,
+ "formato": "Palabra a palabra",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "Nadie falla en el km 30. Falla el viernes, cenando poco.",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32.",
+ "escenas": [
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c077",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1e0l72NiEskrJ90fWML1kp2QKr-DQOpWl__IMG_3159.MOV",
+     "a": 9.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c055",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U0Fx4bw6VkqY8VTfpWIXodg07xdx0C3D__IMG_8621.MOV",
+     "a": 4.45,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 9.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c118",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+     "a": 0.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c078",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ezgb0TwhAPxt4AmPKVnOObGIo8rtk7Mk__IMG_5750.MOV",
+     "a": 5.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c043",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+     "a": 20,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 2.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 1,
+   "t": "Nadie",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 1,
+   "fin": 2,
+   "t": "falla",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 2,
+   "fin": 3,
+   "t": "en el",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 3,
+   "fin": 5,
+   "t": "<i>km 30.</i>",
+   "x": 540,
+   "y": 1270,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 170,
+   "pop": 1
+  },
+  {
+   "ini": 5,
+   "fin": 6,
+   "t": "Falla",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 8,
+   "t": "el <i>viernes</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 130,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 11,
+   "t": "cenando\n<i>poco.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 11,
+   "fin": 16,
+   "t": "Los 2 días de antes,\nhidratos en cada comida.",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Si tu maratón es el domingo, el km 30 se decide en los platos del viernes y el sábado.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n📊 El número\n8-10 g de hidratos por kilo al día, los 2 días de antes.\n• 55 kilos → 440-550 g\n• 65 kilos → 520-650 g\n• 75 kilos → 600-750 g\n\n🔁 Cómo llegar sin comer el doble\n• Pan en las tres comidas. 60 g son 30 g de hidratos.\n• 100 g de pasta o arroz en crudo, al mediodía y por la noche. 73-78 g cada plato.\n• Un zumo o una isotónica en vez de agua en dos comidas.\n• Tortitas, plátano y dátiles entre horas.\n• Miel en todo lo que se deje.\n\n✂️ Para que quepa\nBaja la verdura cruda, la legumbre, el aceite y las salsas. Solo esos 2 días. El resto del año, bienvenidos.\n\n⚖️ Te vas a pesar y te vas a asustar\nCada gramo de glucógeno se guarda con 3-4 g de agua. Subir uno o dos kilos es normal. Es la gasolina del domingo.\n\n🧱 Qué evitas\nEn los estudios, la caída de ritmo suele llegar pasado el km 30-32. Salir con el depósito lleno la retrasa. Y los geles hacen el resto.\n\n❌ La cena típica del viernes\n«Algo ligero, que el domingo corro»: ensalada, pechuga y a dormir. Quedan muy lejos los 520 g.\n\n💡 El detalle: la cena grande, el viernes. La del sábado, normal y pronto, para dormir bien.\n\n¿Qué cenas tú dos días antes? 👇\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "B52-error-principiante-tiradas-largas",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.2,
+ "shots": [
+  {
+   "src": "lib/c083.mp4",
+   "from": 0,
+   "dur": 2.6,
+   "clipStart": 2.2,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c083.mp4",
+   "from": 2.6,
+   "dur": 2.6,
+   "clipStart": 2.2,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *error* que todo\nprincipiante comete en\nlas tiradas largas.",
+   "at": 0,
+   "until": 5.2,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.2,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "El error que todo principiante comete en las tiradas largas.",
+ "tipo_gancho": "plantilla de referencia (Jan): Principiantes 7",
+ "estilo": "boomerang c083 (bosque: se aleja corriendo y vuelve)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nEl error: salir a hacer una tirada larga sin comer nada antes ni llevar nada encima.\n\nA partir de cierto punto el depósito se vacía y el ritmo se cae.\n\n• Come antes de salir.\n• Lleva hidrato de carbono para tomar durante la tirada.\n• Bebe, y añade sales si hace calor.\n• Usa las tiradas para probar lo que tomarás en carrera.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

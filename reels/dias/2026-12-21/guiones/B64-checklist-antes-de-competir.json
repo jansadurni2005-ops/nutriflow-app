@@ -1,0 +1,50 @@
+{
+ "id": "B64-checklist-antes-de-competir",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/u4839.mp4",
+   "from": 0,
+   "dur": 6.0,
+   "clipStart": 10.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "raw": "/tmp/claude-0/s/068651428803/scratchpad/raw/propios/IMG_4839.mp4"
+  }
+ ],
+ "textos": [
+  {
+   "text": "La *checklist* que sigo\nantes de cada\ncompetición.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "La checklist que sigo antes de cada competición.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 5",
+ "estilo": "IMG_4839 (vídeo tuyo: tacos, salida y carrera de noche)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\n☐ Cena de la noche anterior: conocida y con hidrato de carbono.\n☐ Desayuno probado en entrenos, con tiempo para digerir.\n☐ Botella de agua (y sales si hace calor).\n☐ Algo pequeño y fácil para antes de calentar o entre pruebas.\n☐ Recarga preparada para después.\n☐ Nada que no haya probado antes.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

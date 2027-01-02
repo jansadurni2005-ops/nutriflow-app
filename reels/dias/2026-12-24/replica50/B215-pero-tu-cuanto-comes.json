@@ -1,0 +1,57 @@
+{
+ "id": "B215-pero-tu-cuanto-comes",
+ "orden": 15,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+   "clip": "c043",
+   "a": 9.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 7.3,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "«¿Pero tú\ncuánto comes?»",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Lo que corro.",
+   "tam": 74,
+   "n": 6,
+   "y": 1205,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Why are you running so slow? Those are just junk miles...» · 3,5 M de visitas",
+ "gancho": "«¿Pero tú cuánto comes?»",
+ "caption": "«Comes muchísimo.» No: comes lo que entrenas. Y casi nadie en tu mesa entrena como tú.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 La cuenta que nadie hace\nCorrer gasta cerca de 1 kcal por kilo y kilómetro. Con 65 kilos y 10 km, unas 650 kcal. Solo para quedarte igual tienes que comer eso de más.\n\n🍽 Un día con 1 hora de entreno (65 kilos, unos 385 g de hidratos)\n• Desayuno: 120 g de pan, miel y plátano → 102 g\n• Comida: 110 g de arroz en crudo, pollo y pan → 116 g\n• Merienda: 4 tortitas y 2 dátiles → 64 g\n• Cena: 100 g de pasta en crudo, huevos y pan → 103 g\nMás 105-140 g de proteína repartida, verdura y fruta.\n\n🧠 Por qué no es negociable\nSi sigues comiendo como quien no entrena, al principio no se nota. Luego llegan el cansancio que no se va, las lesiones que se repiten y los ritmos que no salen.\n\n🗣 Respuestas para la mesa de estas fiestas\n• «¿Otra vez arroz?» → Mañana corro 15.\n• «¿Todo eso te vas a comer?» → Y el postre.\n• «Te va a sentar mal.» → Me sienta mal no comérmelo.\n\n📅 Y no todos los días igual\nDescanso: menos hidratos, la misma proteína. Tirada larga: más de todo lo que lleve almidón.\n\n💡 El detalle: el hambre no siempre avisa. Después de un entreno duro muchas veces baja. Por eso hay que saber tu número y no fiarse solo de las ganas.\n\n¿Qué es lo que más te dicen a ti? 👇\n\n📚 Fletcher, 2013 · Schubert, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #comidarunner",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento."
+}

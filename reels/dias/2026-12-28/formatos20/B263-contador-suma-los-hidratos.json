@@ -1,0 +1,172 @@
+{
+ "id": "B263-contador-suma-los-hidratos",
+ "orden": 5,
+ "formato": "Contador",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Suma los hidratos de esta merienda:",
+ "fuente": "El Protocolo · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 0.3,
+     "v": 1.8,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 0.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "paneles": [
+    {
+     "clip": "c048",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+     "a": 2.0,
+     "v": 0.9,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Suma los hidratos\nde esta merienda:",
+   "x": 540,
+   "y": 1220,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 4.3,
+   "fin": 9.6,
+   "t": "+18 g por dátil",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 9.6,
+   "fin": 11.2,
+   "t": "4 dátiles: 72 g",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72
+  },
+  {
+   "ini": 11.2,
+   "fin": 14.6,
+   "t": "y una cucharada de miel",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 14.6,
+   "fin": 19,
+   "t": "2 horas antes\nde tu tirada.",
+   "x": 540,
+   "y": 1165,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "cuenta",
+   "post": " g",
+   "sub": "de hidratos",
+   "x": 540,
+   "y": 395,
+   "tam": 190,
+   "meta": 117,
+   "marcas": [
+    [
+     0,
+     28
+    ],
+    [
+     1.1,
+     28
+    ],
+    [
+     1.5,
+     46
+    ],
+    [
+     4.2,
+     46
+    ],
+    [
+     4.6,
+     64
+    ],
+    [
+     6.9,
+     64
+    ],
+    [
+     7.3,
+     82
+    ],
+    [
+     9.5,
+     82
+    ],
+    [
+     9.9,
+     100
+    ],
+    [
+     11.4,
+     100
+    ],
+    [
+     14.4,
+     117
+    ]
+   ]
+  }
+ ],
+ "caption": "Cada dátil grande suma 18 g. Con cuatro ya tienes los hidratos de 90 g de arroz en crudo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n➕ La suma del vídeo\n• 4 tortitas de arroz → 28 g\n• 4 dátiles grandes → 72 g\n• 1 cucharada de miel → 17 g\nTotal: 117 g de hidratos\n\n📋 Apréndete estos y sumas cualquier merienda\n• 1 tortita de arroz → 7 g\n• 1 dátil grande → 18 g\n• 1 cucharada de miel → 17 g\n• 1 plátano → 25 g\n• 1 rebanada de pan de 30 g → 15 g\n• 1 vaso de zumo → 20 g\n• 100 g de arroz en crudo → 78 g\n\n⏱ ¿Cuándo te comes 117 g?\nCon 65 kilos, unas dos horas antes de una tirada larga.\n• Si falta una hora: la mitad, unos 60 g.\n• Si solo ruedas 45 minutos suaves: con un par de tortitas te sobra.\n\n🧮 Tu turno: pan, plátano y miel\n2 rebanadas (30) + 1 plátano (25) + 1 cucharada (17) = 72 g. ¿Ves? Sin app.\n\n🧠 Por qué te sirve saber sumar\nPorque dejas de comer «sano» a ojo y empiezas a comer para el entreno que toca. La misma merienda es corta para dos horas y demasiado para treinta minutos.\n\n💡 El detalle: pesa tu cucharada de miel y tu trozo de pan UNA vez. Hay cucharadas de 10 g y cucharadas de 30. Después ya vas a ojo toda la vida.\n\nSuma tu merienda de hoy y déjame el número 👇\n\n📚 Datos de composición: USDA\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratos"
+}

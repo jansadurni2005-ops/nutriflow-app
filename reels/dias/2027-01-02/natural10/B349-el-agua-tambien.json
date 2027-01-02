@@ -1,0 +1,47 @@
+{
+ "id": "B349-el-agua-tambien",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "fps_final": 24,
+ "estilo_texto": "ig",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 6.21,
+   "n": 10,
+   "v": 1.25,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "El agua también puede\narruinarte un maratón.",
+   "tam": 64,
+   "y": 420,
+   "estilo": "ig",
+   "n": 4
+  },
+  {
+   "t": "El agua también puede\narruinarte un maratón.",
+   "tam": 64,
+   "y": 420,
+   "estilo": "ig",
+   "n": 6,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "aviso",
+ "referencia": "Negativo / aviso: lo que más lejos llega en running (reel medio, 28-35 veces los seguidores de la cuenta; biblioteca de Aubrium, 22/10/2026)",
+ "gancho": "El agua también puede arruinarte un maratón.",
+ "caption": "Maratón de Boston, 2002: 13 de cada 100 corredores analizados acabaron con el sodio bajo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🧠 Qué es eso\nSi bebes más de lo que sudas, la sangre se diluye y el sodio baja. Se llama hiponatremia. Suele ser leve. A veces es grave.\n\n🔬 A quién le pasó más\n• A quien ganó peso durante la carrera.\n• A quien tardó muchas horas en acabar.\nEl tipo de bebida no cambió nada: la isotónica no te salva si bebes de más.\n\n💧 Cómo beber entonces\n• Con sed y a sorbos. No en cada avituallamiento «por si acaso».\n• No acabes pesando más que al salir.\n• Como orientación, 0,4-0,8 litros por hora. Menos si hace frío o vas despacio.\n\n⚖️ Encuentra tu número\nPésate sin ropa antes y después de 1 hora corriendo. Cada kilo que baja es cerca de 1 litro de sudor. Si has bebido, súmalo.\n\n🚨 Alarma en carrera\nNáuseas, dolor de cabeza, manos hinchadas, confusión. No bebas más y busca a los médicos.\n\n☀️ ¿Y quedarse corto?\nTambién te hunde, sobre todo con calor. Se trata de acertar, no de tenerle miedo al agua.\n\n💡 El detalle: el riesgo no es del que va rápido. Es del que pasa 5 horas corriendo y para en todos los vasos.\n\n¿Bebes por sed o por miedo? 👇\n\n📚 Almond, 2005 · Consenso de hiponatremia, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratacion #maraton",
+ "fuente": "El Protocolo · Almond 2005, NEJM (pubmed 15829535): Boston 2002, 488 corredores analizados; 13 % con sodio bajo (<=135) y 0,6 % crítico (<=120); asociado a ganar peso en carrera, tardar mucho y pesos extremos; no al tipo de bebida. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): sin glucógeno baja el ritmo y sube la sensación de esfuerzo; 0,4-0,8 l/h como orientación de bebida."
+}

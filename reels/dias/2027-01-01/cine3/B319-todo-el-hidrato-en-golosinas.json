@@ -1,0 +1,40 @@
+{
+ "id": "B319-todo-el-hidrato-en-golosinas",
+ "orden": 1,
+ "gancho": "Todo el hidrato que cabe en tu cuerpo, en golosinas",
+ "clip": "c022 (salto de pértiga, 60 fps)",
+ "dur": 8.1,
+ "idea": "Jan salta con pértiga y cae sobre 85 nubes de golosina gigantes, que salen volando. Se le quedan las zapatillas fuera.",
+ "textos": [
+  [
+   "0-2,5 s",
+   "Todo el hidrato que cabe en tu cuerpo, en golosinas"
+  ],
+  [
+   "4,6 s",
+   "85 nubes"
+  ],
+  [
+   "5,2 s",
+   "= 500 g: tu depósito lleno"
+  ],
+  [
+   "6,4 s",
+   "Por eso se come corriendo"
+  ]
+ ],
+ "scripts": [
+  "sfm22.py",
+  "ba2.py",
+  "cam22.py",
+  "cam22t.py",
+  "nube3d.py",
+  "sim22.py",
+  "render22.py",
+  "son22.py",
+  "fin22.py"
+ ],
+ "formato": "Cine 3D",
+ "caption": "Tu cuerpo guarda unos 500 g de hidratos. En nubes de golosina son 85. Y corriendo se acaban.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔋 Dónde los guardas (70 kg)\n• Músculos: unos 400 g. Es lo que mueve las piernas.\n• Hígado: unos 100 g. Mantiene el azúcar en sangre.\n• Sangre: 4 g. Menos de 1 nube.\n\n🍬 De dónde salen las 85\nUna nube normal pesa 7 g y lleva casi 6 de hidratos. 500 entre 5,85 son 85.\n\n⏱ Cuánto duran\nSon 2.000 kcal. Un maratón con 65 kilos gasta unas 2.700. El resto sale de la grasa y de lo que comas por el camino. Por eso existen los geles.\n\n🍚 Cómo se llena (sin nubes)\nCon 1 día de 10 g por kilo y descanso, el músculo se llena. Para 65 kg son 650 g, repartidos en 5 o 6 comidas:\n• 100 g de arroz en crudo → 78 g\n• 60 g de pan → 30 g\n• 1 plátano → 25 g\n• 1 dátil medjool → 18 g\n\n⚖️ ¿Pesas más al día siguiente?\nEs agua: 3-4 g por cada gramo de hidratos guardado. Te viene bien para correr.\n\n🌙 El truco de la mañana\nDurmiendo, el hígado pierde cerca del 40 %. El músculo, no. El desayuno de carrera sirve para rellenar ese hueco.\n\n💡 El detalle: una tirada suave de 40 minutos no vacía el depósito. Guarda la carga para el día que de verdad la gastas.\n\n¿Con qué llenas tú el depósito la víspera? 👇\n\n📚 Wasserman, 2009 · Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cargadehidratos #decatlon",
+ "fuente": "El Protocolo · Wasserman 2009, Am J Physiol (PMC2636990): ~4 g de glucosa en sangre, ~100 g de glucógeno en el hígado y ~400 g en el músculo en una persona de 70 kg. · Nube de golosina normal: 7,2 g, 5,85 g de hidratos (USDA, vía University Hospitals y FatSecret). 500 / 5,85 = 85. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

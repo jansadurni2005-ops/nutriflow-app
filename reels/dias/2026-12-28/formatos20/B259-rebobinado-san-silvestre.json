@@ -1,0 +1,184 @@
+{
+ "id": "B259-rebobinado-san-silvestre",
+ "orden": 1,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Tu San Silvestre, marcha atrás:",
+ "fuente": "El Protocolo · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 4.5,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c048",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+     "a": 13.4,
+     "v": -2,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 5.3,
+     "v": -1.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c116",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Tu San Silvestre,\nmarcha atrás:",
+   "x": 540,
+   "y": 610,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 84
+  },
+  {
+   "ini": 6,
+   "fin": 14,
+   "rew": 1,
+   "x": 540,
+   "y": 560
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "tortitas, dátiles y miel",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "plato completo\ncon poca grasa",
+   "x": 540,
+   "y": 1210,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 14,
+   "fin": 20,
+   "t": "Las uvas, después.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "hora",
+   "x": 540,
+   "y": 380,
+   "tam": 170,
+   "marcas": [
+    [
+     0,
+     1080
+    ],
+    [
+     5,
+     1080
+    ],
+    [
+     6.6,
+     1020
+    ],
+    [
+     10,
+     1020
+    ],
+    [
+     11,
+     870
+    ],
+    [
+     14,
+     870
+    ],
+    [
+     15,
+     1080
+    ]
+   ]
+  }
+ ],
+ "caption": "Si tu San Silvestre sale a las seis, lo importante pasa entre las dos y media y las cinco.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n⏪ Marcha atrás (salida a las 18:00)\n• 17:00 → medio plato como el del vídeo: 2 tortitas, 2 dátiles y un poco de miel. Unos 60 g de hidratos.\n• 14:30 → plato completo con poca grasa: 100 g de arroz en crudo o ñoquis, 120 g de pollo, pan y fruta.\n• Entre las 14:00 y las 16:00 → agua a sorbos, entre 325 y 650 ml con 65 kilos.\n• Mañana → desayuno normal. El tuyo.\n\n🕐 ¿Tu salida es a otra hora?\n• 10:00 → desayuno a las 7:00 y un plátano a las 9:00.\n• 17:00 → comida a la una y media, tortitas a las 16:00.\n• 20:00 → comida a las 14:00, pan con miel a las 17:30 y un dátil a las 19:30.\n\n🎒 En la mochila\nTortitas, un par de dátiles, agua y algo de abrigo para el cajón.\n\n❌ Tres clásicos del 31\n• Vermut con patatas a la una.\n• Llegar a las seis sin nada desde el desayuno.\n• Llevar geles para un 10K. No los necesitas.\n\n🍇 Después de meta\nEn las dos horas siguientes, 20-40 g de proteína e hidratos. El primer plato de la cena ya te sirve. Y las uvas también suman.\n\n💡 El detalle: sal los dos primeros kilómetros más lento de lo que te pide el cuerpo. Con música y disfraces, todo el mundo sale volando.\n\n¿A qué hora sales tú? Te digo cuándo comer 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #sansilvestre #10k"
+}

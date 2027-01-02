@@ -1,0 +1,99 @@
+{
+ "id": "B140-nuevo-en-los-10k",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 1.7,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+   "clip": "c092",
+   "a": 5.9,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 13.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 2.4,
+   "n": 6,
+   "v": 0.75,
+   "fijo": [
+    [
+     1.2,
+     1.24
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Si eres nuevo en los 10K,\nnecesitas escuchar esto.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "No estrenes nada\nel día de la carrera.",
+   "tam": 58,
+   "n": 6
+  },
+  {
+   "t": "Ni desayuno, ni gel,\nni bebida.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Todo se prueba antes,\nentrenando.",
+   "tam": 58,
+   "n": 6,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 2",
+ "cta": "lee la descripción",
+ "gancho": "Si eres nuevo en los 10K, necesitas escuchar esto.",
+ "caption": "Para un 10K no hace falta cargar hidratos. Hace falta no fastidiarla las últimas 24 horas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🧠 Por qué\nTu depósito da para 90-120 minutos a ritmo alto. Un 10K cabe dentro. Lo que lo estropea son los nervios, la intensidad y un estómago con algo que no conoce.\n\n📅 Tu plan\n• La semana: come como siempre.\n• El día antes: hidratos en todas las comidas, menos fibra y menos grasa. Cena conocida.\n• 3 horas antes: desayuno probado, 1-2 g de hidratos por kilo. Ejemplo: 2 tostadas grandes con miel y un plátano, unos 80 g.\n• 45-60 minutos antes: café, solo si ya lo tomas entrenando.\n• En la salida: último pis y a sorbos. Beberte medio litro ahí solo te hará parar.\n\n🏁 Durante\n• Menos de una hora: nada. Ni gel ni isotónica.\n• Más de una hora: un gel hacia el minuto 30, con agua, si ya lo has probado.\n\n🥪 Después: hidratos y 20-40 g de proteína en las 2 horas siguientes.\n\n🎭 El ensayo general\nUnos 10 días antes, en tu entreno más fuerte: misma hora, mismo desayuno, mismas zapatillas, mismo café. Si todo va bien, copia y pega el día D.\n\n💡 El detalle: lo que regalan en la feria del corredor se prueba el lunes. Nunca la víspera.\n\nGuárdatelo para la semana de tu carrera.\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #10k",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

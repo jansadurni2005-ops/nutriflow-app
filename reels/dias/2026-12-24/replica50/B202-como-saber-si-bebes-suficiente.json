@@ -1,0 +1,76 @@
+{
+ "id": "B202-como-saber-si-bebes-suficiente",
+ "orden": 47,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 6.4,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 9.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 12.6,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cómo saber si bebes\nsuficiente para correr",
+   "tam": 60,
+   "n": 7,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Pésate antes\ny después.",
+   "tam": 60,
+   "n": 5,
+   "y": 360,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y mira de qué color\nhaces pis.",
+   "tam": 60,
+   "n": 6,
+   "y": 340,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«How to know if the fish is fresh» · 5,3 M de visitas con 5.300 seguidores",
+ "gancho": "Cómo saber si bebes suficiente para correr",
+ "caption": "Tu báscula y el color del pis te dicen más que cualquier regla de «dos litros al día».\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🧪 El test (solo tienes que hacerlo una vez por estación)\n1️⃣ Pésate sin ropa justo antes de correr una hora.\n2️⃣ Apunta cuánto bebes.\n3️⃣ Sécate y pésate otra vez al volver.\n4️⃣ Suma: kilos perdidos + litros bebidos = lo que sudas por hora.\n\nEjemplo: sales con 70,0 y vuelves con 69,3. Has bebido 0,4 litros. Sudas 1,1 litros por hora.\n\n🔢 Qué haces con ese número\n• No tienes que reponerlo todo mientras corres. Basta con no perder más del 2 % de tu peso. Con 65 kilos, 1,3 kg.\n• Con fresco suelen bastar 400-500 ml por hora. Con calor, 600-800.\n• Al acabar: 1,25-1,5 litros por cada kilo perdido, a lo largo de las horas siguientes.\n\n🚽 El otro chivato\n• Pajizo claro: bien.\n• Zumo de manzana: te falta líquido.\n• Transparente todo el día: seguramente bebes de más.\nOjo: las vitaminas del grupo B lo tiñen de amarillo fuerte y no significa nada.\n\n⚠️ Si vuelves pesando MÁS que al salir, has bebido demasiado. En pruebas largas puede ser peligroso, porque baja el sodio de la sangre.\n\n💡 El detalle: haz el test un día de frío y otro de calor. Te van a salir números muy distintos. Un mismo plan de agua para todo el año no tiene sentido.\n\n¿Cuánto sudas tú por hora? 👇\n\n📚 Consenso internacional de hiponatremia, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratacion",
+ "fuente": "El Protocolo · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal."
+}

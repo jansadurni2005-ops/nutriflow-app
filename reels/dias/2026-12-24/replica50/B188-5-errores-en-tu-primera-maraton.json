@@ -1,0 +1,56 @@
+{
+ "id": "B188-5-errores-en-tu-primera-maraton",
+ "orden": 4,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "errores",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 0.6,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1WCNDyKo5rHV0nFCLSuke9hDLrHsVCcCt__a7973ca4fe954094ab58a912ab4640dc.mp4",
+   "clip": "c061",
+   "a": 20.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "5 ERRORES\nCON LA COMIDA EN\nTU 1ª MARATÓN",
+   "tam": 68,
+   "n": 9,
+   "y": 480,
+   "estilo": "errores"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "5 ERRORES CON LA COMIDA EN TU 1ª MARATÓN",
+ "caption": "La maratón no te espera en el km 30. La preparas dos días antes y con el primer gel.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n1️⃣ Una cena gigante en vez de dos días.\nEl músculo se llena en 24-48 horas, no en un plato. Dos o tres días a 8-10 g de hidratos por kilo. Con 65 kilos, 520-650 g al día.\n\n2️⃣ Estrenar algo.\nEl gel de la feria, el desayuno del hotel, la isotónica de la organización. Si no lo has probado en una tirada, hoy no existe.\n\n3️⃣ Tomar el primer gel cuando ya vas mal.\nTarda en hacer efecto. El primero, entre el km 5 y el 7. Después, uno cada 5 km.\n\n4️⃣ Gel con isotónica.\nDemasiado azúcar junto. El gel, con agua: 150-250 ml en cada avituallamiento.\n\n5️⃣ Llevar los geles justos.\nA 60 g por hora, son unos 7. Lleva uno de más: alguno se cae siempre.\n\n🧠 Por qué importa tanto\nTu depósito da para 90-120 minutos a ritmo alto. Una maratón dura el doble o más. Un modelo publicado en 2010 calculó que más de 2 de cada 5 corredores se quedan casi sin hidratos.\n\n✅ Tu lista para la semana de antes\n• Plan de geles escrito en la mano o en el dorsal.\n• Desayuno decidido: 3 horas antes, el de tus tiradas.\n• Menos fibra y menos grasa las últimas 48 horas.\n\n💡 El detalle: ensaya el plan entero en tres tiradas largas. A la tercera ya no tienes que pensar.\n\n📚 Rapoport, 2010 · Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton",
+ "fuente": "El Protocolo · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32. · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

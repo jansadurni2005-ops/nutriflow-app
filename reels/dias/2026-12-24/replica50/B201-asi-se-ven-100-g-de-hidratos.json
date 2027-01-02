@@ -1,0 +1,87 @@
+{
+ "id": "B201-asi-se-ven-100-g-de-hidratos",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 330,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+   "clip": "c106",
+   "a": 1.0,
+   "n": 8,
+   "v": 1.5,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+   "clip": "c088",
+   "a": 0.8,
+   "n": 3,
+   "v": 1.2,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+   "clip": "c088",
+   "a": 4.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 0.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Así se ven 100 g\nde hidratos",
+   "tam": 60,
+   "n": 11,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "4 tortitas de arroz\n+ 4 dátiles",
+   "tam": 60,
+   "n": 5,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 4,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Your daily 100 grams of plant protein btw» · 1,8 M de visitas con 15.000 seguidores",
+ "gancho": "Así se ven 100 g de hidratos",
+ "caption": "4 tortitas de arroz y 4 dátiles grandes. En un día de tirada larga necesitas unos cinco platos como este.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔢 La cuenta\n• 4 tortitas de arroz: 28 g de hidratos\n• 4 dátiles medjool: 72 g\nTotal: 100 g. Y cabe en un plato de postre.\n\n🍽 Otras formas de llegar a 100 g\n• 130 g de arroz en crudo\n• 140 g de pasta en crudo\n• 200 g de pan\n• 4 plátanos\n• 6 cucharadas de miel (no hace falta que lo intentes)\n\n📅 ¿Cuántos «platos de 100» te tocan hoy? Con 65 kilos:\n• Descanso: entre 2 y 3\n• 1 hora de entreno: entre 3 y 4 y medio\n• Tirada larga o día muy duro: entre 4 y 6 y medio\n\n🧠 Para qué te sirve saber esto\nCasi nadie se queda corto por no saber que necesita hidratos. Se queda corto porque calcula a ojo, y el ojo ve un plato lleno de verdura y dice «he comido un montón». Volumen no es energía.\n\n✅ El ejercicio de esta semana\nElige un día. Apunta solo los hidratos, con esta lista. Cinco minutos, una vez. Vas a descubrir en qué comida se te caen: suele ser el desayuno o la merienda.\n\n💡 El detalle: cuando el número es alto, no lo hagas todo con arroz integral y fruta con piel. Acabas lleno de fibra antes que de hidratos. Esos días tiran mejor el pan blanco, la miel y el dátil.\n\nGuárdalo como chuleta 📌\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratos",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

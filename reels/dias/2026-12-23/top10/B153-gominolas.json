@@ -1,0 +1,135 @@
+{
+ "id": "B153-gominolas",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/top10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 750,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 1.9,
+   "n": 4,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.22,
+     1.281
+    ],
+    0.888,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 4.9,
+   "n": 4,
+   "v": 0.9,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.75,
+     1.838
+    ],
+    0.407,
+    0.003
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lsXF68WHRtoyf8ABjojoNmymj5BTILzs__IMG_8243.MOV",
+   "clip": "c093",
+   "a": 0.1,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.0,
+     1.05
+    ],
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168hY5VH8oBlByh7-bgQDimzLrX_M4inf__IMG_8245.MOV",
+   "clip": "c016",
+   "a": 0.8,
+   "n": 4,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.55,
+     1.628
+    ],
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/166DWyBs6Io671EFSIYCSvKM_0IbYpky8__IMG_8240.MOV",
+   "clip": "c015",
+   "a": 1.4,
+   "n": 3,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.25,
+     1.312
+    ],
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 16.5,
+   "n": 6,
+   "v": 1,
+   "punch": 0.05,
+   "fijo": [
+    [
+     1.45,
+     1.522
+    ],
+    1.0,
+    0.006
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cómo reducir a la mitad\ntu gasto en geles\nsin perder calidad.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "Gominolas.",
+   "tam": 58,
+   "n": 3
+  },
+  {
+   "t": "30 g llevan casi los mismos\nhidratos que un gel.",
+   "tam": 58,
+   "n": 7
+  },
+  {
+   "t": "Siempre con agua.\nY pruébalas entrenando.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Consejos 7",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Cómo reducir a la mitad tu gasto en geles sin perder calidad.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nHaz la cuenta: 30 g de ositos de gominola llevan unos 23 g de hidratos (mira la etiqueta). Muchos geles llevan entre 20 y 30 g.\n\nEn un estudio, las gominolas para deportistas rindieron igual que el gel y que la bebida. Y las tres, mejor que el agua sola.\n\nCómo usarlas:\n• En tiradas largas a ritmo cómodo: masticar corriendo rápido cuesta.\n• De 3 en 3 o de 4 en 4, con sorbos de agua.\n• Cuenta 30-60 g de hidratos por hora.\n• Nunca «sin azúcar»: no te dan energía y pueden acabar contigo en el baño.\n\nEl día de la carrera, lo que hayas probado: gel, gominolas o los dos.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "Campbell 2008 (PubMed 18458361): gominolas deportivas = gel = bebida > agua, 16 ciclistas y triatletas. Etiqueta Haribo: 77 g de hidratos/100 g."
+}

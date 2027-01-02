@@ -1,0 +1,95 @@
+{
+ "id": "B179-la-verdad-de-la-cafeina",
+ "orden": 13,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 400,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+   "clip": "c091",
+   "a": 0.5,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 0.9,
+   "n": 6,
+   "v": 0.8,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yO7rX4ZjF0UOO2zM_lDzpf6qttHxfpE0__IMG_2855.MOV",
+   "clip": "c116",
+   "a": 0.5,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 3.5,
+   "n": 6,
+   "v": 0.6,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que nadie\nte cuenta sobre la cafeína.",
+   "tam": 60,
+   "n": 7,
+   "y": 400,
+   "estilo": "claro"
+  },
+  {
+   "t": "No te da energía. Te quita\nsensación de esfuerzo.",
+   "tam": 60,
+   "n": 6,
+   "y": 400,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y tarda 45-60 minutos\nen hacer efecto.",
+   "tam": 60,
+   "n": 5,
+   "y": 400,
+   "estilo": "claro"
+  },
+  {
+   "t": "Tómala antes de salir,\nno al final.",
+   "tam": 60,
+   "n": 6,
+   "y": 400,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre la cafeína.",
+ "caption": "La cafeína no llena el depósito: te tapa el cansancio. Y muchos la toman cuando ya no sirve.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🧠 Cómo funciona\nAl correr se acumula adenosina, que le dice al cerebro «estás cansado». La cafeína se sienta en su sitio y ese aviso no llega. El mismo ritmo te parece más fácil.\n\n🔢 Cuánta\n• 3-6 mg por kilo. Con 65 kilos, empieza por unos 200 mg.\n• Más no es mejor: con 9 mg por kilo suben los efectos malos y no rindes más.\n• Tope: 400 mg sumando todo el día. Un café, unos 100 mg (varía mucho). En el gel, mira la etiqueta.\n\n⏱ Cuándo\n• 10K y media: 45-60 minutos antes de salir.\n• Maratón: antes de salir, o en los geles del km 15 y 25. El del km 35 hace su pico cuando ya has cruzado la meta.\n\n💡 Lo que casi nadie te dice\n• Los hidratos siguen bajando aunque no lo notes. Cafeína sin comer es ir en reserva con la luz tapada.\n• No a todos les hace lo mismo: en parte es genética. Si te da taquicardia o te manda al baño, no es para ti.\n• Tomada 6 horas antes de dormir todavía empeora el sueño. Si entrenas a las ocho, piénsatelo.\n\nPruébala en 2-3 entrenos fuertes antes de una carrera. Embarazo o problemas de corazón: pregunta antes a tu médico.\n\n📚 Guest y col., JISSN, 2021 · Drake y col., 2013\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "B347-parece-un-postre",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "ig",
+ "y": 1165,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OJ0zAGjl1RY_2FcSL1EJjqA3SWJhCSNC__IMG_1516.MOV",
+   "clip": "c048",
+   "a": 0.5,
+   "n": 13,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Parece un postre.\nEs gasolina para correr.",
+   "tam": 68,
+   "y": 1165,
+   "estilo": "ig",
+   "n": 5
+  },
+  {
+   "t": "Parece un postre.\nEs gasolina para correr.",
+   "tam": 68,
+   "y": 1165,
+   "estilo": "ig",
+   "n": 8,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "contraste",
+ "referencia": "«This before the gym» (miel cayendo sobre tortitas de arroz) · 1,3 M de visitas con 2.075 seguidores",
+ "gancho": "Parece un postre. Es gasolina para correr.",
+ "caption": "4 tortitas de arroz, 4 dátiles y miel: unos 118 g de hidratos. Lo mismo que 4 o 5 geles.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🍯 Qué lleva\n• 4 tortitas de arroz → 29 g\n• 4 dátiles medjool → 72 g\n• 1 cucharada de miel → 17 g\nSin horno y en 3 minutos.\n\n🧠 Por qué funciona antes de correr\n• Casi todo son hidratos: lo que más gastas cuando aprietas.\n• Poca grasa, así que no se queda en el estómago.\n• Junta glucosa y fructosa. El intestino las absorbe por dos puertas distintas.\n\n⏰ Cuánto y cuándo (65 kilos)\n• 3 horas antes de una tirada larga: el plato entero.\n• 1 hora antes: 2 tortitas, 2 dátiles y media cucharada de miel → ~60 g\n• 30 minutos antes: 1 tortita, 1 dátil y media de miel → ~33 g\n• Día de descanso: no te hace falta. Busca un desayuno con más proteína.\n\n🧂 El extra\nUna pizca de sal si hace calor o sudas mucho. Además, queda mejor.\n\n⚠️ Ojo con la fibra\n4 dátiles llevan unos 6 g. Si tienes el estómago delicado, cambia 2 por un plátano.\n\n💡 El detalle: lo que hace «malo» a este plato en el sofá es justo lo que lo hace bueno antes de correr.\n\nGuárdalo para tu próxima tirada larga 🔖\n\n📚 USDA · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tortitasdearroz #datiles",
+ "fuente": "El Protocolo · Tortita de arroz integral de 9 g: 7,3 g de hidratos (USDA). Pasta en seco: 73 g por 100 g. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

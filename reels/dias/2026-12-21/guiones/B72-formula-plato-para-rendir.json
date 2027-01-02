@@ -1,0 +1,61 @@
+{
+ "id": "B72-formula-plato-para-rendir",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c049.mp4",
+   "from": 0,
+   "dur": 3.5,
+   "clipStart": 6.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c028.mp4",
+   "from": 3.5,
+   "dur": 3.0,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "La *fórmula* que uso cada\nvez que preparo un\nplato para rendir.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 525,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "La fórmula que uso cada vez que preparo un plato para rendir.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 20",
+ "estilo": "c049 (atardecer, corriendo) + c028 (plato de ñoquis con setas y carne)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nLa fórmula:\n• Una fuente de hidrato de carbono (arroz, pasta, patata, pan, legumbre).\n• Una fuente de proteína (huevos, carne, pescado, lácteos, tofu).\n• Verdura o fruta.\n• Un poco de grasa de calidad (aceite de oliva, frutos secos).\n\nY la cantidad de hidrato se ajusta al entreno: más los días duros, menos los suaves.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

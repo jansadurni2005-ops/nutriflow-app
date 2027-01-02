@@ -1,0 +1,57 @@
+{
+ "id": "B214-necesitas-un-batido-para-recuperar",
+ "orden": 41,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+   "clip": "c037",
+   "a": 25.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 1.0,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿De verdad necesitas\nun batido para recuperar?",
+   "tam": 60,
+   "n": 6,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Con un plato así\nte basta.",
+   "tam": 60,
+   "n": 6,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Do you really need an expensive fitness watch to become a better runner?» · 2,9 M de visitas",
+ "gancho": "¿De verdad necesitas un batido para recuperar?",
+ "caption": "En un estudio, una hamburguesa con patatas recuperó igual que las barritas y las bebidas de deporte.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🔎 El estudio, sin exagerar\n11 hombres hicieron 90 minutos de ejercicio duro. Un día recuperaron con productos deportivos y otro con comida rápida, con cantidades parecidas de hidratos. El músculo se rellenó igual y rindieron igual en la prueba siguiente.\nNo es permiso para vivir de hamburguesas. Es la prueba de que tu cuerpo quiere nutrientes, no marcas.\n\n🍽 Qué tiene que llevar tu plato\n• Hidratos: ñoquis, arroz, pasta, patata o pan. La mitad del plato si has entrenado fuerte.\n• Proteína: 120 g de carne o pollo, 130 g de pescado o 4 huevos. Son 25-30 g.\n• Verdura y algo de aceite.\n• Agua.\n\n🥤 Cuándo sí tiene sentido un batido\n• Sales de entrenar y no comes en más de dos horas.\n• No te entra nada sólido.\n• Entrenas otra vez en unas horas.\n• Te cuesta llegar a tu proteína (1,6-2,2 g por kilo al día).\n\n🔢 La equivalencia\n30 g de proteína en polvo = 120 g de pollo. Ni más ni menos. No tiene nada mágico: es comida cómoda.\n\n❌ El error caro\nBatido de proteína solo, y a dormir. Reparas, pero no rellenas: faltan los hidratos. Añade un plátano y pan, o cena.\n\n💡 El detalle: el batido no recupera mejor. Recupera ANTES si la alternativa es no comer nada en tres horas.\n\n¿Eres de batido o de tupper? 👇\n\n📚 Cramer, IJSNEM, 2015\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion #batido",
+ "fuente": "El Protocolo · Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici."
+}

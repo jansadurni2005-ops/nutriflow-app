@@ -1,0 +1,24 @@
+{
+ "id": "B322-cuantos-geles-lleva-un-maraton",
+ "orden": 14,
+ "gancho": "¿Cuántos geles lleva un maratón?",
+ "clip": "c111 (bosque, hacia la cámara)",
+ "dur": 5.6,
+ "idea": "Jan corre hacia la cámara y cae un gel gigante cada 25 minutos de carrera.",
+ "textos": [
+  [
+   "0 s",
+   "¿Cuántos geles lleva un maratón? + contador y minuto"
+  ],
+  [
+   "4,4 s",
+   "3 h 30 min = 8 geles, uno cada 25 minutos"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Maratón en 3 h 30: 8 geles. Y el primero cae mucho antes de lo que crees.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏱ Minuto a minuto (geles de 25 g)\n30 · 55 · 1 h 20 · 1 h 45 · 2 h 10 · 2 h 35 · 3 h · 3 h 25\nSon 200 g de hidratos: unos 57 g por hora.\n\n🏁 Según tu tiempo\n• 3 h: 7 geles\n• 3 h 30: 8 geles\n• 4 h: 9 geles\n\n📍 Por qué el primero a los 30 minutos\nLo que tomas tarda en llegar al músculo. Si esperas a notarte vacío, vas 20 minutos por detrás.\n\n💧 Con qué se bajan\nCon agua: 3 o 4 tragos. Nunca con bebida isotónica a la vez: juntas demasiado azúcar en el estómago.\n\n🧪 Cómo entrenar la tripa\n1. Empieza con 2 geles en una tirada de 90 minutos.\n2. Suma 1 cada semana.\n3. Usa la misma marca y sabor del día de la carrera.\nEn 2 estudios, 2 semanas de práctica bajaron las molestias casi a la mitad.\n\n⚡ ¿Quieres más?\nHasta 90 g por hora, sólo con geles de glucosa y fructosa y bien entrenado.\n\n❌ El error típico\nLlevar 3 geles «por si acaso». Para 3 h 30 son 21 g por hora: un tercio de lo que necesitas.\n\n💡 El detalle: ponte una alarma cada 25 minutos. A partir del km 25 nadie se acuerda.\n\n¿Cuántos llevaste en tu último maratón? 👇\n\n📚 Jeukendrup, 2014 · Martinez, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #geles",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32."
+}

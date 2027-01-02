@@ -1,0 +1,162 @@
+{
+ "id": "B121-san-silvestre",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 64.2,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    640,
+    720
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 3.4,
+   "n": 4,
+   "v": 0.8,
+   "cab": 950,
+   "alto": [
+    440,
+    480
+   ],
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 98.0,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 6,
+   "v": 0.52,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "El error que todos\ncometen antes de la\n*San Silvestre*:"
+  },
+  {
+   "tam": 90,
+   "n": 4,
+   "t": "Comer como si\n*no* corrieras."
+  },
+  {
+   "tam": 90,
+   "n": 4,
+   "t": "Come 3-4 horas\nantes de salir."
+  },
+  {
+   "tam": 83,
+   "n": 6,
+   "t": "Arroz o pasta.\nEl *turrón*, después.",
+   "cta": "mándaselo a quien la corre"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Principiantes 7",
+ "cta": "mándaselo a quien la corre",
+ "gancho": "El error que todos cometen antes de la San Silvestre:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nMuchas San Silvestres son por la tarde, justo después de una comida larga. Ahí se tuerce todo.\n\nCómo organizar el 31:\n• Desayuno: normal, con hidratos.\n• Comida: 3-4 horas antes de la salida. Arroz o pasta, algo de proteína, poca grasa y poca fibra.\n• Una hora antes: un plátano, si tienes hambre.\n• Cena, turrón y brindis: después, a disfrutar.\n\n¿La tuya es por la mañana? Desayuna 3 horas antes, algo que ya hayas probado.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

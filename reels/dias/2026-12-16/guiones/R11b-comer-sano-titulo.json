@@ -1,0 +1,123 @@
+{
+ "tema": "Comer sano no basta: come para rendir",
+ "cta_ancla": "sígueme",
+ "palabra_clave": "PROTOCOLO",
+ "ritmo": "dopamina",
+ "cierre": 1.6,
+ "registrar_uso": true,
+ "musica": "Instrumental motivacional suave, sin letra, al 10-15 % para que la voz mande. En IG: Añadir audio → pestaña Tendencias (icono ↗) → elige un instrumental en tendencia; si no te convence ninguno, busca 'motivational piano'.",
+ "enfasis": {
+  "sano": 1,
+  "suficiente": 1,
+  "rápido": 2,
+  "ensaladas": 1,
+  "calidad": 1,
+  "limitando": 2,
+  "rendimiento": 1,
+  "atleta": 1,
+  "cuándo": 2,
+  "momento": 1,
+  "descanso": 1,
+  "series": 2,
+  "saludable": 1,
+  "rendir": 2,
+  "sígueme": 2
+ },
+ "voz": "R11.m4a",
+ "planos": [
+  "correr",
+  "detalle",
+  "comida",
+  "correr",
+  "gym",
+  "correr",
+  "comida",
+  "correr"
+ ],
+ "id": "R11b-comer-sano-titulo",
+ "seed": "r11b",
+ "gancho": "Comer sano podría no ser suficiente para correr más rápido.",
+ "variante": "Variación 1: mismo audio, otro montaje. Título fijo arriba en el gancho y chips en vez de checklist.",
+ "locucion": "Comer sano podría no ser suficiente para correr más rápido. Puedes comer ensaladas, verduras, frutas y alimentos de calidad y aún así estar limitando tu rendimiento. Porque como atleta no solamente importa qué comes, sino cuándo comes y en qué momento lo haces. No tienes las mismas necesidades un día de descanso que un día de series. Deja de alimentarte únicamente para estar saludable y empieza a alimentarte también para rendir. Y sígueme si quieres aprender a hacerlo.",
+ "voz_quitar": [
+  [
+   11.49,
+   17.74
+  ]
+ ],
+ "cajas": [
+  {
+   "type": "chip",
+   "ancla": "comer",
+   "texto": "Comer sano ≠ rendir",
+   "lado": "left",
+   "dura": 2.8
+  },
+  {
+   "type": "chip",
+   "ancla": "cuándo",
+   "texto": "Importa el CUÁNDO",
+   "lado": "right",
+   "dura": 2.2
+  },
+  {
+   "type": "chip",
+   "ancla": "descanso",
+   "texto": "Descanso ≠ series",
+   "lado": "left",
+   "dura": 2.4
+  }
+ ],
+ "planos_ancla": [
+  [
+   "comer",
+   "c116"
+  ],
+  [
+   "correr",
+   "correr"
+  ],
+  [
+   "ensaladas",
+   "c008"
+  ],
+  [
+   "calidad",
+   "c060"
+  ],
+  [
+   "atleta",
+   "correr"
+  ],
+  [
+   "cuándo",
+   "c013"
+  ],
+  [
+   "descanso",
+   "c015"
+  ],
+  [
+   "series",
+   "c024"
+  ],
+  [
+   "saludable",
+   "c050"
+  ],
+  [
+   "rendir",
+   "correr"
+  ],
+  [
+   "sígueme",
+   "correr"
+  ],
+  [
+   "hacerlo",
+   "correr"
+  ]
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nComer sano ≠ comer para rendir.\nComo atleta no solo importa qué comes, sino CUÁNDO y en qué momento.\nEmpieza a comer también para rendir.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "palabras": 78
+}

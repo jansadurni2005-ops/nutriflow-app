@@ -1,0 +1,113 @@
+{
+ "id": "E07-la-verdad-sobre-ganar",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 162.8,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    620,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 30.9,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 91.4,
+   "n": 6,
+   "v": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.3,
+     0.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "cab": 935,
+   "alto": [
+    540,
+    640
+   ],
+   "ax": 0.46,
+   "wi": 4,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 96.9,
+   "n": 5,
+   "v": 0.6,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 77,
+   "t": "La *verdad* que nadie\nte cuenta sobre\nganar un 1000:"
+  },
+  {
+   "n": 5,
+   "tam": 83,
+   "t": "No siempre gana\nquien sale primero.",
+   "pill": "VUELTA 1",
+   "vuelta": 1
+  },
+  {
+   "n": 6,
+   "tam": 83,
+   "t": "Gana quien llega\n*con energía* aquí.",
+   "pill": "VUELTA 3",
+   "vuelta": 3
+  },
+  {
+   "n": 5,
+   "tam": 90,
+   "t": "Y la energía\nse come *antes*.",
+   "cta": "lee la descripción"
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 4,
+ "plantilla": "Instantáneos 3",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEn este 1000 fui dos vueltas segundo. La carrera se decidió en la tercera.\n\nPara tener energía ahí:\n• Última comida con hidratos y poca grasa o fibra.\n• Con tiempo para digerirla.\n• Bebe durante la mañana, no todo de golpe.\n• Pruébalo antes en un entreno fuerte.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

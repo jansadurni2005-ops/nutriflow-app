@@ -1,0 +1,95 @@
+{
+ "id": "B222-tomando-la-remolacha-mal",
+ "orden": 42,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+   "clip": "c052",
+   "a": 0.7,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 3.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+   "clip": "c108",
+   "a": 12.8,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 7.4,
+   "n": 6,
+   "v": 0.6,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Probablemente estás\ntomando la remolacha mal\n(y ni siquiera te das cuenta).",
+   "tam": 60,
+   "n": 8,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "No al salir:\n2-3 horas antes.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Sin enjuague bucal\nese día.",
+   "tam": 60,
+   "n": 5,
+   "y": 440,
+   "estilo": "claro"
+  },
+  {
+   "t": "Y en zumo concentrado,\nno en ensalada.",
+   "tam": 60,
+   "n": 6,
+   "y": 400,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Variaciones de los tres que te gustan",
+ "referencia": "B137 «Probablemente estás tomando los geles mal (y ni siquiera te das cuenta)» (te gusta)",
+ "gancho": "Probablemente estás tomando la remolacha mal (y ni siquiera te das cuenta).",
+ "caption": "La remolacha puede ayudarte a correr un poco mejor. Pero solo si haces bien tres cosas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n1️⃣ La hora\nSus nitratos tienen que transformarse en tu cuerpo. Eso tarda 2-3 horas. Si te la bebes en el calentamiento, te hará efecto en la ducha.\n\n2️⃣ La boca\nLas bacterias de tu lengua hacen parte del trabajo. El enjuague antibacteriano las barre, y con ellas buena parte del efecto. Ese día, cepillo y ya.\n\n3️⃣ La dosis\nEn los estudios funcionan unos 8-16 mmol de nitrato: entre 500 y 1.000 mg. Un par de rodajas en la ensalada no llegan con seguridad, porque el contenido cambia mucho de una a otra. Por eso se usa zumo concentrado. Busca los mg de nitrato en la etiqueta. Si no los pone, no la compres para esto.\n\n📅 Cómo probarla\n• Antes de un entreno de ritmo, no de la carrera.\n• Una toma, 2-3 horas antes, con tu comida normal.\n• También sirve tomarla varios días seguidos antes de competir.\n\n⚖️ Para quién merece la pena\nLa mejora es pequeña. Y cuanto más entrenado estás, menos se nota. Si aún no desayunas bien ni comes en las tiradas largas, empieza por ahí: ganarás mucho más.\n\n⚠️ Para que no te asustes\n• El pis y las heces pueden salir rosas. Es normal.\n• A algunos les revuelve el estómago.\n• Si tomas medicación para la tensión, pregunta antes a tu médico.\n\n💡 El detalle: de los cinco suplementos con pruebas, este es de los últimos que añadiría. Primero comida, luego cafeína y creatina.\n\n¿La has probado?\n\n📚 Consenso de expertos, Sports Medicine, 2022 · Govoni, 2008\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #remolacha #nitratos",
+ "fuente": "El Protocolo · Shannon 2022, consenso de expertos, Sports Med (PMC9474378): 8-16 mmol, última dosis 2-4 h antes; menos efecto en muy entrenados. Enjuague: Govoni 2008 (pubmed 18793740). 1 mmol = 62 mg."
+}

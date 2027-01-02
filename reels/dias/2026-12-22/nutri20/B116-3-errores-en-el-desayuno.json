@@ -1,0 +1,204 @@
+{
+ "id": "B116-3-errores-en-el-desayuno",
+ "orden": 3,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 64.3,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 2.8,
+   "n": 3,
+   "v": 0.9,
+   "cab": 950,
+   "alto": 540,
+   "ax": 0.5,
+   "xyh": [
+    [
+     0.3,
+     489,
+     715,
+     195
+    ],
+    [
+     0.9,
+     518,
+     732,
+     195
+    ],
+    [
+     1.3,
+     500,
+     741,
+     190
+    ],
+    [
+     1.7,
+     489,
+     763,
+     180
+    ],
+    [
+     2.1,
+     497,
+     778,
+     170
+    ],
+    [
+     2.9,
+     497,
+     785,
+     165
+    ],
+    [
+     3.1,
+     497,
+     785,
+     165
+    ],
+    [
+     3.3,
+     515,
+     757,
+     170
+    ],
+    [
+     3.6,
+     530,
+     733,
+     160
+    ],
+    [
+     4.2,
+     572,
+     707,
+     150
+    ],
+    [
+     4.8,
+     578,
+     713,
+     135
+    ],
+    [
+     5.6,
+     527,
+     668,
+     130
+    ]
+   ],
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 97.0,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 127.6,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 5,
+   "v": 0.52,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "3 *errores* en el\ndesayuno que pagas\nen carrera:"
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Mucha fibra",
+    "Mucha grasa",
+    "Algo nuevo"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 ERRORES",
+   "vis": 1
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Mucha fibra",
+    "Mucha grasa",
+    "Algo nuevo"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 ERRORES",
+   "vis": 2
+  },
+  {
+   "n": 3,
+   "lista": [
+    "Mucha fibra",
+    "Mucha grasa",
+    "Algo nuevo"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 ERRORES",
+   "vis": 3
+  },
+  {
+   "n": 5,
+   "lista": [
+    "Mucha fibra",
+    "Mucha grasa",
+    "Algo nuevo"
+   ],
+   "tam": 60,
+   "y": 640,
+   "pill": "3 ERRORES",
+   "vis": 3,
+   "cta": "guárdalo y lee la descripción",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Consejos 17",
+ "cta": "guárdalo y lee la descripción",
+ "gancho": "3 errores en el desayuno que pagas en carrera:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\n1. Mucha fibra: integrales, semillas o legumbres. Buena cualquier día, menos ese.\n2. Mucha grasa: aguacate, frutos secos o bollería. Se digiere lento.\n3. Algo nuevo: el desayuno del hotel no es para probar cosas.\n\nQué sí: pan blanco con miel o mermelada, plátano, arroz con leche. Sencillo y conocido.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "B184-que-comer-antes-de-unas-series",
+ "orden": 14,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 440,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0.2,
+   "n": 8,
+   "v": 0.7,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+   "clip": "c098",
+   "a": 8.7,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué comer antes\nde unas series\n(y qué evitar)",
+   "tam": 72,
+   "n": 8,
+   "y": 440,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer antes de unas series (y qué evitar)",
+ "caption": "Una serie fuerte tira sobre todo de hidratos. Si llegas vacío, la cuarta ya no sale como la primera.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ Qué comer según el tiempo que te quede\n• 3 horas: comida completa. Arroz o pasta, pollo o pescado, poca verdura.\n• 1-2 horas: pan con miel y un plátano. Unos 70 g de hidratos.\n• 30 minutos: un plátano, o dos dátiles.\n• 10 minutos: un sorbo de isotónica o una cucharada de miel.\n\n❌ Qué evitar\n• Legumbres, ensalada grande o pan muy integral en la comida de ese día: la fibra se queda ahí, fermentando.\n• Frutos secos a puñados, aguacate o queso curado en la merienda: mucha grasa.\n• La barrita de proteína como merienda. Suele llevar pocos hidratos, y hoy tocan hidratos.\n• Llegar con seis horas sin comer.\n\n🧠 ¿Por qué en las series molesta más que en un rodaje?\nCuanto más aprietas, menos sangre le llega al intestino. Lo que en un trote no notas, en un 400 sale disparado.\n\n☕ El extra: cafeína 45-60 minutos antes. Un café son unos 100 mg. Si entrenas a las ocho de la tarde, piénsatelo: te puede costar el sueño.\n\n💡 El detalle\n¿Náuseas en las series? Antes de culpar a la forma, mira la hora de tu última comida fuerte. Pásala a 3 horas antes y deja solo algo ligero cerca. Pruébalo dos semanas.\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #series #atletismo",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Guest 2021, JISSN (PMC7777221): 3-6 mg/kg; 9 mg/kg más efectos secundarios sin más beneficio; respuesta individual. Sueño: Drake 2013 (PMC3805807), 6 h antes todavía lo empeora."
+}

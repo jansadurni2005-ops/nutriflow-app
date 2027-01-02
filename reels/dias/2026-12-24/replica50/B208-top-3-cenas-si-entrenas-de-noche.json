@@ -1,0 +1,95 @@
+{
+ "id": "B208-top-3-cenas-si-entrenas-de-noche",
+ "orden": 39,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+   "clip": "c052",
+   "a": 8.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+   "clip": "c095",
+   "a": 5.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 3.2,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 1.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Top 3 cenas\nsi entrenas de noche",
+   "tam": 60,
+   "n": 5,
+   "y": 480,
+   "estilo": "claro"
+  },
+  {
+   "t": "3. Huevos con pan\ny plátano",
+   "tam": 60,
+   "n": 4,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "2. Ñoquis con pollo\ny ensalada",
+   "tam": 60,
+   "n": 4,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "1. Ñoquis con carne\ny setas",
+   "tam": 60,
+   "n": 5,
+   "y": 1180,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Top 3 songs for running at night» · 4,7 M de visitas con 1.000 seguidores",
+ "gancho": "Top 3 cenas si entrenas de noche",
+ "caption": "Acabas tarde, no hay ganas de cocinar y mañana madrugas. Estas tres cenas se hacen en 15 minutos.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🥉 Huevos con pan y plátano\n3 huevos, 2 rebanadas grandes de pan y un plátano. Más de 25 g de proteína y unos 85 g de hidratos. La de la nevera vacía.\n\n🥈 Ñoquis con pollo y ensalada\n120 g de pollo a la plancha: 25-30 g de proteína. Los ñoquis se cuecen en 2-3 minutos. La ensalada, de acompañante, no de plato principal.\n\n🥇 Ñoquis con carne y setas\nHidratos, proteína y verdura cocinada en el mismo plato. La que mejor sienta tarde y con el estómago cansado.\n\n🧠 Por qué esta cena cuenta doble\nRepara lo que acabas de entrenar y llena para lo de mañana. Entre que acabas y desayunas pasan diez horas. Es mucho tiempo para dejar al músculo esperando.\n\n🔢 Lo que tiene que llevar\n• Hidratos: el equivalente a 80-100 g de arroz en crudo.\n• Proteína: 25-40 g.\n• Agua: 1,25-1,5 litros por kilo perdido, repartidos.\n\n❌ Lo que te quita sueño\n• Fritos y picante a las once.\n• Alcohol «para relajar».\n• Acostarte con hambre: también te despierta.\n\n😴 ¿Llegas sin hambre?\nUn bol de cereales con leche y un plátano. No es la cena ideal, pero gana a no cenar.\n\n💡 El detalle: deja la cena decidida antes de salir a entrenar. A las diez de la noche no se decide bien nada.\n\n¿Cuál harías hoy? 1, 2 o 3 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cenasaludable",
+ "fuente": "El Protocolo"
+}

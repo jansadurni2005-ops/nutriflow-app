@@ -1,0 +1,173 @@
+{
+ "id": "B262-rebobinado-maraton",
+ "orden": 15,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Tu maratón no empieza el domingo.",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian).",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c026",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c026",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Dh-rzNso3EnPwxVMzhUVfiOrB9gsnLVZ__IMG_3417.MOV",
+     "a": 2.6,
+     "v": -4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 19,
+     "v": -2.4,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 6.8,
+     "v": -1.8,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 9,
+     "v": -2,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c047",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+     "a": 0.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Tu maratón no empieza\nel domingo.",
+   "x": 540,
+   "y": 440,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 6,
+   "fin": 17,
+   "rew": 1,
+   "x": 540,
+   "y": 330
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "domingo, 3 h antes:\npan, plátano y miel",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "sábado:\nmás hidratos, menos fibra",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 14,
+   "fin": 17,
+   "t": "viernes:\nempieza la carga",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 17,
+   "fin": 23,
+   "t": "Empieza el viernes.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "El domingo corres con lo que comiste viernes y sábado. El desayuno solo termina el trabajo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n📅 Tu agenda (con 65 kilos)\n\nVIERNES: empieza la carga\n8-10 g de hidratos por kilo, unos 520-650 g. Más pan, arroz y fruta madura. Menos ensalada, integral y fritos.\n\nSÁBADO: igual, pero más fácil\n• 8:30 pan con miel y plátano\n• 11:30 tortitas y dátiles\n• 14:00 arroz o pasta con pollo\n• 17:30 pan con mermelada y zumo\n• 20:30 cena normal y temprano: ñoquis o patata con pescado\nTrote muy corto o descanso.\n\nDOMINGO: rematas\n• 3 horas antes: 60-90 g de pan, plátano y miel. Entre 72 y 90 g de hidratos.\n• 2-4 horas antes: 325-650 ml de agua, a sorbos.\n• Minuto 30 de carrera: primer gel.\n\n🧠 Por qué no vale todo el sábado por la noche\n520 g en una cena no caben. En cinco o seis comidas durante dos días, casi ni te das cuenta.\n\n🧳 Si viajas, llévalo contigo\nPan de molde, miel, plátanos, tortitas y tus geles. La feria y el hotel no son sitio para probar cosas.\n\n⚖️ Te verás algo hinchado\nCada gramo de hidratos se guarda con 3 o 4 de agua. Es señal de que está funcionando.\n\n💡 El detalle: haz un ensayo de sábado y domingo antes de tu tirada más larga. Así, el día de la carrera solo repites.\n\n¿Cuál es tu próxima maratón? 👇\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton"
+}

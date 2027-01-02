@@ -1,0 +1,24 @@
+{
+ "id": "B326-creatina-para-correr",
+ "orden": 18,
+ "gancho": "¿Corres y crees que la creatina es de gimnasio?",
+ "clip": "c080 (salto al cajón)",
+ "dur": 5.3,
+ "idea": "El cajón de saltos es un bote gigante de creatina.",
+ "textos": [
+  [
+   "0 s",
+   "¿Corres y crees que la creatina es de gimnasio?"
+  ],
+  [
+   "2,8 s",
+   "3 g al día, sin carga, también en descanso: en 4 semanas, los músculos llenos"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "¿La creatina es solo de gimnasio? Mira lo que hace en un corredor.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n⚡ Qué es\nTu batería para los primeros segundos de esfuerzo: la salida, el cambio de ritmo, el sprint final, las series cortas y la fuerza.\n\n🏃 Por qué te interesa si corres\n• Más repeticiones buenas en la fuerza.\n• Mejor recuperación entre series cortas.\n• Ayuda a guardar glucógeno si la tomas con hidratos.\n\n🥄 Cómo se toma\n1. 3 g al día de monohidrato.\n2. Todos los días, también en descanso.\n3. A la hora que no se te olvide, con comida.\n4. Sin carga: en 28 días el músculo llega al mismo sitio.\n\n⚖️ ¿Vas a pesar más?\nPuede que 1 kilo de agua dentro del músculo los primeros días. No es grasa.\n\n🩺 Antes de empezar\nSi tienes un problema de riñón, habla con tu médico. Y avisa en las analíticas: sube la creatinina sin que te pase nada malo.\n\n❌ El error típico\nTomarla solo los días de gimnasio. Funciona por acumulación, no por el momento.\n\n📉 Lo que no hace\nNo sube tu ritmo de maratón por sí sola. Te ayuda a entrenar mejor.\n\n💡 El detalle: la barata vale. Busca «monohidrato» y nada más en la etiqueta.\n\n¿La tomas o te daba miedo? 👇\n\n📚 Hultman, 1996 · Antonio, 2021\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #creatina #fuerzapararunners",
+ "fuente": "El Protocolo · Hultman 1996, J Appl Physiol: 3 g/día, +20 % en 28 días, igual que con carga; vuelve al punto de partida ~30 días después de dejarla. Antonio 2021, JISSN (PMC7871530): agua los primeros días, creatinina, riñón sano. Forbes 2023, JISSN (PMC10132248): cambios de ritmo y sprint final. Otras formas no superan al monohidrato: PMC8912867. Vegetarianos responden más: pubmed 14600563, 12432177. Resistencia pura sin mejora clara: pubmed 36877404."
+}

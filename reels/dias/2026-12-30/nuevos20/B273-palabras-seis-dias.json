@@ -1,0 +1,293 @@
+{
+ "id": "B273-palabras-seis-dias",
+ "orden": 18,
+ "formato": "Palabra a palabra",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Hay runners que entrenan 6 días y comen como si entrenaran dos.",
+ "fuente": "El Protocolo · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento.",
+ "escenas": [
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c090",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jwAqWSnxfHwuIzgyGOYq7vpux74fmPQW__IMG_8764.MOV",
+     "a": 1.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c053",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SuvG4Yt5skOj8-FGSfetXT5cNE7YT9G-__v24044gl0000d8a2nsfog65vn6q4lj5g.mp4",
+     "a": 10.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c076",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1diJwlWkqk5IPatFkV9mevujPj5FvFze3__IMG_3355.MOV",
+     "a": 21.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c021",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18aFVAm7XyaVJVkpoPjbja2ikpL9CEX0N__IMG_5748.MOV",
+     "a": 4.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c109",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u4RIWbMYldKli2QaQ--kTOPxZ5NQfz4e__IMG_3156.MOV",
+     "a": 5.55,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c043",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1LdinRhK5-nEY_yYhaeNRvHZX4qDPVqKo__D43CECC9-CB53-488C-94E2-A134ACE2EBF2.mp4",
+     "a": 7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 24,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c055",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1U0Fx4bw6VkqY8VTfpWIXodg07xdx0C3D__IMG_8621.MOV",
+     "a": 5.0,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 3.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 3.2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 1,
+   "t": "Hay",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 1,
+   "fin": 2,
+   "t": "runners",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 2,
+   "fin": 3,
+   "t": "que",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 150,
+   "pop": 1
+  },
+  {
+   "ini": 3,
+   "fin": 4,
+   "t": "entrenan",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 4,
+   "fin": 6,
+   "t": "<i>6 días</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 170,
+   "pop": 1
+  },
+  {
+   "ini": 6,
+   "fin": 7,
+   "t": "y comen",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 8,
+   "t": "como si",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 140,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 9,
+   "t": "entrenaran",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 128,
+   "pop": 1
+  },
+  {
+   "ini": 9,
+   "fin": 12,
+   "t": "<i>dos.</i>",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "palabra",
+   "tam": 200,
+   "pop": 1
+  },
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "Más km,\nmás plato.",
+   "x": 540,
+   "y": 1160,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "El plato de un día de descanso y el de un día de tirada larga no pueden ser el mismo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n📊 Tus hidratos, según el día (65 kilos)\n• Descanso o suave → 3-5 g por kilo: 195-325 g\n• Una hora de calidad → 5-7 g por kilo: 325-455 g\n• De 1 a 3 horas duras → 6-10 g por kilo: 390-650 g\n\n🧮 ¿Y si entrenas 6 días?\nCorrer gasta cerca de 1 kcal por kilo y kilómetro. 60 km a la semana con 65 kilos son unas 3.900 kcal. Es más de un día entero de comida. Si no las añades, alguien las paga.\n\n🚩 Quién las paga\n• Tus piernas: pesadas desde el calentamiento.\n• Tu sueño: te despiertas con hambre.\n• Tu ritmo: entrenas más y no mejoras.\n• Tus defensas: un resfriado detrás de otro.\n• En mujeres, la regla: si se retrasa o desaparece, consulta. No es «normal por entrenar».\n\n🍽 Cómo sumar sin pensar\nMismo plato de siempre, y el día que corres fuerte:\n1. Pan en la comida y en la cena.\n2. Medio puño más de arroz, pasta o patata.\n3. Merienda antes: 2 tortitas, plátano y miel. Unos 55 g.\n\n❌ El error de la semana buena\nSubes de 40 a 60 km, y el plato se queda en los de 40.\n\n💡 El detalle: el hambre llega tarde. Tras entrenar fuerte puedes no tenerla. Come por horario y no esperes a que avise.\n\n¿Cuántos días entrenas? Te digo tu número 👇\n\n📚 Consenso del COI, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #entrenamiento"
+}

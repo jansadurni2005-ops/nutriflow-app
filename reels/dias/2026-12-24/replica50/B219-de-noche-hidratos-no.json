@@ -1,0 +1,76 @@
+{
+ "id": "B219-de-noche-hidratos-no",
+ "orden": 5,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+   "clip": "c070",
+   "a": 2.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+   "clip": "c028",
+   "a": 5.0,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+   "clip": "c049",
+   "a": 3.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "«De noche,\nhidratos no.»",
+   "tam": 60,
+   "n": 4,
+   "y": 480,
+   "estilo": "claro"
+  },
+  {
+   "t": "Yo, cenando:",
+   "tam": 72,
+   "n": 4,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "Yo, al día siguiente:",
+   "tam": 60,
+   "n": 6,
+   "y": 440,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«\"you got lucky\" the luck:» · 8,2 M de visitas con 2.000 seguidores",
+ "gancho": "«De noche, hidratos no.»",
+ "caption": "Tu músculo no lleva reloj: guarda los hidratos de la cena igual que los del mediodía.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧠 De dónde sale el mito\nDe mirar la hora y no el día entero. Tu cuerpo no tira a la basura lo que comes a partir de las ocho. Si has entrenado por la tarde, a esa hora es justo cuando más lo aprovecha.\n\n✅ Qué hacen esos hidratos por ti\n• Rellenan lo que has gastado hoy.\n• Dejan el depósito listo para mañana.\n• Evitan que te acuestes con hambre, que también quita sueño.\n\n🔢 Cuánto poner esta noche\n• Vienes de series o mañana tienes tirada: 100 g de arroz o pasta en crudo, y pan.\n• Mañana, rodaje suave: 60-80 g.\n• Hoy y mañana descanso: un puñado, y más verdura. Menos, pero no cero.\nSiempre con 25-40 g de proteína.\n\n❌ Lo que SÍ te estropea la noche\n• Fritos y salsas de nata: siguen en el estómago al acostarte.\n• Picante y alcohol: duermes peor.\n• Cenar poco y levantarte a las tres a por galletas.\n\n📉 El que se los quita\nEntrena por la tarde, cena ensalada, corre a la mañana siguiente y dice que «es lento por las mañanas». No es lento. Va vacío.\n\n💡 El detalle: ¿cenas muy tarde? Mejor arroz blanco, ñoquis o patata que legumbre o integral. Mismos hidratos, menos trabajo para el estómago.\n\nMándaselo a quien te mira raro cuando cenas pasta 😄\n\n📚 Bussau, 2002 (cuánto se puede llenar el músculo en un día)\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cena #mitos",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

@@ -1,0 +1,159 @@
+{
+ "id": "B301-notificaciones-dia-de-carrera",
+ "orden": 11,
+ "formato": "Notificaciones",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Si tu móvil supiera de nutrición: el día de la carrera",
+ "fuente": "El Protocolo · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 0.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c117",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yroWf_xSXOobOQoHXTEgjRzheH5EbN5v__IMG_9007.MOV",
+     "a": 1.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c053",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SuvG4Yt5skOj8-FGSfetXT5cNE7YT9G-__v24044gl0000d8a2nsfog65vn6q4lj5g.mp4",
+     "a": 0.02,
+     "v": 0.45,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 7.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 10.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Si tu móvil supiera\nde nutrición:",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 78
+  },
+  {
+   "ini": 17,
+   "fin": 22,
+   "t": "La carrera se come\ncon horario.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "notis": {
+  "y": 262,
+  "fin": 17,
+  "max": 2,
+  "reloj": 1,
+  "items": [
+   [
+    0,
+    "🍞",
+    "#7A4A00",
+    "Desayuno",
+    "Pan blanco y miel. Ya.",
+    "6:30"
+   ],
+   [
+    4,
+    "💧",
+    "#0A4FC4",
+    "Agua",
+    "200 ml. Y luego, baño.",
+    "8:30"
+   ],
+   [
+    8,
+    "🏁",
+    "#4A5058",
+    "Salida",
+    "Despacio. Más despacio.",
+    "9:00"
+   ],
+   [
+    12,
+    "⚡",
+    "#8A6A00",
+    "Gel 1",
+    "No, no es pronto.",
+    "9:30"
+   ]
+  ]
+ },
+ "caption": "6:30 pan. 8:30 agua. 9:00 salida. 9:30 primer gel. Tu día de carrera, si el móvil supiera de nutrición.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🍞 6:30 · Desayuno\n2 horas y media antes. Pan blanco, miel y plátano: 2 rebanadas grandes, 1 cucharada y 1 pieza son unos 100 g de hidratos. Si te sienta bien, un café.\n\n💧 8:30 · Agua\n200 ml y al baño. Lo gordo ya lo has bebido con el desayuno: 5-10 ml por kilo entre 2 y 4 horas antes. Con 65 kilos, 325-650 ml.\n\n🏁 9:00 · Salida\nDespacio. Más despacio. Salir fuerte gasta hidratos que echarás de menos al final.\n\n⚡ 9:30 · Gel 1\nNo, no es pronto. Con 150-250 ml de agua. El siguiente, 25-30 minutos después.\n\n📲 Pon tú las alarmas\n• Media en 1 h 30: geles en el minuto 30 y en el 55.\n• Media en 2 horas: 30, 55 y 80.\n• Maratón: uno cada 30 minutos.\nMuchos relojes tienen alarma de nutrición. Prográmala hoy.\n\n🌙 La noche de antes\nDeja en la mesa el pan, la miel, los geles y el dorsal. A las 6:30 no quieres pensar.\n\n💡 El detalle: ¿tu carrera es a otra hora? Cuenta hacia atrás desde la salida: desayuno 2 h 30 o 3 horas antes, agua 30 minutos antes.\n\n¿A qué hora te levantas tú el día de la carrera? 👇\n\n📚 AND/ACSM, 2016 · Jeukendrup, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #diadecarrera #mediamaraton"
+}

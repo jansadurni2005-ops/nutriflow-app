@@ -1,0 +1,91 @@
+{
+ "id": "B132-tu-plato-de-pasta",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 64.0,
+   "n": 5,
+   "v": 0.8,
+   "cab": 935,
+   "alto": [
+    620,
+    700
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 91.6,
+   "n": 4,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 130.6,
+   "n": 4,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    500,
+    540
+   ],
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 158.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    620,
+    680
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Tu plato de pasta\nte ayuda o te *hunde*.\nDepende de esto:"
+  },
+  {
+   "tam": 90,
+   "n": 4,
+   "t": "3 horas antes:\n*energía*."
+  },
+  {
+   "tam": 83,
+   "n": 4,
+   "t": "30 minutos antes:\n*una piedra*."
+  },
+  {
+   "tam": 90,
+   "n": 5,
+   "t": "No es el plato.\nEs la *hora*.",
+   "cta": "lee la descripción"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 3",
+ "cta": "lee la descripción",
+ "gancho": "Tu plato de pasta te ayuda o te hunde. Depende de esto:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nLa misma pasta te da gasolina o te deja pesado. Lo que cambia es el tiempo que tienes para digerirla.\n\nGuárdate esta regla:\n• 3-4 horas antes: comida completa. Pasta o arroz, algo de proteína, poca grasa y poca fibra.\n• 1-2 horas antes: algo ligero, como pan con miel.\n• Menos de 1 hora: un plátano o dátiles, si lo necesitas.\n\nCuanto menos tiempo, más pequeño y más fácil de digerir.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

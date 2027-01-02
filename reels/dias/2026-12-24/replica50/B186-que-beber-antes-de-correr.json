@@ -1,0 +1,56 @@
+{
+ "id": "B186-que-beber-antes-de-correr",
+ "orden": 23,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UFxexE2B_cPvBfv5HumCZ8Miu2s0F9zr__A001_07271152_C008.mov",
+   "clip": "c058",
+   "a": 6.0,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1hJK5B-RUROSIg_iZ2BaXfH3GZepD3rrH__A001_07271153_C009.mov",
+   "clip": "c081",
+   "a": 15.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué beber antes\nde correr\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 480,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué beber antes de correr (y qué evitar)",
+ "caption": "Beber un litro justo antes de salir no te hidrata mejor. Solo te hace parar en el primer árbol.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🔢 Cuánto y cuándo\n• 2-4 horas antes: 5-10 ml por kilo. Con 65 kilos, entre 325 y 650 ml.\n• Última media hora: solo sorbos, si tienes sed.\nAsí te da tiempo a absorberla y a pasar por el baño.\n\n✅ Qué beber\n• Agua, casi siempre.\n• Isotónica, si hace mucho calor o vas a pasar de hora y media.\n• Café, si ya lo tomas. En un estudio con 50 bebedores habituales hidrató igual que el agua. Lo de que deshidrata, a esas dosis, no se sostiene.\n\n❌ Qué evitar\n• Un litro de golpe al salir de casa.\n• Gel e isotónica a la vez: mucho azúcar junto.\n• Una bebida energética que no hayas probado entrenando.\n• Alcohol la noche de antes.\n\n🚽 Cómo saber si vas bien\nMira el color del pis unas horas antes. Pajizo claro: perfecto. Color zumo de manzana: bebe algo más. Transparente como el agua: puedes parar.\n\n💡 El detalle que casi nadie cuenta\nBeber de más también es un problema. Demasiada agua diluye el sodio de la sangre, y eso sí es peligroso. Más no es mejor.\n\nHaz la prueba en tu próxima tirada: medio litro dos horas antes y luego, sorbos.\n\n📚 Academy of Nutrition, Dietitians of Canada y ACSM, 2016 · Killer, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #hidratacion",
+ "fuente": "El Protocolo · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · Killer 2014, PLoS One (PMC3886980): 50 hombres que ya tomaban café; en cantidad moderada hidrata parecido al agua. · Consenso de hiponatremia 2015, BJSM (49/22/1432): el exceso de líquido es la causa principal."
+}

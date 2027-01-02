@@ -1,0 +1,56 @@
+{
+ "id": "B185-que-comer-si-entrenas-a-las-7",
+ "orden": 34,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 1240,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 8.4,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/15kltRr2QLpBAMxMxXbHjhS6xm2k7Eqe-__IMG_0726.MOV",
+   "clip": "c013",
+   "a": 3.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué comer si entrenas\na las 7 de la mañana\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 1212,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 560,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer si entrenas a las 7 de la mañana (y qué evitar)",
+ "caption": "A las 6:30 nadie digiere un desayuno de hotel. Y tampoco te hace falta.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué ha pasado mientras dormías\nEl hígado ha gastado cerca del 40 % de sus reservas. El músculo no: sigue tan lleno como lo dejaste anoche. Por eso tu desayuno empieza en la cena.\n\n✅ Según lo que toque a las 7\n• Rodaje suave de menos de una hora: agua y a correr. Si te apetece, medio plátano.\n• Series o ritmo: 20-30 minutos antes, un plátano o una tostada con miel. Entre 25 y 45 g de hidratos.\n• Tirada de más de hora y media: lo mismo y, desde el minuto 30, 30-60 g de hidratos por hora.\n\n❌ Qué evitar a esa hora\n• Huevos, aguacate o tostada con mucho aceite: sanísimos, pero lentos.\n• Cereales integrales y fruta con piel: fibra que se despierta en el km 3.\n• Estrenar algo que no hayas probado.\n\n🍽 La noche de antes\n80-100 g de arroz o pasta en crudo y 120 g de pollo o pescado. Es el truco que hace que madrugar funcione.\n\n🍳 Al volver\nAhora sí, el desayuno bueno: pan, huevos y fruta, con 25-30 g de proteína.\n\n💡 El detalle: ¿no te entra nada sólido? Bébetelo. Medio vaso de zumo o de isotónica cuenta igual que la tostada.\n\n¿Eres de las 7 de la mañana o de las 9 de la noche?\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #madrugar",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

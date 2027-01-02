@@ -1,0 +1,75 @@
+{
+ "id": "B200-esto-no-es-suficiente-proteina",
+ "orden": 22,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 1.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+   "clip": "c095",
+   "a": 5.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1UBp0RWxVvsyt_fS-Oqso68HEZcF4zjWG__IMG_9849.MOV",
+   "clip": "c057",
+   "a": 3.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esto no es\nsuficiente proteína.",
+   "tam": 60,
+   "n": 5,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Esto sí.",
+   "tam": 76,
+   "n": 5,
+   "y": 1290,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 480,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«This is not enough fiber» · 2,1 M de visitas",
+ "gancho": "Esto no es suficiente proteína.",
+ "caption": "Una tostada con dátiles lleva unos 5 g de proteína. Te faltan otros 20 para que cuente.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🧠 Que no se me malinterprete\nPan con dátiles es de lo mejor que puedes comer ANTES de correr. Pero si es tu desayuno entero, el músculo se queda esperando hasta la hora de comer.\n\n🔢 Tu número\n• Al día: 1,6-2,2 g por kilo. Con 65 kilos, entre 104 y 143 g.\n• Por comida: 25-40 g, en 3-4 comidas.\n\n🍳 Qué son 25-30 g de verdad\n• 4 huevos\n• 120 g de pollo\n• 130 g de pescado\n• 3 huevos, pan y un vaso de leche\n• 30 g de proteína en polvo\n\n🌱 ¿No comes carne? También se puede. Junta legumbre y cereal a lo largo del día: garbanzos con cuscús, lentejas con arroz, hummus con pan.\n\n✅ El orden que mejor funciona\n1️⃣ Antes de entrenar: hidratos. Pan, dátiles, plátano.\n2️⃣ Después: proteína con más hidratos. Huevos, pan y fruta.\nNo es una cosa o la otra. Es cada una a su hora.\n\n📊 Un dato\nEn un estudio pequeño, repartir la misma proteína en tres comidas iguales dio cerca de un 25 % más de síntesis muscular que dejarla casi toda para la cena.\n\n💡 El detalle: el desayuno es la comida que casi siempre falla. Arregla solo esa y ya habrás cambiado el día.\n\n¿Cuánta llevaba el tuyo de hoy? Haz la suma 👇\n\n📚 Mamerow, Journal of Nutrition, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #proteina",
+ "fuente": "El Protocolo · Mamerow 2014, J Nutr (PMC4018950): 30/30/30 g frente a 10/15/65 g, ~25 % más de síntesis muscular en 24 h; 8 adultos, corto plazo."
+}

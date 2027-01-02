@@ -1,0 +1,56 @@
+{
+ "id": "B195-deja-de-tenerle-miedo-a-esto",
+ "orden": 43,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+   "clip": "c051",
+   "a": 14.6,
+   "n": 10,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 4.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Deja de tenerle miedo\na esto y correrás\nmás rápido",
+   "tam": 60,
+   "n": 10,
+   "y": 1212,
+   "estilo": "claro"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Deja de tenerle miedo a esto y correrás más rápido",
+ "caption": "Una cucharada de miel son unos 17 g de hidratos: más de medio gel, en el armario de tu cocina.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🧠 Por qué le tienes miedo\nPorque te han repetido que el azúcar es malo. Y en el sofá, a todas horas, no es la mejor idea. Pero corriendo la historia cambia: tu músculo la gasta casi según entra.\n\nAdemás, la miel mezcla glucosa y fructosa. Cada una entra por una puerta distinta del intestino, así que juntas se absorben mejor.\n\n⏱ Cuándo te hace correr mejor\n• 1 hora antes: dos rebanadas de pan con una cucharada. Unos 47 g de hidratos.\n• Justo antes de salir: una cucharada y un sorbo de agua.\n• Durante, en tiradas de más de hora y media: en el bidón.\n• Al acabar: con leche, yogur o pan.\n\n🏠 Tu isotónica en 1 minuto\n500 ml de agua, 2 cucharadas de miel, una pizca de sal y limón. Unos 34 g de hidratos, parecido a un gel. Agítala bien y pruébala antes en un rodaje.\n\n❌ Cuándo no\n• Rodaje suave de 40 minutos y recién comido: no te hace falta.\n• A cucharadas toda la tarde sin moverte.\n• Si tienes diabetes, consulta antes con tu médico.\n\n💡 El detalle: el problema de la mayoría de corredores que entrenan fuerte no es un poco de miel antes de las series. Es llegar a las series sin nada.\n\n¿Miel, mermelada o dátiles? 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #miel",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h."
+}

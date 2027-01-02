@@ -1,0 +1,63 @@
+{
+ "id": "B99-tiradas-largas-en-silencio",
+ "formato": "basico",
+ "test_formato": "E · bucle corto (boomerang que empalma)",
+ "hdr": true,
+ "duration": 4.2,
+ "shots": [
+  {
+   "src": "lib/c116.mp4",
+   "from": 0,
+   "dur": 2.1,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c116.mp4",
+   "from": 2.1,
+   "dur": 2.1,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Lo que está arruinando\ntus tiradas largas\nen *silencio*.",
+   "at": 0,
+   "until": 4.2,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 350,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 1.8,
+   "until": 4.2,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 485,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Lo que está arruinando tus tiradas largas en silencio.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 15",
+ "estilo": "bucle c116 (noche, camiseta roja, travelling)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\n• Salir sin haber comido.\n• No llevar nada para tomar durante.\n• Beber solo agua cuando hace calor y sudas mucho.\n• Probar cosas nuevas el día de la carrera.\n\nLas tiradas largas también sirven para entrenar el estómago.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

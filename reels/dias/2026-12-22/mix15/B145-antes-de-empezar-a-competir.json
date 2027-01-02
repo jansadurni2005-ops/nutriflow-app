@@ -1,0 +1,78 @@
+{
+ "id": "B145-antes-de-empezar-a-competir",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/mix15/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+   "clip": "c022",
+   "a": 8.7,
+   "n": 8,
+   "v": 0.62,
+   "fijo": [
+    [
+     1.1,
+     1.15
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0,
+   "n": 5,
+   "v": 0.9,
+   "fijo": [
+    [
+     1,
+     1.05
+    ],
+    0.5,
+    0
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/m15/../raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+   "clip": "c083",
+   "a": 9.4,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    [
+     1.15,
+     1.18
+    ],
+    0.5,
+    0
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Ojalá alguien me hubiera\ndicho esto antes de\nempezar a competir.",
+   "tam": 58,
+   "n": 8
+  },
+  {
+   "t": "El estómago también\nse entrena.",
+   "tam": 58,
+   "n": 5
+  },
+  {
+   "t": "Practica tus geles en\nlas tiradas largas.",
+   "tam": 58,
+   "n": 6,
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "plantilla": "Instantáneos 8",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "Ojalá alguien me hubiera dicho esto antes de empezar a competir.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\nPuedes llegar con las piernas perfectas y que te pare la barriga. Tolerar hidratos corriendo se aprende, igual que el ritmo.\n\nCómo entrenarlo:\n• Una vez por semana, en la tirada larga, toma lo mismo que tomarás en carrera.\n• Empieza con 30 g de hidratos por hora y sube poco a poco hasta 60 g.\n• Misma marca, mismo sabor y con agua.\n• Apunta qué te sienta bien y qué no.\n\nEl día de la carrera, cero sorpresas.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

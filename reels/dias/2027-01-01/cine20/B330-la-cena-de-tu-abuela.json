@@ -1,0 +1,28 @@
+{
+ "id": "B330-la-cena-de-tu-abuela",
+ "orden": 8,
+ "gancho": "La mejor cena después de la fuerza ya la hacía tu abuela",
+ "clip": "c076 (curl con barra)",
+ "dur": 8.0,
+ "idea": "Los discos de la barra son dos tortillas de patatas.",
+ "textos": [
+  [
+   "0 s",
+   "La mejor cena después de la fuerza ya la hacía tu abuela"
+  ],
+  [
+   "3,3 s",
+   "3 huevos + patata: 24 g de proteína y 35 g de hidratos"
+  ],
+  [
+   "5,9 s",
+   "¿Con cebolla o sin cebolla?"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "La mejor cena después de la fuerza ya la hacía tu abuela: tortilla de patatas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor.\n\n🥚 Por qué funciona\n• Huevo: proteína completa, 6 g por unidad.\n• Patata: hidratos para rellenar el depósito.\n• Sal: lo que has sudado.\nTodo en una sartén.\n\n🍽 Tu ración (65 kg)\n• 3 huevos: 19 g de proteína\n• 200 g de patata: 35 g de hidratos\n• 60 g de pan: 30 g de hidratos y 5 g de proteína\n• 1 pieza de fruta: 15-25 g de hidratos\nTotal: unos 24 g de proteína y 80-90 g de hidratos.\n\n⏰ Cuándo cenarla\nEn las 2 horas después de entrenar. Si te acuestas pronto, una ración más pequeña y un yogur.\n\n🍳 El truco de la abuela 2.0\nPatata cocida o en el microondas 8 minutos, y a la sartén con 1 cucharada de aceite. Menos grasa, digestión más rápida y la misma tortilla.\n\n🏃 ¿Y antes de correr?\nNo. Huevo y aceite tardan 2 o 3 horas en irse. Antes, mejor pan con miel.\n\n🔁 El músculo sigue trabajando\nDespués de la fuerza aprovecha mejor la proteína al menos 24 horas. El desayuno de mañana también cuenta.\n\n❌ El error típico\nCenar solo la tortilla, sin pan, «para que siente ligera».\n\n💡 El detalle: la fría del día siguiente, en bocadillo, es un postentreno de 10.\n\nLa pregunta importante: ¿con cebolla o sin cebolla? 👇\n\n📚 Burd, 2011 · MAPA\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tortilladepatatas #concebolla",
+ "fuente": "El Protocolo · Burd 2011, J Nutr (pubmed 21289204): 15 hombres; tras fuerza hasta el fallo, el músculo responde más a la proteína al menos 24 h. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Huevo de 50 g: 6,3 g de proteína (USDA). Patata cruda: 18 g de hidratos y 2,5 g de proteína por 100 g (MAPA)."
+}

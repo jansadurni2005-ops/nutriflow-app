@@ -1,0 +1,110 @@
+{
+ "id": "E16-si-acabas-muerto",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 95.4,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 29.6,
+   "n": 3,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 31.9,
+   "n": 3,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 126.7,
+   "n": 6,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    580,
+    640
+   ],
+   "ax": 0.46,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 159.4,
+   "n": 5,
+   "v": 0.7,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 77,
+   "t": "Si acabas las series\nmuerto, haz *esto*\nen su lugar:"
+  },
+  {
+   "n": 6,
+   "tam": 83,
+   "t": "Empieza más lento\nde lo que te apetece.",
+   "pill": "VUELTA 1",
+   "vuelta": 1
+  },
+  {
+   "n": 6,
+   "tam": 83,
+   "t": "Y acaba más rápido\nde lo que empezaste.",
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 5,
+   "tam": 83,
+   "t": "Y acaba más rápido\nde lo que empezaste.",
+   "cta": "lee la descripción",
+   "sigue": 1,
+   "pill": "VUELTA 5",
+   "vuelta": 5
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 16,
+ "plantilla": "Instantáneos 18",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEn tus próximas series:\n• La primera repetición tiene que parecerte fácil.\n• Las del medio, iguales.\n• La última, la mejor.\n\nSi la última es la peor, saliste rápido o llegaste sin energía. Come algo con hidratos antes de la sesión y compara.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

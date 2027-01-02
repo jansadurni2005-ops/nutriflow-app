@@ -1,0 +1,89 @@
+{
+ "formato": "texto",
+ "palabra_clave": "PROTOCOLO",
+ "registrar_uso": true,
+ "id": "T05-hidratos-o-proteina",
+ "tema": "Recuperación: hidratos + proteína",
+ "gancho": "Después de un entreno duro… ¿hidratos o proteína?",
+ "planos": [
+  "comida",
+  "correr",
+  "comida"
+ ],
+ "tarjetas": [
+  {
+   "tipo": "hook",
+   "texto": "Después de un entreno duro… ¿HIDRATOS o PROTEÍNA?",
+   "sub": "Elige una",
+   "fijar": "¿Hidratos o proteína?",
+   "plano": "correr"
+  },
+  {
+   "tipo": "cuenta",
+   "texto": "Piensa tu respuesta",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Si has dicho PROTEÍNA…",
+   "plano": "c095"
+  },
+  {
+   "tipo": "beat",
+   "texto": "…te falta la mitad.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Si has dicho HIDRATOS…",
+   "plano": "c048"
+  },
+  {
+   "tipo": "beat",
+   "texto": "…también.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "reveal",
+   "pre": "La respuesta:",
+   "texto": "LOS DOS",
+   "plano": "c008"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Los HIDRATOS recargan la energía que has gastado.",
+   "plano": "c068"
+  },
+  {
+   "tipo": "beat",
+   "texto": "La PROTEÍNA ayuda a reparar el músculo.",
+   "plano": "c057"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Juntos, tu cuerpo tiene lo que necesita para RECUPERAR.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ideas fáciles",
+   "items": [
+    "Arroz o pasta con pollo",
+    "Huevos con pan",
+    "Yogur con fruta y cereales"
+   ],
+   "planos": [
+    "c028",
+    "c041",
+    "c060"
+   ]
+  },
+  {
+   "tipo": "protocolo",
+   "plano": "correr"
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n¿Hidratos o proteína después de entrenar? Los dos.\nLos hidratos recargan la energía que has gastado y la proteína ayuda a reparar el músculo.\nIdeas fáciles: arroz o pasta con pollo, huevos con pan, yogur con fruta y cereales.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Beat rápido tipo quiz/reto (si encuentras uno con tic-tac de reloj, perfecto para el 3-2-1). Música al 100 %. En IG: Añadir audio → Tendencias (↗).",
+ "seed": "T05-hidratos-o-proteina"
+}

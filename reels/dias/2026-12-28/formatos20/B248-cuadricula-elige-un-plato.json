@@ -1,0 +1,337 @@
+{
+ "id": "B248-cuadricula-elige-un-plato",
+ "orden": 6,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Elige un plato. Te digo cuándo comerlo.",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM.",
+ "escenas": [
+  {
+   "n": 21,
+   "paneles": [
+    {
+     "clip": "c050",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RENojEq13hBgVADYM4HTmDB3QsHZFW1K__IMG_3501.MOV",
+     "a": 0.1,
+     "v": 0.55,
+     "caja": [
+      0,
+      0,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        0,
+        0,
+        540,
+        960
+       ]
+      ],
+      [
+       6,
+       [
+        0,
+        0,
+        540,
+        960
+       ]
+      ],
+      [
+       6.8,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       9,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       9.6,
+       [
+        0,
+        0,
+        540,
+        960
+       ]
+      ]
+     ]
+    },
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 4,
+     "v": 1,
+     "caja": [
+      540,
+      0,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        540,
+        0,
+        540,
+        960
+       ]
+      ],
+      [
+       9.6,
+       [
+        540,
+        0,
+        540,
+        960
+       ]
+      ],
+      [
+       10.4,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       12.6,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       13.2,
+       [
+        540,
+        0,
+        540,
+        960
+       ]
+      ]
+     ]
+    },
+    {
+     "clip": "c095",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+     "a": 0.4,
+     "v": 0.75,
+     "caja": [
+      0,
+      960,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        0,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       13.2,
+       [
+        0,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       14,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       16.2,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ],
+      [
+       16.8,
+       [
+        0,
+        960,
+        540,
+        960
+       ]
+      ]
+     ]
+    },
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0,
+     "v": 0.65,
+     "caja": [
+      540,
+      960,
+      540,
+      960
+     ],
+     "cajas": [
+      [
+       0,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       16.8,
+       [
+        540,
+        960,
+        540,
+        960
+       ]
+      ],
+      [
+       17.6,
+       [
+        0,
+        0,
+        1080,
+        1920
+       ]
+      ]
+     ]
+    }
+   ],
+   "dv": 3
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Elige un plato.\nTe digo cuándo comerlo.",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "1",
+   "x": 335,
+   "y": 330,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 120
+  },
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "2",
+   "x": 745,
+   "y": 330,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 120
+  },
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "3",
+   "x": 335,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 120
+  },
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "4",
+   "x": 745,
+   "y": 1270,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 120
+  },
+  {
+   "ini": 6.8,
+   "fin": 9,
+   "t": "2 horas antes",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 10.4,
+   "fin": 12.6,
+   "t": "1 hora antes",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 14,
+   "fin": 16.2,
+   "t": "al acabar",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88
+  },
+  {
+   "ini": 17.6,
+   "fin": 21,
+   "t": "3 horas antes",
+   "x": 540,
+   "y": 1170,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 88,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "atras",
+   "x": 540,
+   "y": 1210,
+   "ini": 3,
+   "fin": 6
+  }
+ ],
+ "caption": "Tu plato favorito no está mal. Igual solo está mal puesto en el reloj.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🍽 Las respuestas\n1️⃣ Bol de fruta, crema y chocolate → 2 horas antes\nLleva hidratos, pero la crema y el chocolate suman grasa y la fruta suma fibra. Dale margen.\n2️⃣ Tortitas con dátiles → 1 hora antes\nHidratos y poco más. Con 65 kilos te basta con 4 tortitas y 2 dátiles: unos 64 g.\n3️⃣ Huevos con pan y plátano → al acabar\nUnos 24 g de proteína para reparar, y pan y fruta para rellenar.\n4️⃣ Ñoquis con carne y setas → 3 horas antes\nMucha gasolina, pero es un plato grande. Necesita tiempo.\n\n🔧 Cómo adelantar un plato en el reloj\n¿Te apetece el bol y solo queda una hora? Quita la crema, quita el chocolate y ponte la mitad. Menos grasa, menos fibra y menos cantidad: ya puede ir más cerca de correr.\n\n🕖 Ejemplo si entrenas a las 19:00\n• 14:00 comida normal\n• 18:00 tortitas con dátiles\n• 20:30 cena con huevos, pan y fruta\nNo hace falta usar los cuatro. Con dos bien puestos, cumples.\n\n💡 El detalle: el ritmo también mueve la hora. Lo que te sienta bien antes de un rodaje suave puede repetirte en unas series. Cuanto más fuerte, más margen.\n\n¿Cuál elegiste? Dime el número y a qué hora entrenas 👇\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #antesdecorrer"
+}

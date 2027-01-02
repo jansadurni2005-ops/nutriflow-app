@@ -1,0 +1,131 @@
+{
+ "id": "B281-baja-un-dedo-runner",
+ "orden": 14,
+ "formato": "Baja un dedo",
+ "referencia": "Juego «Put a finger down» de TikTok · un vídeo de la edición «rich kid» pasó de 108.900 me gusta",
+ "gancho": "Baja un dedo si… (edición runner)",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio.",
+ "escenas": [
+  {
+   "n": 18,
+   "paneles": [
+    {
+     "clip": "c021",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18aFVAm7XyaVJVkpoPjbja2ikpL9CEX0N__IMG_5748.MOV",
+     "a": 0.2,
+     "v": 0.665,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c078",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1ezgb0TwhAPxt4AmPKVnOObGIo8rtk7Mk__IMG_5750.MOV",
+     "a": 4.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 3,
+   "t": "Baja un dedo si…",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92
+  },
+  {
+   "ini": 3,
+   "fin": 6,
+   "t": "estrenaste un gel\nel día de la carrera",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 6,
+   "fin": 9,
+   "t": "guardas medio gel\npegado en el bolsillo",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 9,
+   "fin": 12,
+   "t": "cenas dos veces\ntras la tirada larga",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 12,
+   "fin": 15,
+   "t": "conoces todos\nlos baños de tu ruta",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 15,
+   "fin": 18,
+   "t": "llevas gominolas\n«por si acaso»",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 68
+  },
+  {
+   "ini": 18,
+   "fin": 23,
+   "t": "¿Cuántos te quedan?",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "mano": {
+  "x": 540,
+  "y": 610,
+  "ini": 0,
+  "fin": 18,
+  "baja": [
+   4.6,
+   7.6,
+   10.6,
+   13.6,
+   16.6
+  ]
+ },
+ "caption": "Si te quedan 5 dedos arriba, no eres runner. Si te quedan 0, bienvenido. Vamos a arreglar un par.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n🖐 Los cinco, con solución\n1. Estrenaste un gel en carrera 😬\n→ Pruébalo 3 veces en tirada larga, a ritmo de carrera. Si sale bien las tres, va al dorsal.\n\n2. Medio gel pegado en el bolsillo 🍯\n→ El gel es entero. Si no te entra de golpe, en dos tragos separados por 5 minutos, y con agua.\n\n3. Cenas dos veces tras la tirada 🍝🍝\n→ Bien hecho. 25 km con 65 kilos son más de 1.600 kcal. Mejor aún: come fuerte al llegar y la segunda cena será opcional.\n\n4. Conoces todos los baños 🚽\n→ Entre el 30 y el 50 % de los deportistas de resistencia tiene molestias. Baja fibra y grasa en la comida de antes, y deja 3 horas. Si ves sangre o te pasa siempre, al médico.\n\n5. Gominolas «por si acaso» 🍬\n→ No es ninguna tontería: 100 g llevan unos 75-80 g de hidratos. Un puñado de 35 g cada media hora, con agua, equivale a un gel. Que no sean «sin azúcar».\n\n🧠 La regla que lo arregla casi todo\nPrimer bocado en el minuto 30, 30-60 g por hora y nada nuevo el día de la carrera.\n\n🏅 Dedo extra\nHas hablado de tu desayuno con alguien que no corre. Y te ha preguntado.\n\n💡 El detalle: tu estómago se entrena igual que tus piernas. Un par de semanas de práctica y se queja menos.\n\n¿Cuántos te quedan? Etiqueta a quien haya perdido 👇\n\n📚 de Oliveira, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #humorrunner #retorunner"
+}

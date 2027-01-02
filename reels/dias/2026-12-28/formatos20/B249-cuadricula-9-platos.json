@@ -1,0 +1,180 @@
+{
+ "id": "B249-cuadricula-9-platos",
+ "orden": 16,
+ "formato": "Cuadrícula",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "9 platos para correr mejor:",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA).",
+ "escenas": [
+  {
+   "n": 20,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0,
+     "v": 0.65,
+     "caja": [
+      0,
+      0,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c060",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1W7rJQJTZZH78B97vP1Mv9R9v43Vs0306__IMG_2831.MOV",
+     "a": 0.1,
+     "v": 0.47,
+     "caja": [
+      360,
+      0,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c114",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x83SqyPMNu05HE_HK1JxaAvdtnQHRW1t__IMG_1312.MOV",
+     "a": 0.1,
+     "v": 0.4,
+     "caja": [
+      720,
+      0,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c088",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1jQrfa8NEQo8zEpAri6xDoDBY_SWohOMw__IMG_1515.MOV",
+     "a": 3,
+     "v": 1,
+     "caja": [
+      0,
+      640,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 12,
+     "v": 1,
+     "caja": [
+      360,
+      640,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c040",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+     "a": 0.2,
+     "v": 0.65,
+     "caja": [
+      720,
+      640,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.9,
+     "v": 0.45,
+     "caja": [
+      0,
+      1280,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c095",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1mwfnrG35wnNRgEZZTNnJSGS40CvxrMYg__IMG_1760.MOV",
+     "a": 0.2,
+     "v": 0.8,
+     "caja": [
+      360,
+      1280,
+      360,
+      640
+     ]
+    },
+    {
+     "clip": "c074",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1dX7F_lYWpOL9E6J7nHcumQMp-P1ruHVx__IMG_9663.MOV",
+     "a": 0.1,
+     "v": 0.38,
+     "caja": [
+      720,
+      1280,
+      360,
+      640
+     ]
+    }
+   ],
+   "dv": 4
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "9 platos para\ncorrer mejor:",
+   "x": 540,
+   "y": 960,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92
+  },
+  {
+   "ini": 6,
+   "fin": 20,
+   "t": "3 horas antes",
+   "x": 540,
+   "y": 310,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70,
+   "pop": 1
+  },
+  {
+   "ini": 8,
+   "fin": 20,
+   "t": "1 hora antes",
+   "x": 540,
+   "y": 706,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 20,
+   "t": "al acabar",
+   "x": 540,
+   "y": 1306,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66,
+   "pop": 1
+  },
+  {
+   "ini": 13,
+   "fin": 20,
+   "t": "guárdatelo y\nlee la descripción",
+   "x": 540,
+   "y": 1010,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  }
+ ],
+ "caption": "3 platos para tres horas antes, 3 para una hora antes y 3 para cuando acabas. Guárdatelo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🕒 3 horas antes: plato grande\n• Ñoquis con carne y setas\n• Bol de açaí con plátano, frutos rojos, crema de cacahuete y chocolate\n• Tostada con plátano y canela\n\n🕐 1 hora antes: hidratos fáciles\n• 4 tortitas de arroz con 2 dátiles\n• Pan con plátano y miel (en ración completa, 72 g)\n• Pan con dátiles: 60 g de pan y 2 dátiles, unos 66 g\n\n🔁 Al acabar: hidratos y proteína\n• Pollo con ñoquis y ensalada\n• Huevos con pan, plátano y arándanos\n• Sushi de salmón (sí, cuenta: arroz y pescado)\n\n🧠 La regla que hay detrás\nAntes, cuanto menos falta, más simple. Después, cuanto más completo, mejor. Si entiendes esto, puedes cambiar los nueve platos por los tuyos.\n\n🔢 Con 65 kilos\n• 3 horas antes: 65-195 g de hidratos\n• 1 hora antes: unos 65 g\n• Al acabar: 20-40 g de proteína en las dos horas siguientes, y hidratos\n\n🛒 La compra que los hace casi todos\nPan, tortitas de arroz, dátiles, plátanos, miel, ñoquis, huevos y pollo. Ocho cosas.\n\n💡 El detalle: no necesitas nueve. Elige uno de cada fila, repítelos tres semanas y deja de pensar cada tarde qué te toca.\n\n¿Cuál de los nueve te comías ahora mismo? 👇\n\n📚 de Oliveira, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recetasfitness"
+}

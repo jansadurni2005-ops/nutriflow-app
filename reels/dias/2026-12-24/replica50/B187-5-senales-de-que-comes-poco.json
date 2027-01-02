@@ -1,0 +1,56 @@
+{
+ "id": "B187-5-senales-de-que-comes-poco",
+ "orden": 10,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "errores",
+ "y": 480,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+   "clip": "c052",
+   "a": 7.0,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+   "clip": "c118",
+   "a": 0.3,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "5 SEÑALES\nDE QUE COMES POCO\nPARA CORRER",
+   "tam": 68,
+   "n": 9,
+   "y": 480,
+   "estilo": "errores"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 700,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta · y «5 disgusting things I did during my IRONMAN» · 16 M",
+ "gancho": "5 SEÑALES DE QUE COMES POCO PARA CORRER",
+ "caption": "Entrenar más y comer igual también cuenta como comer poco. Tu cuerpo avisa antes de romperse.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n1️⃣ Vas a peor entrenando lo mismo. Ritmos que salían solos ahora cuestan.\n\n2️⃣ Te lesionas una y otra vez. Sobre todo si es hueso: una fractura por estrés no es mala suerte.\n\n3️⃣ Te pones malo cada dos por tres. Y cada resfriado dura más.\n\n4️⃣ Duermes mal, estás irritable y piensas en comida todo el día.\n\n5️⃣ Se te va la regla, o te desaparece el deseo. No es «normal porque entreno mucho». Es motivo de consulta.\n\n🧠 Qué está pasando\nCuando no llega energía para todo, el cuerpo recorta: hormonas, huesos, defensas, recuperación. Y sigues entrenando con las sobras.\n\n🔢 Hazte la cuenta\nCorrer gasta cerca de 1 kcal por kilo y kilómetro. Con 65 kilos y 40 km por semana, unas 370 kcal más cada día. Eso es una merienda de verdad: pan con miel, un plátano y un vaso de leche.\n\n✅ Por dónde empezar esta semana\n• Desayuna siempre, también el día de descanso.\n• Merienda antes de entrenar.\n• Hidratos en la comida y en la cena.\n• No dejes pasar toda la tarde sin comer después de una tirada.\n\n💡 El detalle: antes de culpar al sobreentrenamiento, hay que descartar esto. Se confunden muchísimo.\n\n¿Te reconoces en dos o más? Habla con tu médico y con un dietista-nutricionista.\n\n📚 Consenso del Comité Olímpico Internacional, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #reds",
+ "fuente": "El Protocolo · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento. · Fletcher 2013 (PMC3970734): ~1,0-1,1 kcal por kg y km. Hambre: Schubert 2014 (pubmed 24174308), la grelina baja un poco tras el ejercicio."
+}

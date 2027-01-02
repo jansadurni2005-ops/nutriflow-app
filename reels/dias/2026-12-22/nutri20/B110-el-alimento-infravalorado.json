@@ -1,0 +1,85 @@
+{
+ "id": "B110-el-alimento-infravalorado",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 95.3,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 5,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 127.0,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.0,
+   "n": 5,
+   "v": 0.75,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "El alimento más\n*infravalorado*\nantes de competir:"
+  },
+  {
+   "tam": 95,
+   "n": 5,
+   "t": "El *arroz blanco*."
+  },
+  {
+   "tam": 90,
+   "n": 4,
+   "t": "Energía fácil\nde digerir."
+  },
+  {
+   "tam": 90,
+   "n": 5,
+   "t": "Y sienta bien\n*casi siempre*.",
+   "cta": "comenta PROTOCOLO"
+  }
+ ],
+ "formato": "RESPUESTA",
+ "plantilla": "Instantáneos 16",
+ "cta": "comenta PROTOCOLO",
+ "gancho": "El alimento más infravalorado antes de competir:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nEl arroz blanco tiene mala fama, y antes de competir es de lo mejor que puedes comer:\n• Muchos hidratos.\n• Muy poca fibra y grasa.\n• Fácil de digerir.\n\nCómo usarlo: con pollo, huevo o pescado blanco, un poco de sal y aceite. O en arroz con leche si compites por la mañana.\n\nEl integral, mejor para los días normales.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

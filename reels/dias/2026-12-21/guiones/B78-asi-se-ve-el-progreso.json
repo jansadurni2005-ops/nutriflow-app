@@ -1,0 +1,51 @@
+{
+ "id": "B78-asi-se-ve-el-progreso",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.75,
+ "shots": [
+  {
+   "src": "lib/c118.mp4",
+   "from": 0,
+   "dur": 5.75,
+   "clipStart": 0.2,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Así es como realmente\nse ve el *progreso*\nen el atletismo.",
+   "at": 0,
+   "until": 5.75,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.75,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Así es como realmente se ve el progreso en el atletismo.",
+ "tipo_gancho": "plantilla de referencia (Jan): Narrativa 14",
+ "estilo": "c118 (tumbado agotado en la pista, piernas en la colchoneta, a 0,8) · texto negro",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día 👇\n\nNo es una línea recta. Son días buenos, días malos y muchos días normales.\n\nLo que lo hace avanzar:\n• Entrenar con constancia.\n• Comer lo que ese entreno necesita.\n• Recuperar de verdad: comida, agua y sueño.\n\nY repetirlo semana tras semana.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "B30-el-mito-de-los-hidratos",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.8,
+ "shots": [
+  {
+   "src": "lib/c101.mp4",
+   "from": 0,
+   "dur": 6.8,
+   "clipStart": 0.4,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *mito* de los hidratos\nque mantiene a medio\nmundo estancado.",
+   "at": 0,
+   "until": 6.8,
+   "font": "serif",
+   "size": 56,
+   "weight": 700,
+   "y": 352,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.8,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 487,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "El mito de los hidratos que mantiene a medio mundo estancado.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c101 (pista de noche, se aleja y vuelve caminando) · serif + cursiva",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl mito: «los hidratos son malos» o «cuantos menos, mejor».\n\nPara quien entrena, el hidrato de carbono es el combustible principal de las sesiones intensas. Si lo recortas:\n• Las sesiones de calidad bajan de nivel.\n• Recuperas peor.\n• Y te quedas estancado.\n\nNo se trata de comer hidratos sin control, sino de ajustarlos a lo que entrenas.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

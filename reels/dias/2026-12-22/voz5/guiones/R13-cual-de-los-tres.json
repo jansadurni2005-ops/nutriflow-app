@@ -1,0 +1,28 @@
+{
+ "id": "R13-cual-de-los-tres",
+ "tema": "Cuándo tomar los geles",
+ "tipo": "Juego: adivina",
+ "plantilla": "Pregunta directa",
+ "gancho": "¿Cuál de los 3 se *hunde* en el km 30?",
+ "enfasis": {
+  "tres": 1,
+  "hundir": 2,
+  "adivinas": 1,
+  "segundo": 2,
+  "antes": 2,
+  "tarde": 1,
+  "reloj": 2,
+  "protocolo": 2
+ },
+ "planos": [
+  "correr"
+ ],
+ "falta": "nada: uso tu carrera",
+ "locucion": "Tres corredores. Mismo entreno, mismo ritmo y los mismos geles en el bolsillo. Uno se va a hundir en el kilómetro 30. A ver si adivinas cuál. El primero se toma un gel en el kilómetro 5. Y tú piensas: qué exagerado. El segundo va tan bien que en el 20 todavía no ha tomado nada. Y el tercero lleva un rato tomándose uno cada 5 kilómetros, sin ganas. ¿Ya lo tienes? Se hunde el segundo. El que mejor iba. Porque la energía no se repone cuando notas el bajón. Se repone antes. Cuando las piernas avisan, el gel ya llega tarde. Así que el primero, sobre el kilómetro 5. Y después, por reloj, no por sensaciones. Comenta PROTOCOLO y te mando cuántos geles llevar y en qué kilómetro tomarte cada uno.",
+ "palabras": 132,
+ "cajas": [],
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "musica": "Fondo suave en tendencia, al 10-15 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h) 👇\n\n¿Acertaste? Se hunde el que mejor iba, porque esperó a notar el bajón.\n\nLa pauta para no llegar tarde:\n• Primer gel sobre el km 5 o el minuto 30.\n• Después, uno cada 20-30 minutos.\n• Por reloj, no por sensaciones.\n• Cada gel, con unos sorbos de agua.\n\nY dentro también tienes:\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

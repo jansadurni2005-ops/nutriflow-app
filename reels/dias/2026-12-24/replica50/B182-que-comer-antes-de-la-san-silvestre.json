@@ -1,0 +1,56 @@
+{
+ "id": "B182-que-comer-antes-de-la-san-silvestre",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 520,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/168tuZOkqXz_rvVXJsXsPWD4_exrwmjW3__IMG_3416.MOV",
+   "clip": "c017",
+   "a": 1.8,
+   "n": 9,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 3.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Qué comer antes\nde la San Silvestre\n(y qué evitar)",
+   "tam": 72,
+   "n": 9,
+   "y": 520,
+   "estilo": "serif"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer antes de la San Silvestre (y qué evitar)",
+ "caption": "En 10 km no te quedas sin depósito. Te hunde el menú de las tres, o llegar con seis horas sin comer.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ El 31, hora a hora (si corres por la tarde)\n• Desayuno: normal. Pan con miel, fruta y lo de siempre.\n• 3-4 horas antes: arroz o pasta (100 g en crudo), 120 g de pollo o pescado blanco, pan y un plátano. Son unos 130 g de hidratos.\n• 1 hora antes: 2 tortitas de arroz con miel, o medio plátano.\n• Café, si lo tomas siempre: 45-60 minutos antes.\n• Durante: agua si tienes sed. Para menos de una hora no necesitas geles.\n\n❌ Lo que mejor dejas para la cena\n• Marisco con salsas, fritos y embutido: la grasa sale muy despacio del estómago.\n• Turrón justo antes: casi un tercio es grasa.\n• Legumbres y ensalada grande: gases con el dorsal puesto.\n• El vino del mediodía.\n\n🧠 Por qué\nTu depósito de hidratos da para unos 90-120 minutos a ritmo alto. Un 10K no lo vacía. No hace falta cargar: hace falta salir con el estómago tranquilo.\n\n💡 El detalle que casi nadie cuenta\nLa cena de Nochevieja es tu recuperación. Proteína del plato principal, pan o patata, y agua entre copa y copa. Y las uvas también son hidratos 🍇\n\n¿Corres este año? Dime ciudad y hora de salida.\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #sansilvestre #10k",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

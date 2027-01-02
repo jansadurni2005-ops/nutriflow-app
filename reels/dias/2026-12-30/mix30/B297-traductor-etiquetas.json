@@ -1,0 +1,118 @@
+{
+ "id": "B297-traductor-etiquetas",
+ "orden": 16,
+ "formato": "Traductor",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento», con el formato clásico «lo que dice un runner / lo que significa» (sin cifra de visitas)",
+ "gancho": "«Alto en proteínas.» Traducción: al menos el 20 % de sus calorías.",
+ "fuente": "El Protocolo · Reglamento (CE) 1924/2006 (AESAN): «alto contenido de proteínas», al menos el 20 % del valor energético; «fuente», el 12 %; «sin azúcares», 0,5 g por 100 g o 100 ml como mucho. · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c015",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/166DWyBs6Io671EFSIYCSvKM_0IbYpky8__IMG_8240.MOV",
+     "a": 0.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c117",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1yroWf_xSXOobOQoHXTEgjRzheH5EbN5v__IMG_9007.MOV",
+     "a": 2.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c083",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1iLeHd4ULZS5eVNpB_jx8G3-elDuyqMk0__IMG_2846.MOV",
+     "a": 2.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 15,
+   "fin": 20,
+   "t": "Mira los gramos,\nno el cartel.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "trad": {
+  "y": 262,
+  "fin": 15,
+  "de": "Etiqueta",
+  "a": "Runner",
+  "pares": [
+   [
+    0,
+    "«0 azúcares»",
+    1.6,
+    "0 gasolina\npara correr."
+   ],
+   [
+    5,
+    "«Alto en proteínas»",
+    7,
+    "Al menos el 20 %\nde sus calorías."
+   ],
+   [
+    10,
+    "«Energético»",
+    11.6,
+    "Tiene calorías.\nComo el pan."
+   ]
+  ]
+ },
+ "caption": "«Alto en proteínas» solo significa una cosa: al menos el 20 % de sus calorías son proteína.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🏷 «0 AZÚCARES»\nPor ley, como mucho 0,5 g por cada 100 g o 100 ml. Perfecto para una bebida de diario. Pero una isotónica con 0 azúcares no suele llevar hidratos: refresca, y no te da gasolina para correr.\n\n🏷 «ALTO EN PROTEÍNAS»\nSignifica que el 20 % de sus calorías, o más, vienen de la proteína. No te dice cuántos gramos hay.\nEjemplo: una barrita de 150 kcal con 8 g de proteína ya cumple. 3 huevos llevan 19 g sin ningún cartel.\n«Fuente de proteínas» pide menos: el 12 %.\n\n🏷 «ENERGÉTICO»\nEnergía son calorías, y las lleva hasta el pan. Busca de qué están hechas.\n\n🔍 Qué mirar en 10 segundos\n1. Hidratos por ración. Para correr busco 25-30 g.\n2. Azúcares: dentro de la carrera, bien.\n3. Grasa y fibra: antes de correr, poca. Hasta 3-5 g me vale.\n4. Proteína por ración, no por 100 g. Después de entrenar busco 20 g.\n\n⚠️ La trampa\nLa tabla va por 100 g y tú te comes 40. Mira cuánto pesa la ración antes de comparar.\n\n💡 El detalle: el mismo producto puede ser bueno o malo según la hora. «0 azúcares» en la oficina, sí. En el km 25, no.\n\n¿Qué producto de tu despensa te ha engañado? Te lo miro 👇\n\n📚 Reglamento europeo 1924/2006\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #etiquetas #supermercado"
+}

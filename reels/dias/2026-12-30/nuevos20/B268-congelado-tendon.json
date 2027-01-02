@@ -1,0 +1,126 @@
+{
+ "id": "B268-congelado-tendon",
+ "orden": 16,
+ "formato": "Imagen congelada",
+ "referencia": "Tu reel «Dejé de hacer esto y empecé a correr más rápido» · 3,2 mil visitas",
+ "gancho": "Tu tendón también come.",
+ "fuente": "El Protocolo · Shaw 2017, AJCN (pubmed 27852613): 15 g de gelatina con vitamina C (48 mg) 1 h antes de 6 min de comba, el doble de un marcador de síntesis de colágeno en sangre; 8 hombres sanos.",
+ "escenas": [
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c080",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+     "a": 22.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "paneles": [
+    {
+     "clip": "c080",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+     "a": 24.55,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c080",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1fjNO1Ehv2RuzgvHgU4Ih3DnRjg3VR9D8__IMG_9091.MOV",
+     "a": 24.55,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 6,
+   "t": "Tu tendón\ntambién come.",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92
+  },
+  {
+   "ini": 5,
+   "fin": 14,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 5.4,
+   "fin": 14,
+   "flecha": [
+    622,
+    905,
+    520,
+    1090
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "15 g de gelatina\n+ vitamina C",
+   "x": 540,
+   "y": 1200,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "pop": 1
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "1 hora antes\nde los saltos",
+   "x": 540,
+   "y": 1200,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80
+  },
+  {
+   "ini": 14,
+   "fin": 18,
+   "t": "Colágeno, y luego carga.",
+   "x": 540,
+   "y": 1180,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Para que el colágeno le sirva a tu tendón, importa la hora: 1 hora antes de cargarlo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n🔬 Qué se vio\nTomaron 15 g de gelatina con vitamina C, y 1 hora después saltaron 6 minutos a la comba. Un marcador de fabricación de colágeno en sangre se duplicó.\n\n⚠️ Lo que no demuestra\nEran 8 hombres sanos y se midió sangre, no lesiones. No sabemos si evita o cura una tendinitis. Es barato y seguro para probar, y poco más se puede prometer.\n\n📋 Cómo probarlo\n• 15 g de gelatina neutra, la del súper, disuelta en agua caliente. El colágeno hidrolizado en polvo es lo mismo ya troceado.\n• Vitamina C: con una naranja o un kiwi tienes suficiente.\n• 1 hora antes de saltos, pliometría o fuerza de gemelo.\n• Los días de rodaje suave no hace falta.\n\n🏋️ Lo que de verdad cambia un tendón\nLa carga. Fuerza pesada, poco a poco, semana tras semana. El colágeno acompaña a ese trabajo, no lo sustituye.\n\n🍗 No lo cuentes como proteína\nLe falta un aminoácido esencial, y tu músculo lo aprovecha mal. Los 20-40 g de proteína de después siguen siendo de huevo, carne, pescado, lácteos o legumbre.\n\n💡 El detalle: comer poco también lo paga el tendón. Antes de comprar un bote, mira si desayunas.\n\n¿Aquiles, rodilla o fascia? ¿Qué te molesta a ti? 👇\n\n📚 Shaw, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #tendon #colageno"
+}

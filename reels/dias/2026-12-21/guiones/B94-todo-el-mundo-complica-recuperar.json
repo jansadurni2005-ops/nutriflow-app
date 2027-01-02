@@ -1,0 +1,50 @@
+{
+ "id": "B94-todo-el-mundo-complica-recuperar",
+ "formato": "basico",
+ "test_formato": "D · texto grande arriba",
+ "hdr": true,
+ "duration": 5.07,
+ "shots": [
+  {
+   "src": "lib/c070.mp4",
+   "from": 0,
+   "dur": 5.067,
+   "clipStart": 0.6,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Todo el mundo\ncomplica la recuperación.\nEste es el *secreto*.",
+   "at": 0,
+   "until": 5.07,
+   "font": "sans",
+   "size": 62,
+   "weight": 800,
+   "y": 393,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.07,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 543,
+   "maxWidth": 840,
+   "halo": "fuerte"
+  }
+ ],
+ "gancho": "Todo el mundo complica demasiado la recuperación. Este es el verdadero secreto.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 14",
+ "estilo": "c070 (pista de noche, viene de lejos corriendo, a 0,75) · texto grande arriba",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEl secreto: hacer lo básico cada vez.\n\n• Recarga al terminar: hidrato + proteína.\n• Agua, y sales si has sudado mucho.\n• Comida completa después.\n• Dormir.\n\nAntes de cualquier aparato o suplemento, esto.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

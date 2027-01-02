@@ -1,0 +1,57 @@
+{
+ "id": "B204-le-fue-mal-la-tirada",
+ "orden": 20,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1230,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1voWql_tYDU0D0sJdC6i1d4KVZ6Mmp05P__IMG_2845.MOV",
+   "clip": "c111",
+   "a": 8.6,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1zfuZ10cHR3ti5GG87edBHfH1pK-a8IMC__IMG_6665.MOV",
+   "clip": "c118",
+   "a": 0.8,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cuando un runner dice\nque le fue mal la tirada",
+   "tam": 60,
+   "n": 7,
+   "y": 1230,
+   "estilo": "claro"
+  },
+  {
+   "t": "es que salió\nsin desayunar.",
+   "tam": 60,
+   "n": 5,
+   "y": 700,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«When I said my marathon went poorly I meant a dog bit me at mile 21» · 40 M de visitas con 3.200 seguidores",
+ "gancho": "Cuando un runner dice que le fue mal la tirada",
+ "caption": "Saltarte el desayuno en una tirada de dos horas es salir con el depósito del hígado a medias.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pasa mientras duermes\nEl hígado mantiene tu azúcar en sangre toda la noche y gasta cerca del 40 % de sus reservas. El músculo sigue lleno. En un rodaje corto no pasa nada. A partir de la hora y pico, ese hueco se nota: piernas huecas, cabeza espesa y un ritmo que no reconoces.\n\n⏱ Qué desayunar según el tiempo que tengas\n• 3 horas: 120 g de pan con miel, un plátano y un yogur.\n• 1 hora - hora y media: 60 g de pan con miel y un plátano.\n• 20 minutos: un plátano, o un vaso de zumo y a la calle.\n\n😩 «Es que a esa hora no me entra nada»\n• Empieza por beberlo: isotónica o zumo.\n• Tres salidas con medio plátano. Las siguientes, uno entero. El estómago también se acostumbra.\n• Si un día no puede ser, adelanta el primer gel al minuto 15-20.\n\n🏃 Y durante\nA partir de la hora y media, el desayuno solo no llega: 30-60 g de hidratos por hora, empezando en el minuto 30.\n\n📊 Una revisión de 46 estudios lo resume: comer antes mejora los esfuerzos largos. En los cortos, casi ni se nota.\n\n💡 El detalle: no estrenes desayuno el día de la tirada más larga del plan. Úsalas para ensayar el de la carrera.\n\nEtiqueta a quien siempre dice «he salido sin nada, ya comeré luego» 👀\n\n📚 Aird, 2018\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto."
+}

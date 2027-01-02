@@ -1,0 +1,40 @@
+{
+ "id": "B332-que-comer-1-hora-antes-de-correr",
+ "orden": 6,
+ "gancho": "Sales a correr en 1 hora. ¿Qué comes?",
+ "clip": "c065 (pista de noche, a cámara lenta)",
+ "dur": 8.8,
+ "idea": "Jan adelanta a un plátano, una tostada con miel, medio aguacate, tres dátiles y una hamburguesa, todos gigantes.",
+ "textos": [
+  [
+   "0 s",
+   "Sales a correr en 1 hora. ¿Qué comes?"
+  ],
+  [
+   "1,0 s",
+   "Plátano: sí"
+  ],
+  [
+   "2,6 s",
+   "Pan con miel: sí"
+  ],
+  [
+   "4,1 s",
+   "Aguacate: no"
+  ],
+  [
+   "5,7 s",
+   "Dátiles: sí"
+  ],
+  [
+   "7,2 s",
+   "Hamburguesa: no"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Sales a correr en 1 hora. Estos 5 alimentos: 3 sí y 2 no.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n✅ Plátano\n25 g de hidratos, blando y sin grasa. Cuanto más maduro, más rápido.\n\n✅ Pan con miel\n60 g de pan y 1 cucharada de miel: 47 g. El clásico que menos falla.\n\n✅ Dátiles\n18 g cada uno. Con 3 ya tienes 54 g en la mano. Si no los tomas nunca, empieza por 1: llevan fibra.\n\n❌ Aguacate\nEs muy sano. Y es grasa y fibra: tarda en irse del estómago. Para la comida de después.\n\n❌ Hamburguesa\nGrasa y proteína juntas. Con 3-4 horas por delante, vale. Con 1, la vas a notar en cada zancada.\n\n🔢 Cuánto\n1 g de hidratos por kilo si falta 1 hora. Con 65 kilos: 65 g.\n\n🕒 Según el tiempo que tengas\n• 3-4 horas: comida normal, con arroz o pasta.\n• 2 horas: tostadas con mermelada y yogur.\n• 1 hora: esta lista.\n• 15 minutos: 1 dátil o medio gel.\n\n🤢 Por qué molesta\nCorriendo llega menos sangre al intestino. Entre el 30 y el 50 % de los deportistas tienen molestias. Lo que no se ha ido, rebota.\n\n❌ El error típico\nEstrenar desayuno el día de la carrera.\n\n💡 El detalle: «sano» y «antes de correr» son dos listas distintas.\n\n¿Cuál es tu infalible? 👇\n\n📚 de Oliveira, 2014 · ACSM, 2016\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #preentreno #desayuno",
+ "fuente": "El Protocolo · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian). · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

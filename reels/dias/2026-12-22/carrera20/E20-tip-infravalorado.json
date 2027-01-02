@@ -1,0 +1,61 @@
+{
+ "id": "E20-tip-infravalorado",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 157.9,
+   "n": 4,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    600,
+    640
+   ],
+   "ax": 0.46,
+   "punch": 0.1
+  },
+  {
+   "a": 158.9,
+   "n": 8,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    640,
+    660
+   ],
+   "ax": 0.46
+  }
+ ],
+ "textos": [
+  {
+   "n": 4,
+   "tam": 86,
+   "t": "Este tip *infravalorado*\ncambia tus\núltimos metros."
+  },
+  {
+   "n": 8,
+   "tam": 86,
+   "t": "Este tip *infravalorado*\ncambia tus\núltimos metros.",
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 19,
+ "plantilla": "Instantáneos 16",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEl tip: come pensando en el final, no en la salida.\n\nAl principio vas bien con cualquier cosa. En los últimos metros se nota quién llegó con energía.\n\n• Última comida: hidratos fáciles de digerir.\n• Con tiempo para hacer la digestión.\n• Ensáyalo en tu próximo entreno fuerte y fíjate en la última serie.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

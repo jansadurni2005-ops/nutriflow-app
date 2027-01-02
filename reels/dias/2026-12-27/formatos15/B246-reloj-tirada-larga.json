@@ -1,0 +1,162 @@
+{
+ "id": "B246-reloj-tirada-larga",
+ "orden": 7,
+ "formato": "Reloj",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Qué comer durante una tirada larga (y cuándo)",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios). · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA). · Nubes ~80 g y cereal de arroz con chocolate ~75-86 g de hidratos por 100 g (etiquetas).",
+ "escenas": [
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c070",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1_aL6UkY3hc0X2JaNeNyeKG3hSHVAE_gQ__IMG_3418.MOV",
+     "a": 0.1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 3.9,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c052",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1SLEL3KiH7X5QkPtBre9Ehad5W-lTzrVn__IMG_1735.MOV",
+     "a": 9.6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c049",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+     "a": 2.7,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Qué comer durante\nuna tirada larga\n(y cuándo)",
+   "x": 540,
+   "y": 620,
+   "w": 820,
+   "estilo": "serif",
+   "tam": 72
+  },
+  {
+   "ini": 6,
+   "fin": 10,
+   "t": "2 dátiles",
+   "x": 540,
+   "y": 580,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 10,
+   "fin": 14,
+   "t": "1 gel",
+   "x": 540,
+   "y": 580,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 14,
+   "fin": 19,
+   "t": "40 g de gominolas",
+   "x": 540,
+   "y": 580,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70,
+   "cta": "lee la descripción"
+  }
+ ],
+ "reloj": {
+  "x": 540,
+  "y": 350,
+  "fin": 120,
+  "pasos": [
+   30,
+   60,
+   90
+  ],
+  "marcas": [
+   [
+    0,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    6,
+    30
+   ],
+   [
+    8.6,
+    30
+   ],
+   [
+    10,
+    60
+   ],
+   [
+    12.6,
+    60
+   ],
+   [
+    14,
+    90
+   ]
+  ]
+ },
+ "caption": "En una tirada de 2 horas, comer algo cada 30 minutos te da unos 45 g de hidratos por hora.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el plan de geles km a km para tu maratón (3h, 3h30 o 4h).\n\n⏱ El plan del vídeo\n• Minuto 30: 2 dátiles grandes → unos 36 g\n• 1 hora: 1 gel → unos 25 g\n• 1 hora y media: 40 g de gominolas → unos 30 g\nTotal: unos 91 g. Siempre con unos sorbos de agua.\n\n🧠 ¿Por qué empezar tan pronto, si todavía voy bien?\nPorque no comes para ahora. Comes para dentro de media hora. Si esperas a notar el bajón, llega cuando ya no lo arreglas.\n\n🔁 Cámbialo por lo que te guste (25-30 g cada uno)\n• 1 plátano\n• 60 g de pan con un poco de miel\n• 400-500 ml de isotónica\n\n❌ Tres fallos\n• Gel e isotónica a la vez: demasiado azúcar de golpe.\n• Gel sin agua.\n• Estrenarlo el día de la carrera.\n\n🏃 ¿Cuándo no hace falta?\nSi corres menos de 75 minutos y has comido antes, con agua vas bien.\n\n📈 Si ahora no tomas nada\nTirada 1: solo la del minuto 30.\nTirada 2: suma la de 1 hora.\nTirada 3: las tres.\nPracticar dos semanas redujo cerca de la mitad las molestias de estómago en los estudios.\n\n💡 El detalle: mezcla dulce y neutro. A la hora y media de solo geles, mucha gente ya no puede con el sabor. Un trozo de pan salva el plan.\n\n¿Tú qué llevas en el bolsillo? 👇\n\n📚 Jeukendrup, 2014 · Martinez, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga"
+}

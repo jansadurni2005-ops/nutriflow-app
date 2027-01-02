@@ -1,0 +1,152 @@
+{
+ "id": "B269-congelado-dos-horas",
+ "orden": 20,
+ "formato": "Imagen congelada",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Compites otra vez en 2 horas. ¿Qué comes?",
+ "fuente": "El Protocolo · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes. · Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici.",
+ "escenas": [
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c002",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1-TFZbIdpfLyfW454yOidxEHb03grY_uY__IMG_8303.MOV",
+     "a": 0.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "paneles": [
+    {
+     "clip": "c002",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1-TFZbIdpfLyfW454yOidxEHb03grY_uY__IMG_8303.MOV",
+     "a": 1.05,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "paneles": [
+    {
+     "clip": "c002",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1-TFZbIdpfLyfW454yOidxEHb03grY_uY__IMG_8303.MOV",
+     "a": 1.05,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 16,
+   "t": "Compites otra vez\nen 2 horas. ¿Qué comes?",
+   "x": 540,
+   "y": 345,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 66
+  },
+  {
+   "ini": 2,
+   "fin": 14,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 3,
+   "fin": 14,
+   "ico": "no",
+   "x": 180,
+   "y": 515,
+   "tam": 92,
+   "pop": 1
+  },
+  {
+   "ini": 3,
+   "fin": 14,
+   "t": "un plato de pasta con carne",
+   "x": 250,
+   "y": 515,
+   "w": 690,
+   "estilo": "claro",
+   "tam": 52,
+   "izq": 1
+  },
+  {
+   "ini": 5,
+   "fin": 14,
+   "ico": "si",
+   "x": 180,
+   "y": 627,
+   "tam": 92,
+   "pop": 1
+  },
+  {
+   "ini": 5,
+   "fin": 14,
+   "t": "pan blanco con miel",
+   "x": 250,
+   "y": 627,
+   "w": 690,
+   "estilo": "claro",
+   "tam": 52,
+   "izq": 1
+  },
+  {
+   "ini": 7,
+   "fin": 14,
+   "ico": "si",
+   "x": 180,
+   "y": 739,
+   "tam": 92,
+   "pop": 1
+  },
+  {
+   "ini": 7,
+   "fin": 14,
+   "t": "agua con un poco de sal",
+   "x": 250,
+   "y": 739,
+   "w": 690,
+   "estilo": "claro",
+   "tam": 52,
+   "izq": 1
+  },
+  {
+   "ini": 9.5,
+   "fin": 16,
+   "t": "Empieza a comer\nal acabar.",
+   "x": 540,
+   "y": 1200,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 80,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Entre dos pruebas con 2 horas de margen, tu mejor comida cabe en una mano.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ Las 2 horas, por partes (65 kilos)\n• Al acabar → agua con un poco de sal y 2 rebanadas de pan blanco con miel. 47 g de hidratos.\n• A los 45 minutos → un plátano y 2 tortitas. 39 g más.\n• 30 minutos antes de la siguiente → un dátil y dos sorbos. 18 g.\nTotal: unos 100 g, sin llenarte.\n\n🍝 ¿Por qué no pasta con carne?\nLa grasa y la proteína tardan en salir del estómago. Ese plato necesita unas 3 horas, y tú tienes 2. Guárdalo para cuando acabes.\n\n🕐 Si el descanso es otro\n• 30-60 minutos → dátil, gel o isotónica. Nada que masticar mucho.\n• 4 horas → arroz con pollo al acabar y pan con miel 1 hora antes.\n• 8 horas o más → come normal. Ya manda el total del día.\n\n🧠 La cifra\nCon menos de 8 horas entre sesiones se recomienda 1-1,2 g de hidratos por kilo cada hora, al principio. Con 65 kilos, 65-78 g por hora. Con solo 2 horas, llega hasta donde tu estómago te deje.\n\n🏃 Te sirve también si…\n• Doblas sesión.\n• Corres series clasificatorias, relevos o cross.\n• Juegas un torneo.\n\n💡 El detalle: lleva la comida hecha de casa. En los estadios hay bocadillo de lomo y refresco.\n\n¿Cuál es tu descanso más corto entre pruebas? 👇\n\n📚 Burke, 2011\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #decatlon #atletismo"
+}

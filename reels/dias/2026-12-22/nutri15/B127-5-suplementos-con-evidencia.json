@@ -1,0 +1,185 @@
+{
+ "id": "B127-5-suplementos-con-evidencia",
+ "orden": 13,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "caja",
+ "y": 670,
+ "segs": [
+  {
+   "a": 91.4,
+   "n": 5,
+   "v": 0.6,
+   "cab": 935,
+   "alto": [
+    600,
+    680
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 30.2,
+   "n": 2,
+   "v": 0.95,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 65.2,
+   "n": 2,
+   "v": 0.95,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 96.8,
+   "n": 2,
+   "v": 0.95,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 126.6,
+   "n": 2,
+   "v": 0.95,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 159.4,
+   "n": 2,
+   "v": 0.95,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.6,
+   "n": 6,
+   "v": 0.5,
+   "cab": 935,
+   "alto": [
+    580,
+    620
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "tam": 77,
+   "n": 5,
+   "t": "Todo el mundo complica\nlos suplementos.\nQuédate con *estos 5*:"
+  },
+  {
+   "n": 2,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 1
+  },
+  {
+   "n": 2,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 2
+  },
+  {
+   "n": 2,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 3
+  },
+  {
+   "n": 2,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 4
+  },
+  {
+   "n": 2,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 5
+  },
+  {
+   "n": 6,
+   "lista": [
+    "Cafeína",
+    "Creatina",
+    "Remolacha",
+    "Beta-alanina",
+    "Bicarbonato"
+   ],
+   "tam": 50,
+   "y": 610,
+   "pill": "CON EVIDENCIA",
+   "vis": 5,
+   "cta": "guárdalo y comenta PROTOCOLO",
+   "sigue": 1
+  }
+ ],
+ "formato": "LISTA",
+ "plantilla": "Instantáneos 14",
+ "cta": "guárdalo y comenta PROTOCOLO",
+ "gancho": "Todo el mundo complica los suplementos. Quédate con estos 5:",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos 👇\n\nLos que tienen estudios serios detrás para rendir:\n1. Cafeína: 3-6 mg por kilo, 45-60 minutos antes.\n2. Creatina: 3-5 g al día, todos los días.\n3. Remolacha (nitratos): 2-3 horas antes.\n4. Beta-alanina: 3-5 g al día durante semanas.\n5. Bicarbonato: para esfuerzos cortos y muy intensos. Ojo con el estómago.\n\nSon la guinda. Primero, comer y dormir bien. No necesitas los cinco: elige según tu prueba y pruébalos en entrenos.\n\nSi tomas medicación o tienes algún problema de salud, consúltalo antes. Y si te hacen controles antidopaje, solo productos certificados.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

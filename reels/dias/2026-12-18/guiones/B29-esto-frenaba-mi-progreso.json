@@ -1,0 +1,49 @@
+{
+ "id": "B29-esto-frenaba-mi-progreso",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.6,
+ "shots": [
+  {
+   "src": "lib/c010.mp4",
+   "from": 0,
+   "dur": 6.6,
+   "clipStart": 1.8,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Esto frenaba mi progreso\nen *silencio* y no lo veía.",
+   "at": 0,
+   "until": 6.6,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 330,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.6,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 455,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Esto frenaba mi progreso en silencio y no lo veía.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c010 (pista de noche, viene hacia cámara secándose) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nEsto: comer menos de lo que mi entreno pedía.\n\nNo se nota de un día para otro. Se nota en que:\n• Las series salen más pesadas.\n• Tardas más en recuperar.\n• Te cuesta mejorar aunque entrenes bien.\n\nSi entrenas más, come acorde. Empieza por el hidrato de carbono en los días duros.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

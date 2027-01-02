@@ -1,0 +1,144 @@
+{
+ "id": "B258-deslizador-cena-ligera",
+ "orden": 19,
+ "formato": "Deslizador",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "Mañana, tirada larga. ¿Cuál cenas?",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Athlete's Plate (USOC y Univ. de Colorado; validación Reguant-Closa 2019, IJSNEM).",
+ "escenas": [
+  {
+   "n": 17,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 2.35,
+     "v": 0.22,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    },
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 0.9,
+     "v": 0.52,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ],
+   "desliza": true,
+   "dv": 1
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 12,
+   "t": "Mañana, tirada larga.\n¿Cuál cenas?",
+   "x": 540,
+   "y": 335,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 2,
+   "fin": 12,
+   "ico": "no",
+   "x": 300,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "I"
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "t": "cena «ligera»",
+   "x": 335,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "lado": "I"
+  },
+  {
+   "ini": 5,
+   "fin": 12,
+   "ico": "si",
+   "x": 780,
+   "y": 1085,
+   "tam": 130,
+   "pop": 1,
+   "lado": "D"
+  },
+  {
+   "ini": 1,
+   "fin": 12,
+   "t": "cena que corre",
+   "x": 745,
+   "y": 1195,
+   "w": 400,
+   "estilo": "claro",
+   "tam": 58,
+   "lado": "D"
+  },
+  {
+   "ini": 12.2,
+   "fin": 17,
+   "t": "Medio plato\nde hidratos.",
+   "x": 540,
+   "y": 1165,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "linea": [
+  [
+   0,
+   0.5
+  ],
+  [
+   2,
+   0.92
+  ],
+  [
+   4,
+   0.92
+  ],
+  [
+   6,
+   0.08
+  ],
+  [
+   8,
+   0.08
+  ],
+  [
+   10,
+   0.7
+  ],
+  [
+   12,
+   0
+  ]
+ ],
+ "y_linea": 900,
+ "ver_linea": [
+  [
+   0,
+   12
+  ]
+ ],
+ "caption": "La noche antes de una tirada larga, cenar «ligero» es salir mañana con menos gasolina.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🍽 Cómo se monta el plato\n• La mitad: ñoquis, arroz, pasta, patata o pan\n• Un cuarto: pollo, pescado, huevos o tofu\n• Un cuarto: verdura, mejor cocinada\n• Un poco de aceite, sin pasarte\n\n🔢 Para 65 kilos\n100-120 g de arroz o pasta en crudo y una rebanada de pan. Unos 95-110 g de hidratos en una sola comida.\n\n🌙 4 cenas de víspera\n1. Arroz con pollo y calabacín\n2. Pasta con atún y tomate\n3. Tortilla de patata con pan\n4. Ñoquis con pavo\n\n🧠 Por qué importa tanto esta cena\nEs la última comida grande antes de correr. Durante la noche, el hígado gasta cerca del 40 % de sus reservas. Si además cenaste una ensalada, empiezas la mañana en desventaja.\n\n🚫 Lo que esa noche mejor no\n• Fritos y salsas de nata\n• Legumbres\n• Crudités a kilos\n• Ese restaurante que nunca has probado\n\n🕘 ¿Cenas tarde?\nQuita verdura y grasa, y deja el arroz. Es lo que antes se digiere.\n\n💡 El detalle: ¿no te entra tanto? Repártelo. Un plato más pequeño y, de postre, un plátano con miel: 42 g de hidratos que no pesan nada.\n\n¿Qué cenas tú la víspera? Te digo si cambiaría algo 👇\n\n📚 Athlete's Plate, Reguant-Closa, 2019\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #tiradalarga"
+}

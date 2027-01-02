@@ -1,0 +1,128 @@
+{
+ "id": "E01-iba-segundo",
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/orig/IMG_9088.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-22/carrera1000/track_cabeza.json",
+ "estilo_texto": "",
+ "y": 670,
+ "segs": [
+  {
+   "a": 64.3,
+   "n": 3,
+   "v": 0.9,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "punch": 0.12
+  },
+  {
+   "a": 61.4,
+   "n": 2,
+   "v": 0.9,
+   "cab": 935,
+   "alto": 640,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 91.4,
+   "n": 5,
+   "v": [
+    [
+     0,
+     1.4
+    ],
+    [
+     0.3,
+     0.5
+    ],
+    [
+     1,
+     0.5
+    ]
+   ],
+   "cab": 935,
+   "alto": [
+    540,
+    640
+   ],
+   "ax": 0.46,
+   "wi": 4,
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  },
+  {
+   "a": 129.3,
+   "n": 4,
+   "v": 0.8,
+   "cab": 935,
+   "alto": 620,
+   "ax": 0.46,
+   "hit": 0.55,
+   "punch": 0.12
+  },
+  {
+   "a": 162.5,
+   "n": 6,
+   "v": 0.55,
+   "cab": 935,
+   "alto": [
+    600,
+    660
+   ],
+   "ax": 0.46,
+   "aud": "sub",
+   "hit": 1,
+   "punch": 0.16,
+   "shake": 16
+  }
+ ],
+ "textos": [
+  {
+   "n": 5,
+   "tam": 86,
+   "t": "Iba segundo.\nHasta que hice\n*esto*."
+  },
+  {
+   "n": 5,
+   "tam": 92,
+   "t": "Cambiar el ritmo\n*aquí*.",
+   "pill": "VUELTA 3",
+   "vuelta": 3
+  },
+  {
+   "n": 4,
+   "tam": 100,
+   "t": "Y no mirar\natrás.",
+   "pill": "VUELTA 4",
+   "vuelta": 4
+  },
+  {
+   "n": 6,
+   "tam": 100,
+   "t": "De segundo\na *primero*.",
+   "cta": "lee la descripción",
+   "pill": "VUELTA 5",
+   "vuelta": 5
+  }
+ ],
+ "datos": {
+  "t0": 2.46,
+  "pasos": [
+   35.4,
+   68.95,
+   100.68,
+   131.72,
+   163.75
+  ],
+  "vuelta_m": 200,
+  "tiempo": 161.29
+ },
+ "orden": 1,
+ "plantilla": "Instantáneos 7",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nLas dos primeras vueltas iba segundo. En la tercera cambié el ritmo y ya no me cogieron.\n\nPara poder cambiar a mitad de carrera hay que llegar con gasolina:\n• Hidratos en la última comida, algo que ya hayas probado.\n• Bebe a sorbos durante la mañana.\n• Las primeras vueltas, tranquilo: el ritmo se guarda.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #atletismo #nutriciondeportiva"
+}

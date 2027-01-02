@@ -1,0 +1,62 @@
+{
+ "id": "B44-este-error-antes-de-competir",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.0,
+ "shots": [
+  {
+   "src": "lib/c024.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "clipStart": 3.0,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c024.mp4",
+   "from": 3.0,
+   "dur": 3.0,
+   "clipStart": 3.0,
+   "rate": 0.8,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Cometí este *error*\nantes de competir.\nNo hagas lo mismo.",
+   "at": 0,
+   "until": 6.0,
+   "font": "sans",
+   "size": 60,
+   "weight": 700,
+   "y": 400,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.0,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 550,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Cometí este error antes de competir. No hagas lo mismo.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 4",
+ "estilo": "boomerang c024 (pista de noche: viene corriendo de frente, a 0,8)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día 👇\n\nEl error: probar algo nuevo el día de la competición.\n\nUn desayuno distinto, un gel que nunca habías tomado, una bebida nueva… y el estómago te lo hace pagar.\n\n• Todo lo que vayas a comer o beber en carrera, pruébalo antes en entrenos.\n• Desayuna lo que ya sabes que te sienta bien.\n• Deja margen de tiempo entre comer y competir.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

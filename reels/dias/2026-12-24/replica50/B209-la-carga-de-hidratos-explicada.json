@@ -1,0 +1,95 @@
+{
+ "id": "B209-la-carga-de-hidratos-explicada",
+ "orden": 27,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 330,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+   "clip": "c009",
+   "a": 1.0,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/13-FDqr9KFsbPFq9WYoMecUTEQMkwryqL__IMG_1512.MOV",
+   "clip": "c009",
+   "a": 4.4,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+   "clip": "c106",
+   "a": 12.6,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 0.5,
+   "n": 6,
+   "v": 0.6,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "La carga de hidratos,\nexplicada:",
+   "tam": 60,
+   "n": 5,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "2 días antes.\nNo una cena.",
+   "tam": 60,
+   "n": 5,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "8-10 g por kilo al día.",
+   "tam": 60,
+   "n": 5,
+   "y": 330,
+   "estilo": "claro"
+  },
+  {
+   "t": "Con menos fibra\ny menos grasa.",
+   "tam": 60,
+   "n": 6,
+   "y": 400,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«HYROX explained» · 10,8 M de visitas con 7.574 seguidores",
+ "gancho": "La carga de hidratos, explicada:",
+ "caption": "Cargar hidratos no es cenar un plato gigante de pasta. Son dos días a unos 520 g si pesas 65 kilos.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n🧠 Qué estás haciendo\nLlenar el músculo hasta arriba para que el depósito dure más. En un estudio lo consiguieron en un solo día, con unos 10 g por kilo y descanso. No hace falta una semana ni vaciarte antes.\n\n🔢 La dosis: 8-10 g por kilo al día, los 2 días de antes\n\n🍽 Un día de unos 520 g\n• Desayuno: 120 g de pan, 2 cucharadas de miel y un plátano → 119 g\n• Media mañana: 4 tortitas y 2 dátiles → 64 g\n• Comida: 130 g de arroz en crudo y 60 g de pan → 131 g\n• Merienda: pan con plátano y miel → 72 g\n• Cena: 120 g de pasta en crudo y 60 g de pan → 118 g\n• Un vaso de zumo con una comida → unos 20 g\nCon algo de pollo, huevo o pescado en comida y cena.\n\n🔁 La parte que casi todos olvidan\nNo es comer más de TODO. Suben los hidratos y bajan la grasa y la fibra. Si añades pasta con nata, pizza y ensalada enorme, llegas pesado y medio lleno.\n\n✅ ¿Para quién?\n• Media y maratón: sí.\n• 10 km o menos: no. Tu depósito ya llega.\n\n⚖️ Vas a pesar algo más: cada gramo de hidrato se guarda con 3-4 g de agua. Es normal y te viene bien.\n\n💡 El detalle: reparte en 5-6 tomas. 520 g en dos comidas es una indigestión. En seis, es un día normal con más pan.\n\nGuárdalo para tu próxima carrera 📌\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #cargadehidratos #maraton",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock)."
+}

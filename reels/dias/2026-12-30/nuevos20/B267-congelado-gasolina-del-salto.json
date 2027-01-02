@@ -1,0 +1,126 @@
+{
+ "id": "B267-congelado-gasolina-del-salto",
+ "orden": 2,
+ "formato": "Imagen congelada",
+ "referencia": "B144 «Esta es la verdad que nadie te cuenta sobre la creatina» (te gusta)",
+ "gancho": "¿Qué gasolina gasta este salto?",
+ "fuente": "El Protocolo · Hultman 1996, J Appl Physiol: 3 g/día, +20 % en 28 días, igual que con carga; vuelve al punto de partida ~30 días después de dejarla. Antonio 2021, JISSN (PMC7871530): agua los primeros días, creatinina, riñón sano. Forbes 2023, JISSN (PMC10132248): cambios de ritmo y sprint final. Otras formas no superan al monohidrato: PMC8912867. Vegetarianos responden más: pubmed 14600563, 12432177. Resistencia pura sin mejora clara: pubmed 36877404. · Sprint de 5-6 s: fosfocreatina y glucólisis, <10 % aeróbico (Gastin 2001, pubmed 11547894).",
+ "escenas": [
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c022",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+     "a": 10.95,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "paneles": [
+    {
+     "clip": "c022",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+     "a": 12.45,
+     "v": 0,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c022",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/18beX5o5Rq2f1nTE-FymdZAOkQ4LqImep__IMG_3165.MOV",
+     "a": 12.45,
+     "v": 0.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4.4,
+   "t": "¿Qué gasolina gasta\neste salto?",
+   "x": 540,
+   "y": 380,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76
+  },
+  {
+   "ini": 6,
+   "fin": 15,
+   "marco": 1,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "ini": 6.4,
+   "fin": 15,
+   "flecha": [
+    590,
+    690,
+    540,
+    960
+   ],
+   "x": 0,
+   "y": 0,
+   "crece": 0.6
+  },
+  {
+   "ini": 7,
+   "fin": 11,
+   "t": "Fosfocreatina.\nDura unos segundos.",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74,
+   "pop": 1
+  },
+  {
+   "ini": 11,
+   "fin": 15,
+   "t": "La misma que gastas\nen tu sprint final.",
+   "x": 540,
+   "y": 1080,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 74
+  },
+  {
+   "ini": 15,
+   "fin": 19,
+   "t": "3-5 g de creatina al día.",
+   "x": 540,
+   "y": 1130,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 72,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Un salto de pértiga y tu sprint final tiran de lo mismo: fosfocreatina. Y ese depósito se puede llenar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS los 5 suplementos que sí funcionan, con su dosis y cuándo tomarlos.\n\n⚡ Tus 3 gasolinas\n• Fosfocreatina → esfuerzos de segundos: un salto, un cambio de ritmo, los últimos 50 metros.\n• Glucógeno → series, umbral, 10K y maratón.\n• Grasa → rodajes suaves.\nEn un sprint de 5-6 segundos, menos del 10 % de la energía viene del oxígeno.\n\n💊 Qué hace la creatina\nLlena el primer depósito. Corriendo la notas en las cuestas, los cambios de ritmo y el sprint final. En tu ritmo de crucero, poco.\n\n📋 Cómo tomarla\n• 3-5 g de monohidrato al día, entrenes o no.\n• Sin fase de carga. En unas 4 semanas llegas al mismo sitio.\n• A la hora que menos se te olvide. Con el desayuno, por ejemplo.\n\n⚖️ Dos avisos\n• Los primeros días puedes subir algo de peso. Es agua dentro del músculo. Si tienes una maratón en dos semanas, no la estrenes ahora.\n• Puede subir la creatinina en una analítica. Avisa de que la tomas. Si tienes un problema de riñón, habla antes con tu médico.\n\n🥦 ¿Eres vegetariano?\nSueles partir con menos creatina en el músculo, así que lo normal es que respondas mejor.\n\n💡 El detalle: la creatina no arregla un sprint sin gasolina. Si llegas al último kilómetro sin hidratos, no hay nada que rematar.\n\n¿La tomas ya? ¿Desde cuándo? 👇\n\n📚 Forbes, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario y cuánta proteína necesitas.\n\n#running #corredores #nutriciondeportiva #creatina #pertiga"
+}

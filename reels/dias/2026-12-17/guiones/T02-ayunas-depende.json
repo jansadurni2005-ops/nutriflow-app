@@ -1,0 +1,79 @@
+{
+ "formato": "texto",
+ "palabra_clave": "PROTOCOLO",
+ "registrar_uso": true,
+ "id": "T02-ayunas-depende",
+ "tema": "Ayunas y calidad del entreno",
+ "gancho": "¿Entrenar en ayunas te hace mejor corredor?",
+ "planos": [
+  "correr",
+  "correr",
+  "pista"
+ ],
+ "tarjetas": [
+  {
+   "tipo": "hook",
+   "texto": "¿Entrenar en AYUNAS te hace mejor corredor?",
+   "sub": "Depende de una cosa",
+   "fijar": "¿Ayunas: sí o no?",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Lo ves por todas partes en redes.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Pero la respuesta depende de una cosa…",
+   "plano": "c013"
+  },
+  {
+   "tipo": "reveal",
+   "pre": "Depende del",
+   "texto": "ENTRENO",
+   "plano": "c098"
+  },
+  {
+   "tipo": "beat",
+   "texto": "¿Rodaje SUAVE? En ayunas puede tener su sitio.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "¿SERIES o entreno de CALIDAD?",
+   "plano": "c024"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Sin hidratos… te cuesta RENDIR.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "beat",
+   "texto": "Y si rindes peor, sacas MENOS de ese entreno.",
+   "plano": "correr"
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Antes de series, algo fácil",
+   "items": [
+    "Plátano",
+    "Tostada con miel",
+    "Pan con dátiles"
+   ],
+   "planos": [
+    "c050",
+    "c051",
+    "c040"
+   ]
+  },
+  {
+   "tipo": "protocolo",
+   "plano": "correr"
+  }
+ ],
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\n¿Ayunas sí o no? Depende del entreno.\nRodaje suave → en ayunas puede tener su sitio.\nSeries o sesión de calidad → llega con hidratos para rendir y sacarle todo al entreno.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva",
+ "musica": "Energía alta: phonk/drill instrumental o un audio en tendencia con beat marcado. Música al 100 %. En IG: Añadir audio → Tendencias (↗).",
+ "seed": "T02-ayunas-depende"
+}

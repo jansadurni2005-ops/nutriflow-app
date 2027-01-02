@@ -1,0 +1,46 @@
+{
+ "id": "B346-3-cosas-que-un-dietista",
+ "orden": 2,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/natural10/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "serif",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 0,
+   "n": 14,
+   "v": 0.8,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "3 cosas que un dietista\nnunca comería\nantes de correr",
+   "tam": 70,
+   "y": 470,
+   "estilo": "serif",
+   "n": 5
+  },
+  {
+   "t": "3 cosas que un dietista\nnunca comería\nantes de correr",
+   "tam": 70,
+   "y": 470,
+   "estilo": "serif",
+   "n": 9,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "curiosidad + número",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas · y su versión en inglés · 1,5 M",
+ "gancho": "3 cosas que un dietista nunca comería antes de correr",
+ "caption": "Las 3 son comida normal. El problema es la hora.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n1️⃣ Ensalada grande o legumbres\nLa fibra te pilla corriendo, justo cuando al intestino le llega menos sangre. Resultado: gases, retortijones y buscar un baño.\n⏰ Después de correr, perfectas. Antes de competir, bájalas desde la víspera.\n\n2️⃣ Fritos, queso curado o medio aguacate\nLa grasa hace más lenta la digestión. Sales con el estómago todavía lleno.\n⏰ Mejor en la comida de después.\n\n3️⃣ Algo que no has probado nunca\nEl gel de la feria, la barrita de un amigo, el desayuno del hotel. Puede sentarte genial. O no. Ese día no se averigua.\n⏰ Primero, en un entreno.\n\n🔢 No te pasa solo a ti\nEntre el 30 y el 50 % de los deportistas de resistencia tiene molestias de estómago.\n\n✅ Qué comer entonces\n• 3-4 horas antes: arroz o pasta con pollo. Con 65 kilos, 65-195 g de hidratos.\n• 1 hora antes: pan blanco con miel y medio plátano.\n• 15 minutos antes, si vas a ir fuerte: un gel o 2 dátiles.\n\n🏋️ El intestino se entrena\nPracticar 2 semanas bajó las molestias un 47 % de media. Son pocos estudios, pero merece la pena.\n\n💡 El detalle: el pan blanco, que el resto del día pierde contra el integral, aquí gana. Menos fibra, menos sustos.\n\n¿Qué te sentó fatal corriendo? 👇\n\n📚 de Oliveira, 2014 · Martinez, 2023\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #precarrera #estomago",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM. · Martinez 2023, Sports Med (s40279-023-01841-0): 2 semanas practicando, -47 % de molestias de media (2 estudios)."
+}

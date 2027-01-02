@@ -1,0 +1,81 @@
+{
+ "id": "B197-pan-platano-y-miel",
+ "orden": 6,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1290,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+   "clip": "c102",
+   "a": 12.6,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+   "clip": "c051",
+   "a": 5.8,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+   "clip": "c051",
+   "a": 36.6,
+   "n": 2,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Ysf9BqPfIAfS2O_SpooE8L_vM3FZtKTs__IMG_2857.MOV",
+   "clip": "c065",
+   "a": 5.2,
+   "n": 6,
+   "v": 0.5,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿Qué pasa si juntas\npan, plátano y miel?",
+   "tam": 60,
+   "n": 10,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Que llegas al final\ncon piernas.",
+   "tam": 60,
+   "n": 6,
+   "y": 400,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«What happens if you blend coffee, a banana, salt, and honey?» · 4,2 M de visitas",
+ "gancho": "¿Qué pasa si juntas pan, plátano y miel?",
+ "caption": "Pan, plátano y miel: unos 72 g de hidratos, casi nada de grasa y listo en tres minutos.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Qué pone cada uno\n• Pan (60 g): 30 g de hidratos. La base.\n• Plátano: 25 g. Blando, fácil y no necesita nevera.\n• Miel (1 cucharada): 17 g. Lo más rápido de los tres.\n\nEs la misma idea que hay detrás de un buen gel: mezclar glucosa y fructosa para que el intestino absorba más sin protestar. Aquí, con comida.\n\n⏱ Cuánto y cuándo\n• 1 hora - hora y media antes: el bocadillo entero. Con 65 kilos es algo más de 1 g por kilo.\n• 30-45 minutos: medio.\n• 3 horas antes: entero y añade algo de proteína, como pavo o un yogur.\n\n🏃 Para qué días\nSeries, ritmo, competición y tiradas largas. Para un rodaje suave de 40 minutos, con el plátano vas de sobra.\n\n🔧 Tres ajustes que cambian mucho\n• Pan blanco si lo tomas cerca de salir. Integral, si es para otro momento.\n• Plátano maduro, con puntitos: se digiere mejor.\n• Sin crema de cacahuete antes de correr. Está buenísima, pero es casi la mitad grasa.\n\n💡 El detalle: en tirada de más de dos horas, esto es el principio, no el plan entero. A partir del minuto 30, 30-60 g de hidratos por hora.\n\n¿Con qué lo haces tú? 👇\n\n📚 Jeukendrup, Sports Medicine, 2014\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #desayunorunner",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

@@ -1,0 +1,95 @@
+{
+ "id": "B172-cuanto-esperar-para-correr",
+ "orden": 8,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-23/replica21/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 470,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+   "clip": "c024",
+   "a": 2.9,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 0.2,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 4.0,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+   "clip": "c008",
+   "a": 0.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Cuánto esperar para correr\nsegún lo que comas",
+   "tam": 60,
+   "n": 5,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Tortitas con miel:\n30-60 minutos",
+   "tam": 60,
+   "n": 4,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Tostadas:\n1-2 horas",
+   "tam": 60,
+   "n": 4,
+   "y": 470,
+   "estilo": "claro"
+  },
+  {
+   "t": "Un plato entero:\n3-4 horas",
+   "tam": 60,
+   "n": 5,
+   "y": 470,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«How much time each food takes to digest in stomach» · 10 M de visitas con 28.000 seguidores",
+ "gancho": "Cuánto esperar para correr según lo que comas",
+ "caption": "Cuánto esperar para correr depende de cuatro cosas: grasa, fibra, cantidad y ritmo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n⏱ Guárdate la tabla\n• 3-4 horas: plato completo. 1-3 g de hidratos por kilo, algo de proteína y poca grasa. Ejemplo: 100 g de arroz (en crudo) con pollo.\n• 1-2 horas: 2 tostadas con miel, o yogur con plátano.\n• 30-60 minutos: 2 tortitas de arroz con miel, un plátano o 2 dátiles.\n• 5-10 minutos: un gel o una cucharada de miel, con agua.\n\n🧠 Qué alarga la espera\n1. Grasa: es lo que más retrasa el estómago.\n2. Fibra: integral, legumbre, verdura cruda.\n3. Cantidad: medio plato sale antes que uno entero.\n4. Sólido: lo líquido sale antes. ¿No te entra nada? Bébetelo.\n\n🏃 Y el ritmo manda\nPara un rodaje suave puedes esperar menos. Para series necesitas más margen: cuanto más fuerte corres, menos sangre le llega al estómago.\n\n💡 Encuentra tu tiempo en 3 semanas\n• Semana 1: come lo de siempre y espera lo que dice la tabla.\n• Semana 2: recorta 20-30 minutos, solo en rodajes suaves.\n• Semana 3: si va bien, recorta otra vez. Si repite o pesa, vuelve atrás.\nEse es tu número. Apúntalo: el día de la carrera se usa ese, no el de tu amigo.\n\n¿Cuánto esperas tú?\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva",
+ "fuente": "El Protocolo · de Oliveira 2014, Sports Med (PMC4008808): 30-50 % de deportistas con molestias; menos riego al intestino. Runners: fibra, grasa y proteína cerca de correr (PMC7288429, PMC10255300). Fibra baja previa: revisión 2024 (pubmed 39599638). Comida previa baja en grasa y fibra: ADA/DC/ACSM."
+}

@@ -1,0 +1,48 @@
+{
+ "id": "B350-correr-con-resaca",
+ "orden": 1,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x2uAOq19cND7-5e9v0Ij9oJPbnoL86Ky__IMG_0885.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2027-01-02/rojos5/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "fps_final": 24,
+ "estilo_texto": "ig",
+ "y": 354,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1x2uAOq19cND7-5e9v0Ij9oJPbnoL86Ky__IMG_0885.MOV",
+   "clip": "c113",
+   "a": 0.05,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "Esta es la verdad que\nnadie te cuenta sobre\n*correr con resaca*.",
+   "tam": 56,
+   "y": 354,
+   "estilo": "ig",
+   "n": 4
+  },
+  {
+   "t": "Esta es la verdad que\nnadie te cuenta sobre\n*correr con resaca*.",
+   "tam": 56,
+   "y": 354,
+   "estilo": "ig",
+   "n": 3,
+   "sigue": 1,
+   "cta": "lee la descripción"
+  }
+ ],
+ "plantilla": "Instantáneos 3 (literal)",
+ "grupo": "resaca",
+ "referencia": "Hooks instantáneos 3 (captura roja): «Esta es la verdad que nadie te cuenta sobre ___.»",
+ "gancho": "Esta es la verdad que nadie te cuenta sobre correr con resaca.",
+ "caption": "Correr no te quita la resaca. Te quita las ganas de correr.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n🍺 «Salgo a sudarlo»\nNo funciona. Más del 90 % del alcohol lo elimina el hígado, a su ritmo y por horas. Por el sudor sale una parte mínima. Ni el café ni los kilómetros lo aceleran.\n\n🧠 Qué te pasa de verdad\n• Dormiste mal, aunque fueran 8 horas.\n• Te levantaste seco.\n• Quizá cenaste poco: vas con el depósito a medias.\nEn una caminata de 16 km, quienes iban con resaca notaron sobre todo cansancio, sueño y dolor de cabeza.\n\n💪 Y el músculo\nBeber mucho después de entrenar bajó entre un 24 y un 37 % la fabricación de músculo. Por eso la peor noche para pasarte es la del día de series o de gimnasio.\n\n🚦 ¿Salgo o no?\n• Mareo, vómitos o pulso disparado: hoy no.\n• Solo cansancio: 30 minutos suaves o un paseo.\n• Series o tirada larga: pásalas a otro día. No pierdes nada.\n\n🍳 Plan de rescate\n1. Agua a sorbos, con algo salado. No 2 litros de golpe.\n2. Pan con huevos y fruta. O un caldo con arroz.\n3. Siesta corta.\n4. Cena con hidratos y a dormir pronto.\n\n🥂 La próxima vez\nCena antes de beber, alterna con agua y deja el entreno duro para otro día.\n\n💡 El detalle: la resaca no es solo deshidratación. Beber agua ayuda, pero no la borra.\n\n¿Has corrido alguna vez con resaca? Cuéntame cómo acabó 👇\n\n📚 Parr, 2014 · Verster, 2020\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #resaca #hidratacion",
+ "fuente": "El Protocolo · Más del 90 % del alcohol lo elimina el hígado, a un ritmo fijo por hora; por aliento, orina y sudor sale como mucho un 5-10 % (Duke, módulo APEP; NIAAA Alcohol Alert 35; revisiones dan 1-5 %). Verster 2020, J Clin Med (PMC7019771): caminata de 16 km en Samaria; con resaca, lo que más pesó fue cansancio, sueño y dolor de cabeza. No se ha encontrado ningún ensayo de resaca en una carrera: no dar porcentajes de rendimiento. · Parr 2014, PLoS One (PMC3922864): alcohol tras entrenar, -24 % de síntesis muscular con proteína y -37 % con hidratos, frente a proteína sola; 8 hombres, dosis alta. Resaca y deshidratación son cosas distintas (revisión 2024, revista Alcohol)."
+}

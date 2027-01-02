@@ -1,0 +1,92 @@
+{
+ "id": "B92-herramienta-infravalorada",
+ "formato": "basico",
+ "test_formato": "C · montaje rápido + texto en caja",
+ "hdr": true,
+ "duration": 6.9,
+ "shots": [
+  {
+   "src": "lib/c037.mp4",
+   "from": 0,
+   "dur": 1.7,
+   "clipStart": 5.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c057.mp4",
+   "from": 1.7,
+   "dur": 1.7,
+   "clipStart": 4.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c080.mp4",
+   "from": 3.4,
+   "dur": 1.7,
+   "clipStart": 9.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c028.mp4",
+   "from": 5.1,
+   "dur": 1.8,
+   "clipStart": 0.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Mi herramienta\n*infravalorada* para\nrendir más.",
+   "at": 0,
+   "until": 6.9,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 380,
+   "maxWidth": 840,
+   "caja": "#ffffff",
+   "color": "#111111",
+   "shadow": false,
+   "lineHeight": 1.42
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.9,
+   "font": "sans",
+   "size": 40,
+   "weight": 700,
+   "y": 570,
+   "maxWidth": 840,
+   "caja": "#ffffff",
+   "color": "#111111",
+   "shadow": false,
+   "lineHeight": 1.42
+  }
+ ],
+ "gancho": "Mi herramienta favorita infravalorada para rendir más: la comida de después.",
+ "tipo_gancho": "plantilla de referencia (Jan): Consejos 11",
+ "estilo": "montaje: c037 halterofilia → c057 sentadilla → c080 salto al cajón → c028 plato",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nLa herramienta: la comida de después de entrenar.\n\nNi un suplemento ni un aparato. Un plato con:\n• Hidrato de carbono para recargar.\n• Proteína para recuperar el músculo.\n• Verdura y agua.\n\nEs lo que convierte el entreno de hoy en rendimiento mañana.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

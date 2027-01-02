@@ -1,0 +1,57 @@
+{
+ "id": "B221-todo-lo-que-necesitas-para-10-km",
+ "orden": 48,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 1330,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1vt7UxYGzlsDi570ij7NjKfF4mxBS3sZo__IMG_9376.MOV",
+   "clip": "c112",
+   "a": 1.6,
+   "n": 7,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/16nJhh1oIf413BQffG9pBP74gu1VDM8mD__IMG_2889.MOV",
+   "clip": "c019",
+   "a": 4.2,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿Esto es todo lo que\nnecesitas para tus 10 km?",
+   "tam": 60,
+   "n": 7,
+   "y": 1275,
+   "estilo": "claro"
+  },
+  {
+   "t": "Sí. Y te sobra la mitad.",
+   "tam": 60,
+   "n": 6,
+   "y": 1225,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Is this all you need to get your first pull up?» · 20 M de visitas",
+ "gancho": "¿Esto es todo lo que necesitas para tus 10 km?",
+ "caption": "Ese plato son unos 125 g de hidratos. Para tus 10 km, con la mitad sales servido.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧠 Por qué te sobra\nGuardas hidratos para unos 90-120 minutos a ritmo alto. Tus 10 km duran menos. No tienes que «llenar para la carrera»: tienes que salir con energía fresca y el estómago vacío de cosas lentas.\n\n🔢 Para 10 km\n• 2-3 horas antes: desayuno o comida normal, con pan, arroz o pasta.\n• 1 hora antes: 2 tortitas, 2 dátiles y un poco de miel. Unos 60 g.\n• Durante: agua, si hace calor.\n• Después: come con hidratos y 20-40 g de proteína.\n\n📏 ¿Y para otras distancias?\n• 5 km: medio plátano si hace horas que no comes.\n• Media maratón: el plato entero, 2-3 horas antes. Y uno o dos geles si vas a tardar más de hora y media.\n• Maratón: el plato entero 3 horas antes, después de dos días de carga. Y unos 60 g por hora durante.\n\n❌ Lo que se ve en cualquier carrera\nGente con cinturón de geles, dos bidones y sales para un 10K. Y al lado, gente saliendo a una tirada de dos horas con un café. Los dos lo tienen al revés.\n\n🧪 Haz la prueba\nDos sábados, mismo circuito. Uno con el plato entero una hora antes y otro con la mitad. Apunta estómago y piernas.\n\n💡 El detalle: comer de más antes de un esfuerzo corto no da más energía. Da más peso en el estómago.\n\n¿Qué comes tú antes de un 10K? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #10k",
+ "fuente": "El Protocolo · Jeukendrup 2014, Sports Med (PMC4008807): una sola fuente ~60 g/h; mezcla glucosa+fructosa hasta ~90 g/h. · Dátil medjool de 24 g: ~18 g de hidratos y 1,6 g de fibra (USDA)."
+}

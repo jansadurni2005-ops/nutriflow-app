@@ -1,0 +1,73 @@
+{
+ "id": "B18-entrenas-en-menos-de-una-hora",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/c112.mp4",
+   "from": 0,
+   "dur": 4.0,
+   "clipStart": 0.2,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  },
+  {
+   "src": "lib/c048.mp4",
+   "from": 4.0,
+   "dur": 4.5,
+   "clipStart": 5.4,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Qué comer si entrenas\nen menos de una hora?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 64,
+   "weight": 700,
+   "y": 520,
+   "maxWidth": 840
+  },
+  {
+   "text": "algo que se digiera rápido.\npor ejemplo, esto",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 800,
+   "y": 420,
+   "maxWidth": 840,
+   "color": "#E3262B",
+   "outline": "white"
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 800,
+   "y": 540,
+   "maxWidth": 840,
+   "color": "#E3262B",
+   "outline": "white"
+  }
+ ],
+ "gancho": "¿Qué comer si entrenas en menos de una hora? Algo que se digiera rápido. Por ejemplo, esto.",
+ "tipo_gancho": "pregunta práctica + respuesta visual",
+ "estilo": "2 clips (piscina → miel) · sans blanca + roja con contorno",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi entrenas en menos de una hora, busca algo fácil de digerir:\n• Hidrato de carbono rápido (tortitas de arroz, mermelada, miel, fruta madura).\n• Poca grasa y poca fibra para no ir pesado.\nY como siempre: pruébalo antes en un entreno, no el día de la carrera.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

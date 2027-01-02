@@ -1,0 +1,28 @@
+{
+ "id": "B323-hamburguesa-o-barrita",
+ "orden": 5,
+ "gancho": "¿Qué recarga más al acabar: hamburguesa o barrita?",
+ "clip": "c118 (Jan tumbado con las piernas en alto)",
+ "dur": 8.0,
+ "idea": "Cae una hamburguesa gigante a su lado mientras descansa.",
+ "textos": [
+  [
+   "0 s",
+   "¿Qué recarga más al acabar: hamburguesa o barrita?"
+  ],
+  [
+   "1,9 s",
+   "Empate. Mismo depósito, mismo tiempo en 20 km"
+  ],
+  [
+   "4,7 s",
+   "Lo que recarga son los hidratos (estudio con 11 hombres, en bici)"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "¿Qué recarga más después de vaciarte: una hamburguesa o una barrita? Empate.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🧪 El estudio\n11 hombres vaciaron el depósito con 90 minutos de bici. Después, 4 horas de recuperación:\n• Un día, productos deportivos.\n• Otro día, comida rápida: hamburguesa, patatas y tortitas.\nLas mismas calorías.\n\n📊 El resultado\nMismo glucógeno en el músculo. Mismo tiempo en 20 km de bici.\n\n🍔 Por qué\nTu músculo no lee etiquetas. Recarga con hidratos, vengan de donde vengan. El pan y las patatas cuentan igual que un polvo de 40 €.\n\n⚠️ Lo que NO dice\nQue cenes hamburguesa cada día. Es 1 comida, en gente entrenada, tras un esfuerzo largo. La fibra, las vitaminas y la grasa buena las pone el resto de la semana.\n\n🍽 Cómo copiarlo bien (65 kg)\n• 65 g de hidratos en la primera hora.\n• 20-25 g de proteína.\n• Agua y algo salado.\nEjemplo: hamburguesa de ternera casera, pan y patata asada.\n\n⏰ ¿Corre prisa?\nSolo si vuelves a entrenar en menos de 8 horas. Si no, tu comida normal basta.\n\n❌ El error típico\nGastarte el dinero en el batido y saltarte la cena.\n\n💡 El detalle: lo que más recarga es lo que te apetece comer justo al acabar.\n\n¿Qué es lo primero que comes tú? 👇\n\n📚 Cramer, 2015 · Burke, 2011\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #recuperacion #hamburguesa",
+ "fuente": "El Protocolo · Cramer 2015, IJSNEM (pubmed 25811308): 11 hombres, comida rápida frente a productos deportivos tras vaciar el depósito; mismo glucógeno y mismo tiempo en 20 km de bici. · Burke 2004 y 2011: con menos de 8 h entre sesiones, 1-1,2 g/kg/h las primeras 4 h, empezando cuanto antes. · Posición conjunta AND/DC/ACSM 2016 (pubmed 26917108): 5-10 ml/kg de líquido 2-4 h antes (leído en un resumen de Today's Dietitian)."
+}

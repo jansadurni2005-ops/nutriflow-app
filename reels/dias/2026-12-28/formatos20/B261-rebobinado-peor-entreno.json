@@ -1,0 +1,173 @@
+{
+ "id": "B261-rebobinado-peor-entreno",
+ "orden": 17,
+ "formato": "Rebobinado",
+ "referencia": "Tu reel «5 ERRORES que te hacen correr lento» · 4,2 mil visitas, 105 me gusta",
+ "gancho": "Rebobina tu peor entreno:",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Mountjoy 2023, BJSM, consenso COI (pubmed 37752011): efectos de comer de menos y descartarlo antes de hablar de sobreentrenamiento.",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 2,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "paneles": [
+    {
+     "clip": "c108",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u12G48x_ScDYcPDujvhxpon6f9ruTECW__IMG_1955.MOV",
+     "a": 4,
+     "v": -3,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c091",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1l1lqZMMwpapBg8QhuqhyxEcrqUbyOt_P__IMG_9097.MOV",
+     "a": 6,
+     "v": -1.5,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c092",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1lND_0dil4yCPffAozCXJv9Y-h2s5buyy__IMG_1510.MOV",
+     "a": 7.2,
+     "v": -2.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c037",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1InmYmEtadEO75jiogpkWkMKnhCKOQVK9__IMG_3350.MOV",
+     "a": 27.5,
+     "v": -2.6,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c024",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1DDNGCC3hOqJCsq2pQezo9ZK9oTllIIdc__IMG_2854.MOV",
+     "a": 1.6,
+     "v": 1.1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 5,
+   "t": "Rebobina tu\npeor entreno:",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 92
+  },
+  {
+   "ini": 5,
+   "fin": 16,
+   "rew": 1,
+   "x": 540,
+   "y": 330
+  },
+  {
+   "ini": 5,
+   "fin": 9,
+   "t": "1 hora antes:\nsolo un café",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 9,
+   "fin": 13,
+   "t": "al mediodía:\ncuatro bocados",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 13,
+   "fin": 16,
+   "t": "ayer: gimnasio\ny a dormir sin cenar",
+   "x": 540,
+   "y": 1225,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 16,
+   "fin": 22,
+   "t": "No te falló la forma.\nTe falló el menú.",
+   "x": 540,
+   "y": 450,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 76,
+   "cta": "lee la descripción"
+  }
+ ],
+ "caption": "Antes de culpar a tus piernas, rebobina 24 horas. Muchas veces el fallo está en el menú.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🕵️ El interrogatorio (5 preguntas)\n1. ¿Qué comiste en las 3 horas de antes?\nSolo café → la próxima, pan con miel una hora antes.\n2. ¿Hubo hidratos a mediodía?\nEnsalada y poco más → añade 80 g de arroz o pasta en crudo.\n3. ¿Qué cenaste ayer?\nNada o casi nada → empezaste a medias.\n4. ¿Qué entrenaste ayer?\nPierna en el gimnasio → es fatiga normal. No es que hayas empeorado.\n5. ¿Cómo dormiste?\nMenos de lo normal → baja el ritmo, no la comida.\n\n📓 El diario de 4 líneas\nAl acabar cada entreno apunta: qué comiste antes, qué cenaste, horas de sueño y nota del 1 al 10. En tres semanas compara tus tres mejores y tus tres peores. Casi seguro que ves un patrón.\n\n✅ El menú que repite un buen día\n• Comida: arroz, pollo y fruta\n• 1 hora antes: 4 tortitas y 2 dátiles\n• Después: huevos, pan y yogur\n\n⚠️ ¿Un mal día? Normal\nUno suelto no significa nada. Tres semanas seguidas, sí: come más, descansa y, si sigue, consulta.\n\n🙅 Lo que no arregla un mal entreno\nRepetirlo mañana para «quitarte la espina». Con el depósito igual de vacío, sale igual o peor.\n\n💡 El detalle: apunta también los días buenos. Copiar lo que hiciste bien es mucho más fácil que descubrir qué hiciste mal.\n\n¿Cuál de las cinco te pilla a ti? 👇\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #entrenamiento"
+}

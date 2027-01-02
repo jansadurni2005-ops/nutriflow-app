@@ -1,0 +1,62 @@
+{
+ "id": "B31-si-eres-nuevo-corriendo",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.6,
+ "shots": [
+  {
+   "src": "lib/c108.mp4",
+   "from": 0,
+   "dur": 3.3,
+   "clipStart": 1.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "reverse": true
+  },
+  {
+   "src": "lib/c108.mp4",
+   "from": 3.3,
+   "dur": 3.3,
+   "clipStart": 1.5,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Si eres nuevo corriendo,\nnecesitas *escuchar* esto.",
+   "at": 0,
+   "until": 6.6,
+   "font": "sans",
+   "size": 58,
+   "weight": 700,
+   "y": 345,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.6,
+   "font": "sans",
+   "size": 48,
+   "weight": 700,
+   "y": 470,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Si eres nuevo corriendo, necesitas escuchar esto.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 2",
+ "estilo": "boomerang c108 (pista de noche: se aleja caminando y vuelve)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas 👇\n\nLo que de verdad importa al empezar:\n\n• Come antes de entrenar: algo fácil de digerir, sobre todo si la sesión es intensa.\n• Recarga después: hidrato de carbono + proteína.\n• Bebe a lo largo del día, no solo cuando entrenas.\n• Duerme: ahí es donde se asimila el entreno.\n• Nada nuevo el día de la carrera.\n\nLo básico, bien hecho y todos los días, gana a cualquier truco.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

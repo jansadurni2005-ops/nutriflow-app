@@ -1,0 +1,58 @@
+{
+ "id": "B14-te-vacias-en-las-ultimas-series",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 8.5,
+ "shots": [
+  {
+   "src": "lib/u4701.mp4",
+   "from": 0,
+   "dur": 8.5,
+   "clipStart": 0,
+   "rate": 0.6,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false,
+   "raw": "/tmp/claude-0/s/068651428803/scratchpad/raw/propios/IMG_4701.mp4"
+  }
+ ],
+ "textos": [
+  {
+   "text": "¿Por qué te vacías\nen las últimas series?",
+   "at": 0,
+   "until": 4.0,
+   "font": "sans",
+   "size": 64,
+   "weight": 700,
+   "y": 420,
+   "maxWidth": 840
+  },
+  {
+   "text": "Muchas veces no es el fondo.\nEs el *depósito*.",
+   "at": 4.0,
+   "until": 8.5,
+   "font": "sans",
+   "size": 57,
+   "weight": 700,
+   "y": 420,
+   "maxWidth": 840
+  },
+  {
+   "text": "lee la descripción",
+   "at": 5.2,
+   "until": 8.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 560,
+   "maxWidth": 840
+  }
+ ],
+ "gancho": "¿Por qué te vacías en las últimas series? Muchas veces no es el fondo. Es el depósito.",
+ "tipo_gancho": "pregunta de dolor + respuesta inesperada",
+ "estilo": "clip propio (recta, cámara lenta) · sans + cursiva serif",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSi en las primeras series vas bien y en las últimas te apagas, no siempre es falta de forma.\nMuchas veces llegas con poco hidrato de carbono en el depósito.\nCome bien en las horas previas a las sesiones de calidad y nota la diferencia en las últimas repeticiones.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

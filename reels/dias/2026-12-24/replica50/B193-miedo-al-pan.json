@@ -1,0 +1,68 @@
+{
+ "id": "B193-miedo-al-pan",
+ "orden": 32,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "rojo",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1Kr4cTeipxItd3Ku_LeqVW1bp15lt72c7__IMG_0954.MOV",
+   "clip": "c040",
+   "a": 0.9,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1NeER7lUDqC6z5bftaTl9J0KYvlhW-FzV__IMG_0951.MOV",
+   "clip": "c046",
+   "a": 0.3,
+   "n": 4,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OCupEwWAsKYlfd_7-ASZoYAASxPNQYfa__IMG_2858.MOV",
+   "clip": "c047",
+   "a": 1.2,
+   "n": 5,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "miedo al pan\n=\nmiedo a ir rápido",
+   "tam": 70,
+   "n": 9,
+   "y": 420,
+   "estilo": "rojo"
+  },
+  {
+   "t": "lee la descripción",
+   "tam": 74,
+   "n": 5,
+   "y": 1230,
+   "estilo": "claro"
+  }
+ ],
+ "grupo": "Variaciones de tus reels con más visitas",
+ "referencia": "Tu reel «limitar el azúcar = limitar rendimiento» · 4,1 mil visitas",
+ "gancho": "miedo al pan = miedo a ir rápido",
+ "caption": "60 g de pan llevan los mismos hidratos que un gel. Y al gel no le tienes miedo.\n\n👉 Comenta PROTOCOLO y te mando GRATIS la tabla de cuántos hidratos comer según lo que entrenas cada día.\n\n🔎 Las cuentas\n• 60 g de pan: unos 30 g de hidratos.\n• 1 gel: entre 25 y 30.\n• 1 barra entera de 250 g: unos 125.\n\nCon 65 kilos y una hora de entreno, necesitas entre 325 y 455 g al día. Ni con una barra entera llegas a la mitad.\n\n🧠 Qué pasa cuando lo quitas\nNo quitas «pan». Quitas la forma más fácil de llegar a tus hidratos. Y como a casi nadie le da por doblar el arroz, el depósito baja. Y lo notas en el ritmo.\n\n📊 En un estudio con marchistas de élite, tras tres semanas de entreno duro, los que comían muchos hidratos mejoraron un 6,6 % en 10 km. Los que casi los quitaron, nada.\n\n✅ Qué pan y cuándo\n• Antes de correr: blanco. Menos fibra, digestión más rápida.\n• El resto del día: integral o de masa madre, el que más te guste.\n• Dos días antes de una carrera larga: blanco otra vez.\n• Al acabar: el que haya, con huevos, atún o pavo.\n\n❌ Lo que sí te frena\nMiedo a cenar pan, tostadas de «solo una y finita» y llegar a las series con una ensalada.\n\n💡 El detalle: haz la prueba. Dos semanas con pan en tres comidas y apunta tus ritmos. No me creas a mí, mira tu reloj.\n\n📚 Burke, Journal of Physiology, 2017\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #pan",
+ "fuente": "El Protocolo · Burke 2017, J Physiol (pubmed 28012184): marchistas de élite, 3 semanas; 10 km +6,6 % con hidratos altos, sin mejora con muy pocos hidratos; más oxígeno al mismo ritmo."
+}

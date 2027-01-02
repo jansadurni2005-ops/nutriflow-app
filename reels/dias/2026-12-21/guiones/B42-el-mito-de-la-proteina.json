@@ -1,0 +1,51 @@
+{
+ "id": "B42-el-mito-de-la-proteina",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 6.5,
+ "shots": [
+  {
+   "src": "lib/c080.mp4",
+   "from": 0,
+   "dur": 6.5,
+   "clipStart": 9.0,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "El *mito* sobre la proteína\nque mantiene a la\nmayoría estancada.",
+   "at": 0,
+   "until": 6.5,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 360,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 6.5,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 505,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "El mito sobre la proteína que mantiene a la mayoría estancada.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 17",
+ "estilo": "c080 (gimnasio: saltos al cajón) · texto negro sobre el techo claro",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEl mito: «la proteína solo importa si vas al gimnasio» (o «cuanta más, mejor»).\n\nSi corres, también la necesitas para recuperar. Lo que mejor funciona:\n• Repartirla entre las comidas del día, no toda de golpe.\n• Incluir proteína después de entrenar, junto al hidrato de carbono.\n• Priorizar alimentos: huevos, lácteos, legumbres, carne, pescado.\n\nY sin olvidar el hidrato de carbono: es tu combustible.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

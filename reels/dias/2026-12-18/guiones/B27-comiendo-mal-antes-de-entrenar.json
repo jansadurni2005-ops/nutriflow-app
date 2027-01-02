@@ -1,0 +1,51 @@
+{
+ "id": "B27-comiendo-mal-antes-de-entrenar",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 7.5,
+ "shots": [
+  {
+   "src": "lib/c049.mp4",
+   "from": 0,
+   "dur": 7.5,
+   "clipStart": 2.6,
+   "rate": 1,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Estás comiendo mal\nantes de entrenar\nsin darte *cuenta*.",
+   "at": 0,
+   "until": 7.5,
+   "font": "sans",
+   "size": 62,
+   "weight": 700,
+   "y": 430,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 7.5,
+   "font": "sans",
+   "size": 50,
+   "weight": 700,
+   "y": 600,
+   "maxWidth": 840,
+   "color": "#111111",
+   "shadow": false
+  }
+ ],
+ "gancho": "Estás comiendo mal antes de entrenar sin darte cuenta.",
+ "tipo_gancho": "plantilla de referencia (Jan): gancho literal",
+ "estilo": "c049 (corriendo al atardecer, plano abierto) · sans + cursiva serif · texto negro sobre el cielo",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te envío GRATIS mi biblioteca de nutrición para corredores 👇\n\nSeñales de que lo estás haciendo mal:\n• Haces una sesión intensa en ayunas.\n• Comes justo antes algo con mucha grasa o fibra y vas pesado.\n• Solo tomas un café.\n\nQué hacer:\n• Hidrato de carbono fácil de digerir.\n• Si queda poco tiempo, algo pequeño y rápido (fruta madura, tortitas de arroz, miel).\n• Pruébalo siempre en un entreno, nunca el día de la carrera.\n\n👇 Solo escribe PROTOCOLO y te lo mando por DM.\n\n#running #corredores #nutriciondeportiva"
+}

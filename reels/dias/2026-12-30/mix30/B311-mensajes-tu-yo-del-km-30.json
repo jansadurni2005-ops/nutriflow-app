@@ -1,0 +1,84 @@
+{
+ "id": "B311-mensajes-tu-yo-del-km-30",
+ "orden": 30,
+ "formato": "Mensajes",
+ "referencia": "«POV: You text your BF that you are struggling on your 13km run» · 901 mil visitas en TikTok",
+ "gancho": "Te escribe tu yo del km 30, el viernes a las 21:00: «¿Qué cenas?»",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock). · Rapoport 2010, PLoS Comput Biol (PMC2958805): modelo; más de 2 de cada 5 corredores de maratón sufren una falta grave de hidratos. Smyth 2021 (PMC8133477): la caída de ritmo suele llegar pasado el km 30-32.",
+ "escenas": [
+  {
+   "n": 12,
+   "paneles": [
+    {
+     "clip": "c107",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1u-r4wgWDkb_XMu9iPDYx7LBdrPsEvAx9__IMG_9040.MOV",
+     "a": 9.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "paneles": [
+    {
+     "clip": "c049",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1OZ0LvZY4z2xjwHkUNSkFls1NWk50ATRC__IMG_2888.MOV",
+     "a": 7.8,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 12,
+   "fin": 17,
+   "t": "La carrera es el domingo.\nSe come el viernes.",
+   "x": 540,
+   "y": 420,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 64,
+   "cta": "lee la descripción"
+  }
+ ],
+ "chat": {
+  "y": 826,
+  "de": "Tu yo del km 30",
+  "sub": "viernes, 21:00",
+  "col": "#7A3FF2",
+  "fin": 12,
+  "msgs": [
+   [
+    0,
+    "¿Qué cenas?"
+   ],
+   [
+    2.5,
+    "Una ensalada",
+    1
+   ],
+   [
+    5,
+    "Te odio."
+   ],
+   [
+    8,
+    "Ponte arroz. Dos platos."
+   ]
+  ]
+ },
+ "caption": "Si tu yo del km 30 pudiera escribirte el viernes por la noche, no te hablaría de entrenar. Te diría: come.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n📲 Por qué el viernes\nCon la carrera el domingo, el depósito del músculo se llena el viernes y el sábado. El domingo por la mañana ya solo rellenas el hígado.\n\n🍚 Tu carga (65 kg)\n8-10 g de hidratos por kilo al día, 2 días. Son 520-650 g diarios. En comida:\n• Desayuno: 2 rebanadas grandes de pan, miel y plátano → 102 g.\n• Media mañana: medio litro de isotónica y 2 dátiles → 66 g.\n• Comida: 130 g de arroz en crudo y pan → 131 g.\n• Merienda: 4 tortitas, 4 dátiles y miel → 117 g.\n• Cena: 130 g de pasta en crudo y pan → 125 g.\nTotal: unos 540 g.\n\n🧭 Para que te quepa\n• Baja la grasa, la fibra y la ensalada.\n• Bebe parte de los hidratos: zumo, isotónica.\n• 5 comidas medianas mejor que 3 enormes.\n\n⚖️ Subirás 1 o 2 kilos\nEs agua, guardada con los hidratos. Te hará falta el domingo.\n\n🏃 ¿Es una media o un 10K?\nMedia: con 1 día subiendo hidratos vas bien. 10K: cena normal con arroz y listo.\n\n💡 El detalle: el viernes y el sábado se entrena poco o nada. Si comes mucho y sales a rodar 15 km, llenas y vacías a la vez.\n\n¿Qué te diría a ti tu yo del km 30? 👇\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #maraton #cargadehidratos"
+}

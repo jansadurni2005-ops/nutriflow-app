@@ -1,0 +1,49 @@
+{
+ "id": "B34-ajuste-simple-recuperacion",
+ "formato": "basico",
+ "hdr": true,
+ "duration": 5.73,
+ "shots": [
+  {
+   "src": "lib/c101.mp4",
+   "from": 0,
+   "dur": 5.733,
+   "clipStart": 3.0,
+   "rate": 0.75,
+   "zoom": 1,
+   "x": 0.5,
+   "y": 0.5,
+   "kb": "none",
+   "punch": false
+  }
+ ],
+ "textos": [
+  {
+   "text": "Este ajuste simple\nen mi rutina cambió\nmi *recuperación*.",
+   "at": 0,
+   "until": 5.73,
+   "font": "sans",
+   "size": 56,
+   "weight": 700,
+   "y": 352,
+   "maxWidth": 840,
+   "halo": true
+  },
+  {
+   "text": "lee la descripción",
+   "at": 3.2,
+   "until": 5.73,
+   "font": "sans",
+   "size": 46,
+   "weight": 700,
+   "y": 487,
+   "maxWidth": 840,
+   "halo": true
+  }
+ ],
+ "gancho": "Este ajuste simple en mi rutina cambió mi recuperación.",
+ "tipo_gancho": "plantilla de referencia (Jan): Instantáneos 11",
+ "estilo": "c101 (pista de noche, post-entreno, se acerca caminando, a 0,75)",
+ "musica": "Tendencia en IG (Añadir audio → Tendencias), instrumental con ritmo. Al 100 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS cuánta proteína necesitas y cómo repartirla para recuperar mejor 👇\n\nEl ajuste: no dejar pasar horas sin comer después de entrenar.\n\nAl terminar:\n• Hidrato de carbono para recargar.\n• Proteína para recuperar el músculo.\n• Agua, y algo de sal si has sudado mucho.\n\nSi la siguiente comida queda lejos, lleva algo preparado en la mochila: un bocadillo, fruta o un yogur.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n💧 El test para saber cuánto sudas y cuánto beber\n⏰ Qué comer antes, durante y después según tu horario\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

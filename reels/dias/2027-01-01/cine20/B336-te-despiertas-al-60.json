@@ -1,0 +1,32 @@
+{
+ "id": "B336-te-despiertas-al-60",
+ "orden": 15,
+ "gancho": "Te acuestas con el hígado al 100 %",
+ "clip": "c108 (pista de noche)",
+ "dur": 6.5,
+ "idea": "Una batería gigante se vacía del 100 al 60 % mientras Jan se acerca.",
+ "textos": [
+  [
+   "0 s",
+   "Te acuestas con el hígado al 100 %"
+  ],
+  [
+   "1,2 s",
+   "Mientras duermes: 60 %"
+  ],
+  [
+   "3,0 s",
+   "Y sales a correr sin desayunar"
+  ],
+  [
+   "5,0 s",
+   "1 plátano, 30 min antes. Cambia la tirada"
+  ]
+ ],
+ "scripts": [
+  "cine3d/rapido"
+ ],
+ "formato": "Cine 3D rápido",
+ "caption": "Te acuestas con el hígado al 100 % y te despiertas al 60 %. Y sales sin desayunar.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer antes, durante y después según la hora a la que entrenas.\n\n🔋 Qué pasa mientras duermes\nTu cerebro sigue encendido y come azúcar. Se lo da el hígado, que por la mañana ha perdido cerca del 40 % de sus reservas. Los músculos siguen llenos.\n\n🏃 Cuándo importa\n• Rodaje suave de 30-45 minutos: puedes salir en ayunas sin drama.\n• Series, o más de 1 hora: come algo. En 46 estudios, comer antes mejoró los esfuerzos largos.\n\n⏰ Según los minutos que tengas\n• 15: 1 dátil o medio plátano.\n• 30: 1 plátano.\n• 60: 2 tostadas con miel.\n• 120: tostadas, yogur y fruta.\n\n😩 «No me entra nada tan pronto»\n1. Bébelo: un vaso de zumo son 20 g.\n2. Empieza por medio plátano durante 1 semana.\n3. Cena más hidratos la noche antes.\n\n🏁 El día de la carrera\nDesayuna 3 horas antes: 1,5-2 g por kilo. El músculo ya va lleno de la víspera. El desayuno rellena el hígado.\n\n❌ El error típico\nSeries en ayunas «para adaptarse». Salen más lentas y las adaptas a ir lento.\n\n💡 El detalle: tu móvil no saldría de casa al 60 % para todo el día. Tú tampoco, si toca tirada larga.\n\n¿Eres de desayunar o de salir con lo puesto? 👇\n\n📚 Aird, 2018 · PMC7696145\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #ayunas #correrporlamañana",
+ "fuente": "El Protocolo · PMC7696145: ~40 % menos glucógeno en el hígado tras la noche; el del músculo no baja. · Aird 2018, Scand J Med Sci Sports (pubmed 29315892): 46 estudios; comer antes mejora el ejercicio aeróbico prolongado, no el corto."
+}

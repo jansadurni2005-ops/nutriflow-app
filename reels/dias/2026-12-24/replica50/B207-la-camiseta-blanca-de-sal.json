@@ -1,0 +1,57 @@
+{
+ "id": "B207-la-camiseta-blanca-de-sal",
+ "orden": 17,
+ "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+ "cabeza": "/home/user/nutriflow-app/reels/dias/2026-12-24/replica50/../../../dias/2026-12-22/carrera1000/track_cabeza.json",
+ "mudo": true,
+ "estilo_texto": "claro",
+ "y": 420,
+ "segs": [
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 0.1,
+   "n": 8,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/132hVQNS1w92zqm4YkKbj_DMz15t66hSc__IMG_1736.MOV",
+   "clip": "c010",
+   "a": 6.1,
+   "n": 6,
+   "v": 1,
+   "fijo": [
+    1,
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "t": "¿A alguien más le queda\nla camiseta blanca de sal?",
+   "tam": 60,
+   "n": 8,
+   "y": 420,
+   "estilo": "claro"
+  },
+  {
+   "t": "No es que sudes mal.\nPierdes más sodio.",
+   "tam": 60,
+   "n": 6,
+   "y": 340,
+   "estilo": "claro",
+   "cta": "lee la descripción"
+  }
+ ],
+ "grupo": "Versiones de reels virales del nicho",
+ "referencia": "«Does anyone else sweat out this much salt??» · 7,7 M de visitas",
+ "gancho": "¿A alguien más le queda la camiseta blanca de sal?",
+ "caption": "Hay deportistas que pierden casi cuatro veces más sal que otros en el mismo litro de sudor.\n\n👉 Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber.\n\n📊 El dato\nMidieron el sudor de 506 deportistas. La media era de unos 825 mg de sodio por litro. Pero iba de unos 420 a más de 1.600. Tu compañero y tú podéis hacer el mismo entreno y necesitar cosas muy distintas.\n\n👕 Señales de que sudas salado\n• Cercos blancos en la camiseta, la gorra o los tirantes.\n• La piel te rasca al secarte.\n• El sudor te pica en los ojos.\n• Después de una tirada larga matarías por algo salado.\n\n✅ Qué haces con eso\n• Menos de una hora: agua y comes normal. Ya la repones en la comida.\n• Más de 90 minutos o con calor: bebida con 300-700 mg de sodio por litro.\n• Si sudas muy salado: 1.000 mg por litro o algo más.\n• Al acabar: comida con sal de verdad. Pan con jamón, arroz con huevo, un caldo.\n\n🏷 Mira la etiqueta\nSi pone «sal», divídelo entre 2,5 y tienes el sodio. 1 g de sal son 400 mg de sodio.\n\n⚠️ Lo que NO significa\n• No significa que sudes mal ni que estés deshidratado.\n• No es la causa segura de tus calambres: los estudios apuntan más a la fatiga del músculo.\n• Si tienes la tensión alta, consúltalo antes de añadir sal.\n\n💡 El detalle: con camiseta blanca no se ve. Haz una tirada con una negra y mira la espalda al secarse.\n\n¿Quién más parece un bacalao al acabar? 🐟\n\n📚 Baker, Journal of Sports Sciences, 2016\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #sudor",
+ "fuente": "El Protocolo · Baker 2016, J Sports Sci (pubmed 26070030): 506 deportistas, media 35,9 mmol/l de sodio en sudor (~825 mg/l), de 18,2 a 70,8 (~420-1.630 mg/l). · Garrison 2020, Cochrane CD009402: ningún ensayo de magnesio en calambres por ejercicio. Nelson y Churilla 2016 (pubmed 27159592): fatiga neuromuscular; estirar es lo que mejor corta uno. Magnesio: EFSA 2015 (350/300 mg). Alimentos: USDA (garbanzos 48 mg/100 g, pan integral 23 mg/rebanada). Suplemento: SCF/BfR, diarrea como efecto límite por encima de 250 mg/día."
+}

@@ -1,0 +1,3 @@
+# audio.py REEL : rehace el sonido de un reel ya exportado sin tocar la imagen ni su Dolby Vision
+import sys,glob,os,subprocess; import monta as m; r=sys.argv[1]; f=glob.glob(f'fin/{r}-*.mp4')[0]; v=f'fin/{r}x.hevc'; R=m.Gg.carga(r); tag=['-color_primaries','bt2020','-color_trc','arib-std-b67','-colorspace','bt2020nc','-color_range','tv']
+subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-i',f,'-map','0:v','-c','copy','-bsf:v','hevc_mp4toannexb',v],check=True); subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-f','hevc','-r','30','-i',v,'-i',m.aac(f'fin/{r}.wav'),'-map','0:v','-map','1:a','-c','copy','-tag:v','hvc1',*tag,'-t',f'{len(R.I)/30:.4f}',f],check=True); m.dolby.anadir_cajas(f,m.dolby.cajas_dovi(m.ruta(R.clip))); os.remove(v)

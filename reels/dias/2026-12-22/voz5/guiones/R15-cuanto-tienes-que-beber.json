@@ -1,0 +1,30 @@
+{
+ "id": "R15-cuanto-tienes-que-beber",
+ "tema": "Test del sudor",
+ "tipo": "Pregunta + paso a paso",
+ "plantilla": "Instantáneos 14",
+ "gancho": "Todo el mundo complica cuánto *beber*. Se mide en 1 hora",
+ "enfasis": {
+  "beber": 2,
+  "báscula": 1,
+  "sudas": 2,
+  "uno": 1,
+  "dos": 1,
+  "tres": 1,
+  "1,3": 2,
+  "corto": 1,
+  "protocolo": 2
+ },
+ "planos": [
+  "correr",
+  "detalle"
+ ],
+ "falta": "pies subiendo a una báscula y tú bebiendo de la botella",
+ "locucion": "¿Cuánto tienes que beber cuando corres? Si has pensado «cuando tenga sed», quédate. Porque tu número es solo tuyo, y lo puedes saber esta semana con una báscula. Y no es para controlar tu peso. Es para saber cuánto sudas. Uno: pésate sin ropa justo antes de salir. Dos: corre una hora y apunta lo que bebes. Tres: sécate y vuelve a pesarte. Lo que has perdido, más lo que has bebido, es lo que sudas en una hora. Un ejemplo: pierdes 800 gramos y has bebido medio litro. Sudas 1,3 litros por hora. Ojo, no hace falta reponerlo todo mientras corres. Pero ahora ya sabes si vas corto. Comenta PROTOCOLO y te mando cuánto beber por hora y cuándo añadir sales, con frío y con calor.",
+ "palabras": 127,
+ "cajas": [],
+ "cta_ancla": "comenta",
+ "palabra_clave": "PROTOCOLO",
+ "musica": "Fondo suave en tendencia, al 10-15 %.",
+ "caption": "Comenta PROTOCOLO y te mando GRATIS el test para saber cuánto sudas y cuánto tienes que beber 👇\n\nGuarda este test y hazlo esta semana:\n1. Pésate sin ropa justo antes de salir.\n2. Corre 1 hora y apunta lo que bebes.\n3. Sécate y vuelve a pesarte.\n4. Peso perdido + lo que has bebido = lo que sudas en 1 hora.\n\nEjemplo: 0,8 kg + 0,5 L = 1,3 L por hora.\n\nRepítelo un día de calor: el número cambia.\n\nY dentro también tienes:\n🏁 Geles km a km para maratón de 3h, 3h30 y 4h\n🍚 Cuántos hidratos comer según lo que entrenas ese día\n⏰ Qué comer antes, durante y después según tu horario\n💪 Cuánta proteína necesitas y cómo repartirla\n☕ 5 suplementos que sí funcionan, con dosis y momento\n\nEscribe PROTOCOLO y te lo mando por DM 📩\n\n#running #corredores #nutriciondeportiva"
+}

@@ -1,0 +1,233 @@
+{
+ "id": "B266-contador-antes-de-la-media",
+ "orden": 18,
+ "formato": "Contador",
+ "referencia": "Tu reel «Qué comer antes de correr (y qué evitar)» · 4,2 mil visitas, 145 me gusta",
+ "gancho": "Mañana, media maratón. Así llenas el depósito:",
+ "fuente": "El Protocolo · Bussau 2002 (pubmed 12111292): depósito lleno en 1 día con ~10 g/kg y descanso. Agua: 3-4 g por g de glucógeno (Sedlock).",
+ "escenas": [
+  {
+   "n": 4,
+   "paneles": [
+    {
+     "clip": "c098",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1oaFDaeZT-xkziXpwvv1Ua9Ioy1Dg2WfH__IMG_3457.MOV",
+     "a": 8.4,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c051",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1RuxC8L6lZgeO7EWMImibtzxNpmC0PiKU__IMG_1310.MOV",
+     "a": 6,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c106",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1tzIigjxKre8ZDgvPIfRnIiBu6Pjs8bBR__IMG_1513.MOV",
+     "a": 4.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c008",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/12q3mMOFb4lchK2iViVSwPiZ-McU_mUUj__IMG_9852.MOV",
+     "a": 1,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "paneles": [
+    {
+     "clip": "c102",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1s6H3HhAt30i8N2Cx8s4zT--Zivs3RXbR__IMG_1309.MOV",
+     "a": 22,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "paneles": [
+    {
+     "clip": "c028",
+     "src": "/tmp/claude-0/s/068651428803/scratchpad/raw/1EDkDnh18nctiN1CtYpglg_OIasifP_rz__IMG_3314.MOV",
+     "a": 0.3,
+     "v": 1,
+     "caja": [
+      0,
+      0,
+      1080,
+      1920
+     ]
+    }
+   ]
+  }
+ ],
+ "textos": [
+  {
+   "ini": 0,
+   "fin": 4,
+   "t": "Mañana, media maratón.\nAsí llenas el depósito:",
+   "x": 540,
+   "y": 1210,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 70
+  },
+  {
+   "ini": 4,
+   "fin": 7,
+   "t": "desayuno",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 7,
+   "fin": 10,
+   "t": "media mañana",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 10,
+   "fin": 13,
+   "t": "comida",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 13,
+   "fin": 16,
+   "t": "merienda",
+   "x": 540,
+   "y": 1240,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84
+  },
+  {
+   "ini": 16,
+   "fin": 22,
+   "t": "cena y un zumo",
+   "x": 540,
+   "y": 1190,
+   "w": 820,
+   "estilo": "claro",
+   "tam": 84,
+   "cta": "lee la descripción"
+  }
+ ],
+ "medidores": [
+  {
+   "tipo": "cuenta",
+   "post": " g",
+   "sub": "de hidratos",
+   "x": 540,
+   "y": 395,
+   "tam": 180,
+   "meta": 520,
+   "marcas": [
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5.2,
+     119
+    ],
+    [
+     7,
+     119
+    ],
+    [
+     8.2,
+     183
+    ],
+    [
+     10,
+     183
+    ],
+    [
+     11.2,
+     314
+    ],
+    [
+     13,
+     314
+    ],
+    [
+     14.2,
+     386
+    ],
+    [
+     16,
+     386
+    ],
+    [
+     17.4,
+     524
+    ]
+   ]
+  }
+ ],
+ "caption": "Llenar el depósito para una media no es una cena enorme. Son unos 520 g de hidratos en 6 tomas.\n\n👉 Comenta PROTOCOLO y te mando GRATIS qué comer los días antes de tu maratón y qué desayunar ese día.\n\n📊 La suma del vídeo (65 kilos, 8 g por kilo)\n• Desayuno: 120 g de pan, 2 cucharadas de miel y un plátano → 119 g\n• Media mañana: 4 tortitas y 2 dátiles → 183 g\n• Comida: 130 g de arroz en crudo y 60 g de pan → 314 g\n• Merienda: 60 g de pan, plátano y miel → 386 g\n• Cena: 120 g de pasta en crudo, 60 g de pan y un vaso de zumo → 524 g\nEn comida y cena, algo de pollo, pescado o huevo.\nPuedes cambiar arroz o pasta por ñoquis o patata.\n\n⚖️ Tu número\n• 55 kilos → 440 g\n• 65 kilos → 520 g\n• 75 kilos → 600 g\n\n🧠 ¿Basta con un día?\nEn un estudio, unos 10 g por kilo y descanso llenaron el músculo en 24 horas. Para una media, un día bien hecho te deja muy bien. Para una maratón, dos.\n\n🤏 ¿Y si acabas en menos de hora y cuarto?\nNo hace falta llegar a tanto. Un día normal con hidratos en la cena te vale.\n\n❌ Dónde se tuerce\n• Suben los hidratos y también la grasa: pizza, nata, helado.\n• Ensaladón y pan integral: te llenas antes de llegar.\n• 15 km «para soltar» la víspera: gastas lo que metes.\n\n💡 El detalle: si al mediodía vas por debajo de 250 g, no lo arregles con la cena. Añade una merienda más.\n\n¿Qué media tienes en el calendario? 👇\n\n📚 Bussau, 2002\n\n📩 Escribe PROTOCOLO y te mando por DM la nutrición que uso con mis atletas: los geles km a km para maratón, cuántos hidratos comer cada día, el test para saber cuánto sudas, qué comer según tu horario, cuánta proteína necesitas y los 5 suplementos que sí funcionan.\n\n#running #corredores #nutriciondeportiva #mediamaraton"
+}
