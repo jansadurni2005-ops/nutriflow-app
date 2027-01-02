@@ -506,3 +506,4 @@ Formato texto (2026-12-17): reels SIN VOZ. Pregunta que abre un bucle (se queda 
   - Medir: gancho de plantilla (B350-B354) contra gancho libre (B340-B349), mismo formato.
 - 2027-01-02 · Jan pide la descripción de B195 («Deja de tenerle miedo a esto y correrás más rápido», miel) desde la pantalla de compartir: lo está subiendo. Pedirle sus números a las 48-72 h.
 - 2027-01-02 · Jan sube también un reel suyo de relevos («No es solo ganar. Tienes que odiar perder.», texto rojo con contorno blanco). Pidió una descripción «muy corta» y luego otra sobre no recortar hidratos, las dos con PROTOCOLO. Medir si la descripción corta funciona igual que la mini clase.
+- 2027-01-02 · Jan edita en Edits un reel de comida suyo («Así preparo mis entrenos 60' antes.», 6 s: tortitas con dátil y miel, pan, bol). Descripción mediana con 3 opciones de 1 hora antes y PROTOCOLO.
